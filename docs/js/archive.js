@@ -91,6 +91,19 @@ export async function search(query, { limit = 60 } = {}) {
   return { results: results.slice(0, limit), count: results.length, searched, total: files.length };
 }
 
+/** Call fn(row) for every clue in the downloaded seasons. */
+export async function scan(fn) {
+  const { files } = await manifest();
+  for (const f of files) {
+    const text = await seasonText(f, { allowNetwork: false });
+    if (text == null) continue;
+    for (const line of text.split("\n")) {
+      const row = parseLine(line);
+      if (row) fn(row);
+    }
+  }
+}
+
 export async function gameClues(gameId) {
   const idx = await gamesIndex();
   let season = null, meta = null;
