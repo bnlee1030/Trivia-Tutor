@@ -1,0 +1,226 @@
+{
+ "id": "constitutional-amendments",
+ "title": "Constitutional amendments",
+ "description": "All 27, with the Bill of Rights and the famous ones first.",
+ "subject": "government-and-law/the-constitution-and-supreme-court",
+ "reverse": true,
+ "group": "Memorize",
+ "cards": [
+  {
+   "front": "Freedom of religion, speech, press, assembly and petition",
+   "back": "1st Amendment",
+   "note": "Ratified 1791",
+   "tier": 1,
+   "reverse_front": "What the 1st Amendment does",
+   "reverse_back": "Freedom of religion, speech, press, assembly and petition"
+  },
+  {
+   "front": "Right to keep and bear arms",
+   "back": "2nd Amendment",
+   "note": "Ratified 1791",
+   "tier": 1,
+   "reverse_front": "What the 2nd Amendment does",
+   "reverse_back": "Right to keep and bear arms"
+  },
+  {
+   "front": "No quartering of soldiers in private homes",
+   "back": "3rd Amendment",
+   "note": "Ratified 1791",
+   "tier": 2,
+   "reverse_front": "What the 3rd Amendment does",
+   "reverse_back": "No quartering of soldiers in private homes"
+  },
+  {
+   "front": "Protection from unreasonable searches and seizures",
+   "back": "4th Amendment",
+   "note": "Ratified 1791",
+   "tier": 1,
+   "reverse_front": "What the 4th Amendment does",
+   "reverse_back": "Protection from unreasonable searches and seizures"
+  },
+  {
+   "front": "Right against self-incrimination; no double jeopardy; due process",
+   "back": "5th Amendment",
+   "note": "Ratified 1791",
+   "tier": 1,
+   "reverse_front": "What the 5th Amendment does",
+   "reverse_back": "Right against self-incrimination; no double jeopardy; due process"
+  },
+  {
+   "front": "Right to a speedy, public trial and to a lawyer",
+   "back": "6th Amendment",
+   "note": "Ratified 1791",
+   "tier": 2,
+   "reverse_front": "What the 6th Amendment does",
+   "reverse_back": "Right to a speedy, public trial and to a lawyer"
+  },
+  {
+   "front": "Right to a jury trial in civil cases",
+   "back": "7th Amendment",
+   "note": "Ratified 1791",
+   "tier": 3,
+   "reverse_front": "What the 7th Amendment does",
+   "reverse_back": "Right to a jury trial in civil cases"
+  },
+  {
+   "front": "No excessive bail or cruel and unusual punishment",
+   "back": "8th Amendment",
+   "note": "Ratified 1791",
+   "tier": 1,
+   "reverse_front": "What the 8th Amendment does",
+   "reverse_back": "No excessive bail or cruel and unusual punishment"
+  },
+  {
+   "front": "Rights not listed are still retained by the people",
+   "back": "9th Amendment",
+   "note": "Ratified 1791",
+   "tier": 3,
+   "reverse_front": "What the 9th Amendment does",
+   "reverse_back": "Rights not listed are still retained by the people"
+  },
+  {
+   "front": "Powers not given to the federal government are reserved to the states or the people",
+   "back": "10th Amendment",
+   "note": "Ratified 1791",
+   "tier": 2,
+   "reverse_front": "What the 10th Amendment does",
+   "reverse_back": "Powers not given to the federal government are reserved to the states or the people"
+  },
+  {
+   "front": "States can't be sued in federal court by citizens of other states",
+   "back": "11th Amendment",
+   "note": "Ratified 1795",
+   "tier": 3,
+   "reverse_front": "What the 11th Amendment does",
+   "reverse_back": "States can't be sued in federal court by citizens of other states"
+  },
+  {
+   "front": "Separate electoral votes for president and vice president",
+   "back": "12th Amendment",
+   "note": "Ratified 1804",
+   "tier": 3,
+   "reverse_front": "What the 12th Amendment does",
+   "reverse_back": "Separate electoral votes for president and vice president"
+  },
+  {
+   "front": "Abolished slavery",
+   "back": "13th Amendment",
+   "note": "Ratified 1865",
+   "tier": 1,
+   "reverse_front": "What the 13th Amendment does",
+   "reverse_back": "Abolished slavery"
+  },
+  {
+   "front": "Citizenship for all born in the US; equal protection of the laws",
+   "back": "14th Amendment",
+   "note": "Ratified 1868",
+   "tier": 1,
+   "reverse_front": "What the 14th Amendment does",
+   "reverse_back": "Citizenship for all born in the US; equal protection of the laws"
+  },
+  {
+   "front": "Voting rights regardless of race",
+   "back": "15th Amendment",
+   "note": "Ratified 1870",
+   "tier": 1,
+   "reverse_front": "What the 15th Amendment does",
+   "reverse_back": "Voting rights regardless of race"
+  },
+  {
+   "front": "Federal income tax",
+   "back": "16th Amendment",
+   "note": "Ratified 1913",
+   "tier": 1,
+   "reverse_front": "What the 16th Amendment does",
+   "reverse_back": "Federal income tax"
+  },
+  {
+   "front": "Direct election of senators",
+   "back": "17th Amendment",
+   "note": "Ratified 1913",
+   "tier": 2,
+   "reverse_front": "What the 17th Amendment does",
+   "reverse_back": "Direct election of senators"
+  },
+  {
+   "front": "Prohibition of alcohol",
+   "back": "18th Amendment",
+   "note": "Ratified 1919",
+   "tier": 1,
+   "reverse_front": "What the 18th Amendment does",
+   "reverse_back": "Prohibition of alcohol"
+  },
+  {
+   "front": "Women's right to vote",
+   "back": "19th Amendment",
+   "note": "Ratified 1920",
+   "tier": 1,
+   "reverse_front": "What the 19th Amendment does",
+   "reverse_back": "Women's right to vote"
+  },
+  {
+   "front": "\"Lame duck\" amendment: moved inauguration to January 20",
+   "back": "20th Amendment",
+   "note": "Ratified 1933",
+   "tier": 3,
+   "reverse_front": "What the 20th Amendment does",
+   "reverse_back": "\"Lame duck\" amendment: moved inauguration to January 20"
+  },
+  {
+   "front": "Repealed Prohibition",
+   "back": "21st Amendment",
+   "note": "Ratified 1933",
+   "tier": 1,
+   "reverse_front": "What the 21st Amendment does",
+   "reverse_back": "Repealed Prohibition"
+  },
+  {
+   "front": "Two-term limit for presidents",
+   "back": "22nd Amendment",
+   "note": "Ratified 1951",
+   "tier": 1,
+   "reverse_front": "What the 22nd Amendment does",
+   "reverse_back": "Two-term limit for presidents"
+  },
+  {
+   "front": "Electoral votes for Washington, D.C.",
+   "back": "23rd Amendment",
+   "note": "Ratified 1961",
+   "tier": 3,
+   "reverse_front": "What the 23rd Amendment does",
+   "reverse_back": "Electoral votes for Washington, D.C."
+  },
+  {
+   "front": "Banned poll taxes in federal elections",
+   "back": "24th Amendment",
+   "note": "Ratified 1964",
+   "tier": 2,
+   "reverse_front": "What the 24th Amendment does",
+   "reverse_back": "Banned poll taxes in federal elections"
+  },
+  {
+   "front": "Presidential succession and disability",
+   "back": "25th Amendment",
+   "note": "Ratified 1967",
+   "tier": 2,
+   "reverse_front": "What the 25th Amendment does",
+   "reverse_back": "Presidential succession and disability"
+  },
+  {
+   "front": "Voting age lowered to 18",
+   "back": "26th Amendment",
+   "note": "Ratified 1971",
+   "tier": 1,
+   "reverse_front": "What the 26th Amendment does",
+   "reverse_back": "Voting age lowered to 18"
+  },
+  {
+   "front": "Congressional pay raises take effect only after an election",
+   "back": "27th Amendment",
+   "note": "Ratified 1992",
+   "tier": 3,
+   "reverse_front": "What the 27th Amendment does",
+   "reverse_back": "Congressional pay raises take effect only after an election"
+  }
+ ]
+}

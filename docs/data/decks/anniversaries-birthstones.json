@@ -1,0 +1,246 @@
+{
+ "id": "anniversaries-birthstones",
+ "title": "Anniversary gifts & birthstones",
+ "description": "Silver at 25, ruby at 40; garnet for January: easy points once memorized.",
+ "subject": "people-and-culture/holidays-and-traditions",
+ "reverse": true,
+ "group": "Memorize",
+ "cards": [
+  {
+   "front": "Traditional gift for a 1st anniversary",
+   "back": "Paper",
+   "tier": 1,
+   "reverse_front": "Paper is the traditional gift for which anniversary?",
+   "reverse_back": "1st"
+  },
+  {
+   "front": "Traditional gift for a 2nd anniversary",
+   "back": "Cotton",
+   "tier": 2,
+   "reverse_front": "Cotton is the traditional gift for which anniversary?",
+   "reverse_back": "2nd"
+  },
+  {
+   "front": "Traditional gift for a 3rd anniversary",
+   "back": "Leather",
+   "tier": 2,
+   "reverse_front": "Leather is the traditional gift for which anniversary?",
+   "reverse_back": "3rd"
+  },
+  {
+   "front": "Traditional gift for a 4th anniversary",
+   "back": "Fruit and flowers (modern: linen)",
+   "tier": 3,
+   "reverse_front": "Fruit and flowers is the traditional gift for which anniversary?",
+   "reverse_back": "4th"
+  },
+  {
+   "front": "Traditional gift for a 5th anniversary",
+   "back": "Wood",
+   "tier": 1,
+   "reverse_front": "Wood is the traditional gift for which anniversary?",
+   "reverse_back": "5th"
+  },
+  {
+   "front": "Traditional gift for a 6th anniversary",
+   "back": "Iron (also sugar)",
+   "tier": 3,
+   "reverse_front": "Iron is the traditional gift for which anniversary?",
+   "reverse_back": "6th"
+  },
+  {
+   "front": "Traditional gift for a 7th anniversary",
+   "back": "Wool or copper",
+   "tier": 3,
+   "reverse_front": "Wool or copper is the traditional gift for which anniversary?",
+   "reverse_back": "7th"
+  },
+  {
+   "front": "Traditional gift for a 8th anniversary",
+   "back": "Bronze",
+   "tier": 3,
+   "reverse_front": "Bronze is the traditional gift for which anniversary?",
+   "reverse_back": "8th"
+  },
+  {
+   "front": "Traditional gift for a 9th anniversary",
+   "back": "Pottery",
+   "tier": 3,
+   "reverse_front": "Pottery is the traditional gift for which anniversary?",
+   "reverse_back": "9th"
+  },
+  {
+   "front": "Traditional gift for a 10th anniversary",
+   "back": "Tin or aluminum",
+   "tier": 2,
+   "reverse_front": "Tin or aluminum is the traditional gift for which anniversary?",
+   "reverse_back": "10th"
+  },
+  {
+   "front": "Traditional gift for a 15th anniversary",
+   "back": "Crystal",
+   "tier": 2,
+   "reverse_front": "Crystal is the traditional gift for which anniversary?",
+   "reverse_back": "15th"
+  },
+  {
+   "front": "Traditional gift for a 20th anniversary",
+   "back": "China",
+   "tier": 2,
+   "reverse_front": "China is the traditional gift for which anniversary?",
+   "reverse_back": "20th"
+  },
+  {
+   "front": "Traditional gift for a 25th anniversary",
+   "back": "Silver",
+   "tier": 1,
+   "reverse_front": "Silver is the traditional gift for which anniversary?",
+   "reverse_back": "25th"
+  },
+  {
+   "front": "Traditional gift for a 30th anniversary",
+   "back": "Pearl",
+   "tier": 1,
+   "reverse_front": "Pearl is the traditional gift for which anniversary?",
+   "reverse_back": "30th"
+  },
+  {
+   "front": "Traditional gift for a 35th anniversary",
+   "back": "Coral",
+   "tier": 2,
+   "reverse_front": "Coral is the traditional gift for which anniversary?",
+   "reverse_back": "35th"
+  },
+  {
+   "front": "Traditional gift for a 40th anniversary",
+   "back": "Ruby",
+   "tier": 1,
+   "reverse_front": "Ruby is the traditional gift for which anniversary?",
+   "reverse_back": "40th"
+  },
+  {
+   "front": "Traditional gift for a 45th anniversary",
+   "back": "Sapphire",
+   "tier": 2,
+   "reverse_front": "Sapphire is the traditional gift for which anniversary?",
+   "reverse_back": "45th"
+  },
+  {
+   "front": "Traditional gift for a 50th anniversary",
+   "back": "Gold",
+   "tier": 1,
+   "reverse_front": "Gold is the traditional gift for which anniversary?",
+   "reverse_back": "50th"
+  },
+  {
+   "front": "Traditional gift for a 55th anniversary",
+   "back": "Emerald",
+   "tier": 2,
+   "reverse_front": "Emerald is the traditional gift for which anniversary?",
+   "reverse_back": "55th"
+  },
+  {
+   "front": "Traditional gift for a 60th anniversary",
+   "back": "Diamond",
+   "tier": 1,
+   "reverse_front": "Diamond is the traditional gift for which anniversary?",
+   "reverse_back": "60th"
+  },
+  {
+   "front": "Birthstone for January",
+   "back": "Garnet",
+   "tier": 1,
+   "note": "Lists vary; this is the common modern one",
+   "reverse_front": "Garnet is the birthstone for which month?",
+   "reverse_back": "January"
+  },
+  {
+   "front": "Birthstone for February",
+   "back": "Amethyst",
+   "tier": 1,
+   "note": "Lists vary; this is the common modern one",
+   "reverse_front": "Amethyst is the birthstone for which month?",
+   "reverse_back": "February"
+  },
+  {
+   "front": "Birthstone for March",
+   "back": "Aquamarine",
+   "tier": 1,
+   "note": "Lists vary; this is the common modern one",
+   "reverse_front": "Aquamarine is the birthstone for which month?",
+   "reverse_back": "March"
+  },
+  {
+   "front": "Birthstone for April",
+   "back": "Diamond",
+   "tier": 1,
+   "note": "Lists vary; this is the common modern one",
+   "reverse_front": "Diamond is the birthstone for which month?",
+   "reverse_back": "April"
+  },
+  {
+   "front": "Birthstone for May",
+   "back": "Emerald",
+   "tier": 1,
+   "note": "Lists vary; this is the common modern one",
+   "reverse_front": "Emerald is the birthstone for which month?",
+   "reverse_back": "May"
+  },
+  {
+   "front": "Birthstone for June",
+   "back": "Pearl",
+   "tier": 1,
+   "note": "Lists vary; this is the common modern one",
+   "reverse_front": "Pearl is the birthstone for which month?",
+   "reverse_back": "June"
+  },
+  {
+   "front": "Birthstone for July",
+   "back": "Ruby",
+   "tier": 1,
+   "note": "Lists vary; this is the common modern one",
+   "reverse_front": "Ruby is the birthstone for which month?",
+   "reverse_back": "July"
+  },
+  {
+   "front": "Birthstone for August",
+   "back": "Peridot",
+   "tier": 2,
+   "note": "Lists vary; this is the common modern one",
+   "reverse_front": "Peridot is the birthstone for which month?",
+   "reverse_back": "August"
+  },
+  {
+   "front": "Birthstone for September",
+   "back": "Sapphire",
+   "tier": 1,
+   "note": "Lists vary; this is the common modern one",
+   "reverse_front": "Sapphire is the birthstone for which month?",
+   "reverse_back": "September"
+  },
+  {
+   "front": "Birthstone for October",
+   "back": "Opal",
+   "tier": 1,
+   "note": "Lists vary; this is the common modern one",
+   "reverse_front": "Opal is the birthstone for which month?",
+   "reverse_back": "October"
+  },
+  {
+   "front": "Birthstone for November",
+   "back": "Topaz",
+   "tier": 2,
+   "note": "Lists vary; this is the common modern one",
+   "reverse_front": "Topaz is the birthstone for which month?",
+   "reverse_back": "November"
+  },
+  {
+   "front": "Birthstone for December",
+   "back": "Turquoise",
+   "tier": 2,
+   "note": "Lists vary; this is the common modern one",
+   "reverse_front": "Turquoise is the birthstone for which month?",
+   "reverse_back": "December"
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "id": "geography-superlatives",
+ "title": "Geography superlatives",
+ "description": "The highest, longest, largest and deepest: the 'world's biggest' facts every quiz asks.",
+ "subject": "geography/mountains-deserts-and-landforms",
+ "reverse": false,
+ "group": "Memorize",
+ "cards": [
+  {
+   "front": "Longest river in the world (by most measurements)",
+   "back": "Nile",
+   "note": "The Amazon is close and carries the most water",
+   "tier": 1
+  },
+  {
+   "front": "Largest ocean",
+   "back": "Pacific",
+   "tier": 1
+  },
+  {
+   "front": "Largest hot desert",
+   "back": "Sahara",
+   "note": "The largest desert of all is Antarctica",
+   "tier": 1
+  },
+  {
+   "front": "Largest country by area",
+   "back": "Russia",
+   "tier": 1
+  },
+  {
+   "front": "Smallest country",
+   "back": "Vatican City",
+   "tier": 1
+  },
+  {
+   "front": "Most populous country",
+   "back": "India",
+   "note": "Passed China in 2023",
+   "tier": 1
+  },
+  {
+   "front": "Largest island (not counting continents)",
+   "back": "Greenland",
+   "tier": 1
+  },
+  {
+   "front": "Highest mountain in the world",
+   "back": "Mount Everest",
+   "note": "8,849 m, on the Nepal-China border",
+   "tier": 1
+  },
+  {
+   "front": "Highest mountain in North America",
+   "back": "Denali",
+   "note": "Formerly Mount McKinley; in Alaska",
+   "tier": 1
+  },
+  {
+   "front": "Highest mountain in South America",
+   "back": "Aconcagua",
+   "note": "In Argentina",
+   "tier": 2
+  },
+  {
+   "front": "Highest mountain in Africa",
+   "back": "Kilimanjaro",
+   "note": "In Tanzania",
+   "tier": 1
+  },
+  {
+   "front": "Highest mountain in Europe",
+   "back": "Mount Elbrus",
+   "note": "In Russia's Caucasus; Mont Blanc is the highest in the Alps",
+   "tier": 2
+  },
+  {
+   "front": "Highest mountain in Antarctica",
+   "back": "Vinson Massif",
+   "tier": 3
+  },
+  {
+   "front": "Highest mountain on mainland Australia",
+   "back": "Mount Kosciuszko",
+   "tier": 3
+  },
+  {
+   "front": "Largest lake by area",
+   "back": "Caspian Sea",
+   "tier": 1
+  },
+  {
+   "front": "Largest freshwater lake by area",
+   "back": "Lake Superior",
+   "tier": 2
+  },
+  {
+   "front": "Deepest lake",
+   "back": "Lake Baikal",
+   "note": "In Siberia; holds about a fifth of the world's unfrozen fresh water",
+   "tier": 1
+  },
+  {
+   "front": "Largest lake in Africa",
+   "back": "Lake Victoria",
+   "tier": 2
+  },
+  {
+   "front": "Highest waterfall",
+   "back": "Angel Falls",
+   "note": "In Venezuela",
+   "tier": 1
+  },
+  {
+   "front": "Lowest point on land",
+   "back": "Dead Sea shore",
+   "tier": 1
+  },
+  {
+   "front": "Deepest point in the ocean",
+   "back": "Challenger Deep",
+   "note": "In the Mariana Trench",
+   "tier": 1
+  },
+  {
+   "front": "Largest coral reef system",
+   "back": "Great Barrier Reef",
+   "tier": 1
+  },
+  {
+   "front": "Longest mountain range on land",
+   "back": "Andes",
+   "tier": 2
+  },
+  {
+   "front": "Largest country in Africa",
+   "back": "Algeria",
+   "tier": 2
+  },
+  {
+   "front": "Largest country in South America",
+   "back": "Brazil",
+   "tier": 1
+  },
+  {
+   "front": "Largest US state",
+   "back": "Alaska",
+   "tier": 1
+  },
+  {
+   "front": "Smallest US state",
+   "back": "Rhode Island",
+   "tier": 1
+  },
+  {
+   "front": "Continent with the most countries",
+   "back": "Africa",
+   "note": "54 countries",
+   "tier": 2
+  },
+  {
+   "front": "Driest nonpolar desert",
+   "back": "Atacama",
+   "note": "In Chile",
+   "tier": 2
+  }
+ ]
+}

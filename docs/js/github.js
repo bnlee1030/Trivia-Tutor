@@ -135,3 +135,42 @@ export async function episodesFromRepo() {
   const file = await gh(`/contents/docs/episodes.json?ref=${await defaultBranch()}`);
   return file ? JSON.parse(b64decode(file.content)) : null;
 }
+
+// ---- generic JSON files on the library branch (study progress, generated decks)
+
+export async function readLibraryJSON(path) {
+  if (!getSettings().githubToken) return null;
+  const file = await gh(`/contents/library/${path}?ref=${LIB_BRANCH}`);
+  return file ? JSON.parse(b64decode(file.content)) : null;
+}
+
+export async function writeLibraryJSON(path, obj, message) {
+  if (!getSettings().githubToken) return;
+  await ensureLibraryBranch();
+  const existing = await gh(`/contents/library/${path}?ref=${LIB_BRANCH}`);
+  await gh(`/contents/library/${path}`, {
+    method: "PUT",
+    body: JSON.stringify({
+      message: message || `Library: ${path}`,
+      content: b64encode(JSON.stringify(obj)),
+      branch: LIB_BRANCH,
+      ...(existing ? { sha: existing.sha } : {}),
+    }),
+  });
+}
+
+export async function deleteLibraryFile(path) {
+  if (!getSettings().githubToken) return;
+  const existing = await gh(`/contents/library/${path}?ref=${LIB_BRANCH}`);
+  if (!existing) return;
+  await gh(`/contents/library/${path}`, {
+    method: "DELETE",
+    body: JSON.stringify({ message: `Library: remove ${path}`, sha: existing.sha, branch: LIB_BRANCH }),
+  });
+}
+
+export async function listLibraryDir(dir) {
+  if (!getSettings().githubToken) return [];
+  const items = await gh(`/contents/library/${dir}?ref=${LIB_BRANCH}`);
+  return Array.isArray(items) ? items.filter((i) => i.type === "file").map((i) => i.name) : [];
+}

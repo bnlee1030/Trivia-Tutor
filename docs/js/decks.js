@@ -32,7 +32,8 @@ function fnv(s) {
   return (h >>> 0).toString(36);
 }
 
-export const clueId = (c) => `clue:${c.gameId}:${fnv(c.clue)}`;
+// Keyed by air date + clue text, so the same clue gets the same id wherever it's shown.
+export const clueId = (c) => `clue:${c.date}:${fnv(c.clue)}`;
 
 /** Difficulty 1-5 from the board position. Values doubled on 2001-11-26, so older games are scaled. */
 export function clueLevel(c) {

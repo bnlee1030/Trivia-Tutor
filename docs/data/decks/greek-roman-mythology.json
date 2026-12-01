@@ -1,0 +1,273 @@
+{
+ "id": "greek-roman-mythology",
+ "title": "Greek & Roman mythology",
+ "description": "Gods with their Roman names, the nine Muses, the Fates and the essential monsters and heroes.",
+ "subject": "religion-and-mythology/greek-and-roman-mythology",
+ "reverse": true,
+ "group": "Memorize",
+ "cards": [
+  {
+   "front": "Greek king of the gods, god of the sky and thunder",
+   "back": "Zeus",
+   "note": "Roman: Jupiter",
+   "tier": 1,
+   "reverse_front": "Roman king of the gods, god of the sky and thunder",
+   "reverse_back": "Jupiter"
+  },
+  {
+   "front": "Greek queen of the gods, goddess of marriage",
+   "back": "Hera",
+   "note": "Roman: Juno",
+   "tier": 1,
+   "reverse_front": "Roman queen of the gods, goddess of marriage",
+   "reverse_back": "Juno"
+  },
+  {
+   "front": "Greek god of the sea",
+   "back": "Poseidon",
+   "note": "Roman: Neptune",
+   "tier": 1,
+   "reverse_front": "Roman god of the sea",
+   "reverse_back": "Neptune"
+  },
+  {
+   "front": "Greek god of the underworld",
+   "back": "Hades",
+   "note": "Roman: Pluto",
+   "tier": 1,
+   "reverse_front": "Roman god of the underworld",
+   "reverse_back": "Pluto"
+  },
+  {
+   "front": "Greek goddess of wisdom and war strategy",
+   "back": "Athena",
+   "note": "Roman: Minerva",
+   "tier": 1,
+   "reverse_front": "Roman goddess of wisdom and war strategy",
+   "reverse_back": "Minerva"
+  },
+  {
+   "front": "Greek goddess of love and beauty",
+   "back": "Aphrodite",
+   "note": "Roman: Venus",
+   "tier": 1,
+   "reverse_front": "Roman goddess of love and beauty",
+   "reverse_back": "Venus"
+  },
+  {
+   "front": "Greek god of war",
+   "back": "Ares",
+   "note": "Roman: Mars",
+   "tier": 1,
+   "reverse_front": "Roman god of war",
+   "reverse_back": "Mars"
+  },
+  {
+   "front": "Greek messenger god, with winged sandals",
+   "back": "Hermes",
+   "note": "Roman: Mercury",
+   "tier": 1,
+   "reverse_front": "Roman messenger god, with winged sandals",
+   "reverse_back": "Mercury"
+  },
+  {
+   "front": "Greek god of wine and revelry",
+   "back": "Dionysus",
+   "note": "Roman: Bacchus",
+   "tier": 1,
+   "reverse_front": "Roman god of wine and revelry",
+   "reverse_back": "Bacchus"
+  },
+  {
+   "front": "Greek goddess of the hunt and the moon",
+   "back": "Artemis",
+   "note": "Roman: Diana",
+   "tier": 1,
+   "reverse_front": "Roman goddess of the hunt and the moon",
+   "reverse_back": "Diana"
+  },
+  {
+   "front": "Greek god of the sun, music and prophecy",
+   "back": "Apollo",
+   "note": "Roman: Apollo",
+   "tier": 1,
+   "reverse_front": "Roman god of the sun, music and prophecy",
+   "reverse_back": "Apollo"
+  },
+  {
+   "front": "Greek god of fire and the forge",
+   "back": "Hephaestus",
+   "note": "Roman: Vulcan",
+   "tier": 2,
+   "reverse_front": "Roman god of fire and the forge",
+   "reverse_back": "Vulcan"
+  },
+  {
+   "front": "Greek goddess of the harvest",
+   "back": "Demeter",
+   "note": "Roman: Ceres",
+   "tier": 2,
+   "reverse_front": "Roman goddess of the harvest",
+   "reverse_back": "Ceres"
+  },
+  {
+   "front": "Greek goddess of the hearth",
+   "back": "Hestia",
+   "note": "Roman: Vesta",
+   "tier": 2,
+   "reverse_front": "Roman goddess of the hearth",
+   "reverse_back": "Vesta"
+  },
+  {
+   "front": "Greek god of love, son of the love goddess",
+   "back": "Eros",
+   "note": "Roman: Cupid",
+   "tier": 1,
+   "reverse_front": "Roman god of love, son of the love goddess",
+   "reverse_back": "Cupid"
+  },
+  {
+   "front": "Greek queen of the underworld, Demeter's daughter",
+   "back": "Persephone",
+   "note": "Roman: Proserpina",
+   "tier": 2,
+   "reverse_front": "Roman queen of the underworld, Demeter's daughter",
+   "reverse_back": "Proserpina"
+  },
+  {
+   "front": "Greek Titan father of Zeus, god of time and harvest",
+   "back": "Cronus",
+   "note": "Roman: Saturn",
+   "tier": 2,
+   "reverse_front": "Roman Titan father of Zeus, god of time and harvest",
+   "reverse_back": "Saturn"
+  },
+  {
+   "front": "Greek goddess of victory",
+   "back": "Nike",
+   "note": "Roman: Victoria",
+   "tier": 2,
+   "reverse_front": "Roman goddess of victory",
+   "reverse_back": "Victoria"
+  },
+  {
+   "front": "Greek goddess of the dawn",
+   "back": "Eos",
+   "note": "Roman: Aurora",
+   "tier": 2,
+   "reverse_front": "Roman goddess of the dawn",
+   "reverse_back": "Aurora"
+  },
+  {
+   "front": "Greek god of sleep",
+   "back": "Hypnos",
+   "note": "Roman: Somnus",
+   "tier": 3,
+   "reverse_front": "Roman god of sleep",
+   "reverse_back": "Somnus"
+  },
+  {
+   "front": "Greek goat-legged god of shepherds and the wild",
+   "back": "Pan",
+   "note": "Roman: Faunus",
+   "tier": 2,
+   "reverse_front": "Roman goat-legged god of shepherds and the wild",
+   "reverse_back": "Faunus"
+  },
+  {
+   "front": "Muse of epic poetry",
+   "back": "Calliope",
+   "tier": 2
+  },
+  {
+   "front": "Muse of history",
+   "back": "Clio",
+   "tier": 2
+  },
+  {
+   "front": "Muse of love poetry",
+   "back": "Erato",
+   "tier": 3
+  },
+  {
+   "front": "Muse of music and lyric poetry",
+   "back": "Euterpe",
+   "tier": 3
+  },
+  {
+   "front": "Muse of tragedy",
+   "back": "Melpomene",
+   "tier": 3
+  },
+  {
+   "front": "Muse of sacred song",
+   "back": "Polyhymnia",
+   "tier": 3
+  },
+  {
+   "front": "Muse of dance",
+   "back": "Terpsichore",
+   "tier": 2
+  },
+  {
+   "front": "Muse of comedy",
+   "back": "Thalia",
+   "tier": 3
+  },
+  {
+   "front": "Muse of astronomy",
+   "back": "Urania",
+   "tier": 3
+  },
+  {
+   "front": "Fate who spins the thread of life",
+   "back": "Clotho",
+   "tier": 3
+  },
+  {
+   "front": "Fate who measures the thread of life",
+   "back": "Lachesis",
+   "tier": 3
+  },
+  {
+   "front": "Fate who cuts the thread of life",
+   "back": "Atropos",
+   "tier": 3
+  },
+  {
+   "front": "Ferryman of the dead across the Styx",
+   "back": "Charon",
+   "tier": 1
+  },
+  {
+   "front": "Three-headed dog guarding the underworld",
+   "back": "Cerberus",
+   "tier": 1
+  },
+  {
+   "front": "Winged horse that sprang from Medusa",
+   "back": "Pegasus",
+   "tier": 1
+  },
+  {
+   "front": "Hero who killed Medusa",
+   "back": "Perseus",
+   "tier": 1
+  },
+  {
+   "front": "Hero who slew the Minotaur",
+   "back": "Theseus",
+   "tier": 1
+  },
+  {
+   "front": "Titan punished for giving fire to humans",
+   "back": "Prometheus",
+   "tier": 1
+  },
+  {
+   "front": "Titan who holds up the sky",
+   "back": "Atlas",
+   "tier": 1
+  }
+ ]
+}

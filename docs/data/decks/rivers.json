@@ -1,0 +1,252 @@
+{
+ "id": "rivers",
+ "title": "Rivers of the world",
+ "description": "Which river runs through which city, and each continent's longest.",
+ "subject": "geography/rivers-lakes-and-oceans",
+ "reverse": false,
+ "group": "Memorize",
+ "cards": [
+  {
+   "front": "River that flows through London",
+   "back": "Thames",
+   "tier": 1
+  },
+  {
+   "front": "River that flows through Paris",
+   "back": "Seine",
+   "tier": 1
+  },
+  {
+   "front": "River that flows through Rome",
+   "back": "Tiber",
+   "tier": 1
+  },
+  {
+   "front": "River that flows through Cairo",
+   "back": "Nile",
+   "tier": 1
+  },
+  {
+   "front": "River that flows through Baghdad",
+   "back": "Tigris",
+   "note": "The Euphrates is the other river of Mesopotamia",
+   "tier": 1
+  },
+  {
+   "front": "River that flows through Vienna, Budapest and Belgrade",
+   "back": "Danube",
+   "note": "Europe's second-longest river; passes through four capitals",
+   "tier": 1
+  },
+  {
+   "front": "River that flows through Washington, D.C.",
+   "back": "Potomac",
+   "tier": 1
+  },
+  {
+   "front": "River that flows past New Orleans, Memphis and St. Louis",
+   "back": "Mississippi",
+   "tier": 1
+  },
+  {
+   "front": "River on the west side of Manhattan",
+   "back": "Hudson",
+   "tier": 1
+  },
+  {
+   "front": "River that flows through Cologne and Basel",
+   "back": "Rhine",
+   "tier": 1
+  },
+  {
+   "front": "River that flows through Prague",
+   "back": "Vltava",
+   "note": "Called the Moldau in German (Smetana's tone poem)",
+   "tier": 2
+  },
+  {
+   "front": "River that flows through Berlin",
+   "back": "Spree",
+   "tier": 2
+  },
+  {
+   "front": "River that flows through Warsaw and Krakow",
+   "back": "Vistula",
+   "note": "Poland's longest river",
+   "tier": 2
+  },
+  {
+   "front": "River that flows through Moscow",
+   "back": "Moskva",
+   "tier": 2
+  },
+  {
+   "front": "River that flows through St. Petersburg",
+   "back": "Neva",
+   "tier": 2
+  },
+  {
+   "front": "River that flows through Lisbon and Toledo",
+   "back": "Tagus",
+   "note": "Iberia's longest river (Tajo in Spanish)",
+   "tier": 2
+  },
+  {
+   "front": "River that flows through Seville",
+   "back": "Guadalquivir",
+   "tier": 3
+  },
+  {
+   "front": "River that flows through Florence and Pisa",
+   "back": "Arno",
+   "tier": 2
+  },
+  {
+   "front": "River that flows through Dublin",
+   "back": "Liffey",
+   "tier": 2
+  },
+  {
+   "front": "River that flows through Kyiv",
+   "back": "Dnieper",
+   "tier": 2
+  },
+  {
+   "front": "River that flows past Wuhan, Nanjing and Chongqing",
+   "back": "Yangtze",
+   "note": "Asia's longest river; Three Gorges Dam",
+   "tier": 1
+  },
+  {
+   "front": "River known as China's Sorrow for its floods",
+   "back": "Yellow River",
+   "note": "Huang He",
+   "tier": 2
+  },
+  {
+   "front": "River that flows through Bangkok",
+   "back": "Chao Phraya",
+   "tier": 3
+  },
+  {
+   "front": "River that flows through Phnom Penh and Vientiane",
+   "back": "Mekong",
+   "tier": 2
+  },
+  {
+   "front": "Sacred river that flows past Varanasi",
+   "back": "Ganges",
+   "tier": 1
+  },
+  {
+   "front": "River that flows past Delhi and the Taj Mahal at Agra",
+   "back": "Yamuna",
+   "tier": 3
+  },
+  {
+   "front": "River that gave India its name",
+   "back": "Indus",
+   "note": "Flows mostly through Pakistan",
+   "tier": 2
+  },
+  {
+   "front": "River that flows past Kinshasa and Brazzaville",
+   "back": "Congo",
+   "note": "The world's deepest river",
+   "tier": 2
+  },
+  {
+   "front": "River that flows through Bamako and Niamey",
+   "back": "Niger",
+   "tier": 3
+  },
+  {
+   "front": "River whose Blue and White branches meet at Khartoum",
+   "back": "Nile",
+   "tier": 2
+  },
+  {
+   "front": "River that flows past Manaus and into the Atlantic",
+   "back": "Amazon",
+   "note": "Largest river by volume of water",
+   "tier": 1
+  },
+  {
+   "front": "River that flows through Buenos Aires into the Atlantic",
+   "back": "Rio de la Plata",
+   "note": "An estuary, formed by the Parana and Uruguay rivers",
+   "tier": 2
+  },
+  {
+   "front": "River that flows through Montreal and Quebec City",
+   "back": "St. Lawrence",
+   "tier": 2
+  },
+  {
+   "front": "River that carved the Grand Canyon",
+   "back": "Colorado",
+   "tier": 1
+  },
+  {
+   "front": "River that flows past Portland, Oregon",
+   "back": "Willamette",
+   "note": "Joins the Columbia just north of the city",
+   "tier": 3
+  },
+  {
+   "front": "Rivers that meet at Pittsburgh to form the Ohio",
+   "back": "Allegheny and Monongahela",
+   "tier": 2
+  },
+  {
+   "front": "River that forms much of the US-Mexico border",
+   "back": "Rio Grande",
+   "note": "Called the Rio Bravo in Mexico",
+   "tier": 1
+  },
+  {
+   "front": "Longest river in Africa (and the world, by most measures)",
+   "back": "Nile",
+   "tier": 1
+  },
+  {
+   "front": "Longest river in South America",
+   "back": "Amazon",
+   "tier": 1
+  },
+  {
+   "front": "Longest river in Asia",
+   "back": "Yangtze",
+   "tier": 1
+  },
+  {
+   "front": "Longest river in Europe",
+   "back": "Volga",
+   "note": "Flows into the Caspian Sea",
+   "tier": 1
+  },
+  {
+   "front": "Longest river in the United States",
+   "back": "Missouri",
+   "note": "Slightly longer than the Mississippi",
+   "tier": 2
+  },
+  {
+   "front": "Longest river in Australia",
+   "back": "Murray",
+   "tier": 2
+  },
+  {
+   "front": "River that Caesar crossed in 49 B.C.",
+   "back": "Rubicon",
+   "note": "\"The die is cast\"",
+   "tier": 1
+  },
+  {
+   "front": "River of the underworld in Greek myth",
+   "back": "Styx",
+   "note": "Charon ferries souls across (or across the Acheron)",
+   "tier": 1
+  }
+ ]
+}

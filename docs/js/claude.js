@@ -101,3 +101,68 @@ Already present (don't repeat): ${existing.join(", ") || "none"}.`,
   const text = msg.content.find((b) => b.type === "text")?.text || "{}";
   return (JSON.parse(text).subtopics || []).map((s) => s.trim()).filter(Boolean);
 }
+
+/** A memorization deck for any list ("Oscar Best Picture winners"), as structured JSON. */
+export async function generateDeck(request) {
+  const c = client();
+  const { model } = getSettings();
+  const stream = c.beta.messages.stream({
+    model,
+    max_tokens: 32000,
+    thinking: { type: "adaptive" },
+    output_config: {
+      effort: "medium",
+      format: {
+        type: "json_schema",
+        schema: {
+          type: "object",
+          properties: {
+            title: { type: "string" },
+            description: { type: "string" },
+            cards: {
+              type: "array",
+              items: {
+                type: "object",
+                properties: {
+                  front: { type: "string" }, back: { type: "string" }, note: { type: "string" },
+                  tier: { type: "integer", enum: [1, 2, 3] },
+                  reverse_front: { type: "string" }, reverse_back: { type: "string" },
+                },
+                required: ["front", "back", "note", "tier", "reverse_front", "reverse_back"],
+                additionalProperties: false,
+              },
+            },
+          },
+          required: ["title", "description", "cards"],
+          additionalProperties: false,
+        },
+      },
+    },
+    betas: ["server-side-fallback-2026-07-01"],
+    fallbacks: "default",
+    messages: [{
+      role: "user",
+      content: `Make a flashcard deck for memorizing this, for Jeopardy! and trivia: ${request}
+
+Rules:
+- Cover the complete list when it's a closed set (all of them, in a sensible order); otherwise the 40-150 items a quiz is most likely to ask about.
+- Every fact must be correct. Leave out anything you are not sure of rather than guess.
+- front: a short prompt in the style of a quiz clue ("Best Picture winner for 1972", "Roman equivalent of Hermes"). back: the answer only, as short as possible.
+- note: one short helpful detail or memory hook, or "" if none.
+- tier: 1 for the essentials Jeopardy! asks most, 2 for the next layer, 3 for the obscure ones. Roughly a third in each.
+- reverse_front / reverse_back: the same fact asked the other way round, or "" for both when that makes no sense.
+- title: a short deck name. description: one sentence.`,
+    }],
+  });
+  const msg = await stream.finalMessage();
+  if (msg.stop_reason === "refusal") throw new Error("Claude declined this request.");
+  if (msg.stop_reason === "max_tokens") throw new Error("That list is too long for one deck; try a narrower one.");
+  const deck = JSON.parse(msg.content.find((b) => b.type === "text")?.text || "{}");
+  deck.cards = (deck.cards || []).map((card) => {
+    const out = { front: card.front, back: card.back, tier: card.tier || 2 };
+    if (card.note) out.note = card.note;
+    if (card.reverse_front && card.reverse_back) { out.reverse_front = card.reverse_front; out.reverse_back = card.reverse_back; }
+    return out;
+  });
+  return deck;
+}

@@ -1,0 +1,210 @@
+{
+ "id": "operas",
+ "title": "Operas and their composers",
+ "description": "Jeopardy!'s favorite opera houses: Puccini, Verdi, Mozart, Wagner and friends.",
+ "subject": "fine-arts/opera",
+ "reverse": false,
+ "group": "Memorize",
+ "cards": [
+  {
+   "front": "Composer of the opera Carmen",
+   "back": "Georges Bizet",
+   "tier": 1
+  },
+  {
+   "front": "Composer of the opera La Boheme",
+   "back": "Giacomo Puccini",
+   "tier": 1
+  },
+  {
+   "front": "Composer of the opera Madama Butterfly",
+   "back": "Giacomo Puccini",
+   "tier": 1
+  },
+  {
+   "front": "Composer of the opera Tosca",
+   "back": "Giacomo Puccini",
+   "tier": 1
+  },
+  {
+   "front": "Composer of the opera Turandot",
+   "back": "Giacomo Puccini",
+   "tier": 2
+  },
+  {
+   "front": "Composer of the opera Aida",
+   "back": "Giuseppe Verdi",
+   "tier": 1
+  },
+  {
+   "front": "Composer of the opera La Traviata",
+   "back": "Giuseppe Verdi",
+   "tier": 1
+  },
+  {
+   "front": "Composer of the opera Rigoletto",
+   "back": "Giuseppe Verdi",
+   "tier": 1
+  },
+  {
+   "front": "Composer of the opera Il Trovatore",
+   "back": "Giuseppe Verdi",
+   "tier": 2
+  },
+  {
+   "front": "Composer of the opera Otello",
+   "back": "Giuseppe Verdi",
+   "tier": 2
+  },
+  {
+   "front": "Composer of the opera Falstaff",
+   "back": "Giuseppe Verdi",
+   "tier": 3
+  },
+  {
+   "front": "Composer of the opera Nabucco",
+   "back": "Giuseppe Verdi",
+   "tier": 3
+  },
+  {
+   "front": "Composer of the opera The Marriage of Figaro",
+   "back": "Wolfgang Amadeus Mozart",
+   "tier": 1
+  },
+  {
+   "front": "Composer of the opera Don Giovanni",
+   "back": "Wolfgang Amadeus Mozart",
+   "tier": 1
+  },
+  {
+   "front": "Composer of the opera The Magic Flute",
+   "back": "Wolfgang Amadeus Mozart",
+   "tier": 1
+  },
+  {
+   "front": "Composer of the opera Cosi fan tutte",
+   "back": "Wolfgang Amadeus Mozart",
+   "tier": 2
+  },
+  {
+   "front": "Composer of the opera The Barber of Seville",
+   "back": "Gioachino Rossini",
+   "tier": 1
+  },
+  {
+   "front": "Composer of the opera William Tell",
+   "back": "Gioachino Rossini",
+   "tier": 2
+  },
+  {
+   "front": "Composer of the opera Fidelio",
+   "back": "Ludwig van Beethoven",
+   "tier": 2
+  },
+  {
+   "front": "Composer of the opera The Ring of the Nibelung (Ring cycle)",
+   "back": "Richard Wagner",
+   "tier": 1
+  },
+  {
+   "front": "Composer of the opera Tristan und Isolde",
+   "back": "Richard Wagner",
+   "tier": 2
+  },
+  {
+   "front": "Composer of the opera Lohengrin",
+   "back": "Richard Wagner",
+   "tier": 2
+  },
+  {
+   "front": "Composer of the opera Tannhauser",
+   "back": "Richard Wagner",
+   "tier": 3
+  },
+  {
+   "front": "Composer of the opera Parsifal",
+   "back": "Richard Wagner",
+   "tier": 3
+  },
+  {
+   "front": "Composer of the opera The Flying Dutchman",
+   "back": "Richard Wagner",
+   "tier": 2
+  },
+  {
+   "front": "Composer of the opera Salome",
+   "back": "Richard Strauss",
+   "tier": 2
+  },
+  {
+   "front": "Composer of the opera Der Rosenkavalier",
+   "back": "Richard Strauss",
+   "tier": 3
+  },
+  {
+   "front": "Composer of the opera Pagliacci",
+   "back": "Ruggero Leoncavallo",
+   "tier": 2
+  },
+  {
+   "front": "Composer of the opera Cavalleria rusticana",
+   "back": "Pietro Mascagni",
+   "tier": 3
+  },
+  {
+   "front": "Composer of the opera Lucia di Lammermoor",
+   "back": "Gaetano Donizetti",
+   "tier": 2
+  },
+  {
+   "front": "Composer of the opera Norma",
+   "back": "Vincenzo Bellini",
+   "tier": 3
+  },
+  {
+   "front": "Composer of the opera Eugene Onegin",
+   "back": "Pyotr Ilyich Tchaikovsky",
+   "tier": 2
+  },
+  {
+   "front": "Composer of the opera Boris Godunov",
+   "back": "Modest Mussorgsky",
+   "tier": 3
+  },
+  {
+   "front": "Composer of the opera Porgy and Bess",
+   "back": "George Gershwin",
+   "tier": 1
+  },
+  {
+   "front": "Composer of the opera Faust",
+   "back": "Charles Gounod",
+   "tier": 2
+  },
+  {
+   "front": "Composer of the opera Samson and Delilah",
+   "back": "Camille Saint-Saens",
+   "tier": 3
+  },
+  {
+   "front": "Composer of the opera The Tales of Hoffmann",
+   "back": "Jacques Offenbach",
+   "tier": 3
+  },
+  {
+   "front": "Composer of the opera Hansel and Gretel",
+   "back": "Engelbert Humperdinck",
+   "tier": 3
+  },
+  {
+   "front": "Composer of the opera Peter Grimes",
+   "back": "Benjamin Britten",
+   "tier": 3
+  },
+  {
+   "front": "Composer of the opera Nixon in China",
+   "back": "John Adams",
+   "tier": 3
+  }
+ ]
+}

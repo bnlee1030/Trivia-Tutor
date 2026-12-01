@@ -1,0 +1,954 @@
+{
+ "id": "chemical-elements",
+ "title": "Chemical elements",
+ "description": "All 118 symbols. Watch the Latin ones: Na, K, Fe, Cu, Ag, Sn, Sb, W, Au, Hg, Pb.",
+ "subject": "science-and-nature/chemistry-and-elements",
+ "reverse": true,
+ "group": "Memorize",
+ "cards": [
+  {
+   "front": "Element with symbol H",
+   "back": "Hydrogen",
+   "note": "Atomic number 1",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for hydrogen",
+   "reverse_back": "H"
+  },
+  {
+   "front": "Element with symbol He",
+   "back": "Helium",
+   "note": "Atomic number 2",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for helium",
+   "reverse_back": "He"
+  },
+  {
+   "front": "Element with symbol Li",
+   "back": "Lithium",
+   "note": "Atomic number 3",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for lithium",
+   "reverse_back": "Li"
+  },
+  {
+   "front": "Element with symbol Be",
+   "back": "Beryllium",
+   "note": "Atomic number 4",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for beryllium",
+   "reverse_back": "Be"
+  },
+  {
+   "front": "Element with symbol B",
+   "back": "Boron",
+   "note": "Atomic number 5",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for boron",
+   "reverse_back": "B"
+  },
+  {
+   "front": "Element with symbol C",
+   "back": "Carbon",
+   "note": "Atomic number 6",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for carbon",
+   "reverse_back": "C"
+  },
+  {
+   "front": "Element with symbol N",
+   "back": "Nitrogen",
+   "note": "Atomic number 7",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for nitrogen",
+   "reverse_back": "N"
+  },
+  {
+   "front": "Element with symbol O",
+   "back": "Oxygen",
+   "note": "Atomic number 8",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for oxygen",
+   "reverse_back": "O"
+  },
+  {
+   "front": "Element with symbol F",
+   "back": "Fluorine",
+   "note": "Atomic number 9",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for fluorine",
+   "reverse_back": "F"
+  },
+  {
+   "front": "Element with symbol Ne",
+   "back": "Neon",
+   "note": "Atomic number 10",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for neon",
+   "reverse_back": "Ne"
+  },
+  {
+   "front": "Element with symbol Na",
+   "back": "Sodium",
+   "note": "Atomic number 11; symbol from Latin natrium",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for sodium",
+   "reverse_back": "Na"
+  },
+  {
+   "front": "Element with symbol Mg",
+   "back": "Magnesium",
+   "note": "Atomic number 12",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for magnesium",
+   "reverse_back": "Mg"
+  },
+  {
+   "front": "Element with symbol Al",
+   "back": "Aluminum",
+   "note": "Atomic number 13",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for aluminum",
+   "reverse_back": "Al"
+  },
+  {
+   "front": "Element with symbol Si",
+   "back": "Silicon",
+   "note": "Atomic number 14",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for silicon",
+   "reverse_back": "Si"
+  },
+  {
+   "front": "Element with symbol P",
+   "back": "Phosphorus",
+   "note": "Atomic number 15",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for phosphorus",
+   "reverse_back": "P"
+  },
+  {
+   "front": "Element with symbol S",
+   "back": "Sulfur",
+   "note": "Atomic number 16",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for sulfur",
+   "reverse_back": "S"
+  },
+  {
+   "front": "Element with symbol Cl",
+   "back": "Chlorine",
+   "note": "Atomic number 17",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for chlorine",
+   "reverse_back": "Cl"
+  },
+  {
+   "front": "Element with symbol Ar",
+   "back": "Argon",
+   "note": "Atomic number 18",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for argon",
+   "reverse_back": "Ar"
+  },
+  {
+   "front": "Element with symbol K",
+   "back": "Potassium",
+   "note": "Atomic number 19; symbol from Latin kalium",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for potassium",
+   "reverse_back": "K"
+  },
+  {
+   "front": "Element with symbol Ca",
+   "back": "Calcium",
+   "note": "Atomic number 20",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for calcium",
+   "reverse_back": "Ca"
+  },
+  {
+   "front": "Element with symbol Sc",
+   "back": "Scandium",
+   "note": "Atomic number 21",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for scandium",
+   "reverse_back": "Sc"
+  },
+  {
+   "front": "Element with symbol Ti",
+   "back": "Titanium",
+   "note": "Atomic number 22",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for titanium",
+   "reverse_back": "Ti"
+  },
+  {
+   "front": "Element with symbol V",
+   "back": "Vanadium",
+   "note": "Atomic number 23",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for vanadium",
+   "reverse_back": "V"
+  },
+  {
+   "front": "Element with symbol Cr",
+   "back": "Chromium",
+   "note": "Atomic number 24",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for chromium",
+   "reverse_back": "Cr"
+  },
+  {
+   "front": "Element with symbol Mn",
+   "back": "Manganese",
+   "note": "Atomic number 25",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for manganese",
+   "reverse_back": "Mn"
+  },
+  {
+   "front": "Element with symbol Fe",
+   "back": "Iron",
+   "note": "Atomic number 26; symbol from Latin ferrum",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for iron",
+   "reverse_back": "Fe"
+  },
+  {
+   "front": "Element with symbol Co",
+   "back": "Cobalt",
+   "note": "Atomic number 27",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for cobalt",
+   "reverse_back": "Co"
+  },
+  {
+   "front": "Element with symbol Ni",
+   "back": "Nickel",
+   "note": "Atomic number 28",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for nickel",
+   "reverse_back": "Ni"
+  },
+  {
+   "front": "Element with symbol Cu",
+   "back": "Copper",
+   "note": "Atomic number 29; symbol from Latin cuprum",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for copper",
+   "reverse_back": "Cu"
+  },
+  {
+   "front": "Element with symbol Zn",
+   "back": "Zinc",
+   "note": "Atomic number 30",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for zinc",
+   "reverse_back": "Zn"
+  },
+  {
+   "front": "Element with symbol Ga",
+   "back": "Gallium",
+   "note": "Atomic number 31",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for gallium",
+   "reverse_back": "Ga"
+  },
+  {
+   "front": "Element with symbol Ge",
+   "back": "Germanium",
+   "note": "Atomic number 32",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for germanium",
+   "reverse_back": "Ge"
+  },
+  {
+   "front": "Element with symbol As",
+   "back": "Arsenic",
+   "note": "Atomic number 33",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for arsenic",
+   "reverse_back": "As"
+  },
+  {
+   "front": "Element with symbol Se",
+   "back": "Selenium",
+   "note": "Atomic number 34",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for selenium",
+   "reverse_back": "Se"
+  },
+  {
+   "front": "Element with symbol Br",
+   "back": "Bromine",
+   "note": "Atomic number 35",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for bromine",
+   "reverse_back": "Br"
+  },
+  {
+   "front": "Element with symbol Kr",
+   "back": "Krypton",
+   "note": "Atomic number 36",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for krypton",
+   "reverse_back": "Kr"
+  },
+  {
+   "front": "Element with symbol Rb",
+   "back": "Rubidium",
+   "note": "Atomic number 37",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for rubidium",
+   "reverse_back": "Rb"
+  },
+  {
+   "front": "Element with symbol Sr",
+   "back": "Strontium",
+   "note": "Atomic number 38",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for strontium",
+   "reverse_back": "Sr"
+  },
+  {
+   "front": "Element with symbol Y",
+   "back": "Yttrium",
+   "note": "Atomic number 39",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for yttrium",
+   "reverse_back": "Y"
+  },
+  {
+   "front": "Element with symbol Zr",
+   "back": "Zirconium",
+   "note": "Atomic number 40",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for zirconium",
+   "reverse_back": "Zr"
+  },
+  {
+   "front": "Element with symbol Nb",
+   "back": "Niobium",
+   "note": "Atomic number 41",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for niobium",
+   "reverse_back": "Nb"
+  },
+  {
+   "front": "Element with symbol Mo",
+   "back": "Molybdenum",
+   "note": "Atomic number 42",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for molybdenum",
+   "reverse_back": "Mo"
+  },
+  {
+   "front": "Element with symbol Tc",
+   "back": "Technetium",
+   "note": "Atomic number 43",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for technetium",
+   "reverse_back": "Tc"
+  },
+  {
+   "front": "Element with symbol Ru",
+   "back": "Ruthenium",
+   "note": "Atomic number 44",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for ruthenium",
+   "reverse_back": "Ru"
+  },
+  {
+   "front": "Element with symbol Rh",
+   "back": "Rhodium",
+   "note": "Atomic number 45",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for rhodium",
+   "reverse_back": "Rh"
+  },
+  {
+   "front": "Element with symbol Pd",
+   "back": "Palladium",
+   "note": "Atomic number 46",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for palladium",
+   "reverse_back": "Pd"
+  },
+  {
+   "front": "Element with symbol Ag",
+   "back": "Silver",
+   "note": "Atomic number 47; symbol from Latin argentum",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for silver",
+   "reverse_back": "Ag"
+  },
+  {
+   "front": "Element with symbol Cd",
+   "back": "Cadmium",
+   "note": "Atomic number 48",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for cadmium",
+   "reverse_back": "Cd"
+  },
+  {
+   "front": "Element with symbol In",
+   "back": "Indium",
+   "note": "Atomic number 49",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for indium",
+   "reverse_back": "In"
+  },
+  {
+   "front": "Element with symbol Sn",
+   "back": "Tin",
+   "note": "Atomic number 50; symbol from Latin stannum",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for tin",
+   "reverse_back": "Sn"
+  },
+  {
+   "front": "Element with symbol Sb",
+   "back": "Antimony",
+   "note": "Atomic number 51; symbol from Latin stibium",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for antimony",
+   "reverse_back": "Sb"
+  },
+  {
+   "front": "Element with symbol Te",
+   "back": "Tellurium",
+   "note": "Atomic number 52",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for tellurium",
+   "reverse_back": "Te"
+  },
+  {
+   "front": "Element with symbol I",
+   "back": "Iodine",
+   "note": "Atomic number 53",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for iodine",
+   "reverse_back": "I"
+  },
+  {
+   "front": "Element with symbol Xe",
+   "back": "Xenon",
+   "note": "Atomic number 54",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for xenon",
+   "reverse_back": "Xe"
+  },
+  {
+   "front": "Element with symbol Cs",
+   "back": "Cesium",
+   "note": "Atomic number 55",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for cesium",
+   "reverse_back": "Cs"
+  },
+  {
+   "front": "Element with symbol Ba",
+   "back": "Barium",
+   "note": "Atomic number 56",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for barium",
+   "reverse_back": "Ba"
+  },
+  {
+   "front": "Element with symbol La",
+   "back": "Lanthanum",
+   "note": "Atomic number 57",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for lanthanum",
+   "reverse_back": "La"
+  },
+  {
+   "front": "Element with symbol Ce",
+   "back": "Cerium",
+   "note": "Atomic number 58",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for cerium",
+   "reverse_back": "Ce"
+  },
+  {
+   "front": "Element with symbol Pr",
+   "back": "Praseodymium",
+   "note": "Atomic number 59",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for praseodymium",
+   "reverse_back": "Pr"
+  },
+  {
+   "front": "Element with symbol Nd",
+   "back": "Neodymium",
+   "note": "Atomic number 60",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for neodymium",
+   "reverse_back": "Nd"
+  },
+  {
+   "front": "Element with symbol Pm",
+   "back": "Promethium",
+   "note": "Atomic number 61",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for promethium",
+   "reverse_back": "Pm"
+  },
+  {
+   "front": "Element with symbol Sm",
+   "back": "Samarium",
+   "note": "Atomic number 62",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for samarium",
+   "reverse_back": "Sm"
+  },
+  {
+   "front": "Element with symbol Eu",
+   "back": "Europium",
+   "note": "Atomic number 63",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for europium",
+   "reverse_back": "Eu"
+  },
+  {
+   "front": "Element with symbol Gd",
+   "back": "Gadolinium",
+   "note": "Atomic number 64",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for gadolinium",
+   "reverse_back": "Gd"
+  },
+  {
+   "front": "Element with symbol Tb",
+   "back": "Terbium",
+   "note": "Atomic number 65",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for terbium",
+   "reverse_back": "Tb"
+  },
+  {
+   "front": "Element with symbol Dy",
+   "back": "Dysprosium",
+   "note": "Atomic number 66",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for dysprosium",
+   "reverse_back": "Dy"
+  },
+  {
+   "front": "Element with symbol Ho",
+   "back": "Holmium",
+   "note": "Atomic number 67",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for holmium",
+   "reverse_back": "Ho"
+  },
+  {
+   "front": "Element with symbol Er",
+   "back": "Erbium",
+   "note": "Atomic number 68",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for erbium",
+   "reverse_back": "Er"
+  },
+  {
+   "front": "Element with symbol Tm",
+   "back": "Thulium",
+   "note": "Atomic number 69",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for thulium",
+   "reverse_back": "Tm"
+  },
+  {
+   "front": "Element with symbol Yb",
+   "back": "Ytterbium",
+   "note": "Atomic number 70",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for ytterbium",
+   "reverse_back": "Yb"
+  },
+  {
+   "front": "Element with symbol Lu",
+   "back": "Lutetium",
+   "note": "Atomic number 71",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for lutetium",
+   "reverse_back": "Lu"
+  },
+  {
+   "front": "Element with symbol Hf",
+   "back": "Hafnium",
+   "note": "Atomic number 72",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for hafnium",
+   "reverse_back": "Hf"
+  },
+  {
+   "front": "Element with symbol Ta",
+   "back": "Tantalum",
+   "note": "Atomic number 73",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for tantalum",
+   "reverse_back": "Ta"
+  },
+  {
+   "front": "Element with symbol W",
+   "back": "Tungsten",
+   "note": "Atomic number 74; symbol from Latin wolfram (German/Swedish)",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for tungsten",
+   "reverse_back": "W"
+  },
+  {
+   "front": "Element with symbol Re",
+   "back": "Rhenium",
+   "note": "Atomic number 75",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for rhenium",
+   "reverse_back": "Re"
+  },
+  {
+   "front": "Element with symbol Os",
+   "back": "Osmium",
+   "note": "Atomic number 76",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for osmium",
+   "reverse_back": "Os"
+  },
+  {
+   "front": "Element with symbol Ir",
+   "back": "Iridium",
+   "note": "Atomic number 77",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for iridium",
+   "reverse_back": "Ir"
+  },
+  {
+   "front": "Element with symbol Pt",
+   "back": "Platinum",
+   "note": "Atomic number 78",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for platinum",
+   "reverse_back": "Pt"
+  },
+  {
+   "front": "Element with symbol Au",
+   "back": "Gold",
+   "note": "Atomic number 79; symbol from Latin aurum",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for gold",
+   "reverse_back": "Au"
+  },
+  {
+   "front": "Element with symbol Hg",
+   "back": "Mercury",
+   "note": "Atomic number 80; symbol from Latin hydrargyrum",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for mercury",
+   "reverse_back": "Hg"
+  },
+  {
+   "front": "Element with symbol Tl",
+   "back": "Thallium",
+   "note": "Atomic number 81",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for thallium",
+   "reverse_back": "Tl"
+  },
+  {
+   "front": "Element with symbol Pb",
+   "back": "Lead",
+   "note": "Atomic number 82; symbol from Latin plumbum",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for lead",
+   "reverse_back": "Pb"
+  },
+  {
+   "front": "Element with symbol Bi",
+   "back": "Bismuth",
+   "note": "Atomic number 83",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for bismuth",
+   "reverse_back": "Bi"
+  },
+  {
+   "front": "Element with symbol Po",
+   "back": "Polonium",
+   "note": "Atomic number 84",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for polonium",
+   "reverse_back": "Po"
+  },
+  {
+   "front": "Element with symbol At",
+   "back": "Astatine",
+   "note": "Atomic number 85",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for astatine",
+   "reverse_back": "At"
+  },
+  {
+   "front": "Element with symbol Rn",
+   "back": "Radon",
+   "note": "Atomic number 86",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for radon",
+   "reverse_back": "Rn"
+  },
+  {
+   "front": "Element with symbol Fr",
+   "back": "Francium",
+   "note": "Atomic number 87",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for francium",
+   "reverse_back": "Fr"
+  },
+  {
+   "front": "Element with symbol Ra",
+   "back": "Radium",
+   "note": "Atomic number 88",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for radium",
+   "reverse_back": "Ra"
+  },
+  {
+   "front": "Element with symbol Ac",
+   "back": "Actinium",
+   "note": "Atomic number 89",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for actinium",
+   "reverse_back": "Ac"
+  },
+  {
+   "front": "Element with symbol Th",
+   "back": "Thorium",
+   "note": "Atomic number 90",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for thorium",
+   "reverse_back": "Th"
+  },
+  {
+   "front": "Element with symbol Pa",
+   "back": "Protactinium",
+   "note": "Atomic number 91",
+   "tier": 2,
+   "reverse_front": "Chemical symbol for protactinium",
+   "reverse_back": "Pa"
+  },
+  {
+   "front": "Element with symbol U",
+   "back": "Uranium",
+   "note": "Atomic number 92",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for uranium",
+   "reverse_back": "U"
+  },
+  {
+   "front": "Element with symbol Np",
+   "back": "Neptunium",
+   "note": "Atomic number 93",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for neptunium",
+   "reverse_back": "Np"
+  },
+  {
+   "front": "Element with symbol Pu",
+   "back": "Plutonium",
+   "note": "Atomic number 94",
+   "tier": 1,
+   "reverse_front": "Chemical symbol for plutonium",
+   "reverse_back": "Pu"
+  },
+  {
+   "front": "Element with symbol Am",
+   "back": "Americium",
+   "note": "Atomic number 95",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for americium",
+   "reverse_back": "Am"
+  },
+  {
+   "front": "Element with symbol Cm",
+   "back": "Curium",
+   "note": "Atomic number 96",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for curium",
+   "reverse_back": "Cm"
+  },
+  {
+   "front": "Element with symbol Bk",
+   "back": "Berkelium",
+   "note": "Atomic number 97",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for berkelium",
+   "reverse_back": "Bk"
+  },
+  {
+   "front": "Element with symbol Cf",
+   "back": "Californium",
+   "note": "Atomic number 98",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for californium",
+   "reverse_back": "Cf"
+  },
+  {
+   "front": "Element with symbol Es",
+   "back": "Einsteinium",
+   "note": "Atomic number 99",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for einsteinium",
+   "reverse_back": "Es"
+  },
+  {
+   "front": "Element with symbol Fm",
+   "back": "Fermium",
+   "note": "Atomic number 100",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for fermium",
+   "reverse_back": "Fm"
+  },
+  {
+   "front": "Element with symbol Md",
+   "back": "Mendelevium",
+   "note": "Atomic number 101",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for mendelevium",
+   "reverse_back": "Md"
+  },
+  {
+   "front": "Element with symbol No",
+   "back": "Nobelium",
+   "note": "Atomic number 102",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for nobelium",
+   "reverse_back": "No"
+  },
+  {
+   "front": "Element with symbol Lr",
+   "back": "Lawrencium",
+   "note": "Atomic number 103",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for lawrencium",
+   "reverse_back": "Lr"
+  },
+  {
+   "front": "Element with symbol Rf",
+   "back": "Rutherfordium",
+   "note": "Atomic number 104",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for rutherfordium",
+   "reverse_back": "Rf"
+  },
+  {
+   "front": "Element with symbol Db",
+   "back": "Dubnium",
+   "note": "Atomic number 105",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for dubnium",
+   "reverse_back": "Db"
+  },
+  {
+   "front": "Element with symbol Sg",
+   "back": "Seaborgium",
+   "note": "Atomic number 106",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for seaborgium",
+   "reverse_back": "Sg"
+  },
+  {
+   "front": "Element with symbol Bh",
+   "back": "Bohrium",
+   "note": "Atomic number 107",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for bohrium",
+   "reverse_back": "Bh"
+  },
+  {
+   "front": "Element with symbol Hs",
+   "back": "Hassium",
+   "note": "Atomic number 108",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for hassium",
+   "reverse_back": "Hs"
+  },
+  {
+   "front": "Element with symbol Mt",
+   "back": "Meitnerium",
+   "note": "Atomic number 109",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for meitnerium",
+   "reverse_back": "Mt"
+  },
+  {
+   "front": "Element with symbol Ds",
+   "back": "Darmstadtium",
+   "note": "Atomic number 110",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for darmstadtium",
+   "reverse_back": "Ds"
+  },
+  {
+   "front": "Element with symbol Rg",
+   "back": "Roentgenium",
+   "note": "Atomic number 111",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for roentgenium",
+   "reverse_back": "Rg"
+  },
+  {
+   "front": "Element with symbol Cn",
+   "back": "Copernicium",
+   "note": "Atomic number 112",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for copernicium",
+   "reverse_back": "Cn"
+  },
+  {
+   "front": "Element with symbol Nh",
+   "back": "Nihonium",
+   "note": "Atomic number 113",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for nihonium",
+   "reverse_back": "Nh"
+  },
+  {
+   "front": "Element with symbol Fl",
+   "back": "Flerovium",
+   "note": "Atomic number 114",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for flerovium",
+   "reverse_back": "Fl"
+  },
+  {
+   "front": "Element with symbol Mc",
+   "back": "Moscovium",
+   "note": "Atomic number 115",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for moscovium",
+   "reverse_back": "Mc"
+  },
+  {
+   "front": "Element with symbol Lv",
+   "back": "Livermorium",
+   "note": "Atomic number 116",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for livermorium",
+   "reverse_back": "Lv"
+  },
+  {
+   "front": "Element with symbol Ts",
+   "back": "Tennessine",
+   "note": "Atomic number 117",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for tennessine",
+   "reverse_back": "Ts"
+  },
+  {
+   "front": "Element with symbol Og",
+   "back": "Oganesson",
+   "note": "Atomic number 118",
+   "tier": 3,
+   "reverse_front": "Chemical symbol for oganesson",
+   "reverse_back": "Og"
+  }
+ ]
+}

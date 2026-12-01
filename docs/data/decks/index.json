@@ -1,0 +1,148 @@
+{
+ "decks": [
+  {
+   "id": "us-state-capitals",
+   "title": "US state capitals",
+   "description": "All 50, with the ones that aren't the state's biggest city in tier 2.",
+   "subject": "geography/us-states",
+   "reverse": true,
+   "group": "Memorize",
+   "count": 50
+  },
+  {
+   "id": "world-capitals",
+   "title": "World capitals",
+   "description": "Every country's capital, the big names first, the ones that trip people up called out.",
+   "subject": "geography/world-capitals",
+   "reverse": true,
+   "group": "Memorize",
+   "count": 196
+  },
+  {
+   "id": "us-presidents",
+   "title": "US presidents in order",
+   "description": "All 47 presidencies with years. Cleveland and Trump each served two non-consecutive terms.",
+   "subject": "history/us-presidents",
+   "reverse": true,
+   "group": "Memorize",
+   "count": 47
+  },
+  {
+   "id": "chemical-elements",
+   "title": "Chemical elements",
+   "description": "All 118 symbols. Watch the Latin ones: Na, K, Fe, Cu, Ag, Sn, Sb, W, Au, Hg, Pb.",
+   "subject": "science-and-nature/chemistry-and-elements",
+   "reverse": true,
+   "group": "Memorize",
+   "count": 118
+  },
+  {
+   "id": "rivers",
+   "title": "Rivers of the world",
+   "description": "Which river runs through which city, and each continent's longest.",
+   "subject": "geography/rivers-lakes-and-oceans",
+   "reverse": false,
+   "group": "Memorize",
+   "count": 45
+  },
+  {
+   "id": "us-state-nicknames",
+   "title": "US state nicknames",
+   "description": "The Show-Me State, the Hoosier State and the other 48.",
+   "subject": "geography/us-states",
+   "reverse": true,
+   "group": "Memorize",
+   "count": 50
+  },
+  {
+   "id": "shakespeare",
+   "title": "Shakespeare: which play?",
+   "description": "Characters, settings and famous lines: the Pavlovs that give each play away.",
+   "subject": "literature/shakespeare",
+   "reverse": false,
+   "group": "Memorize",
+   "count": 49
+  },
+  {
+   "id": "greek-roman-mythology",
+   "title": "Greek & Roman mythology",
+   "description": "Gods with their Roman names, the nine Muses, the Fates and the essential monsters and heroes.",
+   "subject": "religion-and-mythology/greek-and-roman-mythology",
+   "reverse": true,
+   "group": "Memorize",
+   "count": 40
+  },
+  {
+   "id": "english-monarchs",
+   "title": "Kings & queens of England",
+   "description": "The line from William the Conqueror to Charles III, with the royal houses and the famous firsts and lasts.",
+   "subject": "history/royalty-and-monarchs",
+   "reverse": false,
+   "group": "Memorize",
+   "count": 55
+  },
+  {
+   "id": "constitutional-amendments",
+   "title": "Constitutional amendments",
+   "description": "All 27, with the Bill of Rights and the famous ones first.",
+   "subject": "government-and-law/the-constitution-and-supreme-court",
+   "reverse": true,
+   "group": "Memorize",
+   "count": 27
+  },
+  {
+   "id": "operas",
+   "title": "Operas and their composers",
+   "description": "Jeopardy!'s favorite opera houses: Puccini, Verdi, Mozart, Wagner and friends.",
+   "subject": "fine-arts/opera",
+   "reverse": false,
+   "group": "Memorize",
+   "count": 40
+  },
+  {
+   "id": "books-and-authors",
+   "title": "Classic books & authors",
+   "description": "The novels Jeopardy! asks about most, and who wrote them.",
+   "subject": "literature/classic-novels",
+   "reverse": false,
+   "group": "Memorize",
+   "count": 83
+  },
+  {
+   "id": "animal-names",
+   "title": "Animal groups, young & adjectives",
+   "description": "A murder of crows, a cygnet, ursine and vulpine: a classic Jeopardy! wordplay staple.",
+   "subject": "science-and-nature/animals",
+   "reverse": false,
+   "group": "Memorize",
+   "count": 52
+  },
+  {
+   "id": "anniversaries-birthstones",
+   "title": "Anniversary gifts & birthstones",
+   "description": "Silver at 25, ruby at 40; garnet for January: easy points once memorized.",
+   "subject": "people-and-culture/holidays-and-traditions",
+   "reverse": true,
+   "group": "Memorize",
+   "count": 32
+  },
+  {
+   "id": "greek-alphabet",
+   "title": "The Greek alphabet",
+   "description": "All 24 letters in order. Jeopardy! loves 'the letter after...' clues.",
+   "subject": "words-and-language/foreign-words-and-phrases",
+   "reverse": false,
+   "group": "Memorize",
+   "count": 25
+  },
+  {
+   "id": "geography-superlatives",
+   "title": "Geography superlatives",
+   "description": "The highest, longest, largest and deepest: the 'world's biggest' facts every quiz asks.",
+   "subject": "geography/mountains-deserts-and-landforms",
+   "reverse": false,
+   "group": "Memorize",
+   "count": 29
+  }
+ ]
+}

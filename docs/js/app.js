@@ -3,6 +3,9 @@ import { getSettings, hasClaude, hasGitHub, saveSettings } from "./settings.js";
 import * as gh from "./github.js";
 import * as archive from "./archive.js";
 import * as claude from "./claude.js";
+import * as learn from "./learn.js";
+import * as srs from "./srs.js";
+import * as decks from "./decks.js";
 
 const view = $("#view");
 let renderToken = 0;
@@ -38,14 +41,52 @@ async function loadEpisodes() {
 
 // ------------------------------------------------------------------ small components
 
-const clueCard = (c, { showMeta = true } = {}) => `
+// Plain subject names for creative category titles ("THE BARD" -> Shakespeare), loaded in the background.
+let subjectOf = () => "";
+Promise.all([decks.categorySubjects(), getJSON("data/taxonomy.json").catch(() => ({ topics: [] }))]).then(([mapping, tx]) => {
+  const names = {};
+  for (const top of tx.topics) for (const ch of top.children) names[ch.id] = ch.name;
+  subjectOf = (category) => names[mapping[decks.normCategory(category)]] || "";
+});
+
+// Every clue on screen is registered so its ☆ / + Deck buttons can save the full card.
+const clueCards = new Map();
+function registerClue(c) {
+  const card = decks.clueToCard({ ...c, value: c.value || "", round: c.round || "J" }, "", "");
+  delete card.deck;
+  clueCards.set(card.id, card);
+  return card;
+}
+
+const clueCard = (c, { showMeta = true } = {}) => {
+  const card = registerClue(c);
+  const subject = subjectOf(c.category);
+  const fav = srs.hasTag("Favorites", card.id);
+  return `
   <details class="clue">
     <summary>
       <span class="clue-text">${esc(c.clue)}</span>
-      ${showMeta ? `<span class="clue-meta">${esc(c.category)} · ${esc(fmtDate(c.date))}${c.value ? ` · $${esc(c.value)}` : ""}${c.dd ? ' · <b class="dd">Daily Double</b>' : ""}</span>` : ""}
+      ${showMeta ? `<span class="clue-meta">${subject ? `<span class="subj">${esc(subject)}</span> · ` : ""}${esc(c.category)} · ${esc(fmtDate(c.date))}${c.value ? ` · $${esc(c.value)}` : ""}${c.dd ? ' · <b class="dd">Daily Double</b>' : ""}</span>` : ""}
     </summary>
-    <div class="answer">${esc(c.answer)}</div>
+    <div class="answer">${esc(c.answer)}
+      <span class="clue-actions"><button class="icon" data-fav="${esc(card.id)}" aria-label="Favorite">${fav ? "★" : "☆"}</button><button class="icon" data-tagclue="${esc(card.id)}" aria-label="Add to deck">+ Deck</button></span>
+    </div>
   </details>`;
+};
+
+document.addEventListener("click", (e) => {
+  const fav = e.target.closest("[data-fav]");
+  const tag = e.target.closest("[data-tagclue]");
+  if (!fav && !tag) return;
+  e.preventDefault();
+  const card = clueCards.get((fav || tag).dataset.fav || (fav || tag).dataset.tagclue);
+  if (!card) return;
+  if (tag) return learn.openTagSheet(card);
+  const on = !srs.hasTag("Favorites", card.id);
+  srs.setTag("Favorites", card, on);
+  fav.textContent = on ? "★" : "☆";
+  toast(on ? "Saved to Favorites" : "Removed from Favorites");
+});
 
 const sampleToClue = (s) => ({ clue: s[0], answer: s[1], category: s[2], date: s[3] });
 
@@ -80,7 +121,7 @@ async function homeView() {
       <a class="tile" href="#/jeopardy"><span>📺</span><b>Latest Jeopardy!</b><small>Clues + podcast</small></a>
       <a class="tile" href="#/study"><span>📈</span><b>Study guide</b><small>What gets asked most</small></a>
       <a class="tile" href="#/explore"><span>🧭</span><b>Explore topics</b><small>Browse and go deeper</small></a>
-      <a class="tile" href="#/listen"><span>🎧</span><b>Listen</b><small>Your episodes</small></a>
+      <a class="tile" href="#/learn"><span>🃏</span><b>Learn</b><small>${decks.allDueCards().length ? `${decks.allDueCards().length} cards due` : "Flashcards that stick"}</small></a>
     </div>
     <h2>Recently opened</h2>
     ${recent.length ? `<div class="list">${recent.map((r) => `<a class="item" href="${pathToHash(r.path)}"><b>${esc(r.path[r.path.length - 1])}</b><small>${esc(r.path.slice(0, -1).join(" › "))}</small></a>`).join("")}</div>`
@@ -131,6 +172,7 @@ async function topicView(path) {
       <div id="notes" class="prose">${entry.notes ? md(entry.notes) : `<p class="muted">No notes yet. Tap “Write notes” for the trivia-ready version: key facts, how Jeopardy! asks about it, and memory hooks.</p>`}</div>
     </section>
     ${tnode?.child ? `
+      <section class="card"><h3>Flashcards</h3><div id="flash-links" class="list"></div></section>
       <section class="card"><h3>Study guide</h3><div id="guide" class="prose"><p class="muted">Loading…</p></div></section>
       <section class="card"><h3>Pavlovs: if you see this, think that</h3><div id="pavlovs"><p class="muted">Loading…</p></div></section>
       <section class="card"><h3>Jeopardy! cheat sheet</h3><div id="cheat"><p class="muted">Loading…</p></div></section>` : ""}
@@ -177,6 +219,12 @@ async function topicMount(path, token) {
           ? `<p class="muted">Words that, across the whole archive, almost always point to one answer in this topic.</p>${pavlovList(detail.pavlovs.slice(0, 30))}`
           : `<p class="muted">No strong trigger words in this topic yet.</p>`;
       }
+      decks.memIndex().then((idx) => {
+        if (token !== renderToken) return;
+        const mems = idx.decks.filter((d) => d.subject === tnode.child.id);
+        $("#flash-links").innerHTML = `<a class="item" href="#/deck/${encodeURIComponent("subject:" + tnode.child.id)}"><b>Real Jeopardy! clues: ${esc(tnode.child.name)}</b><small>Spaced repetition, $200 row first</small></a>`
+          + mems.map((d) => `<a class="item" href="#/deck/mem:${d.id}"><b>Memorize: ${esc(d.title)}</b><small>${d.count} cards</small></a>`).join("");
+      });
       fetch(`data/stats/guides/${tnode.child.id.replace("/", "--")}.md`).then((r) => (r.ok ? r.text() : "")).then((text) => {
         if (token !== renderToken) return;
         $("#guide").innerHTML = text ? md(text) : `<p class="muted">Not written yet. Claude writes one for each topic after the archive import; meanwhile, “Write notes” above uses the same data.</p>`;
@@ -569,6 +617,9 @@ const routes = [
   [/^#\/game\/(-?\d+)$/, (m) => [gameView(m[1]), () => gameMount(m[1])], "jeopardy"],
   [/^#\/listen$/, (m, t) => [listenView(), () => listenMount(t)], "listen"],
   [/^#\/settings$/, () => [settingsView(), settingsMount], "settings"],
+  [/^#\/learn$/, (m, t) => [learn.learnView(), () => learn.learnMount(t, render)], "learn"],
+  [/^#\/deck\/(.+)$/, (m) => { const id = decodeURIComponent(m[1]); return [learn.deckView(id), () => learn.deckMount(id, render)]; }, "learn"],
+  [/^#\/review\/(.+)$/, (m, t) => [learn.reviewView(decodeURIComponent(m[1])), () => learn.reviewMount(t, () => t === renderToken)], "learn"],
 ];
 
 async function render() {
@@ -595,6 +646,7 @@ async function render() {
 }
 
 window.addEventListener("hashchange", render);
+learn.startSync();
 render();
 
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});

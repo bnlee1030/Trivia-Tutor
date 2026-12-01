@@ -1,0 +1,158 @@
+{
+ "id": "greek-alphabet",
+ "title": "The Greek alphabet",
+ "description": "All 24 letters in order. Jeopardy! loves 'the letter after...' clues.",
+ "subject": "words-and-language/foreign-words-and-phrases",
+ "reverse": false,
+ "group": "Memorize",
+ "cards": [
+  {
+   "front": "Greek letter after alpha",
+   "back": "Beta",
+   "note": "Letter 2 of 24",
+   "tier": 1
+  },
+  {
+   "front": "Greek letter after beta",
+   "back": "Gamma",
+   "note": "Letter 3 of 24",
+   "tier": 1
+  },
+  {
+   "front": "Greek letter after gamma",
+   "back": "Delta",
+   "note": "Letter 4 of 24",
+   "tier": 1
+  },
+  {
+   "front": "Greek letter after delta",
+   "back": "Epsilon",
+   "note": "Letter 5 of 24",
+   "tier": 1
+  },
+  {
+   "front": "Greek letter after epsilon",
+   "back": "Zeta",
+   "note": "Letter 6 of 24",
+   "tier": 1
+  },
+  {
+   "front": "Greek letter after zeta",
+   "back": "Eta",
+   "note": "Letter 7 of 24",
+   "tier": 1
+  },
+  {
+   "front": "Greek letter after eta",
+   "back": "Theta",
+   "note": "Letter 8 of 24",
+   "tier": 1
+  },
+  {
+   "front": "Greek letter after theta",
+   "back": "Iota",
+   "note": "Letter 9 of 24",
+   "tier": 2
+  },
+  {
+   "front": "Greek letter after iota",
+   "back": "Kappa",
+   "note": "Letter 10 of 24",
+   "tier": 2
+  },
+  {
+   "front": "Greek letter after kappa",
+   "back": "Lambda",
+   "note": "Letter 11 of 24",
+   "tier": 2
+  },
+  {
+   "front": "Greek letter after lambda",
+   "back": "Mu",
+   "note": "Letter 12 of 24",
+   "tier": 2
+  },
+  {
+   "front": "Greek letter after mu",
+   "back": "Nu",
+   "note": "Letter 13 of 24",
+   "tier": 2
+  },
+  {
+   "front": "Greek letter after nu",
+   "back": "Xi",
+   "note": "Letter 14 of 24",
+   "tier": 2
+  },
+  {
+   "front": "Greek letter after xi",
+   "back": "Omicron",
+   "note": "Letter 15 of 24",
+   "tier": 2
+  },
+  {
+   "front": "Greek letter after omicron",
+   "back": "Pi",
+   "note": "Letter 16 of 24",
+   "tier": 1
+  },
+  {
+   "front": "Greek letter after pi",
+   "back": "Rho",
+   "note": "Letter 17 of 24",
+   "tier": 2
+  },
+  {
+   "front": "Greek letter after rho",
+   "back": "Sigma",
+   "note": "Letter 18 of 24",
+   "tier": 1
+  },
+  {
+   "front": "Greek letter after sigma",
+   "back": "Tau",
+   "note": "Letter 19 of 24",
+   "tier": 2
+  },
+  {
+   "front": "Greek letter after tau",
+   "back": "Upsilon",
+   "note": "Letter 20 of 24",
+   "tier": 2
+  },
+  {
+   "front": "Greek letter after upsilon",
+   "back": "Phi",
+   "note": "Letter 21 of 24",
+   "tier": 1
+  },
+  {
+   "front": "Greek letter after phi",
+   "back": "Chi",
+   "note": "Letter 22 of 24",
+   "tier": 2
+  },
+  {
+   "front": "Greek letter after chi",
+   "back": "Psi",
+   "note": "Letter 23 of 24",
+   "tier": 2
+  },
+  {
+   "front": "Greek letter after psi",
+   "back": "Omega",
+   "note": "Letter 24 of 24",
+   "tier": 1
+  },
+  {
+   "front": "First letter of the Greek alphabet",
+   "back": "Alpha",
+   "tier": 1
+  },
+  {
+   "front": "Last letter of the Greek alphabet",
+   "back": "Omega",
+   "tier": 1
+  }
+ ]
+}

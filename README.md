@@ -8,6 +8,11 @@ A phone app for getting good at trivia and Jeopardy!. It's a web app you install
   - **Go deeper:** subtopics you can drill into. Tap ✨ Suggest for ideas, or add your own.
   - **🎧 Make podcast:** a conversation between two hosts that teaches the topic, including the answers Jeopardy! has used before.
 - **Jeopardy! episodes.** The latest game, or any game back to 1984. You can view every clue as flashcards or turn the game into a podcast. A new episode is also made automatically every weekday morning.
+- **Learn (flashcards with spaced repetition).** Cards come back just before you'd forget them.
+  - **Jeopardy! clues by subject:** every real clue, filed under a plain subject (Shakespeare, US Presidents, World Capitals…) whatever the category was called. You start on the $200 row. Each level unlocks only once you know 80% of the core of the level below, and within a level the answers Jeopardy! repeats most come first.
+  - **Memorize:** 16 hand-checked decks (938 cards) for the lists you simply have to know: US state capitals, world capitals, presidents in order, chemical elements, rivers, state nicknames, Shakespeare, Greek and Roman mythology, kings and queens of England, constitutional amendments, operas, classic books, animal names, anniversaries and birthstones, the Greek alphabet, geography superlatives. Most can also quiz you in reverse.
+  - **Make a deck for any list** with Claude (Oscar Best Picture winners, Books of the Bible, …).
+  - **Your own decks:** tap ☆ on any revealed clue to save it to Favorites, or "+ Deck" to file it in a deck you name. Your progress and decks sync across devices through your library.
 - **Study guide.** Built from the whole J-Archive:
   - **Rankings:** the most important topics (recent seasons weighted higher), the most frequent categories, and the most frequent answers.
   - **Pavlovs:** clue words that almost always point to one answer, such as *Mercutio* → *Romeo and Juliet* or *Elsinore* → *Hamlet*. They're calculated from every archived clue, and you can search the full list.
@@ -103,6 +108,8 @@ trivia-tutor archive classify --wait 120 && trivia-tutor archive stats && trivia
 trivia-tutor jeopardy --date 1996-02-14 --script-only
 trivia-tutor topic "Cassowary" --context "Science & Nature > Birds" --no-publish
 pytest
+node --test tests/js/srs.test.mjs          # spaced-repetition scheduler and level gating
+python3 scripts/make_decks.py               # rebuild the built-in memorization decks after editing them
 
 python3 -m http.server -d docs 8000          # the app, at http://localhost:8000 (set the repo in Settings)
 ```

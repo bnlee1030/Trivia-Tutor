@@ -1,0 +1,255 @@
+{
+ "id": "shakespeare",
+ "title": "Shakespeare: which play?",
+ "description": "Characters, settings and famous lines: the Pavlovs that give each play away.",
+ "subject": "literature/shakespeare",
+ "reverse": false,
+ "group": "Memorize",
+ "cards": [
+  {
+   "front": "Mercutio, Tybalt, the feuding Capulets and Montagues of Verona",
+   "back": "Romeo and Juliet",
+   "tier": 1
+  },
+  {
+   "front": "Elsinore, Ophelia, Polonius and the skull of Yorick",
+   "back": "Hamlet",
+   "tier": 1
+  },
+  {
+   "front": "Three witches, Banquo's ghost and Birnam Wood",
+   "back": "Macbeth",
+   "tier": 1
+  },
+  {
+   "front": "Iago, Desdemona and a handkerchief",
+   "back": "Othello",
+   "tier": 1
+  },
+  {
+   "front": "A king divides his realm among Goneril, Regan and Cordelia",
+   "back": "King Lear",
+   "tier": 1
+  },
+  {
+   "front": "Shylock, Portia and a pound of flesh",
+   "back": "The Merchant of Venice",
+   "tier": 1
+  },
+  {
+   "front": "Prospero, Miranda, Caliban and the spirit Ariel",
+   "back": "The Tempest",
+   "tier": 1
+  },
+  {
+   "front": "Puck, Oberon, Titania and Bottom with a donkey's head",
+   "back": "A Midsummer Night's Dream",
+   "tier": 1
+  },
+  {
+   "front": "Brutus, Cassius and the Ides of March",
+   "back": "Julius Caesar",
+   "tier": 1
+  },
+  {
+   "front": "Petruchio woos Katherina",
+   "back": "The Taming of the Shrew",
+   "tier": 2
+  },
+  {
+   "front": "Beatrice and Benedick spar; Dogberry bumbles",
+   "back": "Much Ado About Nothing",
+   "tier": 2
+  },
+  {
+   "front": "Shipwrecked Viola in Illyria; Malvolio in yellow stockings",
+   "back": "Twelfth Night",
+   "tier": 2
+  },
+  {
+   "front": "Rosalind in the Forest of Arden",
+   "back": "As You Like It",
+   "tier": 2
+  },
+  {
+   "front": "Enobarbus describes a barge on the Nile",
+   "back": "Antony and Cleopatra",
+   "tier": 2
+  },
+  {
+   "front": "Prince Hal, Falstaff and Hotspur",
+   "back": "Henry IV, Part 1",
+   "tier": 2
+  },
+  {
+   "front": "The Battle of Agincourt and the St. Crispin's Day speech",
+   "back": "Henry V",
+   "tier": 2
+  },
+  {
+   "front": "A hunchbacked king; the princes in the Tower",
+   "back": "Richard III",
+   "tier": 1
+  },
+  {
+   "front": "Falstaff woos two wives in Windsor",
+   "back": "The Merry Wives of Windsor",
+   "tier": 3
+  },
+  {
+   "front": "Leontes's jealousy; stage direction \"Exit, pursued by a bear\"",
+   "back": "The Winter's Tale",
+   "tier": 2
+  },
+  {
+   "front": "Pandarus and a Trojan prince's faithless lover",
+   "back": "Troilus and Cressida",
+   "tier": 3
+  },
+  {
+   "front": "Lavinia, Tamora and Aaron the Moor; Shakespeare's bloodiest play",
+   "back": "Titus Andronicus",
+   "tier": 3
+  },
+  {
+   "front": "Imogen disguises herself as the boy Fidele",
+   "back": "Cymbeline",
+   "tier": 3
+  },
+  {
+   "front": "A generous Athenian turns misanthrope",
+   "back": "Timon of Athens",
+   "tier": 3
+  },
+  {
+   "front": "Caius Martius earns his new name at Corioli",
+   "back": "Coriolanus",
+   "tier": 3
+  },
+  {
+   "front": "Angelo, Isabella and a strict ruler of Vienna",
+   "back": "Measure for Measure",
+   "tier": 3
+  },
+  {
+   "front": "Helena cures the king and wins Bertram",
+   "back": "All's Well That Ends Well",
+   "tier": 3
+  },
+  {
+   "front": "Two sets of identical twins, both pairs of servants named Dromio",
+   "back": "The Comedy of Errors",
+   "tier": 2
+  },
+  {
+   "front": "Proteus and Valentine, plus Launce's dog Crab",
+   "back": "The Two Gentlemen of Verona",
+   "tier": 3
+  },
+  {
+   "front": "The King of Navarre and his lords swear off women to study",
+   "back": "Love's Labour's Lost",
+   "tier": 3
+  },
+  {
+   "front": "\"To be, or not to be: that is the question\"",
+   "back": "Hamlet",
+   "tier": 1
+  },
+  {
+   "front": "\"Out, damned spot!\" (Lady Macbeth)",
+   "back": "Macbeth",
+   "tier": 1
+  },
+  {
+   "front": "\"O Romeo, Romeo, wherefore art thou Romeo?\"",
+   "back": "Romeo and Juliet",
+   "tier": 1
+  },
+  {
+   "front": "\"Friends, Romans, countrymen, lend me your ears\" (Mark Antony)",
+   "back": "Julius Caesar",
+   "tier": 1
+  },
+  {
+   "front": "\"Et tu, Brute?\"",
+   "back": "Julius Caesar",
+   "tier": 1
+  },
+  {
+   "front": "\"The quality of mercy is not strained\" (Portia)",
+   "back": "The Merchant of Venice",
+   "tier": 2
+  },
+  {
+   "front": "\"Lord, what fools these mortals be!\" (Puck)",
+   "back": "A Midsummer Night's Dream",
+   "tier": 2
+  },
+  {
+   "front": "\"If music be the food of love, play on\" (Orsino)",
+   "back": "Twelfth Night",
+   "tier": 2
+  },
+  {
+   "front": "\"Some are born great, some achieve greatness, and some have greatness thrust upon 'em\"",
+   "back": "Twelfth Night",
+   "tier": 2
+  },
+  {
+   "front": "\"We are such stuff as dreams are made on\" (Prospero)",
+   "back": "The Tempest",
+   "tier": 2
+  },
+  {
+   "front": "\"The lady doth protest too much, methinks\" (Gertrude)",
+   "back": "Hamlet",
+   "tier": 2
+  },
+  {
+   "front": "\"Brevity is the soul of wit\" (Polonius)",
+   "back": "Hamlet",
+   "tier": 2
+  },
+  {
+   "front": "\"Double, double toil and trouble; fire burn and cauldron bubble\"",
+   "back": "Macbeth",
+   "tier": 1
+  },
+  {
+   "front": "\"A horse! a horse! my kingdom for a horse!\"",
+   "back": "Richard III",
+   "tier": 1
+  },
+  {
+   "front": "\"Now is the winter of our discontent\"",
+   "back": "Richard III",
+   "tier": 2
+  },
+  {
+   "front": "\"O, beware, my lord, of jealousy; it is the green-eyed monster\" (Iago)",
+   "back": "Othello",
+   "tier": 2
+  },
+  {
+   "front": "\"How sharper than a serpent's tooth it is to have a thankless child!\"",
+   "back": "King Lear",
+   "tier": 3
+  },
+  {
+   "front": "\"All the world's a stage\" (Jaques)",
+   "back": "As You Like It",
+   "tier": 1
+  },
+  {
+   "front": "\"Once more unto the breach, dear friends\"",
+   "back": "Henry V",
+   "tier": 2
+  },
+  {
+   "front": "\"The first thing we do, let's kill all the lawyers\"",
+   "back": "Henry VI, Part 2",
+   "tier": 3
+  }
+ ]
+}
