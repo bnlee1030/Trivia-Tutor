@@ -8,7 +8,12 @@ A phone app for getting good at trivia and Jeopardy!. It's a web app you install
   - **Go deeper:** subtopics you can drill into. Tap ✨ Suggest for ideas, or add your own.
   - **🎧 Make podcast:** a conversation between two hosts that teaches the topic, including the answers Jeopardy! has used before.
 - **Jeopardy! episodes.** The latest game, or any game back to 1984. You can view every clue as flashcards or turn the game into a podcast. A new episode is also made automatically every weekday morning.
-- **Study guide.** Built from the whole J-Archive: the most important topics (with recent seasons weighted higher), the most frequent categories, and the most frequent answers. Each topic, such as *Royalty & Monarchs*, gets a cheat sheet of the answers Jeopardy! keeps coming back to, with real example clues.
+- **Study guide.** Built from the whole J-Archive:
+  - **Rankings:** the most important topics (recent seasons weighted higher), the most frequent categories, and the most frequent answers.
+  - **Pavlovs:** clue words that almost always point to one answer, such as *Mercutio* → *Romeo and Juliet* or *Elsinore* → *Hamlet*. They're calculated from every archived clue, and you can search the full list.
+  - **A page for each topic,** such as *Shakespeare* or *Royalty & Monarchs*. It has:
+    - a study guide Claude writes from the data: what to know cold, the Pavlovs, how the clues are worded, and a study checklist
+    - a cheat sheet of the answers Jeopardy! keeps coming back to, each with its trigger words and real example clues
 
 Podcasts appear in the app's **Listen** tab and in a regular podcast feed you can follow in Apple Podcasts.
 
@@ -22,8 +27,8 @@ Everything is free and runs on GitHub. There's no server to pay for.
 | Notes and subtopic suggestions | Claude, called directly from your phone with your API key |
 | Your library (notes, subtopics) | JSON files on the repo's `library` branch, so they sync across devices |
 | Podcasts | GitHub Actions: Claude writes the script, text-to-speech voices it, ffmpeg mixes it, and the MP3 goes to a GitHub Release |
-| Clue archive (`docs/data/archive/`) | GitHub Actions downloads J-Archive game by game, one file per season |
-| Study guide (`docs/data/stats/`) | GitHub Actions: Claude sorts category names into ~120 topics, then the guide's statistics are recalculated |
+| Clue archive (`docs/data/archive/`) | Loaded once from a downloaded dataset (*Archive import*). After that, a daily job pulls only new games from J-Archive (*Archive sync*). One file per season. |
+| Study guide (`docs/data/stats/`) | GitHub Actions: Claude sorts category names into ~120 topics, the statistics and Pavlovs are calculated, and Claude writes each topic's study guide |
 
 ## Setup (about 15 minutes, once)
 
@@ -33,10 +38,20 @@ Everything is free and runs on GitHub. There's no server to pay for.
    - `OPENAI_API_KEY` from https://platform.openai.com, used for the podcast voices.
      - Or use `ELEVENLABS_API_KEY` and set the variable `TTS_PROVIDER=elevenlabs`.
 3. **Turn on GitHub Pages.** Go to Settings → Pages → *Deploy from a branch* → `main`, folder `/docs`.
-4. **Start the archive.** Go to Actions → *Archive sync* → *Run workflow*.
-   - After that it runs every hour by itself.
-   - Each run downloads up to 400 games, about 35 minutes of polite, one-at-a-time requests. All ~9,000 games take roughly a day.
-   - The study guide fills in as it goes.
+4. **Load the history (once).** Find a dataset of past clues. Fans publish J-Archive dumps, for example on Kaggle or GitHub (search "jeopardy clue dataset"). Any CSV, TSV or JSON with an air date, category, clue and response works, including inside a `.zip` or `.gz`. Then either:
+   - put the files in the `imports/` folder and commit them, or
+   - copy direct download links.
+
+   Go to Actions → *Archive import* → *Run workflow*, and paste the links if you have them. One run:
+   - imports the dataset
+   - downloads any games the dataset is missing, up to today, from J-Archive
+   - sorts the categories into topics
+   - builds the Pavlovs and statistics
+   - writes the topic study guides
+
+   It takes about 1–4 hours, mostly waiting on Claude's batch jobs. You can import several datasets; dates already in the archive are skipped.
+
+   After that, *Archive sync* runs every morning and adds only new games.
 5. **Install the app on your phone.**
    - Open **https://bnlee1030.github.io/Trivia-Tutor/** in Safari, tap Share → **Add to Home Screen**. On Android, use Chrome → *Install app*.
 6. **Connect the app.** Open the app, tap ⚙︎ in the top corner, and paste in:
@@ -71,6 +86,7 @@ These go under Settings → Secrets and variables → Actions → *Variables*.
 - **Study-guide sorting:** a one-time pass over roughly 50,000 distinct category names. It uses the half-price Batch API, at about $10–20 with Opus 5.5.
   - Set `CLASSIFY_MODEL=claude-haiku-5-5` to make it a few dollars.
   - After that, only new categories are sorted.
+- **Topic study guides:** about 120 guides, a few dollars in total. Each is rewritten only when its topic's top answers change, and no more than every 90 days.
 - **Hosting:** GitHub Pages and Actions are free for public repos.
 
 ## Running locally
@@ -80,9 +96,10 @@ sudo apt install ffmpeg                      # or: brew install ffmpeg
 pip install -e '.[dev]'
 export ANTHROPIC_API_KEY=... OPENAI_API_KEY=...
 
-trivia-tutor archive sync --max-games 20     # grow the clue archive
+trivia-tutor archive import ~/Downloads/jeopardy.zip   # one-time history load
+trivia-tutor archive sync                    # new games from J-Archive (--backfill to fill older gaps)
 trivia-tutor archive search cassowary
-trivia-tutor archive classify && trivia-tutor archive stats
+trivia-tutor archive classify --wait 120 && trivia-tutor archive stats && trivia-tutor archive guides --wait 60
 trivia-tutor jeopardy --date 1996-02-14 --script-only
 trivia-tutor topic "Cassowary" --context "Science & Nature > Birds" --no-publish
 pytest
@@ -92,6 +109,6 @@ python3 -m http.server -d docs 8000          # the app, at http://localhost:8000
 
 ## Notes
 
-- J-Archive is run by volunteers. The sync makes one request every 1.5 seconds, caches what it can, and stops after each run's limit. Please keep it gentle.
+- J-Archive is run by volunteers, which is why the history comes from a one-time dataset import. The daily sync only checks the latest two seasons, makes one request every 1.5 seconds, and skips any date already in the archive.
 - Clue data comes from J-Archive and is presented for personal study. *Jeopardy!* is a trademark of its owners, and this project isn't affiliated with the show.
 - The repo has to stay public: GitHub Pages and the podcast MP3 downloads need it.

@@ -104,29 +104,51 @@ def write_manifest() -> None:
 # ------------------------------------------------------------------ sync
 
 
-def sync(max_games: int = 300, time_budget_s: float = 40 * 60) -> int:
-    """Download games not yet in the archive, newest seasons first. Returns how many were added."""
+def merge_rows(season: int | str, new_rows: list[str]) -> None:
+    """Merge clue rows into a season file: newest game first, clue order kept within each game."""
+    path = _season_file(season)
+    existing = path.read_text().splitlines() if path.exists() else []
+    by_game: dict[tuple[str, str], list[str]] = {}
+    for line in existing + new_rows:
+        gid, aired, _ = line.split("\t", 2)
+        by_game.setdefault((aired, gid), []).append(line)
+    ordered = sorted(by_game.items(), key=lambda kv: kv[0], reverse=True)
+    ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
+    path.write_text("".join(l + "\n" for _, lines in ordered for l in lines))
+
+
+def sync(max_games: int = 300, time_budget_s: float = 40 * 60, seasons_back: int | None = 2) -> int:
+    """Download games that aren't in the archive yet. Returns how many were added.
+
+    By default only the current and previous season are checked: that's all a daily run needs once
+    the history has been imported. seasons_back=None walks every season (a full backfill).
+    A game counts as present if its game id *or* its air date is already archived, so games that
+    came from an imported dataset (which has no J-Archive ids) aren't downloaded again.
+    """
     ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
     index = load_index()
     have = {g[0] for games in index["seasons"].values() for g in games}
+    have_dates = {g[1] for games in index["seasons"].values() for g in games}
     skipped = index.setdefault("skipped", {})
     complete = set(index.setdefault("complete", []))
     started = time.monotonic()
     added = 0
+    out_of_budget = lambda: added >= max_games or time.monotonic() - started > time_budget_s  # noqa: E731
 
     seasons = jarchive.list_seasons()
     latest = seasons[0]
-    for season in seasons:
+    for season in seasons[:seasons_back] if seasons_back else seasons:
         if season in complete:
             continue
         listing = jarchive.list_season_games(season, max_age_s=3 * 3600 if season == latest else None)
         time.sleep(REQUEST_DELAY_S)
-        todo = [g for g in listing if g[0] not in have and str(g[0]) not in skipped]
+        missing = lambda: [g for g in listing  # noqa: E731
+                           if g[0] not in have and g[1] not in have_dates and str(g[0]) not in skipped]
         recent_cutoff = (date.today() - timedelta(days=45)).isoformat()
 
         new_rows: list[str] = []
-        for gid, aired, show in todo:
-            if added >= max_games or time.monotonic() - started > time_budget_s:
+        for gid, aired, show in missing():
+            if out_of_budget():
                 break
             try:
                 game = jarchive.fetch_game(gid)
@@ -145,25 +167,17 @@ def sync(max_games: int = 300, time_budget_s: float = 40 * 60) -> int:
             new_rows += game_rows(game)
             index["seasons"].setdefault(season, []).append([gid, game.air_date, show or game.show_number])
             have.add(gid)
+            have_dates.add(game.air_date)
             added += 1
 
         if new_rows:
-            path = _season_file(season)
-            existing = path.read_text().splitlines() if path.exists() else []
-            # newest games first within the file, clue order kept within each game
-            by_game: dict[str, list[str]] = {}
-            for line in existing + new_rows:
-                by_game.setdefault(line.split("\t", 2)[0] + "\t" + line.split("\t", 2)[1], []).append(line)
-            ordered = sorted(by_game.items(), key=lambda kv: kv[0].split("\t")[1], reverse=True)
-            path.write_text("".join(l + "\n" for _, lines in ordered for l in lines))
+            merge_rows(season, new_rows)
             print(f"  season {season}: +{len({r.split(chr(9))[0] for r in new_rows})} games")
-
-        remaining = [g for g in listing if g[0] not in have and str(g[0]) not in skipped]
-        if season != latest and not remaining and listing:
+        if season != latest and listing and not missing():
             complete.add(season)
         index["complete"] = sorted(complete, key=int, reverse=True)
         save_index(index)
-        if added >= max_games or time.monotonic() - started > time_budget_s:
+        if out_of_budget():
             break
 
     write_manifest()

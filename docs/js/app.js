@@ -130,7 +130,10 @@ async function topicView(path) {
       <div class="row between"><h3>Notes</h3><button class="btn small" id="write-notes">${entry.notes ? "Rewrite" : "✨ Write notes"}</button></div>
       <div id="notes" class="prose">${entry.notes ? md(entry.notes) : `<p class="muted">No notes yet. Tap “Write notes” for the trivia-ready version: key facts, how Jeopardy! asks about it, and memory hooks.</p>`}</div>
     </section>
-    ${tnode?.child ? `<section class="card"><h3>Jeopardy! cheat sheet</h3><div id="cheat"><p class="muted">Loading…</p></div></section>` : ""}
+    ${tnode?.child ? `
+      <section class="card"><h3>Study guide</h3><div id="guide" class="prose"><p class="muted">Loading…</p></div></section>
+      <section class="card"><h3>Pavlovs: if you see this, think that</h3><div id="pavlovs"><p class="muted">Loading…</p></div></section>
+      <section class="card"><h3>Jeopardy! cheat sheet</h3><div id="cheat"><p class="muted">Loading…</p></div></section>` : ""}
     ${tnode ? "" : `<section class="card"><h3>On Jeopardy!</h3><div id="past"><p class="muted">Searching past clues…</p></div></section>`}
     <section class="card">
       <div class="row between"><h3>Go deeper</h3><button class="btn small" id="suggest">✨ Suggest</button></div>
@@ -167,10 +170,22 @@ async function topicMount(path, token) {
   if (tnode?.child) {
     try {
       const detail = await getJSON(`data/stats/topics/${tnode.child.id.replace("/", "--")}.json`);
-      cheatText = detail.answers.slice(0, 40).map((a) => `- ${a.answer} (${a.count} clues)${a.samples[0] ? `: e.g. "${a.samples[0][0]}"` : ""}`).join("\n");
-      if (token === renderToken) $("#cheat").innerHTML = cheatSheetHTML(detail);
+      cheatText = detail.answers.slice(0, 40).map((a) => `- ${a.answer} (${a.count} clues)${a.triggers?.length ? `; triggers: ${a.triggers.slice(0, 3).map((x) => x[0]).join(", ")}` : ""}${a.samples[0] ? `; e.g. "${a.samples[0][0]}"` : ""}`).join("\n");
+      if (token === renderToken) {
+        $("#cheat").innerHTML = cheatSheetHTML(detail);
+        $("#pavlovs").innerHTML = detail.pavlovs?.length
+          ? `<p class="muted">Words that, across the whole archive, almost always point to one answer in this topic.</p>${pavlovList(detail.pavlovs.slice(0, 30))}`
+          : `<p class="muted">No strong trigger words in this topic yet.</p>`;
+      }
+      fetch(`data/stats/guides/${tnode.child.id.replace("/", "--")}.md`).then((r) => (r.ok ? r.text() : "")).then((text) => {
+        if (token !== renderToken) return;
+        $("#guide").innerHTML = text ? md(text) : `<p class="muted">Not written yet. Claude writes one for each topic after the archive import; meanwhile, “Write notes” above uses the same data.</p>`;
+      });
     } catch {
-      if (token === renderToken) $("#cheat").innerHTML = `<p class="muted">The study-guide data isn't built yet. It appears once the archive sync and classification have run (see Study).</p>`;
+      if (token === renderToken) {
+        const msg = `<p class="muted">Not built yet. It appears once the clue archive is imported and sorted into topics (see Study).</p>`;
+        $("#cheat").innerHTML = msg; $("#pavlovs").innerHTML = msg; $("#guide").innerHTML = msg;
+      }
     }
   } else if (!tnode) {
     const status = await archive.downloadStatus();
@@ -247,6 +262,15 @@ async function topicMount(path, token) {
   });
 }
 
+const triggersHTML = (triggers) => triggers?.length
+  ? `<div class="triggers">Trigger words: ${triggers.slice(0, 5).map(([w, n]) => `<span class="trig">${esc(w)} <small>×${n}</small></span>`).join("")}</div>` : "";
+
+const pavlovList = (items) => `<div class="pavs">${items.map((p) => `
+  <a class="pav" href="${pathToHash([p.answer])}" data-filter="${esc(`${p.trigger} ${p.answer}`.toLowerCase())}">
+    <b>${esc(p.trigger)}</b><span class="arrow">→</span><span>${esc(p.answer)}</span>
+    <small>${p.count} clues · ${Math.round(p.precision * 100)}%</small>
+  </a>`).join("")}</div>`;
+
 function cheatSheetHTML(detail) {
   const answers = detail.answers || [];
   return `
@@ -254,6 +278,7 @@ function cheatSheetHTML(detail) {
     <div class="answers">${answers.slice(0, 60).map((a, i) => `
       <details class="ans">
         <summary><span class="rank">${i + 1}</span><b>${esc(a.answer)}</b><span class="count">×${a.count}</span></summary>
+        ${triggersHTML(a.triggers)}
         ${a.samples.map((s) => clueCard(sampleToClue(s))).join("")}
       </details>`).join("")}</div>
     ${detail.categories?.length ? `<h4>Categories it shows up in</h4><div class="chips">${detail.categories.slice(0, 24).map((c) => `<span class="chip static">${esc(c.name)} <small>×${c.count}</small></span>`).join("")}</div>` : ""}`;
@@ -267,9 +292,9 @@ async function studyView(tab = "topics") {
     const idx = await archive.gamesIndex();
     const games = Object.values(idx.seasons || {}).reduce((a, g) => a + g.length, 0);
     return `<h1>Study guide</h1>${empty(`The study guide appears once GitHub has built the clue archive and sorted it into topics.
-      ${games ? `<br><br>Progress: <b>${fmtNum(games)}</b> games archived so far.` : "<br><br>The archive sync hasn't run yet. Run <i>Archive sync</i> from the repo's Actions tab, or wait for its hourly schedule."}`)}`;
+      ${games ? `<br><br>Progress: <b>${fmtNum(games)}</b> games archived so far.` : "<br><br>No history yet. Run <i>Archive import</i> from the repo's Actions tab (see the README)."}`)}`;
   }
-  const tabs = [["topics", "Topics"], ["categories", "Categories"], ["answers", "Answers"]]
+  const tabs = [["topics", "Topics"], ["pavlovs", "Pavlovs"], ["categories", "Categories"], ["answers", "Answers"]]
     .map(([id, label]) => `<a class="seg ${tab === id ? "on" : ""}" href="#/study/${id}">${label}</a>`).join("");
   let body = "";
   if (tab === "topics") {
@@ -282,6 +307,11 @@ async function studyView(tab = "topics") {
           <b><span class="rank">${i + 1}</span>${esc(t.name)}</b>
           <small>${esc(t.parent)} · ${(t.share * 100).toFixed(1)}% of clues · ${fmtNum(t.clues)}</small>
         </a>`).join("")}</div>`;
+  } else if (tab === "pavlovs") {
+    const pavs = await getJSON("data/stats/pavlovs.json").catch(() => []);
+    body = `<p class="muted">“Pavlovs”: clue words that point to one answer at least half the time, across every archived clue. Percent = how often that word means that answer.</p>
+      <input id="pav-filter" type="search" placeholder="Filter: mercutio, opera, Romeo…" class="filter">
+      ${pavs.length ? pavlovList(pavs.slice(0, 1500)) : empty("Not built yet.")}`;
   } else if (tab === "categories") {
     const cats = await getJSON("data/stats/categories.json").catch(() => []);
     body = `<p class="muted">The category names that recur most. Many are evergreens worth knowing cold.</p>
@@ -294,6 +324,7 @@ async function studyView(tab = "topics") {
       <div class="answers">${answers.slice(0, 250).map((a, i) => `
         <details class="ans">
           <summary><span class="rank">${i + 1}</span><b>${esc(a.answer)}</b><span class="count">×${a.count}</span></summary>
+          ${triggersHTML(a.triggers)}
           ${a.samples.map((s) => clueCard(sampleToClue(s))).join("")}
           <a class="btn small" href="${pathToHash([a.answer])}">Open topic page →</a>
         </details>`).join("")}</div>`;
@@ -308,6 +339,16 @@ async function studyView(tab = "topics") {
     ${overview.classified_share < 0.95 ? `<p class="muted small">Topic sorting is ${(overview.classified_share * 100).toFixed(0)}% done; rankings will settle as it finishes.</p>` : ""}
     <div class="segs">${tabs}</div>
     ${body}`;
+}
+
+function studyMount() {
+  const input = $("#pav-filter");
+  if (!input) return;
+  const items = $$(".pav");
+  input.addEventListener("input", () => {
+    const q = input.value.trim().toLowerCase();
+    for (const el of items) el.style.display = !q || el.dataset.filter.includes(q) ? "" : "none";
+  });
 }
 
 // ---- Jeopardy!
@@ -345,6 +386,10 @@ async function jeopardyView() {
 async function jeopardyMount() {
   const idx = await archive.gamesIndex();
   const podGame = async (gameId, date = "") => {
+    if (+gameId < 0) { // imported from a dataset: no J-Archive id, so ask by air date
+      date = Object.values(idx.seasons || {}).flat().find((g) => g[0] === +gameId)?.[1] || date;
+      gameId = "";
+    }
     try {
       await gh.startJeopardyPodcast({ gameId, date });
       toast("Podcast started. Check Listen in about 10 minutes.", 5000);
@@ -379,7 +424,7 @@ async function gameView(gameId) {
   if (!data) return `<h1>Game ${esc(gameId)}</h1>${empty("This game isn't in the local archive yet.")}`;
   const { meta, clues } = data;
   const eps = await loadEpisodes();
-  const ep = eps.find((e) => e.game_id === +gameId);
+  const ep = eps.find((e) => e.game_id === +gameId || (e.kind === "jeopardy" && e.air_date && e.air_date === meta.date));
   const rounds = { J: "Jeopardy!", DJ: "Double Jeopardy!", FJ: "Final Jeopardy!", TB: "Tiebreaker" };
   let html = "";
   for (const [code, label] of Object.entries(rounds)) {
@@ -402,10 +447,11 @@ async function gameView(gameId) {
     ${html || empty("No clues stored for this game.")}`;
 }
 
-function gameMount(gameId) {
+async function gameMount(gameId) {
+  const data = await archive.gameClues(gameId);
   $("#game-pod")?.addEventListener("click", async () => {
     try {
-      await gh.startJeopardyPodcast({ gameId });
+      await gh.startJeopardyPodcast(+gameId < 0 ? { date: data?.meta?.date } : { gameId });
       toast("Podcast started. Check Listen in about 10 minutes.", 5000);
     } catch (err) { toast(err.message); }
   });
@@ -518,9 +564,9 @@ const routes = [
   [/^#?\/?$/, () => [homeView(), homeMount], "home"],
   [/^#\/explore$/, () => [exploreView(), null], "explore"],
   [/^#\/t\/(.+)$/, (m, t) => { const p = m[1].split("/").map(decodeURIComponent); return [topicView(p), () => topicMount(p, t)]; }, "explore"],
-  [/^#\/study(?:\/(\w+))?$/, (m) => [studyView(m[1]), null], "study"],
+  [/^#\/study(?:\/(\w+))?$/, (m) => [studyView(m[1]), studyMount], "study"],
   [/^#\/jeopardy$/, () => [jeopardyView(), jeopardyMount], "jeopardy"],
-  [/^#\/game\/(\d+)$/, (m) => [gameView(m[1]), () => gameMount(m[1])], "jeopardy"],
+  [/^#\/game\/(-?\d+)$/, (m) => [gameView(m[1]), () => gameMount(m[1])], "jeopardy"],
   [/^#\/listen$/, (m, t) => [listenView(), () => listenMount(t)], "listen"],
   [/^#\/settings$/, () => [settingsView(), settingsMount], "settings"],
 ];

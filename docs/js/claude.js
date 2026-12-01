@@ -61,10 +61,12 @@ Two or three sentences: what it is and why it matters.
 8-14 bullets with the facts quiz writers love: names, dates, places, records, "firsts", nicknames. For a TV show, film or book: premise, setting, main characters (and actors), how it ends, famous quotes, awards. For a broad topic, cover its most-asked members.
 ## How it shows up on Jeopardy!
 ${pastClues.length || cheatSheet ? "Using the real past clues above, explain what Jeopardy! tends to ask and the patterns in its wording, quoting a couple of clues." : "There are no archived clues in hand, so describe the angles a Jeopardy! clue would most likely take, and write two example clues with their responses."}
+## Pavlovs
+4-8 bullets of trigger words that should instantly make you think of an answer here, as "**trigger** → **answer**" (e.g. "**Mercutio** → **Romeo and Juliet**"). Use the trigger words given above when present.
 ## Memory hooks
 2-4 bullets with mnemonics or connections that make the key answers stick.
 
-Keep it under 450 words. Use web search only if the topic is recent or you need to confirm a fact.`;
+Keep it under 550 words. Use web search only if the topic is recent or you need to confirm a fact.`;
   return streamText({ system: SYSTEM, prompt, effort: "medium", webSearch: true, onText });
 }
 

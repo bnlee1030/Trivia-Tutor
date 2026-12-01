@@ -129,3 +129,14 @@ details.ans[open] > summary { margin-bottom: 4px; }
   opacity: 0; pointer-events: none; transition: .25s; z-index: 10;
 }
 #toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+.triggers { font-size: 13px; color: var(--muted); margin: 6px 0 2px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.trig { background: var(--gold-soft); color: var(--fg); border-radius: 999px; padding: 2px 9px; font-weight: 600; }
+.trig small { color: var(--muted); font-weight: 400; }
+.pavs { display: flex; flex-direction: column; gap: 6px; }
+.pav { display: grid; grid-template-columns: auto auto 1fr; gap: 2px 8px; align-items: baseline; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 8px 11px; color: var(--fg); }
+main > .pavs .pav { background: var(--surface); }
+.pav b { color: var(--gold); }
+.pav .arrow { color: var(--muted); }
+.pav small { grid-column: 1 / -1; color: var(--muted); font-size: 12px; }
+.filter { width: 100%; margin: 0 0 10px; background: var(--surface); }

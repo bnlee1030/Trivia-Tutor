@@ -1,0 +1,72 @@
+name: Archive import
+run-name: "Archive import"
+
+# One-time history load. Imports dataset files committed under imports/ and/or downloaded from
+# the links given below, fills the gap to today from J-Archive, then sorts categories into topics,
+# builds the study guide (with Pavlovs) and writes a Claude study guide for every topic.
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "Optional download links to dataset files (CSV/TSV/JSON/zip/gz), separated by spaces"
+        required: false
+      fill_gaps:
+        description: "Also download any games missing from the dataset(s) from J-Archive (slow for big gaps)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: archive-sync
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      HAS_KEY: ${{ secrets.ANTHROPIC_API_KEY != '' }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      CLAUDE_MODEL: ${{ vars.CLASSIFY_MODEL || vars.CLAUDE_MODEL }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q .
+      - name: Download dataset links
+        env:
+          URLS: ${{ inputs.urls }}
+        run: |
+          mkdir -p downloads
+          i=0
+          for u in $URLS; do
+            i=$((i+1))
+            name="$(basename "${u%%\?*}")"
+            curl -fsSL --retry 3 -o "downloads/${i}-${name:-data}" "$u"
+            ls -la downloads
+          done
+      - name: Import history
+        run: |
+          paths=()
+          [ -n "$(ls -A downloads 2>/dev/null)" ] && paths+=(downloads)
+          [ -n "$(find imports -type f ! -name README.md 2>/dev/null)" ] && paths+=(imports)
+          if [ ${#paths[@]} -eq 0 ]; then echo "No dataset files given: add files to imports/ or links above."; exit 1; fi
+          trivia-tutor archive import "${paths[@]}"
+      - run: scripts/commit_and_push.sh "Import Jeopardy! history" docs/data
+      - name: Fill gaps from J-Archive
+        if: inputs.fill_gaps
+        run: trivia-tutor archive sync --backfill --max-games 3000 --minutes 120
+      - run: scripts/commit_and_push.sh "Fill archive gaps" docs/data
+      - name: Sort categories into topics
+        if: env.HAS_KEY == 'true'
+        run: trivia-tutor archive classify --wait 150
+      - name: Build study guide and Pavlovs
+        run: trivia-tutor archive stats
+      - run: scripts/commit_and_push.sh "Build study guide" docs/data
+      - name: Write topic study guides
+        if: env.HAS_KEY == 'true'
+        run: trivia-tutor archive guides --wait 60
+      - run: scripts/commit_and_push.sh "Topic study guides" docs/data

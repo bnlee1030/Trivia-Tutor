@@ -1,6 +1,6 @@
 // Offline support: the app shell is cached; data files are network-first with a cached fallback.
 // The clue archive is cached separately by js/archive.js. Bump VERSION when shell files change.
-const VERSION = "tt-shell-v2";
+const VERSION = "tt-shell-v3";
 const SHELL = [
   "./", "index.html", "app.css", "manifest.webmanifest",
   "js/app.js", "js/util.js", "js/settings.js", "js/github.js", "js/archive.js", "js/claude.js",

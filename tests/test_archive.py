@@ -109,7 +109,7 @@ def test_classify_batch_roundtrip(fake_site, monkeypatch):
     from trivia_tutor.config import Settings
 
     assert "submitted batch b1" in analyze.classify(Settings())
-    assert "3 categories classified" in analyze.classify(Settings())
-    assert analyze.classify(Settings()).startswith("all 3")
+    assert "1 succeeded" in analyze.classify(Settings())
+    assert "nothing to do" in analyze.classify(Settings())
     mapping = json.loads((fake_site / "category_topics.json").read_text())
     assert mapping["BIRDS"] == "science-and-nature/birds"

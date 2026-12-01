@@ -5,9 +5,11 @@
     trivia-tutor jeopardy --game-id 9301     # a specific J-Archive game
     trivia-tutor topic "The TV show Succession"
     trivia-tutor topic "Flightless birds" --context "Science & Nature > Birds"
-    trivia-tutor archive sync --max-games 300   # grow the local copy of J-Archive
+    trivia-tutor archive import ~/Downloads/jeopardy.zip   # one-time history load from a dataset
+    trivia-tutor archive sync                   # pick up new games from J-Archive (add --backfill for gaps)
     trivia-tutor archive classify               # sort category names into topics (Claude batch)
-    trivia-tutor archive stats                  # rebuild the study-guide data
+    trivia-tutor archive stats                  # rebuild the study-guide data, including Pavlovs
+    trivia-tutor archive guides                 # Claude-written study guide per topic (batch)
     trivia-tutor archive search cassowary
     trivia-tutor feed                        # rebuild feed.xml from episodes.json
 """
@@ -21,8 +23,9 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 
 import json
+import time
 
-from . import analyze, archive, audio, feed, jarchive
+from . import analyze, archive, audio, feed, importer, jarchive
 from .config import Settings
 from .script import Script, write_jeopardy_script, write_topic_script
 
@@ -131,10 +134,26 @@ def cmd_topic(s: Settings, args) -> int:
 
 def cmd_archive(s: Settings, args) -> int:
     if args.action == "sync":
-        n = archive.sync(max_games=args.max_games, time_budget_s=args.minutes * 60)
+        n = archive.sync(max_games=args.max_games, time_budget_s=args.minutes * 60,
+                         seasons_back=None if args.backfill else 2)
         print(f"Added {n} games.")
-    elif args.action == "classify":
-        print(analyze.classify(s))
+    elif args.action == "import":
+        if not args.query:
+            print("Give one or more files or folders to import.")
+            return 2
+        result = importer.import_records(importer.read_records(Path(q) for q in args.query))
+        print(json.dumps(result, indent=1))
+
+    elif args.action in ("classify", "guides"):
+        step = analyze.classify if args.action == "classify" else analyze.guides
+        deadline = time.monotonic() + args.wait * 60
+        while True:
+            msg = step(s)
+            print(msg, flush=True)
+            if "nothing to do" in msg or time.monotonic() > deadline:
+                break
+            if "still" in msg or "submitted" in msg:
+                time.sleep(60)  # batches usually finish within the hour
     elif args.action == "stats":
         print(json.dumps(analyze.build_stats(), indent=1))
     elif args.action == "search":
@@ -172,9 +191,11 @@ def main(argv: list[str] | None = None) -> int:
     common(t, 15)
 
     a = sub.add_parser("archive", help="build and analyze the local J-Archive copy")
-    a.add_argument("action", choices=["sync", "classify", "stats", "search"])
+    a.add_argument("action", choices=["import", "sync", "classify", "stats", "guides", "search"])
     a.add_argument("query", nargs="*")
     a.add_argument("--max-games", type=int, default=300)
+    a.add_argument("--backfill", action="store_true", help="sync: check every season, not just the latest two")
+    a.add_argument("--wait", type=float, default=0, help="classify/guides: keep going up to this many minutes until done")
     a.add_argument("--minutes", type=float, default=40, help="time budget for sync")
     a.add_argument("--limit", type=int, default=25)
 

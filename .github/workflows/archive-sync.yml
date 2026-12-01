@@ -1,14 +1,17 @@
 name: Archive sync
 run-name: "Archive sync"
 
-# Grows the local copy of J-Archive (docs/data/archive), sorts new categories into topics,
-# and rebuilds the study guide. Hourly at first; once every game is archived each run only
-# picks up the newest shows and finishes in a minute or two.
+# Daily: add new games from J-Archive, sort any new categories into topics, rebuild the study guide.
+# Runs before the morning Jeopardy! episode. Use "backfill" to fill older gaps.
 on:
   schedule:
-    - cron: "41 * * * *"
+    - cron: "23 12 * * *"
   workflow_dispatch:
     inputs:
+      backfill:
+        description: "Check every season for missing games (slow), not just the latest two"
+        type: boolean
+        default: false
       max_games:
         description: "Most games to download this run"
         required: false
@@ -24,9 +27,11 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     env:
       HAS_KEY: ${{ secrets.ANTHROPIC_API_KEY != '' }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      CLAUDE_MODEL: ${{ vars.CLASSIFY_MODEL || vars.CLAUDE_MODEL }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -34,13 +39,13 @@ jobs:
           python-version: "3.12"
       - run: pip install -q .
       - name: Download new games from J-Archive
-        run: trivia-tutor archive sync --max-games "${{ inputs.max_games || '400' }}" --minutes 35
-      - name: Sort categories into topics
+        run: trivia-tutor archive sync --max-games "${{ inputs.max_games || '400' }}" --minutes 35 ${{ inputs.backfill && '--backfill' || '' }}
+      - name: Sort new categories into topics
         if: env.HAS_KEY == 'true'
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          CLAUDE_MODEL: ${{ vars.CLASSIFY_MODEL || vars.CLAUDE_MODEL }}
-        run: trivia-tutor archive classify
+        run: trivia-tutor archive classify --wait 20
       - name: Rebuild study guide
         run: trivia-tutor archive stats
+      - name: Refresh topic study guides that are out of date
+        if: env.HAS_KEY == 'true'
+        run: trivia-tutor archive guides --wait 20
       - run: scripts/commit_and_push.sh "Archive sync" docs/data
