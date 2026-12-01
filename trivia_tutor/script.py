@@ -70,13 +70,23 @@ Guidance:
 - Open with a quick hello and mention which show and air date this is; close with a two-minute "lightning recap" where the hosts rapid-fire the most important answers again."""
 
 
-def _topic_prompt(topic: str, minutes: int) -> str:
+def _topic_prompt(topic: str, minutes: int, jeopardy_context: str = "") -> str:
+    context = ""
+    if jeopardy_context:
+        context = f"""
+Here is how this subject has actually shown up on Jeopardy! (real past clues and correct responses from J-Archive).
+Make sure the episode covers these answers, and point out patterns in how Jeopardy! asks about this subject:
+
+<past_jeopardy>
+{jeopardy_context}
+</past_jeopardy>
+"""
     return f"""The listener wants to learn about this topic for trivia:
 
 <topic>
 {topic}
 </topic>
-
+{context}
 Write an episode of about {minutes} minutes (roughly {minutes * WORDS_PER_MINUTE} words) that gives them the "trivia-ready" version: the facts that actually come up in quiz questions.
 
 Guidance:
@@ -151,5 +161,5 @@ def write_jeopardy_script(s: Settings, game: Game, minutes: int = 30) -> Script:
     return _generate(s, _jeopardy_prompt(game, minutes), web_search=False)
 
 
-def write_topic_script(s: Settings, topic: str, minutes: int = 15) -> Script:
-    return _generate(s, _topic_prompt(topic, minutes), web_search=True)
+def write_topic_script(s: Settings, topic: str, minutes: int = 15, jeopardy_context: str = "") -> Script:
+    return _generate(s, _topic_prompt(topic, minutes, jeopardy_context), web_search=True)

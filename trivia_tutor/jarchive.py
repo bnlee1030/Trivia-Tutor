@@ -99,53 +99,84 @@ def fetch_game(game_id: int) -> Game:
     return parse_game(_get(url), game_id=game_id, url=url)
 
 
-def list_season_games(season: str) -> list[tuple[int, str]]:
-    """Return [(game_id, iso_air_date)] for a season, newest first."""
-    html = _get(f"{BASE}/showseason.php?season={season}", max_age_s=3 * 3600)
+def list_season_games(season: str, max_age_s: float | None = 3 * 3600) -> list[tuple[int, str, str]]:
+    """Return [(game_id, iso_air_date, show_number)] for a season, newest first."""
+    html = _get(f"{BASE}/showseason.php?season={season}", max_age_s=max_age_s)
     return parse_season(html)
 
 
-def latest_season() -> str:
+def list_seasons() -> list[str]:
+    """Numbered regular seasons, newest first (skips specials like 'goattournament')."""
     html = _get(f"{BASE}/listseasons.php", max_age_s=24 * 3600)
     soup = BeautifulSoup(html, "html.parser")
+    seasons = []
     for a in soup.select('a[href*="showseason.php?season="]'):
         season = a["href"].split("season=")[-1]
-        if season.isdigit():  # skip special seasons like "cwcpi", "goattournament"
-            return season
-    raise RuntimeError("Could not find any seasons on J-Archive's season list.")
+        if season.isdigit() and season not in seasons:
+            seasons.append(season)
+    if not seasons:
+        raise RuntimeError("Could not find any seasons on J-Archive's season list.")
+    return sorted(seasons, key=int, reverse=True)
+
+
+def latest_season() -> str:
+    return list_seasons()[0]
+
+
+def season_for_date(d: date) -> int:
+    """Jeopardy! seasons start in September; season 1 premiered September 1984."""
+    return d.year - 1983 if d.month >= 9 else d.year - 1984
 
 
 def find_game(on_date: date | None = None) -> int:
     """Game id for a given air date, or the most recent archived game when no date is given."""
-    season = latest_season()
-    candidates = list_season_games(season)
-    # Early in a season, or for dates in the previous season, look one season back too.
-    if on_date is not None or not candidates:
-        candidates += list_season_games(str(int(season) - 1))
+    from . import archive  # local index first: instant, and no extra requests to J-Archive
+
+    if on_date is not None:
+        hit = archive.game_for_date(on_date.isoformat())
+        if hit:
+            return hit
+        guess = season_for_date(on_date)
+        candidates = []
+        for season in (guess, guess + 1, guess - 1):
+            if season >= 1:
+                try:
+                    candidates += list_season_games(str(season))
+                except requests.HTTPError:
+                    pass
+        for gid, aired, _ in candidates:
+            if aired == on_date.isoformat():
+                return gid
+        raise LookupError(
+            f"No J-Archive game found for {on_date.isoformat()}. Jeopardy! airs weekdays; "
+            "and fans usually archive games within a day or two of airing."
+        )
+
+    seasons = list_seasons()
+    candidates = list_season_games(seasons[0])
+    if not candidates and len(seasons) > 1:
+        candidates = list_season_games(seasons[1])
     if not candidates:
         raise RuntimeError("J-Archive returned no games for the current season.")
-    if on_date is None:
-        return max(candidates, key=lambda g: g[1])[0]
-    wanted = on_date.isoformat()
-    for gid, aired in candidates:
-        if aired == wanted:
-            return gid
-    raise LookupError(
-        f"No J-Archive game found for {wanted} yet. Fans usually archive games within a day or two of airing."
-    )
+    return max(candidates, key=lambda g: g[1])[0]
 
 
 # ---------------------------------------------------------------- parsing
 
 
-def parse_season(html: str) -> list[tuple[int, str]]:
+def parse_season(html: str) -> list[tuple[int, str, str]]:
+    """[(game_id, iso_air_date, show_number)] newest first."""
     soup = BeautifulSoup(html, "html.parser")
-    games: list[tuple[int, str]] = []
+    games: list[tuple[int, str, str]] = []
+    seen = set()
     for a in soup.select('a[href*="showgame.php?game_id="]'):
         m_id = re.search(r"game_id=(\d+)", a["href"])
-        m_date = re.search(r"(\d{4}-\d{2}-\d{2})", a.get_text(" ", strip=True))
-        if m_id and m_date:
-            games.append((int(m_id.group(1)), m_date.group(1)))
+        label = a.get_text(" ", strip=True)
+        m_date = re.search(r"(\d{4}-\d{2}-\d{2})", label)
+        if m_id and m_date and int(m_id.group(1)) not in seen:
+            seen.add(int(m_id.group(1)))
+            m_show = re.search(r"#(\d+)", label)
+            games.append((int(m_id.group(1)), m_date.group(1), m_show.group(1) if m_show else ""))
     games.sort(key=lambda g: g[1], reverse=True)
     return games
 

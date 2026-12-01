@@ -28,6 +28,9 @@ class Episode:
     audio_bytes: int
     duration_s: int
     page: str = ""  # relative path of the show-notes page, e.g. "episodes/jeopardy-9420.html"
+    game_id: int = 0  # J-Archive game, for Jeopardy! episodes
+    air_date: str = ""  # air date of that game
+    topic: str = ""  # what was asked for, for topic episodes
 
 
 def load_episodes(s: Settings) -> list[Episode]:
@@ -50,7 +53,6 @@ def add_episode(s: Settings, ep: Episode) -> None:
     episodes = [e for e in load_episodes(s) if e.id != ep.id] + [ep]
     save_episodes(s, episodes)
     write_feed(s)
-    write_index(s)
 
 
 # ------------------------------------------------------------------ hosting audio
@@ -205,20 +207,3 @@ def write_cheat_sheet(s: Settings, game: Game, episode_id: str) -> str:
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(_page(game.title, "".join(parts)))
     return rel
-
-
-def write_index(s: Settings) -> None:
-    site = _site(s)
-    eps = load_episodes(s)
-    items = "".join(
-        f"<div class='card'><strong>{html.escape(e.title)}</strong>"
-        f"<div class='muted'>{e.published[:10]} &middot; {e.duration_s // 60} min"
-        f"{f' &middot; <a href={chr(39)}{html.escape(e.page)}{chr(39)}>cheat sheet</a>' if e.page else ''}</div>"
-        f"<p>{html.escape(e.description)}</p><audio controls preload='none' src='{html.escape(e.audio_url)}' style='width:100%'></audio></div>"
-        for e in eps
-    ) or "<p class='muted'>No episodes yet.</p>"
-    body = (
-        f"<h1>{html.escape(s.podcast_title)}</h1><p class='muted'>{html.escape(s.podcast_description)}</p>"
-        f"<p>Podcast feed: <code>{html.escape(site)}/feed.xml</code></p>{items}"
-    )
-    (s.docs_dir / "index.html").write_text(_page(s.podcast_title, body))

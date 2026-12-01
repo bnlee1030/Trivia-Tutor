@@ -1,4 +1,5 @@
-name: Daily Jeopardy episode
+name: Jeopardy episode
+run-name: "Jeopardy! episode ${{ inputs.game_id && format('(game {0})', inputs.game_id) || inputs.date || '(latest)' }}"
 
 on:
   schedule:
@@ -20,10 +21,6 @@ on:
 
 permissions:
   contents: write
-
-concurrency:
-  group: publish-episode
-  cancel-in-progress: false
 
 jobs:
   episode:
@@ -58,12 +55,7 @@ jobs:
           if [ -n "${{ inputs.game_id }}" ]; then args+=(--game-id "${{ inputs.game_id }}");
           elif [ -n "${{ inputs.date }}" ]; then args+=(--date "${{ inputs.date }}"); fi
           trivia-tutor "${args[@]}"
-      - name: Commit feed
-        run: |
-          git config user.name "trivia-tutor-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs
-          git diff --cached --quiet || (git commit -m "New Jeopardy episode" && git push)
+      - run: scripts/commit_and_push.sh "New Jeopardy! episode" docs
       - uses: actions/upload-artifact@v4
         if: always()
         with:

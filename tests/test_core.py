@@ -36,7 +36,7 @@ def test_parse_game():
 
 def test_parse_season():
     games = jarchive.parse_season((FIX / "season.html").read_text())
-    assert games[0] == (9003, "2025-03-05")
+    assert games[0] == (9003, "2025-03-05", "9003")
     assert len(games) == 3
 
 
@@ -77,7 +77,6 @@ def test_feed_and_site(tmp_path, monkeypatch):
     assert item.find("itunes:duration", ns).text == "0:31:05"
     assert root.find("channel/itunes:image", ns).get("href") == "https://someone.github.io/Trivia-Tutor/cover.png"
     assert "Nairobi" in (tmp_path / page).read_text()
-    assert "Ep &amp; &lt;1&gt;" in (tmp_path / "index.html").read_text()
     assert json.loads((tmp_path / "episodes.json").read_text())[0]["id"] == "jeopardy-9001"
 
 

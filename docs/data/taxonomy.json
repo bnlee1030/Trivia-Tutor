@@ -1,0 +1,603 @@
+{
+ "version": 1,
+ "topics": [
+  {
+   "id": "history",
+   "name": "History",
+   "children": [
+    {
+     "id": "history/ancient-history",
+     "name": "Ancient History"
+    },
+    {
+     "id": "history/medieval-history",
+     "name": "Medieval History"
+    },
+    {
+     "id": "history/modern-world-history",
+     "name": "Modern World History"
+    },
+    {
+     "id": "history/us-history",
+     "name": "US History"
+    },
+    {
+     "id": "history/us-presidents",
+     "name": "US Presidents"
+    },
+    {
+     "id": "history/first-ladies-and-political-families",
+     "name": "First Ladies & Political Families"
+    },
+    {
+     "id": "history/royalty-and-monarchs",
+     "name": "Royalty & Monarchs"
+    },
+    {
+     "id": "history/wars-and-battles",
+     "name": "Wars & Battles"
+    },
+    {
+     "id": "history/explorers-and-discoveries",
+     "name": "Explorers & Discoveries"
+    },
+    {
+     "id": "history/revolutions-and-independence",
+     "name": "Revolutions & Independence"
+    },
+    {
+     "id": "history/historic-documents-and-speeches",
+     "name": "Historic Documents & Speeches"
+    },
+    {
+     "id": "history/historical-figures",
+     "name": "Historical Figures"
+    }
+   ]
+  },
+  {
+   "id": "geography",
+   "name": "Geography",
+   "children": [
+    {
+     "id": "geography/world-capitals",
+     "name": "World Capitals"
+    },
+    {
+     "id": "geography/countries",
+     "name": "Countries"
+    },
+    {
+     "id": "geography/us-states",
+     "name": "US States"
+    },
+    {
+     "id": "geography/us-cities",
+     "name": "US Cities"
+    },
+    {
+     "id": "geography/world-cities",
+     "name": "World Cities"
+    },
+    {
+     "id": "geography/rivers-lakes-and-oceans",
+     "name": "Rivers, Lakes & Oceans"
+    },
+    {
+     "id": "geography/mountains-deserts-and-landforms",
+     "name": "Mountains, Deserts & Landforms"
+    },
+    {
+     "id": "geography/islands",
+     "name": "Islands"
+    },
+    {
+     "id": "geography/landmarks-and-monuments",
+     "name": "Landmarks & Monuments"
+    },
+    {
+     "id": "geography/maps-and-borders",
+     "name": "Maps & Borders"
+    }
+   ]
+  },
+  {
+   "id": "science-and-nature",
+   "name": "Science & Nature",
+   "children": [
+    {
+     "id": "science-and-nature/animals",
+     "name": "Animals"
+    },
+    {
+     "id": "science-and-nature/birds",
+     "name": "Birds"
+    },
+    {
+     "id": "science-and-nature/marine-life",
+     "name": "Marine Life"
+    },
+    {
+     "id": "science-and-nature/insects-and-bugs",
+     "name": "Insects & Bugs"
+    },
+    {
+     "id": "science-and-nature/plants-and-trees",
+     "name": "Plants & Trees"
+    },
+    {
+     "id": "science-and-nature/human-body",
+     "name": "Human Body"
+    },
+    {
+     "id": "science-and-nature/medicine-and-health",
+     "name": "Medicine & Health"
+    },
+    {
+     "id": "science-and-nature/chemistry-and-elements",
+     "name": "Chemistry & Elements"
+    },
+    {
+     "id": "science-and-nature/physics",
+     "name": "Physics"
+    },
+    {
+     "id": "science-and-nature/astronomy-and-space",
+     "name": "Astronomy & Space"
+    },
+    {
+     "id": "science-and-nature/earth-science-and-weather",
+     "name": "Earth Science & Weather"
+    },
+    {
+     "id": "science-and-nature/dinosaurs-and-prehistory",
+     "name": "Dinosaurs & Prehistory"
+    },
+    {
+     "id": "science-and-nature/scientists",
+     "name": "Scientists"
+    }
+   ]
+  },
+  {
+   "id": "technology-and-math",
+   "name": "Technology & Math",
+   "children": [
+    {
+     "id": "technology-and-math/inventions-and-inventors",
+     "name": "Inventions & Inventors"
+    },
+    {
+     "id": "technology-and-math/computers-and-internet",
+     "name": "Computers & Internet"
+    },
+    {
+     "id": "technology-and-math/transportation",
+     "name": "Transportation"
+    },
+    {
+     "id": "technology-and-math/mathematics",
+     "name": "Mathematics"
+    },
+    {
+     "id": "technology-and-math/weights-and-measures",
+     "name": "Weights & Measures"
+    }
+   ]
+  },
+  {
+   "id": "literature",
+   "name": "Literature",
+   "children": [
+    {
+     "id": "literature/authors",
+     "name": "Authors"
+    },
+    {
+     "id": "literature/classic-novels",
+     "name": "Classic Novels"
+    },
+    {
+     "id": "literature/modern-fiction",
+     "name": "Modern Fiction"
+    },
+    {
+     "id": "literature/shakespeare",
+     "name": "Shakespeare"
+    },
+    {
+     "id": "literature/poetry-and-poets",
+     "name": "Poetry & Poets"
+    },
+    {
+     "id": "literature/children-s-and-young-adult-books",
+     "name": "Children's & Young Adult Books"
+    },
+    {
+     "id": "literature/fictional-characters",
+     "name": "Fictional Characters"
+    },
+    {
+     "id": "literature/plays-and-playwrights",
+     "name": "Plays & Playwrights"
+    },
+    {
+     "id": "literature/nonfiction-and-memoirs",
+     "name": "Nonfiction & Memoirs"
+    },
+    {
+     "id": "literature/literary-quotes-and-first-lines",
+     "name": "Literary Quotes & First Lines"
+    }
+   ]
+  },
+  {
+   "id": "religion-and-mythology",
+   "name": "Religion & Mythology",
+   "children": [
+    {
+     "id": "religion-and-mythology/the-bible",
+     "name": "The Bible"
+    },
+    {
+     "id": "religion-and-mythology/greek-and-roman-mythology",
+     "name": "Greek & Roman Mythology"
+    },
+    {
+     "id": "religion-and-mythology/norse-and-other-mythology",
+     "name": "Norse & Other Mythology"
+    },
+    {
+     "id": "religion-and-mythology/world-religions",
+     "name": "World Religions"
+    },
+    {
+     "id": "religion-and-mythology/saints-and-popes",
+     "name": "Saints & Popes"
+    },
+    {
+     "id": "religion-and-mythology/folklore-and-legends",
+     "name": "Folklore & Legends"
+    }
+   ]
+  },
+  {
+   "id": "fine-arts",
+   "name": "Fine Arts",
+   "children": [
+    {
+     "id": "fine-arts/painters-and-paintings",
+     "name": "Painters & Paintings"
+    },
+    {
+     "id": "fine-arts/sculpture",
+     "name": "Sculpture"
+    },
+    {
+     "id": "fine-arts/architecture",
+     "name": "Architecture"
+    },
+    {
+     "id": "fine-arts/classical-music-and-composers",
+     "name": "Classical Music & Composers"
+    },
+    {
+     "id": "fine-arts/opera",
+     "name": "Opera"
+    },
+    {
+     "id": "fine-arts/ballet-and-dance",
+     "name": "Ballet & Dance"
+    },
+    {
+     "id": "fine-arts/photography-and-design",
+     "name": "Photography & Design"
+    }
+   ]
+  },
+  {
+   "id": "music",
+   "name": "Music",
+   "children": [
+    {
+     "id": "music/pop-music",
+     "name": "Pop Music"
+    },
+    {
+     "id": "music/rock-and-roll",
+     "name": "Rock & Roll"
+    },
+    {
+     "id": "music/country-and-folk",
+     "name": "Country & Folk"
+    },
+    {
+     "id": "music/randb-soul-and-hip-hop",
+     "name": "R&B, Soul & Hip-Hop"
+    },
+    {
+     "id": "music/song-titles-and-lyrics",
+     "name": "Song Titles & Lyrics"
+    },
+    {
+     "id": "music/musical-instruments",
+     "name": "Musical Instruments"
+    },
+    {
+     "id": "music/broadway-musicals",
+     "name": "Broadway Musicals"
+    }
+   ]
+  },
+  {
+   "id": "film",
+   "name": "Film",
+   "children": [
+    {
+     "id": "film/movies",
+     "name": "Movies"
+    },
+    {
+     "id": "film/actors-and-actresses",
+     "name": "Actors & Actresses"
+    },
+    {
+     "id": "film/directors",
+     "name": "Directors"
+    },
+    {
+     "id": "film/academy-awards",
+     "name": "Academy Awards"
+    },
+    {
+     "id": "film/movie-characters-and-quotes",
+     "name": "Movie Characters & Quotes"
+    },
+    {
+     "id": "film/animated-films",
+     "name": "Animated Films"
+    }
+   ]
+  },
+  {
+   "id": "television",
+   "name": "Television",
+   "children": [
+    {
+     "id": "television/tv-shows",
+     "name": "TV Shows"
+    },
+    {
+     "id": "television/tv-characters",
+     "name": "TV Characters"
+    },
+    {
+     "id": "television/sitcoms",
+     "name": "Sitcoms"
+    },
+    {
+     "id": "television/tv-hosts-and-personalities",
+     "name": "TV Hosts & Personalities"
+    },
+    {
+     "id": "television/reality-and-game-shows",
+     "name": "Reality & Game Shows"
+    },
+    {
+     "id": "television/kids-tv-and-cartoons",
+     "name": "Kids' TV & Cartoons"
+    }
+   ]
+  },
+  {
+   "id": "sports-and-games",
+   "name": "Sports & Games",
+   "children": [
+    {
+     "id": "sports-and-games/baseball",
+     "name": "Baseball"
+    },
+    {
+     "id": "sports-and-games/football",
+     "name": "Football"
+    },
+    {
+     "id": "sports-and-games/basketball",
+     "name": "Basketball"
+    },
+    {
+     "id": "sports-and-games/hockey",
+     "name": "Hockey"
+    },
+    {
+     "id": "sports-and-games/soccer",
+     "name": "Soccer"
+    },
+    {
+     "id": "sports-and-games/golf",
+     "name": "Golf"
+    },
+    {
+     "id": "sports-and-games/tennis",
+     "name": "Tennis"
+    },
+    {
+     "id": "sports-and-games/olympics",
+     "name": "Olympics"
+    },
+    {
+     "id": "sports-and-games/other-sports",
+     "name": "Other Sports"
+    },
+    {
+     "id": "sports-and-games/board-games-cards-and-toys",
+     "name": "Board Games, Cards & Toys"
+    },
+    {
+     "id": "sports-and-games/video-games",
+     "name": "Video Games"
+    }
+   ]
+  },
+  {
+   "id": "words-and-language",
+   "name": "Words & Language",
+   "children": [
+    {
+     "id": "words-and-language/vocabulary",
+     "name": "Vocabulary"
+    },
+    {
+     "id": "words-and-language/word-origins",
+     "name": "Word Origins"
+    },
+    {
+     "id": "words-and-language/foreign-words-and-phrases",
+     "name": "Foreign Words & Phrases"
+    },
+    {
+     "id": "words-and-language/wordplay-and-puns",
+     "name": "Wordplay & Puns"
+    },
+    {
+     "id": "words-and-language/rhymes-and-letter-games",
+     "name": "Rhymes & Letter Games"
+    },
+    {
+     "id": "words-and-language/abbreviations-and-acronyms",
+     "name": "Abbreviations & Acronyms"
+    },
+    {
+     "id": "words-and-language/famous-quotations",
+     "name": "Famous Quotations"
+    },
+    {
+     "id": "words-and-language/grammar-and-spelling",
+     "name": "Grammar & Spelling"
+    }
+   ]
+  },
+  {
+   "id": "food-and-drink",
+   "name": "Food & Drink",
+   "children": [
+    {
+     "id": "food-and-drink/food-and-cooking",
+     "name": "Food & Cooking"
+    },
+    {
+     "id": "food-and-drink/world-cuisine",
+     "name": "World Cuisine"
+    },
+    {
+     "id": "food-and-drink/fruits-and-vegetables",
+     "name": "Fruits & Vegetables"
+    },
+    {
+     "id": "food-and-drink/desserts-and-sweets",
+     "name": "Desserts & Sweets"
+    },
+    {
+     "id": "food-and-drink/cocktails-and-spirits",
+     "name": "Cocktails & Spirits"
+    },
+    {
+     "id": "food-and-drink/wine-and-beer",
+     "name": "Wine & Beer"
+    }
+   ]
+  },
+  {
+   "id": "business-and-economics",
+   "name": "Business & Economics",
+   "children": [
+    {
+     "id": "business-and-economics/companies-and-brands",
+     "name": "Companies & Brands"
+    },
+    {
+     "id": "business-and-economics/business-leaders",
+     "name": "Business Leaders"
+    },
+    {
+     "id": "business-and-economics/money-and-economics",
+     "name": "Money & Economics"
+    },
+    {
+     "id": "business-and-economics/advertising-and-slogans",
+     "name": "Advertising & Slogans"
+    }
+   ]
+  },
+  {
+   "id": "government-and-law",
+   "name": "Government & Law",
+   "children": [
+    {
+     "id": "government-and-law/us-government-and-politics",
+     "name": "US Government & Politics"
+    },
+    {
+     "id": "government-and-law/the-constitution-and-supreme-court",
+     "name": "The Constitution & Supreme Court"
+    },
+    {
+     "id": "government-and-law/world-leaders-and-politics",
+     "name": "World Leaders & Politics"
+    },
+    {
+     "id": "government-and-law/law-and-crime",
+     "name": "Law & Crime"
+    },
+    {
+     "id": "government-and-law/international-organizations",
+     "name": "International Organizations"
+    }
+   ]
+  },
+  {
+   "id": "people-and-culture",
+   "name": "People & Culture",
+   "children": [
+    {
+     "id": "people-and-culture/famous-people",
+     "name": "Famous People"
+    },
+    {
+     "id": "people-and-culture/celebrities",
+     "name": "Celebrities"
+    },
+    {
+     "id": "people-and-culture/fashion",
+     "name": "Fashion"
+    },
+    {
+     "id": "people-and-culture/holidays-and-traditions",
+     "name": "Holidays & Traditions"
+    },
+    {
+     "id": "people-and-culture/pop-culture-and-trends",
+     "name": "Pop Culture & Trends"
+    },
+    {
+     "id": "people-and-culture/awards-and-honors",
+     "name": "Awards & Honors"
+    },
+    {
+     "id": "people-and-culture/newspapers-magazines-and-media",
+     "name": "Newspapers, Magazines & Media"
+    }
+   ]
+  },
+  {
+   "id": "other",
+   "name": "Other",
+   "children": [
+    {
+     "id": "other/miscellaneous",
+     "name": "Miscellaneous"
+    }
+   ]
+  }
+ ]
+}

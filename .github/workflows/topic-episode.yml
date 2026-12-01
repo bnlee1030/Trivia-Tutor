@@ -1,12 +1,19 @@
 name: Topic episode
+run-name: "Topic episode: ${{ inputs.topic }}"
 
-# Run from the Actions tab (or the GitHub mobile app): Actions -> Topic episode -> Run workflow.
+# Started from the app, or from the Actions tab: Actions -> Topic episode -> Run workflow.
 on:
   workflow_dispatch:
     inputs:
       topic:
-        description: "What should the hosts teach you? e.g. 'The TV show Breaking Bad' or 'US Vice Presidents'"
+        description: "What should the hosts teach you? e.g. 'The Office (US TV show)' or 'Cassowary'"
         required: true
+      context:
+        description: "Optional: where it sits, e.g. 'Science & Nature > Birds'"
+        required: false
+      topic_id:
+        description: "Optional: study-guide topic id, e.g. history/royalty-and-monarchs"
+        required: false
       minutes:
         description: "Target length in minutes"
         required: false
@@ -14,10 +21,6 @@ on:
 
 permissions:
   contents: write
-
-concurrency:
-  group: publish-episode
-  cancel-in-progress: false
 
 jobs:
   episode:
@@ -48,13 +51,14 @@ jobs:
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
           OPENAI_TTS_MODEL: ${{ vars.OPENAI_TTS_MODEL }}
           TOPIC: ${{ inputs.topic }}
-        run: trivia-tutor topic --minutes "${{ inputs.minutes || '15' }}" "$TOPIC"
-      - name: Commit feed
+          CONTEXT: ${{ inputs.context }}
+          TOPIC_ID: ${{ inputs.topic_id }}
         run: |
-          git config user.name "trivia-tutor-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs
-          git diff --cached --quiet || (git commit -m "New topic episode" && git push)
+          args=(topic --minutes "${{ inputs.minutes || '15' }}")
+          [ -n "$CONTEXT" ] && args+=(--context "$CONTEXT")
+          [ -n "$TOPIC_ID" ] && args+=(--topic-id "$TOPIC_ID")
+          trivia-tutor "${args[@]}" "$TOPIC"
+      - run: scripts/commit_and_push.sh "New topic episode" docs
       - uses: actions/upload-artifact@v4
         if: always()
         with:

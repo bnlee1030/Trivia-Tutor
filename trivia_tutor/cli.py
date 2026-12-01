@@ -4,7 +4,12 @@
     trivia-tutor jeopardy --date 2025-11-28  # a specific air date
     trivia-tutor jeopardy --game-id 9301     # a specific J-Archive game
     trivia-tutor topic "The TV show Succession"
-    trivia-tutor feed                        # rebuild feed.xml + site from episodes.json
+    trivia-tutor topic "Flightless birds" --context "Science & Nature > Birds"
+    trivia-tutor archive sync --max-games 300   # grow the local copy of J-Archive
+    trivia-tutor archive classify               # sort category names into topics (Claude batch)
+    trivia-tutor archive stats                  # rebuild the study-guide data
+    trivia-tutor archive search cassowary
+    trivia-tutor feed                        # rebuild feed.xml from episodes.json
 """
 
 from __future__ import annotations
@@ -15,7 +20,9 @@ import sys
 from datetime import date, datetime, timezone
 from pathlib import Path
 
-from . import audio, feed, jarchive
+import json
+
+from . import analyze, archive, audio, feed, jarchive
 from .config import Settings
 from .script import Script, write_jeopardy_script, write_topic_script
 
@@ -33,7 +40,7 @@ def _save_script(s: Settings, episode_id: str, script: Script) -> Path:
     return path
 
 
-def _produce(s: Settings, args, episode_id: str, kind: str, script: Script, page: str = "") -> None:
+def _produce(s: Settings, args, episode_id: str, kind: str, script: Script, page: str = "", **meta) -> None:
     txt = _save_script(s, episode_id, script)
     words = script.word_count()
     print(f"  script: {txt}  ({words} words, ~{words // 155} min)")
@@ -56,6 +63,7 @@ def _produce(s: Settings, args, episode_id: str, kind: str, script: Script, page
             audio_bytes=mp3.stat().st_size,
             duration_s=audio.duration_seconds(mp3),
             page=page,
+            **meta,
         ),
     )
     print(f"  published: {url}\n  feed updated: {s.feed_path}")
@@ -84,8 +92,27 @@ def cmd_jeopardy(s: Settings, args) -> int:
     if game.air_date:
         script.title = f"{script.title} ({game.air_date})"
     page = feed.write_cheat_sheet(s, game, episode_id)
-    _produce(s, args, episode_id, "jeopardy", script, page=page)
+    _produce(s, args, episode_id, "jeopardy", script, page=page, game_id=game.game_id, air_date=game.air_date)
     return 0
+
+
+def _jeopardy_context(topic: str, topic_id: str = "", search: str = "") -> str:
+    """Real past clues about the topic, for the script prompt. Empty if the archive isn't built yet."""
+    lines = []
+    if topic_id:
+        path = analyze.STATS_DIR / "topics" / f"{topic_id.replace('/', '--')}.json"
+        if path.exists():
+            detail = json.loads(path.read_text())
+            lines.append(f"Most frequent answers in the Jeopardy! topic '{detail['name']}':")
+            for a in detail["answers"][:40]:
+                ex = a["samples"][0] if a["samples"] else None
+                lines.append(f"- {a['answer']} ({a['count']} clues)" + (f" e.g. [{ex[2]}] {ex[0]}" if ex else ""))
+    query = search or topic.split(">")[-1]
+    hits = archive.search(query, limit=40)
+    if hits:
+        lines.append(f"\nPast clues mentioning '{query.strip()}':")
+        lines += [f"- [{r.category}, {r.air_date}] {r.clue} -> {r.answer}" for r in hits]
+    return "\n".join(lines)
 
 
 def cmd_topic(s: Settings, args) -> int:
@@ -93,17 +120,32 @@ def cmd_topic(s: Settings, args) -> int:
     if not topic:
         print("Give a topic, e.g.: trivia-tutor topic \"The Sopranos\"")
         return 2
+    full = f"{args.context} > {topic}" if args.context else topic
     episode_id = f"topic-{datetime.now(timezone.utc):%Y%m%d-%H%M}-{_slug(topic)}"
-    print(f"Writing script about {topic!r} with Claude (with web search)...")
-    script = write_topic_script(s, topic, minutes=args.minutes)
-    _produce(s, args, episode_id, "topic", script)
+    ctx = _jeopardy_context(topic, args.topic_id or "", args.search or "")
+    print(f"Writing script about {full!r} with Claude (with web search; {ctx.count(chr(10)) + bool(ctx)} lines of past-clue context)...")
+    script = write_topic_script(s, full, minutes=args.minutes, jeopardy_context=ctx)
+    _produce(s, args, episode_id, "topic", script, topic=full)
+    return 0
+
+
+def cmd_archive(s: Settings, args) -> int:
+    if args.action == "sync":
+        n = archive.sync(max_games=args.max_games, time_budget_s=args.minutes * 60)
+        print(f"Added {n} games.")
+    elif args.action == "classify":
+        print(analyze.classify(s))
+    elif args.action == "stats":
+        print(json.dumps(analyze.build_stats(), indent=1))
+    elif args.action == "search":
+        for r in archive.search(" ".join(args.query), limit=args.limit):
+            print(f"{r.air_date}  [{r.category}] {r.clue}\n            -> {r.answer}")
     return 0
 
 
 def cmd_feed(s: Settings, args) -> int:
     feed.write_feed(s)
-    feed.write_index(s)
-    print(f"Wrote {s.feed_path} and {s.docs_dir / 'index.html'}")
+    print(f"Wrote {s.feed_path}")
     return 0
 
 
@@ -124,13 +166,23 @@ def main(argv: list[str] | None = None) -> int:
 
     t = sub.add_parser("topic", help="episode teaching any topic")
     t.add_argument("topic", nargs="+")
+    t.add_argument("--context", help="where the topic sits, e.g. 'Science & Nature > Birds'")
+    t.add_argument("--topic-id", help="taxonomy id, e.g. history/royalty-and-monarchs, to pull its cheat sheet")
+    t.add_argument("--search", help="words to look up in past clues (default: the topic)")
     common(t, 15)
 
-    sub.add_parser("feed", help="rebuild feed.xml and the site from docs/episodes.json")
+    a = sub.add_parser("archive", help="build and analyze the local J-Archive copy")
+    a.add_argument("action", choices=["sync", "classify", "stats", "search"])
+    a.add_argument("query", nargs="*")
+    a.add_argument("--max-games", type=int, default=300)
+    a.add_argument("--minutes", type=float, default=40, help="time budget for sync")
+    a.add_argument("--limit", type=int, default=25)
+
+    sub.add_parser("feed", help="rebuild feed.xml from docs/episodes.json")
 
     args = p.parse_args(argv)
     s = Settings()
-    return {"jeopardy": cmd_jeopardy, "topic": cmd_topic, "feed": cmd_feed}[args.cmd](s, args)
+    return {"jeopardy": cmd_jeopardy, "topic": cmd_topic, "archive": cmd_archive, "feed": cmd_feed}[args.cmd](s, args)
 
 
 if __name__ == "__main__":
