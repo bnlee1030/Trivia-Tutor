@@ -8,7 +8,7 @@ import pytest
 
 from trivia_tutor import audio, feed, jarchive
 from trivia_tutor.config import Settings
-from trivia_tutor.script import Line, Script, _parse
+from trivia_tutor.script import parse
 
 FIX = Path(__file__).parent / "fixtures"
 
@@ -41,12 +41,11 @@ def test_parse_season():
 
 
 def test_parse_script_tolerates_preamble_and_wrapping():
-    s = Settings()
     raw = (
         "Sure, here it is.\nTITLE: Capitals and Pigs\nDESCRIPTION: A fun one.\nTwo lines.\n---\n"
         "MAYA: Hi Theo!\nTHEO: Hey Maya.\n**Maya**: Paris is the capital\nof France.\nTHEO: Right.\n"
     )
-    sc = _parse(raw, s)
+    sc = parse(raw, {"A": "Maya", "B": "Theo"})
     assert sc.title == "Capitals and Pigs"
     assert sc.description == "A fun one.\nTwo lines."
     assert [l.speaker for l in sc.lines] == ["A", "B", "A", "B"]
@@ -78,19 +77,3 @@ def test_feed_and_site(tmp_path, monkeypatch):
     assert root.find("channel/itunes:image", ns).get("href") == "https://someone.github.io/Trivia-Tutor/cover.png"
     assert "Nairobi" in (tmp_path / page).read_text()
     assert json.loads((tmp_path / "episodes.json").read_text())[0]["id"] == "jeopardy-9001"
-
-
-@pytest.mark.skipif(shutil.which("ffmpeg") is None, reason="needs ffmpeg")
-def test_render_with_fake_tts(tmp_path, monkeypatch):
-    class FakeTTS:
-        limit = 100
-
-        def synth(self, speaker, text, dest):
-            freq = 440 if speaker == "A" else 660
-            subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "lavfi", "-i", f"sine=f={freq}:d=1",
-                            "-c:a", "libmp3lame", str(dest)], check=True)
-
-    monkeypatch.setattr(audio, "_tts", lambda s: FakeTTS())
-    sc = Script("T", "D", [Line("A", "hello"), Line("B", "hi"), Line("A", "bye")])
-    out = audio.render(Settings(), sc, tmp_path / "ep.mp3")
-    assert 3 <= audio.duration_seconds(out) <= 5

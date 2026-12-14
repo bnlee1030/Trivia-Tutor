@@ -128,7 +128,7 @@ export async function startJeopardyPodcast({ date = "", gameId = "", minutes = 3
 
 export async function recentRuns() {
   const res = await gh("/actions/runs?per_page=20");
-  return (res?.workflow_runs || []).filter((r) => /episode/i.test(r.path || ""));
+  return (res?.workflow_runs || []).filter((r) => /(daily-jeopardy|topic-episode)\.yml/.test(r.path || ""));
 }
 
 export async function episodesFromRepo() {

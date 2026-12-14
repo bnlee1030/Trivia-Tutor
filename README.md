@@ -22,6 +22,49 @@ A phone app for getting good at trivia and Jeopardy!. It's a web app you install
 
 Podcasts appear in the app's **Listen** tab and in a regular podcast feed you can follow in Apple Podcasts.
 
+## The podcast
+
+A daily show with two AI hosts, Maya and Theo, that runs with no input from you.
+
+**The weekly schedule** (edit `podcast/show.json`):
+
+| Day | Show |
+|---|---|
+| Tue–Sat | **Last night's game**, category by category, every correct response |
+| Mon | **Study Hall**: one high-value topic the curator picks. It favors what ranks high in the study guide, where your flashcards are weakest, and what you've rated up, and skips anything covered in the last 60 days. The episode says why it was picked. |
+| Sun | **The week in review**: the week's key answers, connected |
+
+You can also ask for a topic episode on anything, any time, from a topic page.
+
+**Every episode is built from segments**, with original music stings in between (to use your own music, drop `intro.mp3`, `transition.mp3`, `outro.mp3` or `tick.mp3` into `assets/music/`):
+- **Cold open:** a hook from today's material.
+- **The board / Deep dive:** the teaching.
+- **Pavlov Corner:** trigger words from the clue statistics ("if you hear Elsinore, think Hamlet").
+- **Play Along:** real clues read aloud, then a few seconds of ticking silence so you can answer before the reveal.
+- **From Your Deck:** the flashcards you keep missing in the app, quizzed the same way.
+- **Mailbag:** answers to questions you sent from the app's Listen tab.
+- **Lightning round and goodbye.**
+
+Segments with nothing to say that day are skipped.
+
+**How each episode is made:**
+1. Claude writes the script to the show's editorial standard (`podcast/STANDARDS.md`) and style guide (`podcast/style.md`).
+2. A second Claude pass **fact-checks** it with web search and rewrites any wrong lines before recording. J-Archive's answers are the ground truth.
+3. Text-to-speech voices each line. ffmpeg assembles the music, the pauses and loudness levelling into one MP3.
+4. The same timeline produces **captions and chapters**, published in the feed in the Podcasting 2.0 format that Apple Podcasts and others read, and shown in the app with a live transcript.
+5. Claude **scores** the episode against the editorial standard. The score, the fact-check corrections and a **cost estimate** are saved with the episode and shown in the app, alongside a running monthly total.
+
+**The show improves itself, with you approving:**
+- You rate episodes 👍/👎, with an optional note, in the Listen tab.
+- Every Sunday the *Weekly tuning* job reads the two weeks of editor scores and your ratings. It proposes small changes to the style guide and the show's knobs: banter level, pause length, quiz size and so on. Each knob is bounded by a min and max in `show.json`.
+- The changes arrive as a **pull request**. Merge to apply, close to reject.
+- Ideas it isn't allowed to make itself go into `podcast/ROADMAP.md`.
+- Nothing ever edits `STANDARDS.md` but you.
+
+**Left out on purpose** (compared with similar projects):
+- A captioned YouTube video. It needs a Google account and OAuth setup; it's noted in the roadmap.
+- Paid search and summary services, and separate audio hosting. Claude's web search and GitHub cover them.
+
 ## How it fits together
 
 Everything is free and runs on GitHub. There's no server to pay for.
@@ -66,7 +109,8 @@ Everything is free and runs on GitHub. There's no server to pay for.
    - **Your Anthropic API key**, for notes.
    - Both stay on the phone and are only sent to GitHub and Anthropic.
 7. **Download the clue archive** (Settings → Clue archive) once it's built. This lets topic pages search every past clue, even offline. The full archive is about 80 MB as plain text and much less over the wire.
-8. **Optional: follow the podcast feed.** In Apple Podcasts, go to Library → ⋯ → *Follow a Show by URL* and paste `https://bnlee1030.github.io/Trivia-Tutor/feed.xml`.
+8. **Let the weekly tuning open pull requests.** Go to Settings → Actions → General → *Workflow permissions* and tick **Allow GitHub Actions to create and approve pull requests**.
+9. **Optional: follow the podcast feed.** In Apple Podcasts, go to Library → ⋯ → *Follow a Show by URL* and paste `https://bnlee1030.github.io/Trivia-Tutor/feed.xml`.
 
 ### Optional repository variables
 
@@ -85,9 +129,11 @@ These go under Settings → Secrets and variables → Actions → *Variables*.
 ## Cost (rough estimates)
 
 - **Notes:** a few cents each.
-- **Podcasts:** about $0.50–$1 each, split between Claude and text-to-speech.
-  - A 30-minute Jeopardy! episode every weekday comes to about $20 a month.
-  - Topic podcasts are made only when you ask for one.
+- **Podcasts:** roughly $1–1.50 for a 30-minute episode on Opus 5.5: the script, the fact-check with web searches, the review, and about $0.45 of voices.
+  - A daily show comes to about $30–45 a month.
+  - Set `CLAUDE_MODEL=claude-sonnet-5-5` to halve the Claude part, bringing a daily show to about $20–25 a month. Shorter episodes also help.
+  - The app's Listen tab shows each episode's estimated cost and the monthly total, so you can see the real numbers.
+  - Topic podcasts are made only when you ask for one; weekly tuning is a few cents.
 - **Study-guide sorting:** a one-time pass over roughly 50,000 distinct category names. It uses the half-price Batch API, at about $10–20 with Opus 5.5.
   - Set `CLASSIFY_MODEL=claude-haiku-5-5` to make it a few dollars.
   - After that, only new categories are sorted.
@@ -105,7 +151,9 @@ trivia-tutor archive import ~/Downloads/jeopardy.zip   # one-time history load
 trivia-tutor archive sync                    # new games from J-Archive (--backfill to fill older gaps)
 trivia-tutor archive search cassowary
 trivia-tutor archive classify --wait 120 && trivia-tutor archive stats && trivia-tutor archive guides --wait 60
-trivia-tutor jeopardy --date 1996-02-14 --script-only
+trivia-tutor daily --format study-hall --script-only   # write + fact-check a script, no audio
+trivia-tutor jeopardy --date 1996-02-14 --no-publish   # full episode locally (output/)
+trivia-tutor tune --no-pr                    # see what the weekly tuning would change
 trivia-tutor topic "Cassowary" --context "Science & Nature > Birds" --no-publish
 pytest
 node --test tests/js/srs.test.mjs          # spaced-repetition scheduler and level gating

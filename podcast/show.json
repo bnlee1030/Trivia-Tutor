@@ -1,0 +1,48 @@
+{
+  "hosts": {
+    "A": {"name": "Maya", "voice": "coral", "persona": "curious and quick; loves connecting facts to stories and pop culture; leads the conversation"},
+    "B": {"name": "Theo", "voice": "ash", "persona": "warm and a little wry; brings mnemonics, hooks and the occasional dry joke"}
+  },
+  "schedule": {
+    "_comment": "Which show runs each morning (UTC weekday). Jeopardy! airs Monday-Friday, so the game recaps run Tuesday-Saturday.",
+    "mon": "study-hall",
+    "tue": "jeopardy",
+    "wed": "jeopardy",
+    "thu": "jeopardy",
+    "fri": "jeopardy",
+    "sat": "jeopardy",
+    "sun": "weekly-review"
+  },
+  "formats": {
+    "jeopardy": {
+      "title": "Last night's game",
+      "minutes": 30,
+      "segments": ["cold_open", "board", "pavlov_corner", "play_along", "your_deck", "mailbag", "outro"]
+    },
+    "study-hall": {
+      "title": "Study Hall",
+      "minutes": 20,
+      "segments": ["cold_open", "deep_dive", "pavlov_corner", "play_along", "your_deck", "mailbag", "outro"]
+    },
+    "topic": {
+      "title": "Topic episode",
+      "minutes": 15,
+      "segments": ["cold_open", "deep_dive", "pavlov_corner", "play_along", "outro"]
+    },
+    "weekly-review": {
+      "title": "The week in review",
+      "minutes": 20,
+      "segments": ["cold_open", "week_in_review", "play_along", "your_deck", "mailbag", "outro"]
+    }
+  },
+  "knobs": {
+    "_comment": "Settings the weekly tuning job may adjust, only within [min, max].",
+    "banter": {"value": 0.2, "min": 0.05, "max": 0.35, "help": "Rough share of lines that are reactions or jokes rather than teaching"},
+    "play_along_clues": {"value": 6, "min": 3, "max": 10, "help": "Clues in the Play Along quiz"},
+    "pause_seconds": {"value": 4, "min": 2, "max": 7, "help": "Silence for the listener to answer"},
+    "pavlovs": {"value": 5, "min": 0, "max": 10, "help": "Trigger words in Pavlov Corner"},
+    "deck_cards": {"value": 5, "min": 0, "max": 10, "help": "Missed flashcards quizzed in From Your Deck"},
+    "mailbag_questions": {"value": 2, "min": 0, "max": 4, "help": "Listener questions answered per episode"},
+    "music": {"value": 1, "min": 0, "max": 1, "help": "1 = play the music stings, 0 = no music"}
+  }
+}

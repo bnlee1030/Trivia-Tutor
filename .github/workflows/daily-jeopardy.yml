@@ -1,13 +1,18 @@
-name: Jeopardy episode
-run-name: "Jeopardy! episode ${{ inputs.game_id && format('(game {0})', inputs.game_id) || inputs.date || '(latest)' }}"
+name: Daily episode
+run-name: "Episode: ${{ inputs.game_id && format('Jeopardy! game {0}', inputs.game_id) || inputs.date && format('Jeopardy! {0}', inputs.date) || inputs.format || 'today''s show' }}"
 
 on:
   schedule:
-    # 13:17 UTC (~8am Eastern), Tuesday-Saturday: the morning after each weeknight show.
-    # If J-Archive hasn't posted the game yet, the next run picks it up.
-    - cron: "17 13 * * 2-6"
+    # 13:17 UTC (~8am Eastern), every day. What runs is set by the schedule in podcast/show.json:
+    # last night's game Tuesday-Saturday, Study Hall on Monday, the week in review on Sunday.
+    - cron: "17 13 * * *"
   workflow_dispatch:
     inputs:
+      format:
+        description: "Which show (leave as scheduled to follow podcast/show.json)"
+        type: choice
+        options: [scheduled, jeopardy, study-hall, weekly-review]
+        default: scheduled
       date:
         description: "Air date (YYYY-MM-DD). Leave blank for the latest archived game."
         required: false
@@ -17,7 +22,7 @@ on:
       minutes:
         description: "Target length in minutes"
         required: false
-        default: "30"
+        default: ""
 
 permissions:
   contents: write
@@ -33,6 +38,8 @@ jobs:
           python-version: "3.12"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install -q .
+      - name: Fetch your library (flashcard progress, ratings, mailbag)
+        run: git fetch -q --depth=1 origin library:refs/remotes/origin/library || echo "No library branch yet"
       - name: Make episode
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -51,14 +58,18 @@ jobs:
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
           OPENAI_TTS_MODEL: ${{ vars.OPENAI_TTS_MODEL }}
         run: |
-          args=(jeopardy --minutes "${{ inputs.minutes || '30' }}")
-          if [ -n "${{ inputs.game_id }}" ]; then args+=(--game-id "${{ inputs.game_id }}");
-          elif [ -n "${{ inputs.date }}" ]; then args+=(--date "${{ inputs.date }}"); fi
-          trivia-tutor "${args[@]}"
-      - run: scripts/commit_and_push.sh "New Jeopardy! episode" docs
+          minutes=()
+          [ -n "${{ inputs.minutes }}" ] && minutes=(--minutes "${{ inputs.minutes }}")
+          if [ -n "${{ inputs.game_id }}" ]; then trivia-tutor jeopardy --game-id "${{ inputs.game_id }}" "${minutes[@]}"
+          elif [ -n "${{ inputs.date }}" ]; then trivia-tutor jeopardy --date "${{ inputs.date }}" "${minutes[@]}"
+          elif [ -n "${{ inputs.format }}" ] && [ "${{ inputs.format }}" != "scheduled" ]; then trivia-tutor daily --format "${{ inputs.format }}" "${minutes[@]}"
+          else trivia-tutor daily "${minutes[@]}"; fi
+      - run: scripts/commit_and_push.sh "New episode" docs podcast/reviews
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: script
-          path: output/*.txt
+          path: |
+            output/*.txt
+            output/*.json
           if-no-files-found: ignore

@@ -1,78 +1,56 @@
 """Command line entry point.
 
+Episodes (each one: script -> fact-check -> audio with music, pauses, captions, chapters -> review -> publish):
+    trivia-tutor daily                       # whatever podcast/show.json schedules for today (the cron runs this)
     trivia-tutor jeopardy                    # most recent game on J-Archive
-    trivia-tutor jeopardy --date 2025-11-28  # a specific air date
-    trivia-tutor jeopardy --game-id 9301     # a specific J-Archive game
+    trivia-tutor jeopardy --date 1996-02-14  # a specific air date
     trivia-tutor topic "The TV show Succession"
     trivia-tutor topic "Flightless birds" --context "Science & Nature > Birds"
+    trivia-tutor study-hall                  # a topic the curator picks for you
+    trivia-tutor weekly-review
+    trivia-tutor tune                        # weekly: propose show tweaks from reviews and your ratings (opens a PR)
+
+The archive and study guide:
     trivia-tutor archive import ~/Downloads/jeopardy.zip   # one-time history load from a dataset
     trivia-tutor archive sync                   # pick up new games from J-Archive (add --backfill for gaps)
     trivia-tutor archive classify               # sort category names into topics (Claude batch)
     trivia-tutor archive stats                  # rebuild the study-guide data, including Pavlovs
     trivia-tutor archive guides                 # Claude-written study guide per topic (batch)
     trivia-tutor archive search cassowary
-    trivia-tutor feed                        # rebuild feed.xml from episodes.json
+    trivia-tutor feed                           # rebuild feed.xml from episodes.json
 """
 
 from __future__ import annotations
 
 import argparse
+import json
 import re
 import sys
+import time
 from datetime import date, datetime, timezone
 from pathlib import Path
 
-import json
-import time
-
-from . import analyze, archive, audio, feed, importer, jarchive
+from . import analyze, archive, feed, importer, jarchive, podcast, quality
+from . import show as showmod
 from .config import Settings
-from .script import Script, write_jeopardy_script, write_topic_script
 
 
 def _slug(text: str, n: int = 50) -> str:
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")[:n].strip("-") or "episode"
 
 
-def _save_script(s: Settings, episode_id: str, script: Script) -> Path:
-    path = s.output_dir / f"{episode_id}.txt"
-    path.parent.mkdir(parents=True, exist_ok=True)
-    names = {"A": s.host_a.upper(), "B": s.host_b.upper()}
-    body = "\n".join(f"{names[l.speaker]}: {l.text}" for l in script.lines)
-    path.write_text(f"TITLE: {script.title}\nDESCRIPTION: {script.description}\n---\n{body}\n")
-    return path
+def _opts(args) -> podcast.Options:
+    return podcast.Options(minutes=args.minutes, script_only=args.script_only, no_publish=args.no_publish,
+                           skip_fact_check=args.no_fact_check, skip_review=args.no_review)
 
 
-def _produce(s: Settings, args, episode_id: str, kind: str, script: Script, page: str = "", **meta) -> None:
-    txt = _save_script(s, episode_id, script)
-    words = script.word_count()
-    print(f"  script: {txt}  ({words} words, ~{words // 155} min)")
-    if args.script_only:
-        return
-    mp3 = audio.render(s, script, s.output_dir / f"{episode_id}.mp3")
-    print(f"  audio:  {mp3}  ({mp3.stat().st_size / 1e6:.1f} MB)")
-    if args.no_publish:
-        return
-    url = feed.publish_audio(s, mp3, episode_id, script.title)
-    feed.add_episode(
-        s,
-        feed.Episode(
-            id=episode_id,
-            kind=kind,
-            title=script.title,
-            description=script.description,
-            published=datetime.now(timezone.utc).isoformat(timespec="seconds"),
-            audio_url=url,
-            audio_bytes=mp3.stat().st_size,
-            duration_s=audio.duration_seconds(mp3),
-            page=page,
-            **meta,
-        ),
-    )
-    print(f"  published: {url}\n  feed updated: {s.feed_path}")
+def _published_today(s: Settings, fmt: str) -> bool:
+    today = datetime.now(timezone.utc).date().isoformat()
+    return any(e.format == fmt and e.published[:10] == today for e in feed.load_episodes(s))
 
 
 def cmd_jeopardy(s: Settings, args) -> int:
+    show = showmod.load_show()
     if args.game_id:
         game_id = args.game_id
     else:
@@ -89,33 +67,11 @@ def cmd_jeopardy(s: Settings, args) -> int:
     if game.clue_count() < 20:
         print("  Game looks incomplete on J-Archive (still being transcribed?). Try again later.")
         return 2
-
-    print("Writing script with Claude...")
-    script = write_jeopardy_script(s, game, minutes=args.minutes)
-    if game.air_date:
-        script.title = f"{script.title} ({game.air_date})"
-    page = feed.write_cheat_sheet(s, game, episode_id)
-    _produce(s, args, episode_id, "jeopardy", script, page=page, game_id=game.game_id, air_date=game.air_date)
+    brief = podcast.jeopardy_brief(s, show, game, showmod.ListenerData.load(), args.minutes)
+    page = "" if args.script_only or args.no_publish else feed.write_cheat_sheet(s, game, episode_id)
+    podcast.produce(s, show, brief, episode_id, _opts(args), page=page,
+                    meta={"game_id": game.game_id, "air_date": game.air_date})
     return 0
-
-
-def _jeopardy_context(topic: str, topic_id: str = "", search: str = "") -> str:
-    """Real past clues about the topic, for the script prompt. Empty if the archive isn't built yet."""
-    lines = []
-    if topic_id:
-        path = analyze.STATS_DIR / "topics" / f"{topic_id.replace('/', '--')}.json"
-        if path.exists():
-            detail = json.loads(path.read_text())
-            lines.append(f"Most frequent answers in the Jeopardy! topic '{detail['name']}':")
-            for a in detail["answers"][:40]:
-                ex = a["samples"][0] if a["samples"] else None
-                lines.append(f"- {a['answer']} ({a['count']} clues)" + (f" e.g. [{ex[2]}] {ex[0]}" if ex else ""))
-    query = search or topic.split(">")[-1]
-    hits = archive.search(query, limit=40)
-    if hits:
-        lines.append(f"\nPast clues mentioning '{query.strip()}':")
-        lines += [f"- [{r.category}, {r.air_date}] {r.clue} -> {r.answer}" for r in hits]
-    return "\n".join(lines)
 
 
 def cmd_topic(s: Settings, args) -> int:
@@ -123,12 +79,60 @@ def cmd_topic(s: Settings, args) -> int:
     if not topic:
         print("Give a topic, e.g.: trivia-tutor topic \"The Sopranos\"")
         return 2
+    show = showmod.load_show()
     full = f"{args.context} > {topic}" if args.context else topic
     episode_id = f"topic-{datetime.now(timezone.utc):%Y%m%d-%H%M}-{_slug(topic)}"
-    ctx = _jeopardy_context(topic, args.topic_id or "", args.search or "")
-    print(f"Writing script about {full!r} with Claude (with web search; {ctx.count(chr(10)) + bool(ctx)} lines of past-clue context)...")
-    script = write_topic_script(s, full, minutes=args.minutes, jeopardy_context=ctx)
-    _produce(s, args, episode_id, "topic", script, topic=full)
+    brief = podcast.topic_brief(s, show, topic, args.context or "", args.topic_id or "", showmod.ListenerData.load(), args.minutes)
+    podcast.produce(s, show, brief, episode_id, _opts(args), meta={"topic": full, "topic_id": args.topic_id or ""})
+    return 0
+
+
+def cmd_study_hall(s: Settings, args) -> int:
+    show = showmod.load_show()
+    listener = showmod.ListenerData.load()
+    topic, why = showmod.pick_study_topic([vars(e) for e in feed.load_episodes(s)], listener)
+    if not topic:
+        print(f"No Study Hall topic available: {why}.")
+        return 0
+    print(f"Study Hall topic: {topic['parent']} > {topic['name']} ({why})")
+    episode_id = f"study-{datetime.now(timezone.utc):%Y%m%d}-{_slug(topic['name'])}"
+    brief = podcast.topic_brief(s, show, topic["name"], topic["parent"], topic["id"], listener, args.minutes, fmt="study-hall")
+    podcast.produce(s, show, brief, episode_id, _opts(args),
+                    meta={"topic": f"{topic['parent']} > {topic['name']}", "topic_id": topic["id"], "why": why})
+    return 0
+
+
+def cmd_weekly(s: Settings, args) -> int:
+    show = showmod.load_show()
+    brief = podcast.weekly_brief(s, show, showmod.ListenerData.load(), args.minutes)
+    if not brief:
+        print("No episodes this week to review.")
+        return 0
+    episode_id = f"week-{datetime.now(timezone.utc):%Y%m%d}"
+    podcast.produce(s, show, brief, episode_id, _opts(args))
+    return 0
+
+
+def cmd_daily(s: Settings, args) -> int:
+    show = showmod.load_show()
+    fmt = args.format or showmod.todays_format(show)
+    print(f"Today's show: {fmt}")
+    if fmt == "jeopardy":
+        args.date = args.game_id = None
+        args.force = False
+        try:
+            return cmd_jeopardy(s, args)
+        except LookupError as e:
+            print(e)
+            return 0
+    if _published_today(s, fmt) and not args.force:
+        print(f"A {fmt} episode was already published today.")
+        return 0
+    return {"study-hall": cmd_study_hall, "weekly-review": cmd_weekly}[fmt](s, args)
+
+
+def cmd_tune(s: Settings, args) -> int:
+    print(quality.tune(s, open_pr=not args.no_pr))
     return 0
 
 
@@ -143,7 +147,6 @@ def cmd_archive(s: Settings, args) -> int:
             return 2
         result = importer.import_records(importer.read_records(Path(q) for q in args.query))
         print(json.dumps(result, indent=1))
-
     elif args.action in ("classify", "guides"):
         step = analyze.classify if args.action == "classify" else analyze.guides
         deadline = time.monotonic() + args.wait * 60
@@ -172,23 +175,35 @@ def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(prog="trivia-tutor", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest="cmd", required=True)
 
-    def common(sp, minutes: int):
-        sp.add_argument("--minutes", type=int, default=minutes, help=f"target episode length (default {minutes})")
-        sp.add_argument("--script-only", action="store_true", help="write the script but skip audio and publishing")
+    def common(sp):
+        sp.add_argument("--minutes", type=int, help="target episode length (default: from podcast/show.json)")
+        sp.add_argument("--script-only", action="store_true", help="write and fact-check the script, but skip audio and publishing")
         sp.add_argument("--no-publish", action="store_true", help="make the MP3 locally but don't publish it")
+        sp.add_argument("--no-fact-check", action="store_true", help="skip the fact-checking pass")
+        sp.add_argument("--no-review", action="store_true", help="skip the editorial review")
+
+    d = sub.add_parser("daily", help="today's scheduled episode (see podcast/show.json)")
+    d.add_argument("--format", choices=["jeopardy", "study-hall", "weekly-review"], help="override the schedule")
+    d.add_argument("--force", action="store_true")
+    common(d)
 
     j = sub.add_parser("jeopardy", help="episode from a Jeopardy! game on J-Archive")
     j.add_argument("--date", help="air date, YYYY-MM-DD (default: most recent archived game)")
     j.add_argument("--game-id", type=int, help="J-Archive game_id")
     j.add_argument("--force", action="store_true", help="regenerate even if already published")
-    common(j, 30)
+    common(j)
 
     t = sub.add_parser("topic", help="episode teaching any topic")
     t.add_argument("topic", nargs="+")
     t.add_argument("--context", help="where the topic sits, e.g. 'Science & Nature > Birds'")
     t.add_argument("--topic-id", help="taxonomy id, e.g. history/royalty-and-monarchs, to pull its cheat sheet")
-    t.add_argument("--search", help="words to look up in past clues (default: the topic)")
-    common(t, 15)
+    common(t)
+
+    common(sub.add_parser("study-hall", help="a topic the curator picks for you"))
+    common(sub.add_parser("weekly-review", help="revisit the week's episodes"))
+
+    tu = sub.add_parser("tune", help="propose small show improvements from reviews and your ratings")
+    tu.add_argument("--no-pr", action="store_true", help="write the changes locally instead of opening a pull request")
 
     a = sub.add_parser("archive", help="build and analyze the local J-Archive copy")
     a.add_argument("action", choices=["import", "sync", "classify", "stats", "guides", "search"])
@@ -203,7 +218,8 @@ def main(argv: list[str] | None = None) -> int:
 
     args = p.parse_args(argv)
     s = Settings()
-    return {"jeopardy": cmd_jeopardy, "topic": cmd_topic, "archive": cmd_archive, "feed": cmd_feed}[args.cmd](s, args)
+    return {"daily": cmd_daily, "jeopardy": cmd_jeopardy, "topic": cmd_topic, "study-hall": cmd_study_hall,
+            "weekly-review": cmd_weekly, "tune": cmd_tune, "archive": cmd_archive, "feed": cmd_feed}[args.cmd](s, args)
 
 
 if __name__ == "__main__":

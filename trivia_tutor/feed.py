@@ -7,7 +7,7 @@ import json
 import os
 import shutil
 import subprocess
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, field, fields
 from datetime import datetime, timezone
 from email.utils import format_datetime
 from pathlib import Path
@@ -31,12 +31,23 @@ class Episode:
     game_id: int = 0  # J-Archive game, for Jeopardy! episodes
     air_date: str = ""  # air date of that game
     topic: str = ""  # what was asked for, for topic episodes
+    format: str = ""  # jeopardy | study-hall | topic | weekly-review
+    topic_id: str = ""  # study-guide topic, for Study Hall / topic episodes (curation avoids repeats)
+    transcript: str = ""  # relative path of the WebVTT captions
+    chapters: str = ""  # relative path of the Podcasting 2.0 chapters JSON
+    segments: list = field(default_factory=list)
+    cost: dict = field(default_factory=dict)  # estimate: {"total_usd": ..., "parts": {...}}
+    review: dict = field(default_factory=dict)  # {"average": 4.3, "scores": {...}}
+    fact_check: dict = field(default_factory=dict)  # {"fixes": 2, "summary": "..."}
+    mailbag_ids: list = field(default_factory=list)  # listener questions answered in this episode
+    why: str = ""  # why the curator picked this episode's topic
 
 
 def load_episodes(s: Settings) -> list[Episode]:
     if not s.episodes_json.exists():
         return []
-    return [Episode(**e) for e in json.loads(s.episodes_json.read_text())]
+    known = {f.name for f in fields(Episode)}
+    return [Episode(**{k: v for k, v in e.items() if k in known}) for e in json.loads(s.episodes_json.read_text())]
 
 
 def save_episodes(s: Settings, episodes: list[Episode]) -> None:
@@ -117,6 +128,11 @@ def write_feed(s: Settings) -> Path:
     for e in episodes:
         link = f"{site}/{e.page}" if e.page else site
         notes = e.description + (f"\n\nFull cheat sheet: {link}" if e.page else "")
+        extra = ""
+        if e.transcript:
+            extra += f'\n      <podcast:transcript url="{escape(site)}/{escape(e.transcript)}" type="text/vtt" language="en"/>'
+        if e.chapters:
+            extra += f'\n      <podcast:chapters url="{escape(site)}/{escape(e.chapters)}" type="application/json+chapters"/>'
         items.append(f"""    <item>
       <title>{escape(e.title)}</title>
       <description>{escape(notes)}</description>
@@ -126,7 +142,7 @@ def write_feed(s: Settings) -> Path:
       <pubDate>{_rfc2822(e.published)}</pubDate>
       <enclosure url="{escape(e.audio_url)}" length="{e.audio_bytes}" type="audio/mpeg"/>
       <itunes:duration>{_hms(e.duration_s)}</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episodeType>full</itunes:episodeType>{extra}
       <itunes:explicit>false</itunes:explicit>
     </item>""")
 
@@ -140,7 +156,7 @@ def write_feed(s: Settings) -> Path:
         else ""
     )
     xml = f"""<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
   <channel>
     <title>{escape(s.podcast_title)}</title>
     <link>{escape(site)}</link>

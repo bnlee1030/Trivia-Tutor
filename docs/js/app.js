@@ -4,6 +4,7 @@ import * as gh from "./github.js";
 import * as archive from "./archive.js";
 import * as claude from "./claude.js";
 import * as learn from "./learn.js";
+import { listenView, listenMount, loadEpisodes } from "./listen.js";
 import * as srs from "./srs.js";
 import * as decks from "./decks.js";
 
@@ -27,16 +28,6 @@ async function taxonomyNode(path) {
     if (child) return { top, child, children: [] };
   }
   return null;
-}
-
-async function loadEpisodes() {
-  try {
-    if (hasGitHub()) {
-      const eps = await gh.episodesFromRepo();
-      if (eps) return eps;
-    }
-  } catch {}
-  return getJSON("episodes.json", { fresh: true }).catch(() => []);
 }
 
 // ------------------------------------------------------------------ small components
@@ -507,43 +498,6 @@ async function gameMount(gameId) {
 
 // ---- Listen
 
-async function listenView() {
-  const eps = await loadEpisodes();
-  return `
-    <h1>Listen</h1>
-    <div id="jobs"></div>
-    ${eps.length ? eps.map((e) => `
-      <section class="card episode">
-        <div class="ep-kind">${e.kind === "jeopardy" ? "📺 Jeopardy!" : "🧠 Topic"} · ${esc(fmtDate(e.published))} · ${Math.round(e.duration_s / 60)} min</div>
-        <h3>${esc(e.title)}</h3>
-        <p class="muted">${esc(e.description)}</p>
-        <audio controls preload="none" src="${esc(e.audio_url)}"></audio>
-        ${e.game_id ? `<a class="small" href="#/game/${e.game_id}">See every clue →</a>` : ""}
-      </section>`).join("")
-      : empty("No episodes yet. Make one from a topic page or the Jeopardy! tab.")}
-    <p class="muted small">Prefer a podcast app? Follow <code>${esc(new URL("feed.xml", location.href).href)}</code> in Apple Podcasts (Library › ⋯ › Follow a Show by URL).</p>`;
-}
-
-async function listenMount(token) {
-  if (!hasGitHub()) return;
-  const draw = async () => {
-    if (token !== renderToken) return;
-    try {
-      const runs = await gh.recentRuns();
-      const active = runs.filter((r) => r.status !== "completed");
-      const failed = runs.filter((r) => r.conclusion === "failure" && Date.now() - new Date(r.created_at) < 86400e3);
-      $("#jobs").innerHTML = [...active, ...failed].map((r) => `
-        <div class="job ${r.status === "completed" ? "bad" : ""}">
-          <span>${r.status === "completed" ? "⚠️ Failed" : r.status === "queued" ? "⏳ Queued" : "⚙️ Making"}</span>
-          <b>${esc(r.display_title || r.name)}</b>
-          <a href="${esc(r.html_url)}" target="_blank" rel="noopener">details</a>
-        </div>`).join("");
-      if (active.length) setTimeout(draw, 20000);
-    } catch (err) { $("#jobs").innerHTML = `<p class="error small">${esc(err.message)}</p>`; }
-  };
-  draw();
-}
-
 // ---- Settings
 
 function settingsView() {
@@ -615,7 +569,7 @@ const routes = [
   [/^#\/study(?:\/(\w+))?$/, (m) => [studyView(m[1]), studyMount], "study"],
   [/^#\/jeopardy$/, () => [jeopardyView(), jeopardyMount], "jeopardy"],
   [/^#\/game\/(-?\d+)$/, (m) => [gameView(m[1]), () => gameMount(m[1])], "jeopardy"],
-  [/^#\/listen$/, (m, t) => [listenView(), () => listenMount(t)], "listen"],
+  [/^#\/listen$/, (m, t) => [listenView(), () => listenMount(t, () => t === renderToken)], "listen"],
   [/^#\/settings$/, () => [settingsView(), settingsMount], "settings"],
   [/^#\/learn$/, (m, t) => [learn.learnView(), () => learn.learnMount(t, render)], "learn"],
   [/^#\/deck\/(.+)$/, (m) => { const id = decodeURIComponent(m[1]); return [learn.deckView(id), () => learn.deckMount(id, render)]; }, "learn"],

@@ -174,3 +174,16 @@ label.inline select { padding: 5px 8px; font-size: 14px; }
 .sheet { position: fixed; inset: 0; background: rgba(0,0,0,.45); z-index: 20; display: flex; align-items: flex-end; }
 .sheet-body { background: var(--surface); width: 100%; max-width: 720px; margin: 0 auto; border-radius: 18px 18px 0 0; padding: 18px 16px calc(18px + var(--safe-b)); max-height: 80vh; overflow: auto; }
 .check { display: flex; gap: 10px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--line); }
+
+/* Listen */
+.rate { margin-top: 6px; }
+.rate .note { flex: 1; min-width: 140px; font-size: 14px; padding: 6px 9px; }
+.rate .btn.on { background: var(--gold-soft); border-color: var(--gold); }
+details.extras { margin: 6px 0; }
+details.extras > summary { cursor: pointer; color: var(--accent); font-size: 14px; font-weight: 600; }
+.chapters { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+.chapters .chip { font-size: 13px; padding: 5px 10px; cursor: pointer; }
+.transcript { max-height: 260px; overflow: auto; border-top: 1px solid var(--line); padding-top: 6px; font-size: 14px; }
+.transcript p { margin: 0; padding: 5px 6px; border-radius: 6px; cursor: pointer; }
+.transcript p b { color: var(--muted); font-weight: 600; margin-right: 4px; }
+.transcript p.now { background: var(--gold-soft); }
