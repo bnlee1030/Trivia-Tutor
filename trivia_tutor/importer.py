@@ -78,7 +78,9 @@ def _records_from_bytes(name: str, data: bytes) -> Iterator[dict]:
     if lower.endswith((".csv", ".tsv", ".txt")):
         sample = text[:20000]
         delim = "\t" if lower.endswith(".tsv") or sample.count("\t") > sample.count(",") else ","
-        yield from csv.DictReader(io.StringIO(text), delimiter=delim)
+        # Tab-separated dumps don't quote fields, and clues often start with a quote mark: read quotes literally.
+        quoting = csv.QUOTE_NONE if delim == "\t" else csv.QUOTE_MINIMAL
+        yield from csv.DictReader(io.StringIO(text), delimiter=delim, quoting=quoting)
         return
     print(f"  skipping {name}: unknown file type")
 
@@ -194,7 +196,8 @@ def import_records(records: Iterable[dict]) -> dict:
         dd_val = _money(m.get(rec, "dd_value"))
         dd_flag = str(m.get(rec, "dd") or "").strip().lower() in {"1", "true", "yes", "y"}
         rnd = _round(m.get(rec, "round"))
-        value = "" if rnd in {"FJ", "TB"} else (dd_val if dd_val and dd_val != "0" else _money(m.get(rec, "value")))
+        board = _money(m.get(rec, "value"))  # the board position; a Daily Double's wager is not a difficulty
+        value = "" if rnd in {"FJ", "TB"} else (board if board and board != "0" else (dd_val if dd_val != "0" else ""))
         show = re.sub(r"[^\d]", "", str(m.get(rec, "show") or ""))
         gid_raw = re.sub(r"[^\d]", "", str(m.get(rec, "game_id") or ""))
         if show:

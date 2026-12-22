@@ -64,7 +64,7 @@ _ARTICLE = re.compile(r"^(the|a|an)\s+", re.I)
 
 def norm_answer(ans: str) -> str:
     """'(Abraham) Lincoln' -> 'lincoln', 'the Nile River' -> 'nile river', '"Hamlet"' -> 'hamlet'."""
-    s = re.sub(r"\([^)]*\)", " ", ans)
+    s = re.sub(r"\([^)]*\)", " ", ans).replace("&", " and ")
     s = re.sub(r"[\"'“”‘’.,!?]", "", s)
     s = _ARTICLE.sub("", s.strip())
     return re.sub(r"\s+", " ", s).strip().lower()
@@ -128,7 +128,12 @@ def compute_pavlovs(pairs: list[tuple[str, str]], ans_count: Counter) -> dict[st
             if precision >= 0.25 and precision >= 3 * base_rate:
                 scored.append((precision * math.log2(1 + n), w, n, round(precision, 2)))
         scored.sort(reverse=True)
-        # Drop a single word when a phrase containing it ranks higher (keep "tennis court oath", not "oath").
+        # A phrase only earns its place if it's clearly more telling than its own words:
+        # keep "tennis court oath" over "oath", but "mercutio" over "play mercutio".
+        words = {w: (n, p) for _, w, n, p in scored if " " not in w}
+        scored = [s for s in scored if " " not in s[1] or not any(
+            part in words and words[part][0] >= s[2] and words[part][1] >= s[3] - 0.1 for part in s[1].split())]
+        # Then drop a single word when a phrase containing it ranks higher.
         chosen: list[tuple] = []
         for s in scored:
             if not any(s[1] in c[1].split() for c in chosen if " " in c[1]):
@@ -390,7 +395,7 @@ def build_stats() -> dict:
     _save(STATS_DIR / "topics.json", topics, compact=True)
     _save(STATS_DIR / "categories.json", top_categories, compact=True)
     _save(STATS_DIR / "answers.json", top_answers, compact=True)
-    _save(STATS_DIR / "pavlovs.json", pavlov_list[:2000], compact=True)
+    _save(STATS_DIR / "pavlovs.json", pavlov_list[:5000], compact=True)
     return overview
 
 

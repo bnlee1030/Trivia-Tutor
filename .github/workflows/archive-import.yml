@@ -2,8 +2,9 @@ name: Archive import
 run-name: "Archive import"
 
 # One-time history load. Imports dataset files committed under imports/ and/or downloaded from
-# the links given below, fills the gap to today from J-Archive, then sorts categories into topics,
-# builds the study guide (with Pavlovs) and writes a Claude study guide for every topic.
+# the links given below (or none, if the archive is already in the repo), fills the gap to today
+# from J-Archive, then sorts categories into topics, builds the study guide (with Pavlovs) and
+# writes a Claude study guide for every topic.
 on:
   workflow_dispatch:
     inputs:
@@ -53,8 +54,11 @@ jobs:
           paths=()
           [ -n "$(ls -A downloads 2>/dev/null)" ] && paths+=(downloads)
           [ -n "$(find imports -type f ! -name README.md 2>/dev/null)" ] && paths+=(imports)
-          if [ ${#paths[@]} -eq 0 ]; then echo "No dataset files given: add files to imports/ or links above."; exit 1; fi
-          trivia-tutor archive import "${paths[@]}"
+          if [ ${#paths[@]} -eq 0 ]; then
+            echo "No new dataset files; going straight to filling gaps, sorting topics and writing guides."
+          else
+            trivia-tutor archive import "${paths[@]}"
+          fi
       - run: scripts/commit_and_push.sh "Import Jeopardy! history" docs/data
       - name: Fill gaps from J-Archive
         if: inputs.fill_gaps

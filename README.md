@@ -110,20 +110,16 @@ Everything is free and runs on GitHub. There's no server to pay for.
    - `OPENAI_API_KEY` from https://platform.openai.com, used for the podcast voices.
      - Or use `ELEVENLABS_API_KEY` and set the variable `TTS_PROVIDER=elevenlabs`.
 3. **Turn on GitHub Pages.** Go to Settings → Pages → *Deploy from a branch* → `main`, folder `/docs`.
-4. **Load the history (once).** Find a dataset of past clues. Fans publish J-Archive dumps, for example on Kaggle or GitHub (search "jeopardy clue dataset"). Any CSV, TSV or JSON with an air date, category, clue and response works, including inside a `.zip` or `.gz`. Then either:
-   - put the files in the `imports/` folder and commit them, or
-   - copy direct download links.
+4. **Finish loading the history (once).** The clue archive is already in the repo: 544,110 clues from seasons 1–42 (September 1984 to July 2026), imported from the fan-compiled [jeopardy_clue_dataset](https://github.com/jwolle1/jeopardy_clue_dataset). The most frequent answers, categories and Pavlovs are already built.
 
-   Go to Actions → *Archive import* → *Run workflow*, and paste the links if you have them. One run:
-   - imports the dataset
-   - downloads any games the dataset is missing, up to today, from J-Archive
-   - sorts the categories into topics
-   - builds the Pavlovs and statistics
+   Go to Actions → *Archive import* → *Run workflow* and leave the form empty. One run, about 1–4 hours (mostly waiting on Claude's half-price batch jobs):
+   - downloads the newer games (season 43 onward) from J-Archive
+   - sorts every category into topics
+   - rebuilds the study guide and Pavlovs by topic
    - writes the topic study guides
 
-   It takes about 1–4 hours, mostly waiting on Claude's batch jobs. You can import several datasets; dates already in the archive are skipped.
+   After that, *Archive sync* runs every morning and adds only new games. To refresh from a newer dataset release later, put its file in `imports/` (or paste its link into the workflow form) and run *Archive import* again; dates already in the archive are skipped.
 
-   After that, *Archive sync* runs every morning and adds only new games.
 5. **Install the app on your phone.**
    - Open **https://bnlee1030.github.io/Trivia-Tutor/** in Safari, tap Share → **Add to Home Screen**. On Android, use Chrome → *Install app*.
 6. **Connect the app.** Open the app, tap ⚙︎ in the top corner, and paste in:
