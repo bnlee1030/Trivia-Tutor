@@ -34,7 +34,7 @@ CALLBACK_DAYS = (1, 3, 7, 14, 30)
 
 SEGMENT_TITLES.update({
     "intro": "Intro", "deck": "Your flashcards", "game": "Last night's game", "topic": "Topic of the day",
-    "callbacks": "Remember these?", "pavlov": "Pavlov of the day", "recap": "Recap",
+    "callbacks": "Remember these?", "pavlov": "Pavlov of the day", "recap": "Recap", "signoff": "See you tomorrow",
 })
 
 # Clues that only work with a picture, video or sound.
@@ -241,7 +241,7 @@ def narrate(drill: Drill, today: date) -> Script:
     recap = [i.answer for i in by["game"] + by["topic"]][:12]
     if recap:
         say("recap", "Quick recap of today's answers: " + ", ".join(recap) + ".")
-    say("outro", "That's your drill. See you tomorrow.")
+    say("signoff", "That's your drill. See you tomorrow.")
     title = f"Daily drill: {_ordinal_day(today)}"
     desc_bits = [b for b in (drill.game_title, drill.topic.get("name")) if b]
     return Script(title=title, description=("Today: " + " and ".join(desc_bits) + ". " if desc_bits else "") +

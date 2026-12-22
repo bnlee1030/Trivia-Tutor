@@ -172,7 +172,8 @@ class EdgeTTS:
 
         import edge_tts
 
-        asyncio.run(edge_tts.Communicate(text, self.voice).save(str(dest)))
+        proxy = os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")  # honor a proxy if there is one
+        asyncio.run(edge_tts.Communicate(text, self.voice, proxy=proxy).save(str(dest)))
 
 
 FREE_VOICES = {"piper": PiperTTS, "kokoro": KokoroTTS, "edge": EdgeTTS}

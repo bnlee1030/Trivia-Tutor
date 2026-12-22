@@ -75,7 +75,7 @@ def test_build_and_narrate(site):
     assert d.pavlov["trigger"] == "elsinore"  # matches today's answer Hamlet
     sc = drill.narrate(d, TODAY)
     assert sc.title == "Daily drill: Tuesday, December 22nd"
-    assert sc.segments() == ["intro", "game", "topic", "callbacks", "pavlov", "recap", "outro"]
+    assert sc.segments() == ["intro", "game", "topic", "callbacks", "pavlov", "recap", "signoff"]
     paused = [l for l in sc.lines if l.pause]
     assert len(paused) == len(d.items)
     i = sc.lines.index(paused[0])
