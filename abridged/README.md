@@ -16,3 +16,26 @@ One file per title, in a folder per category (`tv/` so far; `film/`, `books/` an
 
 Start from the archive, not from a plot summary: read the past clues about the title and make sure the page answers them.
 Clues mostly want characters, actors, catchphrases, settings and one odd detail from a famous episode.
+
+## How much to write per show
+
+The length follows how often a show turns up in the clue archive.
+
+| Tier | Where | Length | Shows |
+| --- | --- | --- | --- |
+| In depth | `tv/<show>.md` | 600 to 1,300 words, with a "Going deeper" half and a quiz | 19 |
+| Medium | `tv/medium.md` | about 150 words | 46 |
+| Brief | `tv/brief/<group>.md` | about 30 to 60 words: plot, cast, one or two clues | 783 |
+
+The medium and brief files share a compact format:
+
+```
+# Title | genre, network, years
+A sentence or two of plot, with **likely answers** in bold.
+@ Character = Actor; Another character = Another actor
+* Character | Actor | optional note
+- clue | answer
+```
+
+`@` puts several cast members on one line, and `*` gives each its own line.
+Recent shows (2025 and 2026) go stale quickly, so check their dates and awards again before relying on them.
