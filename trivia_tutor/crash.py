@@ -74,6 +74,7 @@ def build() -> dict:
     by_id: dict[str, dict] = {}
     own: dict[str, dict[str, str]] = {}  # lesson -> name -> page written for that lesson
     shared: dict[str, dict[str, str]] = {}  # subject -> name -> page, first lesson wins
+    exact: dict[tuple, str] = {}  # (lesson or subject, name as written) -> page, so that Ohio isn't the Ohio
     for lesson_id, pages in written.items():
         if stray := {p["term"] for p in pages} - set(lessons[lesson_id].terms):
             raise ValueError(f"{lesson_id}: not underlined in the lesson: {', '.join(sorted(stray))}")
@@ -83,6 +84,9 @@ def build() -> dict:
             by_id[p["id"]] = {**p, "lesson": lesson_id, "name": curl(p.get("title", p["term"]))}
             own.setdefault(lesson_id, {})[norm(p["term"])] = p["id"]
             shared.setdefault(area[lesson_id], {}).setdefault(norm(p["term"]), p["id"])
+            exact[lesson_id, p["term"]] = p["id"]
+            if "title" not in p:  # "Lake Michigan" isn't what Michigan means in another lesson
+                exact.setdefault((area[lesson_id], p["term"]), p["id"])
     used = {k: {norm(t): x for t in lesson.terms if (x := own.get(k, {}).get(norm(t)) or shared.get(area[k], {}).get(norm(t)))}
             for k, lesson in lessons.items()}
 
@@ -108,6 +112,8 @@ def build() -> dict:
         for t in re.findall(r"\*\*\*?(.+?)\*\*", p["body"]):
             t = t.replace("*", "")
             keys[norm(t)] = keys.get(norm(t), False) or not t.islower()
+            if to := exact.get((lesson.id, t)) or exact.get((area[lesson.id], t)):
+                near[norm(t)] = to
         links = {k: near[k] for k, name in sorted(keys.items()) if k in near and k not in skip and near[k] != x
                  # "cat" or "a train" in bold is mostly just a word, and Gertrude is lots of people, so those link only between related pages
                  and (name and "namesake" not in by_id[near[k]] or near[k] in related or norm(by_id[near[k]]["term"]) in {norm(t) for t in p["related"]}
