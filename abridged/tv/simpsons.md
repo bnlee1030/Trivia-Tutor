@@ -12,7 +12,7 @@ The lazy, hungry, good-hearted dad. Safety inspector in **sector 7G** of the Spr
 ### Marge Simpson | Julie Kavner
 The patient mom with tall **blue hair** and a raspy voice. Her maiden name is **Bouvier**.
 ### Bart Simpson | Nancy Cartwright
-The 10-year-old troublemaker with a **skateboard**. Says "**Don't have a cow, man!**", "**Cowabunga!**" and "**Ay, caramba!**" In the opening he's writing lines on the **chalkboard**.
+The 10-year-old troublemaker with a **skateboard**. Says "**Don't have a cow, man!**," "**Cowabunga!**" and "**Ay, caramba!**" In the opening he's writing lines on the **chalkboard**.
 ### Lisa Simpson | Yeardley Smith
 The brainy middle child, 8. Plays the **saxophone** and is a vegetarian.
 ### Maggie Simpson | usually no voice
