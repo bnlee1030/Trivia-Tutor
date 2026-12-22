@@ -9,6 +9,7 @@ import { listenView, listenMount, loadEpisodes } from "./listen.js";
 import * as srs from "./srs.js";
 import * as decks from "./decks.js";
 import * as trainer from "./trainer.js";
+import * as pop from "./pop.js";
 
 const view = $("#view");
 let renderToken = 0;
@@ -571,6 +572,9 @@ const routes = [
   [/^#\/lesson\/(.+)$/, (m, t) => { const id = decodeURIComponent(m[1]); return [train.lessonView(id), () => train.lessonMount(id, t, () => t === renderToken)]; }, "learn"],
   [/^#\/practice$/, (m, t) => [learn.learnView(), () => learn.learnMount(t, render)], "practice"],
   [/^#\/quiz\/(.+)$/, (m, t) => [train.quizView(decodeURIComponent(m[1])), () => train.quizMount(t, () => t === renderToken, render)], "practice"],
+  [/^#\/pop$/, () => [pop.hubView(), null], "pop"],
+  [/^#\/pop\/(.+)$/, (m) => { const id = decodeURIComponent(m[1]); return [pop.catView(id), () => pop.catMount(id)]; }, "pop"],
+  [/^#\/play\/(.+)$/, (m, t) => [pop.playView(decodeURIComponent(m[1])), () => pop.playMount(() => t === renderToken, render)], "pop"],
   [/^#\/deck\/(.+)$/, (m) => { const id = decodeURIComponent(m[1]); return [learn.deckView(id), () => learn.deckMount(id, render)]; }, "practice"],
   [/^#\/review\/(.+)$/, (m, t) => [learn.reviewView(decodeURIComponent(m[1])), () => learn.reviewMount(t, () => t === renderToken)], "practice"],
 ];

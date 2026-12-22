@@ -234,3 +234,12 @@ details.area .item, details.area .chip { background: var(--bg); }
 .score small { font-size: 26px; color: var(--muted); }
 .linkish { appearance: none; border: 0; background: none; color: var(--accent); font: inherit; font-size: 13px; font-weight: 600; padding: 6px 0 0; cursor: pointer; }
 .quiz-chips { margin-top: 10px; }
+
+/* Pop tab */
+.pop-tile b { line-height: 1.25; }
+.round-no { color: var(--muted); font-size: 14px; margin-bottom: 0; }
+.ask { margin: 0 0 6px; font-size: 14px; }
+.pop-notes strong { text-decoration: none; cursor: default; }
+.qa { border-top: 1px solid var(--line); }
+.qa summary { padding: 11px 0; cursor: pointer; }
+.qa p { margin: 0 0 12px; padding-left: 16px; }

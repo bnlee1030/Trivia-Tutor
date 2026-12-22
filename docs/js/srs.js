@@ -11,7 +11,7 @@ export const GRADES = ["again", "hard", "good", "easy"];
 
 // topics:  {topic id: {recent: "1101" (last answers, newest last), right, total, seen: [clue hashes], t}}
 // lessons: {lesson id: {read: first read, right, total (latest quiz), t}}
-// days:    {"2026-01-31": {review, lesson, quiz}} counts of what you did, for the daily plan and streak
+// days:    {"2026-01-31": {review, lesson, quiz, pop}} counts of what you did, for the daily plan and streak
 const EMPTY = () => ({ cards: {}, tags: {}, daily: {}, topics: {}, lessons: {}, days: {}, settings: { newPerDay: 20, reverse: {} }, updated: 0 });
 
 function load() {
@@ -140,10 +140,11 @@ export function recordAnswer(topicId, hash, right) {
   persist();
 }
 
-export function markLessonRead(id) {
+/** `what` is how it counts in the day's totals; Pop cheat sheets use their own, so they don't tick off the day's lesson. */
+export function markLessonRead(id, what = "lesson") {
   const s = store.lessons[id];
-  if (!s) countDay("lesson");
-  else if (dayKey(new Date(s.t)) !== today()) countDay("lesson"); // a re-read on a later day counts too
+  if (!s) countDay(what);
+  else if (dayKey(new Date(s.t)) !== today()) countDay(what); // a re-read on a later day counts too
   store.lessons[id] = { ...(s || {}), read: s?.read || Date.now(), t: Date.now() };
   persist();
 }
@@ -153,6 +154,9 @@ export function recordQuiz(kind, id, right, total) {
   if (kind === "lesson") store.lessons[id] = { ...(store.lessons[id] || { read: Date.now() }), right, total, t: Date.now() };
   persist();
 }
+
+/** A finished round in the Pop tab: counts toward the streak, not toward the day's Jeopardy! quiz. */
+export function recordPop() { countDay("pop"); persist(); }
 
 /** Days in a row with any practice, counting today only once you've done something today. */
 export function streak(now = new Date()) {

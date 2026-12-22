@@ -56,6 +56,7 @@ export async function todayView() {
       ${step(1, !due, "Review your misses", due ? `${due} card${due === 1 ? "" : "s"} due` : reviewed ? "All caught up" : "Nothing due. Clues you miss show up here.", due ? "#/review/all" : "#/practice", due ? "Start" : "")}
       ${step(2, Boolean(day.lesson), day.lesson ? `Learned: ${esc(readToday.map((l) => l.title).join(", ") || "a lesson")}` : esc(next.title), day.lesson ? `Up next: ${esc(next.title)}` : `${next.minutes} min lesson · ${esc(next.area)}`, lessonHref(next.id), day.lesson ? "More" : "Read")}
       ${step(3, Boolean(day.quiz), "Mixed quiz", "10 real clues across subjects, more from your weak spots", quizHref("mixed"), day.quiz ? "Again" : "Play")}
+      ${step(4, Boolean(day.pop), "Pop culture trivia night", "Five quick rounds of bar trivia", "#/play/night", day.pop ? "Again" : "Play")}
       ${ep ? step("🎧", false, esc(ep.title), "Listen when you're on the move", "#/listen", "Listen")
         : step("🎧", false, "Podcast", "The daily drill and any episodes you've made", "#/listen", "Open")}
     </section>

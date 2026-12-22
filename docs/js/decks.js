@@ -26,7 +26,7 @@ const UNLOCK_SHARE = 0.8;  // share of that core you must know to unlock the nex
 
 // ------------------------------------------------------------------ clue cards
 
-function fnv(s) {
+export function fnv(s) {
   let h = 0x811c9dc5;
   for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193); }
   return (h >>> 0).toString(36);

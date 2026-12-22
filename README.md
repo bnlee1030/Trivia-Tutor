@@ -9,6 +9,10 @@ A trivia trainer for your phone, built on 544,110 real Jeopardy! clues. It's a w
   - Tap a bold answer to see how often it's been asked, its giveaway words and real clues.
   - Each lesson ends with a quiz on real clues. Anything you miss becomes a flashcard.
   - The areas and lessons are ranked by how much they come up, and every topic in each area is listed with its clue count.
+- **Pop.** Bar trivia, kept separate from the Jeopardy! material: 26 categories of movies, TV, music, celebrities, brands, New York and more.
+  - *Trivia night* is five rounds of four questions. Each category also has a cheat sheet and its own quiz.
+  - Scores here don't affect which Jeopardy! lessons come up, but anything you miss joins the same flashcard review.
+  - The questions live in `pop/*.md`. Edit them, then run `trivia-tutor pop`. *Pop culture this year* covers 2026 and needs a refresh each year.
 - **Practice.** Mixed quizzes, quizzes by subject (weakest first) and the flashcard decks below.
 
 Also in the app:
@@ -182,6 +186,7 @@ trivia-tutor archive sync                    # new games from J-Archive (--backf
 trivia-tutor archive search cassowary
 trivia-tutor archive sort && trivia-tutor archive stats && trivia-tutor archive trainer   # free, about 2 minutes
 trivia-tutor archive trainer unmatched       # also list taught answers that no clue has used
+trivia-tutor pop                              # rebuild the Pop tab after editing pop/*.md
 trivia-tutor archive guides --wait 60        # optional, uses your Anthropic key
 trivia-tutor daily --format study-hall --script-only   # write + fact-check a script, no audio
 trivia-tutor jeopardy --date 1996-02-14 --no-publish   # full episode locally (output/)
