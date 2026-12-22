@@ -112,10 +112,15 @@ function podcastControls(id, minutes) {
 // ------------------------------------------------------------------ views
 
 function homeMount() {
-  $("#lookup")?.addEventListener("submit", (e) => {
+  if (!$("#lookup")) return;
+  const found = crash.searchBox($("#lookup-q"), $("#lookup-hits"), (q, hits) =>
+    `<a class="item" href="${pathToHash([q])}"><b>${hits.length ? "Something else" : `Look up “${esc(q)}”`}</b><small>${hits.length ? `Look up “${esc(q)}” in the whole archive` : "Search the whole archive"}</small></a>`);
+  $("#lookup").addEventListener("submit", (e) => {
     e.preventDefault();
     const q = $("#lookup-q").value.trim();
-    if (q) location.hash = pathToHash([q]);
+    const top = found()[0];
+    if (top && top.rank < 2) location.hash = `#/term/${encodeURIComponent(top.id)}`;
+    else if (q) location.hash = pathToHash([q]);
   });
 }
 

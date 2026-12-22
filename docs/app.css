@@ -87,6 +87,7 @@ input[type="search"] { -webkit-appearance: none; appearance: none; }
 form.row { margin-top: 10px; }
 .filter { width: calc(100% - 16px); height: 46px; border-color: #6A5642; }
 #lookup .filter { width: 100%; }
+#lookup-hits, #term-hits { margin: 14px 0; }
 .banner { display: block; background: var(--ox); color: var(--ivory); border-radius: 14px; padding: 13px 16px; margin: 4px 0 14px; }
 
 /* Colors for tiles and covers */

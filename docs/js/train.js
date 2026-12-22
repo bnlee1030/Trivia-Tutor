@@ -5,6 +5,7 @@ import * as decks from "./decks.js";
 import * as trainer from "./trainer.js";
 import { loadEpisodes } from "./listen.js";
 import { openTagSheet } from "./learn.js";
+import { searchBox } from "./crash.js";
 import { BOOKS, areaColor, areaSpine, candle, icon, moth, quizAt, quizTop, sprig } from "./look.js";
 
 const enc = encodeURIComponent;
@@ -50,7 +51,8 @@ export async function todayView() {
   return `
     <div class="page-head"><h1>Today</h1><a href="#/settings">Settings</a></div>
     <p class="muted">${stats.join(". ")}.</p>
-    <form id="lookup"><input id="lookup-q" type="search" class="filter" placeholder="Look up anything: cassowary, Tudors" aria-label="Look up anything" autocomplete="off" enterkeyhint="go"></form>
+    <form id="lookup"><input id="lookup-q" type="search" class="filter" placeholder="Look up anything: Mark Twain, Tudors" aria-label="Look up anything" autocomplete="off" enterkeyhint="go"></form>
+    <div class="list" id="lookup-hits" hidden></div>
     <div class="tiles today">
       ${tile("next ox", lessonHref(next.id), esc(next.title), day.lesson ? `Up next. You’ve read ${readToday.length === 1 ? "one" : readToday.length || "one"} today` : `Your next lesson, ${next.minutes} min`, sprig())}
       ${tile("mixed sg", quizHref("mixed"), "Mixed quiz", day.quiz ? "Done. Play again" : "10 real clues", `<img src="art/bust.webp" alt="">`)}
@@ -89,7 +91,8 @@ export async function learnView(sort = "subjects") {
   const shelf = (from, to, before = "", after = "") => `<div class="shelf">${before}${shelved.slice(from, to).map(spine).join("")}${after}</div><div class="board"></div>`;
   return `
     ${learnHead("subjects")}
-    <input id="lesson-filter" type="search" class="filter" placeholder="Find a lesson: monarchs, Bible, opera" aria-label="Find a lesson" autocomplete="off">
+    <input id="lesson-filter" type="search" class="filter" placeholder="Find a lesson or name: opera, Mark Twain" aria-label="Find a lesson or name" autocomplete="off">
+    <div class="list" id="term-hits" hidden></div>
     <div class="list" id="lesson-hits" ${sort === "asked" ? "" : "hidden"}>${lessons.map(lessonRow).join("")}<p class="none" hidden>No lesson mentions that. Try Today’s search to look up anything.</p></div>
     <div id="shelves" ${sort === "asked" ? "hidden" : ""}>
       <div class="bookcase"><div class="dentils"></div>
@@ -109,14 +112,16 @@ export async function learnView(sort = "subjects") {
 }
 
 export function learnMount(sort) {
+  const found = searchBox($("#lesson-filter"), $("#term-hits"));
   $("#lesson-filter").addEventListener("input", (e) => {
     const words = e.target.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
     const rows = $$("#lesson-hits a.lesson");
     for (const el of rows) el.hidden = !words.every((w) => el.dataset.filter.includes(w));
     const list = Boolean(words.length) || sort === "asked";
-    $("#lesson-hits").hidden = !list;
+    const any = rows.some((el) => !el.hidden);
+    $("#lesson-hits").hidden = !list || (!any && found().length > 0);
     $("#shelves").hidden = list;
-    $("#lesson-hits .none").hidden = rows.some((el) => !el.hidden);
+    $("#lesson-hits .none").hidden = any;
   });
 }
 

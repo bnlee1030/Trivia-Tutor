@@ -28,6 +28,11 @@ def test_parse_catches_mistakes():
             crash.parse(bad, "x.md")
 
 
+def test_names_in():
+    page = crash.parse("# Tom\nabout: x\n\nWith **Becky Thatcher**, ***Tom Abroad*** and **a fence**.\n- Villain | *Injun Joe*\n", "x.md")[0]
+    assert crash.names_in(page) == ["Becky Thatcher", "Injun Joe", "Tom Abroad"]
+
+
 def test_every_lesson_with_pages_is_complete():
     index = json.loads((DATA / "crash" / "index.json").read_text(encoding="utf-8"))
     lessons = {x.id: x for x in trainer.load_lessons()}

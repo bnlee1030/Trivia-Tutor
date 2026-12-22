@@ -50,13 +50,21 @@ def wanted(page: dict, r: archive.Row) -> bool:
     return bool(re.search(page.get("only", ""), text)) and not ("not" in page and re.search(page["not"], text))
 
 
+def names_in(page: dict) -> list[str]:
+    """Names and titles the page teaches, so that looking up Becky Thatcher finds Tom Sawyer."""
+    text = re.sub(r"^\*\*[^*]+[.:,?!]\*\*", "", page["body"], flags=re.M)  # labels that open a paragraph aren't names
+    found = re.findall(r"\*\*\*?(.+?)\*\*", text) + re.findall(r"^- .* \| (.+)$", page["body"], flags=re.M)
+    clean = (re.sub(r"[*\"]", "", x).strip(" ,.") for x in found)
+    return sorted({x for x in clean if re.match(r"(the |a |an )?[^\W\d_a-z]", x) and len(x.split()) < 9} - {page["term"]})
+
+
 def build() -> dict:
     written = load()
     lessons = {x.id: x for x in trainer.load_lessons()}
     rows = list(archive.iter_rows())
     find = trainer.ClueFinder(rows, sorter.load_topics())
     (OUT / "pages").mkdir(parents=True, exist_ok=True)
-    titles, by_lesson, n_clues = {}, {}, 0
+    titles, by_lesson, find_list, n_clues = {}, {}, [], 0
     for lesson_id, pages in written.items():
         lesson = lessons[lesson_id]
         if stray := {p["term"] for p in pages} - set(lesson.terms):
@@ -74,6 +82,7 @@ def build() -> dict:
             mine = sorted((r for r in clues.get(p["term"], []) if wanted(p, r)), key=lambda r: r.air_date, reverse=True)
             titles[s] = names[p["term"]]
             n_clues += len(mine)
+            find_list.append([s, names[p["term"]], curl(p["about"]).replace("*", ""), len(mine), [curl(x) for x in names_in(p)]])
             page = {"id": s, "title": names[p["term"]], "about": curl(p["about"]), "body": curl(p["body"]),
                     "lesson": [lesson.id, lesson.title], "area": lesson.area or analyze.subtopics()[lesson.topics[0]][0],
                     "related": [[slug(x), names[x]] for x in p["related"]],
@@ -83,5 +92,6 @@ def build() -> dict:
     for f in (OUT / "pages").glob("*.json"):
         if f.stem not in titles:
             f.unlink()
+    trainer._write(OUT / "find.json", find_list)
     trainer._write(OUT / "index.json", {"titles": titles, "lessons": by_lesson})
     return {"pages": len(titles), "lessons": len(by_lesson), "clues": n_clues}
