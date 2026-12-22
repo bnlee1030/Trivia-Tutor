@@ -82,6 +82,7 @@ He was the first of the Hanovers to be **born** in Britain, a faithful husband w
 about: Queen of the United Kingdom, 1837–1901
 related: Prince Albert; George III; Edward VIII
 not: Beckham|Secret|Spice|Vancouver Island|lake|falls|Falls
+nolink: John Brown
 
 She became queen at **18** and reigned for almost **64 years**, over a quarter of the world. She was the last of the house of **Hanover**, and from 1876 **Empress of India**.
 ## What to know

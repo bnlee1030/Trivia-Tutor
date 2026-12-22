@@ -140,6 +140,7 @@ The **Sherpa** who climbed **Everest** with **Hillary** in **1953**, on his seve
 about: Leaders of the American expedition of 1804–1806
 related: Sacagawea
 not: Superman|Teri|Kent|Lois
+nolink: York
 
 **Meriwether Lewis**, who had been **Jefferson's** secretary, and **William Clark** led about 40 men, the **Corps of Discovery**, across the continent and back.
 ## The journey

@@ -104,6 +104,7 @@ He brought back **pepper** and cinnamon worth many times the cost, but lost more
 # Magellan
 about: Portuguese explorer for Spain, about 1480–1521
 related: the Philippines; Sir Francis Drake; Balboa
+nolink: Victoria
 
 **Ferdinand Magellan** led the first voyage **around the world**, though he didn't finish it. He left Spain in September **1519** with five ships and about 270 men.
 ## The voyage

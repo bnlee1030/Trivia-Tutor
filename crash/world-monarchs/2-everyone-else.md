@@ -135,6 +135,7 @@ It's known for **tulips**, windmills, wooden shoes, **Gouda** and **Edam** chees
 about: Kingdom in Scandinavia
 related: the Netherlands
 not: Meatball
+nolink: Victoria
 
 The capital is **Stockholm**. King **Carl XVI Gustaf** has reigned since **1973**, and his eldest child, **Victoria**, is heir because Sweden was the first to let the **firstborn** inherit whether boy or girl, in 1980.
 ## Its rulers
