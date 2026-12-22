@@ -1,0 +1,270 @@
+{
+ "id": "animal-names",
+ "title": "Animal groups, young & adjectives",
+ "description": "A murder of crows, a cygnet, ursine and vulpine: a classic Jeopardy! wordplay staple.",
+ "subject": "science-and-nature/animals",
+ "reverse": false,
+ "group": "Memorize",
+ "cards": [
+  {
+   "front": "A group of lions",
+   "back": "a pride",
+   "tier": 1
+  },
+  {
+   "front": "A group of crows",
+   "back": "a murder",
+   "tier": 1
+  },
+  {
+   "front": "A group of owls",
+   "back": "a parliament",
+   "tier": 1
+  },
+  {
+   "front": "A group of whales or dolphins",
+   "back": "a pod",
+   "tier": 1
+  },
+  {
+   "front": "A group of geese on the ground",
+   "back": "a gaggle",
+   "tier": 1
+  },
+  {
+   "front": "A group of flamingos",
+   "back": "a flamboyance",
+   "tier": 2
+  },
+  {
+   "front": "A group of ravens",
+   "back": "an unkindness",
+   "tier": 2
+  },
+  {
+   "front": "A group of larks",
+   "back": "an exaltation",
+   "tier": 2
+  },
+  {
+   "front": "A group of starlings in swirling flight",
+   "back": "a murmuration",
+   "tier": 2
+  },
+  {
+   "front": "A group of rhinoceroses",
+   "back": "a crash",
+   "tier": 2
+  },
+  {
+   "front": "A group of giraffes",
+   "back": "a tower",
+   "tier": 2
+  },
+  {
+   "front": "A group of zebras",
+   "back": "a dazzle",
+   "tier": 3
+  },
+  {
+   "front": "A group of ferrets",
+   "back": "a business",
+   "tier": 3
+  },
+  {
+   "front": "A group of badgers",
+   "back": "a cete",
+   "tier": 3
+  },
+  {
+   "front": "A group of foxes",
+   "back": "a skulk",
+   "tier": 3
+  },
+  {
+   "front": "A group of kittens",
+   "back": "a kindle",
+   "tier": 3
+  },
+  {
+   "front": "Young kangaroo",
+   "back": "joey",
+   "tier": 1
+  },
+  {
+   "front": "Young swan",
+   "back": "cygnet",
+   "tier": 1
+  },
+  {
+   "front": "Young goat",
+   "back": "kid",
+   "tier": 1
+  },
+  {
+   "front": "Young deer",
+   "back": "fawn",
+   "tier": 1
+  },
+  {
+   "front": "Young goose",
+   "back": "gosling",
+   "tier": 1
+  },
+  {
+   "front": "Young horse",
+   "back": "foal (colt if male, filly if female)",
+   "tier": 1
+  },
+  {
+   "front": "Young hare",
+   "back": "leveret",
+   "tier": 2
+  },
+  {
+   "front": "Young eel",
+   "back": "elver",
+   "tier": 3
+  },
+  {
+   "front": "Young llama or alpaca",
+   "back": "cria",
+   "tier": 3
+  },
+  {
+   "front": "Young platypus or echidna",
+   "back": "puggle",
+   "tier": 3
+  },
+  {
+   "front": "Young pigeon",
+   "back": "squab",
+   "tier": 2
+  },
+  {
+   "front": "Male duck",
+   "back": "drake",
+   "tier": 1
+  },
+  {
+   "front": "Male goose",
+   "back": "gander",
+   "tier": 1
+  },
+  {
+   "front": "Male swan / female swan",
+   "back": "cob / pen",
+   "tier": 2
+  },
+  {
+   "front": "Male donkey / female donkey",
+   "back": "jack / jenny",
+   "tier": 2
+  },
+  {
+   "front": "Female sheep",
+   "back": "ewe",
+   "tier": 1
+  },
+  {
+   "front": "Male pig / female pig",
+   "back": "boar / sow",
+   "tier": 1
+  },
+  {
+   "front": "Female fox",
+   "back": "vixen",
+   "tier": 2
+  },
+  {
+   "front": "Adjective for cows and cattle",
+   "back": "bovine",
+   "tier": 1
+  },
+  {
+   "front": "Adjective for sheep",
+   "back": "ovine",
+   "tier": 2
+  },
+  {
+   "front": "Adjective for pigs",
+   "back": "porcine",
+   "tier": 1
+  },
+  {
+   "front": "Adjective for horses",
+   "back": "equine",
+   "tier": 1
+  },
+  {
+   "front": "Adjective for wolves",
+   "back": "lupine",
+   "tier": 1
+  },
+  {
+   "front": "Adjective for foxes",
+   "back": "vulpine",
+   "tier": 2
+  },
+  {
+   "front": "Adjective for bears",
+   "back": "ursine",
+   "tier": 2
+  },
+  {
+   "front": "Adjective for lions",
+   "back": "leonine",
+   "tier": 1
+  },
+  {
+   "front": "Adjective for eagles (and hooked noses)",
+   "back": "aquiline",
+   "tier": 2
+  },
+  {
+   "front": "Adjective for crows and ravens",
+   "back": "corvine",
+   "tier": 3
+  },
+  {
+   "front": "Adjective for fish",
+   "back": "piscine",
+   "tier": 2
+  },
+  {
+   "front": "Adjective for apes and monkeys",
+   "back": "simian",
+   "tier": 1
+  },
+  {
+   "front": "Adjective for goats",
+   "back": "caprine (or hircine)",
+   "tier": 3
+  },
+  {
+   "front": "Adjective for deer",
+   "back": "cervine",
+   "tier": 3
+  },
+  {
+   "front": "Adjective for geese",
+   "back": "anserine",
+   "tier": 3
+  },
+  {
+   "front": "Adjective for bees",
+   "back": "apian",
+   "tier": 3
+  },
+  {
+   "front": "Adjective for mice and rats",
+   "back": "murine",
+   "tier": 3
+  },
+  {
+   "front": "Adjective for donkeys (and fools)",
+   "back": "asinine",
+   "tier": 2
+  }
+ ]
+}

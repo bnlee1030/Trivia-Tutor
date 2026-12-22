@@ -1,0 +1,1412 @@
+{
+ "id": "world-capitals",
+ "title": "World capitals",
+ "description": "Every country's capital, the big names first, the ones that trip people up called out.",
+ "subject": "geography/world-capitals",
+ "reverse": true,
+ "group": "Memorize",
+ "cards": [
+  {
+   "front": "Capital of Albania",
+   "back": "Tirana",
+   "tier": 2,
+   "reverse_front": "Tirana is the capital of which country?",
+   "reverse_back": "Albania"
+  },
+  {
+   "front": "Capital of Andorra",
+   "back": "Andorra la Vella",
+   "tier": 3,
+   "reverse_front": "Andorra la Vella is the capital of which country?",
+   "reverse_back": "Andorra"
+  },
+  {
+   "front": "Capital of Austria",
+   "back": "Vienna",
+   "tier": 1,
+   "reverse_front": "Vienna is the capital of which country?",
+   "reverse_back": "Austria"
+  },
+  {
+   "front": "Capital of Belarus",
+   "back": "Minsk",
+   "tier": 2,
+   "reverse_front": "Minsk is the capital of which country?",
+   "reverse_back": "Belarus"
+  },
+  {
+   "front": "Capital of Belgium",
+   "back": "Brussels",
+   "tier": 1,
+   "reverse_front": "Brussels is the capital of which country?",
+   "reverse_back": "Belgium"
+  },
+  {
+   "front": "Capital of Bosnia and Herzegovina",
+   "back": "Sarajevo",
+   "tier": 2,
+   "reverse_front": "Sarajevo is the capital of which country?",
+   "reverse_back": "Bosnia and Herzegovina"
+  },
+  {
+   "front": "Capital of Bulgaria",
+   "back": "Sofia",
+   "tier": 2,
+   "reverse_front": "Sofia is the capital of which country?",
+   "reverse_back": "Bulgaria"
+  },
+  {
+   "front": "Capital of Croatia",
+   "back": "Zagreb",
+   "tier": 2,
+   "reverse_front": "Zagreb is the capital of which country?",
+   "reverse_back": "Croatia"
+  },
+  {
+   "front": "Capital of Cyprus",
+   "back": "Nicosia",
+   "tier": 2,
+   "reverse_front": "Nicosia is the capital of which country?",
+   "reverse_back": "Cyprus"
+  },
+  {
+   "front": "Capital of Czech Republic",
+   "back": "Prague",
+   "tier": 1,
+   "reverse_front": "Prague is the capital of which country?",
+   "reverse_back": "Czech Republic"
+  },
+  {
+   "front": "Capital of Denmark",
+   "back": "Copenhagen",
+   "tier": 1,
+   "reverse_front": "Copenhagen is the capital of which country?",
+   "reverse_back": "Denmark"
+  },
+  {
+   "front": "Capital of Estonia",
+   "back": "Tallinn",
+   "tier": 2,
+   "reverse_front": "Tallinn is the capital of which country?",
+   "reverse_back": "Estonia"
+  },
+  {
+   "front": "Capital of Finland",
+   "back": "Helsinki",
+   "tier": 1,
+   "reverse_front": "Helsinki is the capital of which country?",
+   "reverse_back": "Finland"
+  },
+  {
+   "front": "Capital of France",
+   "back": "Paris",
+   "tier": 1,
+   "reverse_front": "Paris is the capital of which country?",
+   "reverse_back": "France"
+  },
+  {
+   "front": "Capital of Germany",
+   "back": "Berlin",
+   "tier": 1,
+   "reverse_front": "Berlin is the capital of which country?",
+   "reverse_back": "Germany"
+  },
+  {
+   "front": "Capital of Greece",
+   "back": "Athens",
+   "tier": 1,
+   "reverse_front": "Athens is the capital of which country?",
+   "reverse_back": "Greece"
+  },
+  {
+   "front": "Capital of Hungary",
+   "back": "Budapest",
+   "tier": 1,
+   "reverse_front": "Budapest is the capital of which country?",
+   "reverse_back": "Hungary"
+  },
+  {
+   "front": "Capital of Iceland",
+   "back": "Reykjavik",
+   "tier": 1,
+   "reverse_front": "Reykjavik is the capital of which country?",
+   "reverse_back": "Iceland"
+  },
+  {
+   "front": "Capital of Ireland",
+   "back": "Dublin",
+   "tier": 1,
+   "reverse_front": "Dublin is the capital of which country?",
+   "reverse_back": "Ireland"
+  },
+  {
+   "front": "Capital of Italy",
+   "back": "Rome",
+   "tier": 1,
+   "reverse_front": "Rome is the capital of which country?",
+   "reverse_back": "Italy"
+  },
+  {
+   "front": "Capital of Kosovo",
+   "back": "Pristina",
+   "note": "Independence not recognized by every country",
+   "tier": 3,
+   "reverse_front": "Pristina is the capital of which country?",
+   "reverse_back": "Kosovo"
+  },
+  {
+   "front": "Capital of Latvia",
+   "back": "Riga",
+   "tier": 2,
+   "reverse_front": "Riga is the capital of which country?",
+   "reverse_back": "Latvia"
+  },
+  {
+   "front": "Capital of Liechtenstein",
+   "back": "Vaduz",
+   "tier": 3,
+   "reverse_front": "Vaduz is the capital of which country?",
+   "reverse_back": "Liechtenstein"
+  },
+  {
+   "front": "Capital of Lithuania",
+   "back": "Vilnius",
+   "tier": 2,
+   "reverse_front": "Vilnius is the capital of which country?",
+   "reverse_back": "Lithuania"
+  },
+  {
+   "front": "Capital of Luxembourg",
+   "back": "Luxembourg",
+   "tier": 2,
+   "reverse_front": "Luxembourg is the capital of which country?",
+   "reverse_back": "Luxembourg"
+  },
+  {
+   "front": "Capital of Malta",
+   "back": "Valletta",
+   "tier": 2,
+   "reverse_front": "Valletta is the capital of which country?",
+   "reverse_back": "Malta"
+  },
+  {
+   "front": "Capital of Moldova",
+   "back": "Chisinau",
+   "tier": 3,
+   "reverse_front": "Chisinau is the capital of which country?",
+   "reverse_back": "Moldova"
+  },
+  {
+   "front": "Capital of Monaco",
+   "back": "Monaco",
+   "tier": 2,
+   "reverse_front": "Monaco is the capital of which country?",
+   "reverse_back": "Monaco"
+  },
+  {
+   "front": "Capital of Montenegro",
+   "back": "Podgorica",
+   "tier": 3,
+   "reverse_front": "Podgorica is the capital of which country?",
+   "reverse_back": "Montenegro"
+  },
+  {
+   "front": "Capital of Netherlands",
+   "back": "Amsterdam",
+   "note": "The government sits in The Hague",
+   "tier": 1,
+   "reverse_front": "Amsterdam is the capital of which country?",
+   "reverse_back": "Netherlands"
+  },
+  {
+   "front": "Capital of North Macedonia",
+   "back": "Skopje",
+   "tier": 3,
+   "reverse_front": "Skopje is the capital of which country?",
+   "reverse_back": "North Macedonia"
+  },
+  {
+   "front": "Capital of Norway",
+   "back": "Oslo",
+   "tier": 1,
+   "reverse_front": "Oslo is the capital of which country?",
+   "reverse_back": "Norway"
+  },
+  {
+   "front": "Capital of Poland",
+   "back": "Warsaw",
+   "tier": 1,
+   "reverse_front": "Warsaw is the capital of which country?",
+   "reverse_back": "Poland"
+  },
+  {
+   "front": "Capital of Portugal",
+   "back": "Lisbon",
+   "tier": 1,
+   "reverse_front": "Lisbon is the capital of which country?",
+   "reverse_back": "Portugal"
+  },
+  {
+   "front": "Capital of Romania",
+   "back": "Bucharest",
+   "tier": 2,
+   "reverse_front": "Bucharest is the capital of which country?",
+   "reverse_back": "Romania"
+  },
+  {
+   "front": "Capital of Russia",
+   "back": "Moscow",
+   "tier": 1,
+   "reverse_front": "Moscow is the capital of which country?",
+   "reverse_back": "Russia"
+  },
+  {
+   "front": "Capital of San Marino",
+   "back": "San Marino",
+   "tier": 3,
+   "reverse_front": "San Marino is the capital of which country?",
+   "reverse_back": "San Marino"
+  },
+  {
+   "front": "Capital of Serbia",
+   "back": "Belgrade",
+   "tier": 2,
+   "reverse_front": "Belgrade is the capital of which country?",
+   "reverse_back": "Serbia"
+  },
+  {
+   "front": "Capital of Slovakia",
+   "back": "Bratislava",
+   "tier": 2,
+   "reverse_front": "Bratislava is the capital of which country?",
+   "reverse_back": "Slovakia"
+  },
+  {
+   "front": "Capital of Slovenia",
+   "back": "Ljubljana",
+   "tier": 2,
+   "reverse_front": "Ljubljana is the capital of which country?",
+   "reverse_back": "Slovenia"
+  },
+  {
+   "front": "Capital of Spain",
+   "back": "Madrid",
+   "tier": 1,
+   "reverse_front": "Madrid is the capital of which country?",
+   "reverse_back": "Spain"
+  },
+  {
+   "front": "Capital of Sweden",
+   "back": "Stockholm",
+   "tier": 1,
+   "reverse_front": "Stockholm is the capital of which country?",
+   "reverse_back": "Sweden"
+  },
+  {
+   "front": "Capital of Switzerland",
+   "back": "Bern",
+   "note": "Not Zurich or Geneva",
+   "tier": 1,
+   "reverse_front": "Bern is the capital of which country?",
+   "reverse_back": "Switzerland"
+  },
+  {
+   "front": "Capital of Ukraine",
+   "back": "Kyiv",
+   "tier": 1,
+   "reverse_front": "Kyiv is the capital of which country?",
+   "reverse_back": "Ukraine"
+  },
+  {
+   "front": "Capital of United Kingdom",
+   "back": "London",
+   "tier": 1,
+   "reverse_front": "London is the capital of which country?",
+   "reverse_back": "United Kingdom"
+  },
+  {
+   "front": "Capital of Vatican City",
+   "back": "Vatican City",
+   "tier": 2,
+   "reverse_front": "Vatican City is the capital of which country?",
+   "reverse_back": "Vatican City"
+  },
+  {
+   "front": "Capital of Afghanistan",
+   "back": "Kabul",
+   "tier": 1,
+   "reverse_front": "Kabul is the capital of which country?",
+   "reverse_back": "Afghanistan"
+  },
+  {
+   "front": "Capital of Armenia",
+   "back": "Yerevan",
+   "tier": 2,
+   "reverse_front": "Yerevan is the capital of which country?",
+   "reverse_back": "Armenia"
+  },
+  {
+   "front": "Capital of Azerbaijan",
+   "back": "Baku",
+   "tier": 2,
+   "reverse_front": "Baku is the capital of which country?",
+   "reverse_back": "Azerbaijan"
+  },
+  {
+   "front": "Capital of Bahrain",
+   "back": "Manama",
+   "tier": 2,
+   "reverse_front": "Manama is the capital of which country?",
+   "reverse_back": "Bahrain"
+  },
+  {
+   "front": "Capital of Bangladesh",
+   "back": "Dhaka",
+   "tier": 2,
+   "reverse_front": "Dhaka is the capital of which country?",
+   "reverse_back": "Bangladesh"
+  },
+  {
+   "front": "Capital of Bhutan",
+   "back": "Thimphu",
+   "tier": 3,
+   "reverse_front": "Thimphu is the capital of which country?",
+   "reverse_back": "Bhutan"
+  },
+  {
+   "front": "Capital of Brunei",
+   "back": "Bandar Seri Begawan",
+   "tier": 3,
+   "reverse_front": "Bandar Seri Begawan is the capital of which country?",
+   "reverse_back": "Brunei"
+  },
+  {
+   "front": "Capital of Cambodia",
+   "back": "Phnom Penh",
+   "tier": 2,
+   "reverse_front": "Phnom Penh is the capital of which country?",
+   "reverse_back": "Cambodia"
+  },
+  {
+   "front": "Capital of China",
+   "back": "Beijing",
+   "tier": 1,
+   "reverse_front": "Beijing is the capital of which country?",
+   "reverse_back": "China"
+  },
+  {
+   "front": "Capital of Georgia",
+   "back": "Tbilisi",
+   "tier": 2,
+   "reverse_front": "Tbilisi is the capital of which country?",
+   "reverse_back": "Georgia"
+  },
+  {
+   "front": "Capital of India",
+   "back": "New Delhi",
+   "tier": 1,
+   "reverse_front": "New Delhi is the capital of which country?",
+   "reverse_back": "India"
+  },
+  {
+   "front": "Capital of Indonesia",
+   "back": "Jakarta",
+   "note": "A new capital, Nusantara, is being built on Borneo",
+   "tier": 1,
+   "reverse_front": "Jakarta is the capital of which country?",
+   "reverse_back": "Indonesia"
+  },
+  {
+   "front": "Capital of Iran",
+   "back": "Tehran",
+   "tier": 1,
+   "reverse_front": "Tehran is the capital of which country?",
+   "reverse_back": "Iran"
+  },
+  {
+   "front": "Capital of Iraq",
+   "back": "Baghdad",
+   "tier": 1,
+   "reverse_front": "Baghdad is the capital of which country?",
+   "reverse_back": "Iraq"
+  },
+  {
+   "front": "Capital of Israel",
+   "back": "Jerusalem",
+   "note": "Status disputed; many embassies are in Tel Aviv",
+   "tier": 1,
+   "reverse_front": "Jerusalem is the capital of which country?",
+   "reverse_back": "Israel"
+  },
+  {
+   "front": "Capital of Japan",
+   "back": "Tokyo",
+   "tier": 1,
+   "reverse_front": "Tokyo is the capital of which country?",
+   "reverse_back": "Japan"
+  },
+  {
+   "front": "Capital of Jordan",
+   "back": "Amman",
+   "tier": 1,
+   "reverse_front": "Amman is the capital of which country?",
+   "reverse_back": "Jordan"
+  },
+  {
+   "front": "Capital of Kazakhstan",
+   "back": "Astana",
+   "note": "Called Nur-Sultan 2019-2022; Almaty was capital until 1997",
+   "tier": 2,
+   "reverse_front": "Astana is the capital of which country?",
+   "reverse_back": "Kazakhstan"
+  },
+  {
+   "front": "Capital of Kuwait",
+   "back": "Kuwait City",
+   "tier": 2,
+   "reverse_front": "Kuwait City is the capital of which country?",
+   "reverse_back": "Kuwait"
+  },
+  {
+   "front": "Capital of Kyrgyzstan",
+   "back": "Bishkek",
+   "tier": 3,
+   "reverse_front": "Bishkek is the capital of which country?",
+   "reverse_back": "Kyrgyzstan"
+  },
+  {
+   "front": "Capital of Laos",
+   "back": "Vientiane",
+   "tier": 2,
+   "reverse_front": "Vientiane is the capital of which country?",
+   "reverse_back": "Laos"
+  },
+  {
+   "front": "Capital of Lebanon",
+   "back": "Beirut",
+   "tier": 1,
+   "reverse_front": "Beirut is the capital of which country?",
+   "reverse_back": "Lebanon"
+  },
+  {
+   "front": "Capital of Malaysia",
+   "back": "Kuala Lumpur",
+   "note": "Many government offices are in Putrajaya",
+   "tier": 1,
+   "reverse_front": "Kuala Lumpur is the capital of which country?",
+   "reverse_back": "Malaysia"
+  },
+  {
+   "front": "Capital of Maldives",
+   "back": "Male",
+   "tier": 3,
+   "reverse_front": "Male is the capital of which country?",
+   "reverse_back": "Maldives"
+  },
+  {
+   "front": "Capital of Mongolia",
+   "back": "Ulaanbaatar",
+   "tier": 2,
+   "reverse_front": "Ulaanbaatar is the capital of which country?",
+   "reverse_back": "Mongolia"
+  },
+  {
+   "front": "Capital of Myanmar",
+   "back": "Naypyidaw",
+   "note": "Replaced Yangon (Rangoon) in 2005-06",
+   "tier": 2,
+   "reverse_front": "Naypyidaw is the capital of which country?",
+   "reverse_back": "Myanmar"
+  },
+  {
+   "front": "Capital of Nepal",
+   "back": "Kathmandu",
+   "tier": 2,
+   "reverse_front": "Kathmandu is the capital of which country?",
+   "reverse_back": "Nepal"
+  },
+  {
+   "front": "Capital of North Korea",
+   "back": "Pyongyang",
+   "tier": 1,
+   "reverse_front": "Pyongyang is the capital of which country?",
+   "reverse_back": "North Korea"
+  },
+  {
+   "front": "Capital of Oman",
+   "back": "Muscat",
+   "tier": 2,
+   "reverse_front": "Muscat is the capital of which country?",
+   "reverse_back": "Oman"
+  },
+  {
+   "front": "Capital of Pakistan",
+   "back": "Islamabad",
+   "note": "Not Karachi",
+   "tier": 1,
+   "reverse_front": "Islamabad is the capital of which country?",
+   "reverse_back": "Pakistan"
+  },
+  {
+   "front": "Capital of Philippines",
+   "back": "Manila",
+   "tier": 1,
+   "reverse_front": "Manila is the capital of which country?",
+   "reverse_back": "Philippines"
+  },
+  {
+   "front": "Capital of Qatar",
+   "back": "Doha",
+   "tier": 2,
+   "reverse_front": "Doha is the capital of which country?",
+   "reverse_back": "Qatar"
+  },
+  {
+   "front": "Capital of Saudi Arabia",
+   "back": "Riyadh",
+   "tier": 1,
+   "reverse_front": "Riyadh is the capital of which country?",
+   "reverse_back": "Saudi Arabia"
+  },
+  {
+   "front": "Capital of Singapore",
+   "back": "Singapore",
+   "tier": 2,
+   "reverse_front": "Singapore is the capital of which country?",
+   "reverse_back": "Singapore"
+  },
+  {
+   "front": "Capital of South Korea",
+   "back": "Seoul",
+   "tier": 1,
+   "reverse_front": "Seoul is the capital of which country?",
+   "reverse_back": "South Korea"
+  },
+  {
+   "front": "Capital of Sri Lanka",
+   "back": "Sri Jayawardenepura Kotte",
+   "note": "Colombo is the commercial capital",
+   "tier": 3,
+   "reverse_front": "Sri Jayawardenepura Kotte is the capital of which country?",
+   "reverse_back": "Sri Lanka"
+  },
+  {
+   "front": "Capital of Syria",
+   "back": "Damascus",
+   "tier": 1,
+   "reverse_front": "Damascus is the capital of which country?",
+   "reverse_back": "Syria"
+  },
+  {
+   "front": "Capital of Taiwan",
+   "back": "Taipei",
+   "tier": 2,
+   "reverse_front": "Taipei is the capital of which country?",
+   "reverse_back": "Taiwan"
+  },
+  {
+   "front": "Capital of Tajikistan",
+   "back": "Dushanbe",
+   "tier": 3,
+   "reverse_front": "Dushanbe is the capital of which country?",
+   "reverse_back": "Tajikistan"
+  },
+  {
+   "front": "Capital of Thailand",
+   "back": "Bangkok",
+   "tier": 1,
+   "reverse_front": "Bangkok is the capital of which country?",
+   "reverse_back": "Thailand"
+  },
+  {
+   "front": "Capital of Timor-Leste",
+   "back": "Dili",
+   "tier": 3,
+   "reverse_front": "Dili is the capital of which country?",
+   "reverse_back": "Timor-Leste"
+  },
+  {
+   "front": "Capital of Turkey",
+   "back": "Ankara",
+   "note": "Not Istanbul",
+   "tier": 1,
+   "reverse_front": "Ankara is the capital of which country?",
+   "reverse_back": "Turkey"
+  },
+  {
+   "front": "Capital of Turkmenistan",
+   "back": "Ashgabat",
+   "tier": 3,
+   "reverse_front": "Ashgabat is the capital of which country?",
+   "reverse_back": "Turkmenistan"
+  },
+  {
+   "front": "Capital of United Arab Emirates",
+   "back": "Abu Dhabi",
+   "note": "Not Dubai",
+   "tier": 2,
+   "reverse_front": "Abu Dhabi is the capital of which country?",
+   "reverse_back": "United Arab Emirates"
+  },
+  {
+   "front": "Capital of Uzbekistan",
+   "back": "Tashkent",
+   "tier": 2,
+   "reverse_front": "Tashkent is the capital of which country?",
+   "reverse_back": "Uzbekistan"
+  },
+  {
+   "front": "Capital of Vietnam",
+   "back": "Hanoi",
+   "tier": 1,
+   "reverse_front": "Hanoi is the capital of which country?",
+   "reverse_back": "Vietnam"
+  },
+  {
+   "front": "Capital of Yemen",
+   "back": "Sanaa",
+   "tier": 2,
+   "reverse_front": "Sanaa is the capital of which country?",
+   "reverse_back": "Yemen"
+  },
+  {
+   "front": "Capital of Algeria",
+   "back": "Algiers",
+   "tier": 2,
+   "reverse_front": "Algiers is the capital of which country?",
+   "reverse_back": "Algeria"
+  },
+  {
+   "front": "Capital of Angola",
+   "back": "Luanda",
+   "tier": 2,
+   "reverse_front": "Luanda is the capital of which country?",
+   "reverse_back": "Angola"
+  },
+  {
+   "front": "Capital of Benin",
+   "back": "Porto-Novo",
+   "note": "Cotonou is the seat of government",
+   "tier": 3,
+   "reverse_front": "Porto-Novo is the capital of which country?",
+   "reverse_back": "Benin"
+  },
+  {
+   "front": "Capital of Botswana",
+   "back": "Gaborone",
+   "tier": 3,
+   "reverse_front": "Gaborone is the capital of which country?",
+   "reverse_back": "Botswana"
+  },
+  {
+   "front": "Capital of Burkina Faso",
+   "back": "Ouagadougou",
+   "tier": 2,
+   "reverse_front": "Ouagadougou is the capital of which country?",
+   "reverse_back": "Burkina Faso"
+  },
+  {
+   "front": "Capital of Burundi",
+   "back": "Gitega",
+   "note": "Replaced Bujumbura in 2019",
+   "tier": 3,
+   "reverse_front": "Gitega is the capital of which country?",
+   "reverse_back": "Burundi"
+  },
+  {
+   "front": "Capital of Cabo Verde",
+   "back": "Praia",
+   "tier": 3,
+   "reverse_front": "Praia is the capital of which country?",
+   "reverse_back": "Cabo Verde"
+  },
+  {
+   "front": "Capital of Cameroon",
+   "back": "Yaounde",
+   "tier": 3,
+   "reverse_front": "Yaounde is the capital of which country?",
+   "reverse_back": "Cameroon"
+  },
+  {
+   "front": "Capital of Central African Republic",
+   "back": "Bangui",
+   "tier": 3,
+   "reverse_front": "Bangui is the capital of which country?",
+   "reverse_back": "Central African Republic"
+  },
+  {
+   "front": "Capital of Chad",
+   "back": "N'Djamena",
+   "tier": 3,
+   "reverse_front": "N'Djamena is the capital of which country?",
+   "reverse_back": "Chad"
+  },
+  {
+   "front": "Capital of Comoros",
+   "back": "Moroni",
+   "tier": 3,
+   "reverse_front": "Moroni is the capital of which country?",
+   "reverse_back": "Comoros"
+  },
+  {
+   "front": "Capital of Democratic Republic of the Congo",
+   "back": "Kinshasa",
+   "tier": 2,
+   "reverse_front": "Kinshasa is the capital of which country?",
+   "reverse_back": "Democratic Republic of the Congo"
+  },
+  {
+   "front": "Capital of Republic of the Congo",
+   "back": "Brazzaville",
+   "note": "Faces Kinshasa across the Congo River",
+   "tier": 2,
+   "reverse_front": "Brazzaville is the capital of which country?",
+   "reverse_back": "Republic of the Congo"
+  },
+  {
+   "front": "Capital of Cote d'Ivoire",
+   "back": "Yamoussoukro",
+   "note": "Abidjan is the economic capital",
+   "tier": 2,
+   "reverse_front": "Yamoussoukro is the capital of which country?",
+   "reverse_back": "Cote d'Ivoire"
+  },
+  {
+   "front": "Capital of Djibouti",
+   "back": "Djibouti",
+   "tier": 3,
+   "reverse_front": "Djibouti is the capital of which country?",
+   "reverse_back": "Djibouti"
+  },
+  {
+   "front": "Capital of Egypt",
+   "back": "Cairo",
+   "tier": 1,
+   "reverse_front": "Cairo is the capital of which country?",
+   "reverse_back": "Egypt"
+  },
+  {
+   "front": "Capital of Equatorial Guinea",
+   "back": "Malabo",
+   "tier": 3,
+   "reverse_front": "Malabo is the capital of which country?",
+   "reverse_back": "Equatorial Guinea"
+  },
+  {
+   "front": "Capital of Eritrea",
+   "back": "Asmara",
+   "tier": 3,
+   "reverse_front": "Asmara is the capital of which country?",
+   "reverse_back": "Eritrea"
+  },
+  {
+   "front": "Capital of Eswatini",
+   "back": "Mbabane",
+   "note": "Lobamba is the royal and legislative capital",
+   "tier": 3,
+   "reverse_front": "Mbabane is the capital of which country?",
+   "reverse_back": "Eswatini"
+  },
+  {
+   "front": "Capital of Ethiopia",
+   "back": "Addis Ababa",
+   "tier": 1,
+   "reverse_front": "Addis Ababa is the capital of which country?",
+   "reverse_back": "Ethiopia"
+  },
+  {
+   "front": "Capital of Gabon",
+   "back": "Libreville",
+   "tier": 3,
+   "reverse_front": "Libreville is the capital of which country?",
+   "reverse_back": "Gabon"
+  },
+  {
+   "front": "Capital of Gambia",
+   "back": "Banjul",
+   "tier": 3,
+   "reverse_front": "Banjul is the capital of which country?",
+   "reverse_back": "Gambia"
+  },
+  {
+   "front": "Capital of Ghana",
+   "back": "Accra",
+   "tier": 2,
+   "reverse_front": "Accra is the capital of which country?",
+   "reverse_back": "Ghana"
+  },
+  {
+   "front": "Capital of Guinea",
+   "back": "Conakry",
+   "tier": 3,
+   "reverse_front": "Conakry is the capital of which country?",
+   "reverse_back": "Guinea"
+  },
+  {
+   "front": "Capital of Guinea-Bissau",
+   "back": "Bissau",
+   "tier": 3,
+   "reverse_front": "Bissau is the capital of which country?",
+   "reverse_back": "Guinea-Bissau"
+  },
+  {
+   "front": "Capital of Kenya",
+   "back": "Nairobi",
+   "tier": 1,
+   "reverse_front": "Nairobi is the capital of which country?",
+   "reverse_back": "Kenya"
+  },
+  {
+   "front": "Capital of Lesotho",
+   "back": "Maseru",
+   "tier": 3,
+   "reverse_front": "Maseru is the capital of which country?",
+   "reverse_back": "Lesotho"
+  },
+  {
+   "front": "Capital of Liberia",
+   "back": "Monrovia",
+   "note": "Named for President James Monroe",
+   "tier": 2,
+   "reverse_front": "Monrovia is the capital of which country?",
+   "reverse_back": "Liberia"
+  },
+  {
+   "front": "Capital of Libya",
+   "back": "Tripoli",
+   "tier": 2,
+   "reverse_front": "Tripoli is the capital of which country?",
+   "reverse_back": "Libya"
+  },
+  {
+   "front": "Capital of Madagascar",
+   "back": "Antananarivo",
+   "tier": 2,
+   "reverse_front": "Antananarivo is the capital of which country?",
+   "reverse_back": "Madagascar"
+  },
+  {
+   "front": "Capital of Malawi",
+   "back": "Lilongwe",
+   "tier": 3,
+   "reverse_front": "Lilongwe is the capital of which country?",
+   "reverse_back": "Malawi"
+  },
+  {
+   "front": "Capital of Mali",
+   "back": "Bamako",
+   "tier": 2,
+   "reverse_front": "Bamako is the capital of which country?",
+   "reverse_back": "Mali"
+  },
+  {
+   "front": "Capital of Mauritania",
+   "back": "Nouakchott",
+   "tier": 3,
+   "reverse_front": "Nouakchott is the capital of which country?",
+   "reverse_back": "Mauritania"
+  },
+  {
+   "front": "Capital of Mauritius",
+   "back": "Port Louis",
+   "tier": 3,
+   "reverse_front": "Port Louis is the capital of which country?",
+   "reverse_back": "Mauritius"
+  },
+  {
+   "front": "Capital of Morocco",
+   "back": "Rabat",
+   "note": "Not Casablanca",
+   "tier": 1,
+   "reverse_front": "Rabat is the capital of which country?",
+   "reverse_back": "Morocco"
+  },
+  {
+   "front": "Capital of Mozambique",
+   "back": "Maputo",
+   "tier": 2,
+   "reverse_front": "Maputo is the capital of which country?",
+   "reverse_back": "Mozambique"
+  },
+  {
+   "front": "Capital of Namibia",
+   "back": "Windhoek",
+   "tier": 3,
+   "reverse_front": "Windhoek is the capital of which country?",
+   "reverse_back": "Namibia"
+  },
+  {
+   "front": "Capital of Niger",
+   "back": "Niamey",
+   "tier": 3,
+   "reverse_front": "Niamey is the capital of which country?",
+   "reverse_back": "Niger"
+  },
+  {
+   "front": "Capital of Nigeria",
+   "back": "Abuja",
+   "note": "Replaced Lagos in 1991",
+   "tier": 1,
+   "reverse_front": "Abuja is the capital of which country?",
+   "reverse_back": "Nigeria"
+  },
+  {
+   "front": "Capital of Rwanda",
+   "back": "Kigali",
+   "tier": 2,
+   "reverse_front": "Kigali is the capital of which country?",
+   "reverse_back": "Rwanda"
+  },
+  {
+   "front": "Capital of Sao Tome and Principe",
+   "back": "Sao Tome",
+   "tier": 3,
+   "reverse_front": "Sao Tome is the capital of which country?",
+   "reverse_back": "Sao Tome and Principe"
+  },
+  {
+   "front": "Capital of Senegal",
+   "back": "Dakar",
+   "tier": 2,
+   "reverse_front": "Dakar is the capital of which country?",
+   "reverse_back": "Senegal"
+  },
+  {
+   "front": "Capital of Seychelles",
+   "back": "Victoria",
+   "tier": 3,
+   "reverse_front": "Victoria is the capital of which country?",
+   "reverse_back": "Seychelles"
+  },
+  {
+   "front": "Capital of Sierra Leone",
+   "back": "Freetown",
+   "tier": 2,
+   "reverse_front": "Freetown is the capital of which country?",
+   "reverse_back": "Sierra Leone"
+  },
+  {
+   "front": "Capital of Somalia",
+   "back": "Mogadishu",
+   "tier": 2,
+   "reverse_front": "Mogadishu is the capital of which country?",
+   "reverse_back": "Somalia"
+  },
+  {
+   "front": "Capital of South Africa",
+   "back": "Pretoria",
+   "note": "Three capitals: Pretoria (executive), Cape Town (legislative), Bloemfontein (judicial)",
+   "tier": 1,
+   "reverse_front": "Pretoria is the capital of which country?",
+   "reverse_back": "South Africa"
+  },
+  {
+   "front": "Capital of South Sudan",
+   "back": "Juba",
+   "tier": 3,
+   "reverse_front": "Juba is the capital of which country?",
+   "reverse_back": "South Sudan"
+  },
+  {
+   "front": "Capital of Sudan",
+   "back": "Khartoum",
+   "tier": 2,
+   "reverse_front": "Khartoum is the capital of which country?",
+   "reverse_back": "Sudan"
+  },
+  {
+   "front": "Capital of Tanzania",
+   "back": "Dodoma",
+   "note": "Dar es Salaam is the largest city",
+   "tier": 2,
+   "reverse_front": "Dodoma is the capital of which country?",
+   "reverse_back": "Tanzania"
+  },
+  {
+   "front": "Capital of Togo",
+   "back": "Lome",
+   "tier": 3,
+   "reverse_front": "Lome is the capital of which country?",
+   "reverse_back": "Togo"
+  },
+  {
+   "front": "Capital of Tunisia",
+   "back": "Tunis",
+   "tier": 2,
+   "reverse_front": "Tunis is the capital of which country?",
+   "reverse_back": "Tunisia"
+  },
+  {
+   "front": "Capital of Uganda",
+   "back": "Kampala",
+   "tier": 2,
+   "reverse_front": "Kampala is the capital of which country?",
+   "reverse_back": "Uganda"
+  },
+  {
+   "front": "Capital of Zambia",
+   "back": "Lusaka",
+   "tier": 2,
+   "reverse_front": "Lusaka is the capital of which country?",
+   "reverse_back": "Zambia"
+  },
+  {
+   "front": "Capital of Zimbabwe",
+   "back": "Harare",
+   "note": "Formerly Salisbury",
+   "tier": 2,
+   "reverse_front": "Harare is the capital of which country?",
+   "reverse_back": "Zimbabwe"
+  },
+  {
+   "front": "Capital of Antigua and Barbuda",
+   "back": "Saint John's",
+   "tier": 3,
+   "reverse_front": "Saint John's is the capital of which country?",
+   "reverse_back": "Antigua and Barbuda"
+  },
+  {
+   "front": "Capital of Argentina",
+   "back": "Buenos Aires",
+   "tier": 1,
+   "reverse_front": "Buenos Aires is the capital of which country?",
+   "reverse_back": "Argentina"
+  },
+  {
+   "front": "Capital of Bahamas",
+   "back": "Nassau",
+   "tier": 2,
+   "reverse_front": "Nassau is the capital of which country?",
+   "reverse_back": "Bahamas"
+  },
+  {
+   "front": "Capital of Barbados",
+   "back": "Bridgetown",
+   "tier": 3,
+   "reverse_front": "Bridgetown is the capital of which country?",
+   "reverse_back": "Barbados"
+  },
+  {
+   "front": "Capital of Belize",
+   "back": "Belmopan",
+   "tier": 3,
+   "reverse_front": "Belmopan is the capital of which country?",
+   "reverse_back": "Belize"
+  },
+  {
+   "front": "Capital of Bolivia",
+   "back": "Sucre",
+   "note": "La Paz is the seat of government",
+   "tier": 2,
+   "reverse_front": "Sucre is the capital of which country?",
+   "reverse_back": "Bolivia"
+  },
+  {
+   "front": "Capital of Brazil",
+   "back": "Brasilia",
+   "note": "Not Rio de Janeiro (capital until 1960)",
+   "tier": 1,
+   "reverse_front": "Brasilia is the capital of which country?",
+   "reverse_back": "Brazil"
+  },
+  {
+   "front": "Capital of Canada",
+   "back": "Ottawa",
+   "note": "Not Toronto",
+   "tier": 1,
+   "reverse_front": "Ottawa is the capital of which country?",
+   "reverse_back": "Canada"
+  },
+  {
+   "front": "Capital of Chile",
+   "back": "Santiago",
+   "tier": 1,
+   "reverse_front": "Santiago is the capital of which country?",
+   "reverse_back": "Chile"
+  },
+  {
+   "front": "Capital of Colombia",
+   "back": "Bogota",
+   "tier": 1,
+   "reverse_front": "Bogota is the capital of which country?",
+   "reverse_back": "Colombia"
+  },
+  {
+   "front": "Capital of Costa Rica",
+   "back": "San Jose",
+   "tier": 2,
+   "reverse_front": "San Jose is the capital of which country?",
+   "reverse_back": "Costa Rica"
+  },
+  {
+   "front": "Capital of Cuba",
+   "back": "Havana",
+   "tier": 1,
+   "reverse_front": "Havana is the capital of which country?",
+   "reverse_back": "Cuba"
+  },
+  {
+   "front": "Capital of Dominica",
+   "back": "Roseau",
+   "tier": 3,
+   "reverse_front": "Roseau is the capital of which country?",
+   "reverse_back": "Dominica"
+  },
+  {
+   "front": "Capital of Dominican Republic",
+   "back": "Santo Domingo",
+   "tier": 2,
+   "reverse_front": "Santo Domingo is the capital of which country?",
+   "reverse_back": "Dominican Republic"
+  },
+  {
+   "front": "Capital of Ecuador",
+   "back": "Quito",
+   "tier": 2,
+   "reverse_front": "Quito is the capital of which country?",
+   "reverse_back": "Ecuador"
+  },
+  {
+   "front": "Capital of El Salvador",
+   "back": "San Salvador",
+   "tier": 2,
+   "reverse_front": "San Salvador is the capital of which country?",
+   "reverse_back": "El Salvador"
+  },
+  {
+   "front": "Capital of Grenada",
+   "back": "Saint George's",
+   "tier": 3,
+   "reverse_front": "Saint George's is the capital of which country?",
+   "reverse_back": "Grenada"
+  },
+  {
+   "front": "Capital of Guatemala",
+   "back": "Guatemala City",
+   "tier": 2,
+   "reverse_front": "Guatemala City is the capital of which country?",
+   "reverse_back": "Guatemala"
+  },
+  {
+   "front": "Capital of Guyana",
+   "back": "Georgetown",
+   "tier": 3,
+   "reverse_front": "Georgetown is the capital of which country?",
+   "reverse_back": "Guyana"
+  },
+  {
+   "front": "Capital of Haiti",
+   "back": "Port-au-Prince",
+   "tier": 2,
+   "reverse_front": "Port-au-Prince is the capital of which country?",
+   "reverse_back": "Haiti"
+  },
+  {
+   "front": "Capital of Honduras",
+   "back": "Tegucigalpa",
+   "tier": 2,
+   "reverse_front": "Tegucigalpa is the capital of which country?",
+   "reverse_back": "Honduras"
+  },
+  {
+   "front": "Capital of Jamaica",
+   "back": "Kingston",
+   "tier": 1,
+   "reverse_front": "Kingston is the capital of which country?",
+   "reverse_back": "Jamaica"
+  },
+  {
+   "front": "Capital of Mexico",
+   "back": "Mexico City",
+   "tier": 1,
+   "reverse_front": "Mexico City is the capital of which country?",
+   "reverse_back": "Mexico"
+  },
+  {
+   "front": "Capital of Nicaragua",
+   "back": "Managua",
+   "tier": 2,
+   "reverse_front": "Managua is the capital of which country?",
+   "reverse_back": "Nicaragua"
+  },
+  {
+   "front": "Capital of Panama",
+   "back": "Panama City",
+   "tier": 2,
+   "reverse_front": "Panama City is the capital of which country?",
+   "reverse_back": "Panama"
+  },
+  {
+   "front": "Capital of Paraguay",
+   "back": "Asuncion",
+   "tier": 2,
+   "reverse_front": "Asuncion is the capital of which country?",
+   "reverse_back": "Paraguay"
+  },
+  {
+   "front": "Capital of Peru",
+   "back": "Lima",
+   "tier": 1,
+   "reverse_front": "Lima is the capital of which country?",
+   "reverse_back": "Peru"
+  },
+  {
+   "front": "Capital of Saint Kitts and Nevis",
+   "back": "Basseterre",
+   "tier": 3,
+   "reverse_front": "Basseterre is the capital of which country?",
+   "reverse_back": "Saint Kitts and Nevis"
+  },
+  {
+   "front": "Capital of Saint Lucia",
+   "back": "Castries",
+   "tier": 3,
+   "reverse_front": "Castries is the capital of which country?",
+   "reverse_back": "Saint Lucia"
+  },
+  {
+   "front": "Capital of Saint Vincent and the Grenadines",
+   "back": "Kingstown",
+   "tier": 3,
+   "reverse_front": "Kingstown is the capital of which country?",
+   "reverse_back": "Saint Vincent and the Grenadines"
+  },
+  {
+   "front": "Capital of Suriname",
+   "back": "Paramaribo",
+   "tier": 3,
+   "reverse_front": "Paramaribo is the capital of which country?",
+   "reverse_back": "Suriname"
+  },
+  {
+   "front": "Capital of Trinidad and Tobago",
+   "back": "Port of Spain",
+   "tier": 2,
+   "reverse_front": "Port of Spain is the capital of which country?",
+   "reverse_back": "Trinidad and Tobago"
+  },
+  {
+   "front": "Capital of United States",
+   "back": "Washington, D.C.",
+   "tier": 1,
+   "reverse_front": "Washington, D.C. is the capital of which country?",
+   "reverse_back": "United States"
+  },
+  {
+   "front": "Capital of Uruguay",
+   "back": "Montevideo",
+   "tier": 2,
+   "reverse_front": "Montevideo is the capital of which country?",
+   "reverse_back": "Uruguay"
+  },
+  {
+   "front": "Capital of Venezuela",
+   "back": "Caracas",
+   "tier": 1,
+   "reverse_front": "Caracas is the capital of which country?",
+   "reverse_back": "Venezuela"
+  },
+  {
+   "front": "Capital of Australia",
+   "back": "Canberra",
+   "note": "Not Sydney or Melbourne",
+   "tier": 1,
+   "reverse_front": "Canberra is the capital of which country?",
+   "reverse_back": "Australia"
+  },
+  {
+   "front": "Capital of Fiji",
+   "back": "Suva",
+   "tier": 2,
+   "reverse_front": "Suva is the capital of which country?",
+   "reverse_back": "Fiji"
+  },
+  {
+   "front": "Capital of Kiribati",
+   "back": "Tarawa",
+   "note": "South Tarawa",
+   "tier": 3,
+   "reverse_front": "Tarawa is the capital of which country?",
+   "reverse_back": "Kiribati"
+  },
+  {
+   "front": "Capital of Marshall Islands",
+   "back": "Majuro",
+   "tier": 3,
+   "reverse_front": "Majuro is the capital of which country?",
+   "reverse_back": "Marshall Islands"
+  },
+  {
+   "front": "Capital of Micronesia",
+   "back": "Palikir",
+   "tier": 3,
+   "reverse_front": "Palikir is the capital of which country?",
+   "reverse_back": "Micronesia"
+  },
+  {
+   "front": "Capital of Nauru",
+   "back": "Yaren",
+   "note": "No official capital; Yaren is the seat of government",
+   "tier": 3,
+   "reverse_front": "Yaren is the capital of which country?",
+   "reverse_back": "Nauru"
+  },
+  {
+   "front": "Capital of New Zealand",
+   "back": "Wellington",
+   "note": "Not Auckland",
+   "tier": 1,
+   "reverse_front": "Wellington is the capital of which country?",
+   "reverse_back": "New Zealand"
+  },
+  {
+   "front": "Capital of Palau",
+   "back": "Ngerulmud",
+   "tier": 3,
+   "reverse_front": "Ngerulmud is the capital of which country?",
+   "reverse_back": "Palau"
+  },
+  {
+   "front": "Capital of Papua New Guinea",
+   "back": "Port Moresby",
+   "tier": 2,
+   "reverse_front": "Port Moresby is the capital of which country?",
+   "reverse_back": "Papua New Guinea"
+  },
+  {
+   "front": "Capital of Samoa",
+   "back": "Apia",
+   "tier": 3,
+   "reverse_front": "Apia is the capital of which country?",
+   "reverse_back": "Samoa"
+  },
+  {
+   "front": "Capital of Solomon Islands",
+   "back": "Honiara",
+   "tier": 3,
+   "reverse_front": "Honiara is the capital of which country?",
+   "reverse_back": "Solomon Islands"
+  },
+  {
+   "front": "Capital of Tonga",
+   "back": "Nuku'alofa",
+   "tier": 3,
+   "reverse_front": "Nuku'alofa is the capital of which country?",
+   "reverse_back": "Tonga"
+  },
+  {
+   "front": "Capital of Tuvalu",
+   "back": "Funafuti",
+   "tier": 3,
+   "reverse_front": "Funafuti is the capital of which country?",
+   "reverse_back": "Tuvalu"
+  },
+  {
+   "front": "Capital of Vanuatu",
+   "back": "Port Vila",
+   "tier": 3,
+   "reverse_front": "Port Vila is the capital of which country?",
+   "reverse_back": "Vanuatu"
+  }
+ ]
+}

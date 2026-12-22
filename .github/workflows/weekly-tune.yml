@@ -1,0 +1,34 @@
+name: Weekly tuning
+run-name: "Weekly tuning"
+
+# Every Sunday evening Claude reads the week's episode reviews and your ratings, and proposes
+# small changes to podcast/style.md and the knobs in podcast/show.json, within their bounds.
+# They arrive as a pull request: merge to apply, close to reject.
+# Requires: Settings -> Actions -> General -> "Allow GitHub Actions to create and approve pull requests".
+on:
+  schedule:
+    - cron: "41 21 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  tune:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q .
+      - name: Fetch your library (ratings)
+        run: git fetch -q --depth=1 origin library:refs/remotes/origin/library || echo "No library branch yet"
+      - name: Propose tuning
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+        run: trivia-tutor tune

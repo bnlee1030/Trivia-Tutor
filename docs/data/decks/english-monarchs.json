@@ -1,0 +1,325 @@
+{
+ "id": "english-monarchs",
+ "title": "Kings & queens of England",
+ "description": "The line from William the Conqueror to Charles III, with the royal houses and the famous firsts and lasts.",
+ "subject": "history/royalty-and-monarchs",
+ "reverse": false,
+ "group": "Memorize",
+ "cards": [
+  {
+   "front": "First Norman king of England, crowned 1066",
+   "back": "William I (the Conqueror)",
+   "tier": 1
+  },
+  {
+   "front": "English/British monarch after William I (the Conqueror)",
+   "back": "William II (Rufus)",
+   "note": "House of Norman, reigned 1087-1100",
+   "tier": 3
+  },
+  {
+   "front": "English/British monarch after William II (Rufus)",
+   "back": "Henry I",
+   "note": "House of Norman, reigned 1100-1135",
+   "tier": 3
+  },
+  {
+   "front": "English/British monarch after Henry I",
+   "back": "Stephen",
+   "note": "House of Blois, reigned 1135-1154",
+   "tier": 3
+  },
+  {
+   "front": "English/British monarch after Stephen",
+   "back": "Henry II",
+   "note": "House of Plantagenet, reigned 1154-1189",
+   "tier": 2
+  },
+  {
+   "front": "English/British monarch after Henry II",
+   "back": "Richard I (the Lionheart)",
+   "note": "House of Plantagenet, reigned 1189-1199",
+   "tier": 1
+  },
+  {
+   "front": "English/British monarch after Richard I (the Lionheart)",
+   "back": "John",
+   "note": "House of Plantagenet, reigned 1199-1216",
+   "tier": 1
+  },
+  {
+   "front": "English/British monarch after John",
+   "back": "Henry III",
+   "note": "House of Plantagenet, reigned 1216-1272",
+   "tier": 3
+  },
+  {
+   "front": "English/British monarch after Henry III",
+   "back": "Edward I (Longshanks)",
+   "note": "House of Plantagenet, reigned 1272-1307",
+   "tier": 2
+  },
+  {
+   "front": "English/British monarch after Edward I (Longshanks)",
+   "back": "Edward II",
+   "note": "House of Plantagenet, reigned 1307-1327",
+   "tier": 3
+  },
+  {
+   "front": "English/British monarch after Edward II",
+   "back": "Edward III",
+   "note": "House of Plantagenet, reigned 1327-1377",
+   "tier": 2
+  },
+  {
+   "front": "English/British monarch after Edward III",
+   "back": "Richard II",
+   "note": "House of Plantagenet, reigned 1377-1399",
+   "tier": 3
+  },
+  {
+   "front": "English/British monarch after Richard II",
+   "back": "Henry IV",
+   "note": "House of Lancaster, reigned 1399-1413",
+   "tier": 3
+  },
+  {
+   "front": "English/British monarch after Henry IV",
+   "back": "Henry V",
+   "note": "House of Lancaster, reigned 1413-1422",
+   "tier": 2
+  },
+  {
+   "front": "English/British monarch after Henry V",
+   "back": "Henry VI",
+   "note": "House of Lancaster, reigned 1422-1461, 1470-1471",
+   "tier": 3
+  },
+  {
+   "front": "English/British monarch after Henry VI",
+   "back": "Edward IV",
+   "note": "House of York, reigned 1461-1470, 1471-1483",
+   "tier": 3
+  },
+  {
+   "front": "English/British monarch after Edward IV",
+   "back": "Edward V",
+   "note": "House of York, reigned 1483",
+   "tier": 3
+  },
+  {
+   "front": "English/British monarch after Edward V",
+   "back": "Richard III",
+   "note": "House of York, reigned 1483-1485",
+   "tier": 1
+  },
+  {
+   "front": "English/British monarch after Richard III",
+   "back": "Henry VII",
+   "note": "House of Tudor, reigned 1485-1509",
+   "tier": 1
+  },
+  {
+   "front": "English/British monarch after Henry VII",
+   "back": "Henry VIII",
+   "note": "House of Tudor, reigned 1509-1547",
+   "tier": 1
+  },
+  {
+   "front": "English/British monarch after Henry VIII",
+   "back": "Edward VI",
+   "note": "House of Tudor, reigned 1547-1553",
+   "tier": 2
+  },
+  {
+   "front": "English/British monarch after Edward VI",
+   "back": "Mary I",
+   "note": "House of Tudor, reigned 1553-1558",
+   "tier": 1
+  },
+  {
+   "front": "English/British monarch after Mary I",
+   "back": "Elizabeth I",
+   "note": "House of Tudor, reigned 1558-1603",
+   "tier": 1
+  },
+  {
+   "front": "English/British monarch after Elizabeth I",
+   "back": "James I",
+   "note": "House of Stuart, reigned 1603-1625",
+   "tier": 1
+  },
+  {
+   "front": "English/British monarch after James I",
+   "back": "Charles I",
+   "note": "House of Stuart, reigned 1625-1649",
+   "tier": 1
+  },
+  {
+   "front": "English/British monarch after Charles I",
+   "back": "Charles II",
+   "note": "House of Stuart, reigned 1660-1685",
+   "tier": 2
+  },
+  {
+   "front": "English/British monarch after Charles II",
+   "back": "James II",
+   "note": "House of Stuart, reigned 1685-1688",
+   "tier": 2
+  },
+  {
+   "front": "English/British monarch after James II",
+   "back": "William III and Mary II",
+   "note": "House of Stuart (Orange), reigned 1689-1702 (Mary to 1694)",
+   "tier": 2
+  },
+  {
+   "front": "English/British monarch after William III and Mary II",
+   "back": "Anne",
+   "note": "House of Stuart, reigned 1702-1714",
+   "tier": 2
+  },
+  {
+   "front": "English/British monarch after Anne",
+   "back": "George I",
+   "note": "House of Hanover, reigned 1714-1727",
+   "tier": 2
+  },
+  {
+   "front": "English/British monarch after George I",
+   "back": "George II",
+   "note": "House of Hanover, reigned 1727-1760",
+   "tier": 3
+  },
+  {
+   "front": "English/British monarch after George II",
+   "back": "George III",
+   "note": "House of Hanover, reigned 1760-1820",
+   "tier": 1
+  },
+  {
+   "front": "English/British monarch after George III",
+   "back": "George IV",
+   "note": "House of Hanover, reigned 1820-1830",
+   "tier": 3
+  },
+  {
+   "front": "English/British monarch after George IV",
+   "back": "William IV",
+   "note": "House of Hanover, reigned 1830-1837",
+   "tier": 3
+  },
+  {
+   "front": "English/British monarch after William IV",
+   "back": "Victoria",
+   "note": "House of Hanover, reigned 1837-1901",
+   "tier": 1
+  },
+  {
+   "front": "English/British monarch after Victoria",
+   "back": "Edward VII",
+   "note": "House of Saxe-Coburg and Gotha, reigned 1901-1910",
+   "tier": 2
+  },
+  {
+   "front": "English/British monarch after Edward VII",
+   "back": "George V",
+   "note": "House of Windsor, reigned 1910-1936",
+   "tier": 2
+  },
+  {
+   "front": "English/British monarch after George V",
+   "back": "Edward VIII",
+   "note": "House of Windsor, reigned 1936",
+   "tier": 1
+  },
+  {
+   "front": "English/British monarch after Edward VIII",
+   "back": "George VI",
+   "note": "House of Windsor, reigned 1936-1952",
+   "tier": 1
+  },
+  {
+   "front": "English/British monarch after George VI",
+   "back": "Elizabeth II",
+   "note": "House of Windsor, reigned 1952-2022",
+   "tier": 1
+  },
+  {
+   "front": "English/British monarch after Elizabeth II",
+   "back": "Charles III",
+   "note": "House of Windsor, reigned 2022-",
+   "tier": 1
+  },
+  {
+   "front": "First Tudor monarch, victor at Bosworth Field",
+   "back": "Henry VII",
+   "tier": 1
+  },
+  {
+   "front": "Last Tudor monarch, the Virgin Queen",
+   "back": "Elizabeth I",
+   "tier": 1
+  },
+  {
+   "front": "First Stuart king of England, already James VI of Scotland",
+   "back": "James I",
+   "tier": 1
+  },
+  {
+   "front": "Only English monarch to be executed, in 1649",
+   "back": "Charles I",
+   "tier": 1
+  },
+  {
+   "front": "Lord Protector during the Commonwealth (1653-1658)",
+   "back": "Oliver Cromwell",
+   "tier": 1
+  },
+  {
+   "front": "Monarch restored to the throne in 1660",
+   "back": "Charles II",
+   "tier": 2
+  },
+  {
+   "front": "Monarchs installed by the Glorious Revolution of 1688",
+   "back": "William III and Mary II",
+   "tier": 2
+  },
+  {
+   "front": "First Hanoverian king, who spoke little English",
+   "back": "George I",
+   "tier": 2
+  },
+  {
+   "front": "King during the American Revolution",
+   "back": "George III",
+   "tier": 1
+  },
+  {
+   "front": "King who changed the royal house name to Windsor in 1917",
+   "back": "George V",
+   "tier": 2
+  },
+  {
+   "front": "King who abdicated in 1936 to marry Wallis Simpson",
+   "back": "Edward VIII",
+   "tier": 1
+  },
+  {
+   "front": "Last Plantagenet (Yorkist) king, killed at Bosworth",
+   "back": "Richard III",
+   "tier": 1
+  },
+  {
+   "front": "King who sealed Magna Carta in 1215",
+   "back": "John",
+   "tier": 1
+  },
+  {
+   "front": "\"Nine Days' Queen\" in 1553",
+   "back": "Lady Jane Grey",
+   "tier": 2
+  }
+ ]
+}

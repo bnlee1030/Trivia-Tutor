@@ -1,0 +1,256 @@
+{
+ "files": [
+  {
+   "file": "s01.tsv",
+   "bytes": 976514,
+   "rows": 8302,
+   "hash": "5c728cd9915c"
+  },
+  {
+   "file": "s02.tsv",
+   "bytes": 1255699,
+   "rows": 9699,
+   "hash": "fdde800e8b26"
+  },
+  {
+   "file": "s03.tsv",
+   "bytes": 1587388,
+   "rows": 11841,
+   "hash": "de88743f694d"
+  },
+  {
+   "file": "s04.tsv",
+   "bytes": 1673822,
+   "rows": 12448,
+   "hash": "9e19764a1033"
+  },
+  {
+   "file": "s05.tsv",
+   "bytes": 1658585,
+   "rows": 12320,
+   "hash": "92902a9721cc"
+  },
+  {
+   "file": "s06.tsv",
+   "bytes": 1593937,
+   "rows": 11730,
+   "hash": "10dc2381363a"
+  },
+  {
+   "file": "s07.tsv",
+   "bytes": 1700206,
+   "rows": 12646,
+   "hash": "cb61b10b1628"
+  },
+  {
+   "file": "s08.tsv",
+   "bytes": 1550685,
+   "rows": 11580,
+   "hash": "f98a3f5de0d1"
+  },
+  {
+   "file": "s09.tsv",
+   "bytes": 1867222,
+   "rows": 13796,
+   "hash": "1ba00cad40dd"
+  },
+  {
+   "file": "s10.tsv",
+   "bytes": 1857217,
+   "rows": 13858,
+   "hash": "d129f33bd69c"
+  },
+  {
+   "file": "s11.tsv",
+   "bytes": 1753302,
+   "rows": 12882,
+   "hash": "0df25ef70bb3"
+  },
+  {
+   "file": "s12.tsv",
+   "bytes": 1859719,
+   "rows": 13769,
+   "hash": "ee43ac7d1a9c"
+  },
+  {
+   "file": "s13.tsv",
+   "bytes": 1784155,
+   "rows": 12919,
+   "hash": "828c20478b4f"
+  },
+  {
+   "file": "s14.tsv",
+   "bytes": 1776563,
+   "rows": 12855,
+   "hash": "88506ed560df"
+  },
+  {
+   "file": "s15.tsv",
+   "bytes": 1780294,
+   "rows": 13075,
+   "hash": "616ad16ef6e9"
+  },
+  {
+   "file": "s16.tsv",
+   "bytes": 1753599,
+   "rows": 12993,
+   "hash": "8154d5c694af"
+  },
+  {
+   "file": "s17.tsv",
+   "bytes": 1754462,
+   "rows": 12929,
+   "hash": "85f9a31b2509"
+  },
+  {
+   "file": "s18.tsv",
+   "bytes": 1841259,
+   "rows": 13099,
+   "hash": "2a30aa110e42"
+  },
+  {
+   "file": "s19.tsv",
+   "bytes": 1888211,
+   "rows": 13284,
+   "hash": "4bf3b49a8308"
+  },
+  {
+   "file": "s20.tsv",
+   "bytes": 1866757,
+   "rows": 13287,
+   "hash": "b69628898a70"
+  },
+  {
+   "file": "s21.tsv",
+   "bytes": 1937915,
+   "rows": 13541,
+   "hash": "512230868dc6"
+  },
+  {
+   "file": "s22.tsv",
+   "bytes": 1969591,
+   "rows": 13423,
+   "hash": "296212d7c5fc"
+  },
+  {
+   "file": "s23.tsv",
+   "bytes": 1942553,
+   "rows": 13358,
+   "hash": "3074590fb5b7"
+  },
+  {
+   "file": "s24.tsv",
+   "bytes": 1979513,
+   "rows": 13608,
+   "hash": "1811db553ac8"
+  },
+  {
+   "file": "s25.tsv",
+   "bytes": 1976047,
+   "rows": 13622,
+   "hash": "50dc3dacfcb9"
+  },
+  {
+   "file": "s26.tsv",
+   "bytes": 1927932,
+   "rows": 13402,
+   "hash": "57912bfdeca7"
+  },
+  {
+   "file": "s27.tsv",
+   "bytes": 1924084,
+   "rows": 13446,
+   "hash": "3be335e94a1b"
+  },
+  {
+   "file": "s28.tsv",
+   "bytes": 1924989,
+   "rows": 13394,
+   "hash": "0cd243715303"
+  },
+  {
+   "file": "s29.tsv",
+   "bytes": 1927372,
+   "rows": 13472,
+   "hash": "23a20ae40b36"
+  },
+  {
+   "file": "s30.tsv",
+   "bytes": 1958480,
+   "rows": 13472,
+   "hash": "64cbff8637c4"
+  },
+  {
+   "file": "s31.tsv",
+   "bytes": 1928472,
+   "rows": 13319,
+   "hash": "4f24207d910c"
+  },
+  {
+   "file": "s32.tsv",
+   "bytes": 1920566,
+   "rows": 13212,
+   "hash": "1437868d0d05"
+  },
+  {
+   "file": "s33.tsv",
+   "bytes": 1963605,
+   "rows": 13345,
+   "hash": "5bd210773389"
+  },
+  {
+   "file": "s34.tsv",
+   "bytes": 1966696,
+   "rows": 13362,
+   "hash": "8756d2d23937"
+  },
+  {
+   "file": "s35.tsv",
+   "bytes": 1999253,
+   "rows": 13410,
+   "hash": "a9bc256623e0"
+  },
+  {
+   "file": "s36.tsv",
+   "bytes": 1682442,
+   "rows": 11062,
+   "hash": "bda0362fb0ef"
+  },
+  {
+   "file": "s37.tsv",
+   "bytes": 2057103,
+   "rows": 13572,
+   "hash": "40eef6638f75"
+  },
+  {
+   "file": "s38.tsv",
+   "bytes": 2052778,
+   "rows": 13563,
+   "hash": "55bae4dd2019"
+  },
+  {
+   "file": "s39.tsv",
+   "bytes": 2107430,
+   "rows": 13665,
+   "hash": "d68896637271"
+  },
+  {
+   "file": "s40.tsv",
+   "bytes": 2128123,
+   "rows": 13784,
+   "hash": "8b671465b344"
+  },
+  {
+   "file": "s41.tsv",
+   "bytes": 2218974,
+   "rows": 13875,
+   "hash": "b0fce7262c88"
+  },
+  {
+   "file": "s42.tsv",
+   "bytes": 2289116,
+   "rows": 13891,
+   "hash": "a47188010a6d"
+  }
+ ]
+}

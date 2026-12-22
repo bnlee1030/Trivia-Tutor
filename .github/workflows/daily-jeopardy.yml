@@ -1,0 +1,85 @@
+name: Daily episode
+run-name: "Episode: ${{ inputs.game_id && format('Jeopardy! game {0}', inputs.game_id) || inputs.date && format('Jeopardy! {0}', inputs.date) || inputs.format || 'today''s show' }}"
+
+on:
+  schedule:
+    # 11:17 UTC (~6am Eastern), every day, so it's ready for the walk to work. What runs is set by the
+    # schedule in podcast/show.json: by default the Daily Drill (short, free voice) every day.
+    - cron: "17 11 * * *"
+  workflow_dispatch:
+    inputs:
+      format:
+        description: "Which show (leave as scheduled to follow podcast/show.json)"
+        type: choice
+        options: [scheduled, drill, jeopardy, study-hall, weekly-review]
+        default: scheduled
+      date:
+        description: "Air date (YYYY-MM-DD). Leave blank for the latest archived game."
+        required: false
+      game_id:
+        description: "J-Archive game_id (overrides date)"
+        required: false
+      minutes:
+        description: "Target length in minutes"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  episode:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Cache voice models
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/trivia-tutor
+          key: voices-${{ vars.DRILL_TTS || 'piper' }}-${{ vars.DRILL_VOICE || 'default' }}
+      - run: pip install -q ".[voices]"
+      - if: vars.DRILL_TTS == 'kokoro'
+        run: sudo apt-get install -y -qq espeak-ng && pip install -q --extra-index-url https://download.pytorch.org/whl/cpu ".[kokoro]"
+      - name: Fetch your library (flashcard progress, ratings, mailbag)
+        run: git fetch -q --depth=1 origin library:refs/remotes/origin/library || echo "No library branch yet"
+      - name: Make episode
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+          TTS_PROVIDER: ${{ vars.TTS_PROVIDER }}
+          VOICE_A: ${{ vars.VOICE_A }}
+          VOICE_B: ${{ vars.VOICE_B }}
+          HOST_A_NAME: ${{ vars.HOST_A_NAME }}
+          HOST_B_NAME: ${{ vars.HOST_B_NAME }}
+          PODCAST_TITLE: ${{ vars.PODCAST_TITLE }}
+          PODCAST_EMAIL: ${{ vars.PODCAST_EMAIL }}
+          SITE_URL: ${{ vars.SITE_URL }}
+          AUDIO_STORAGE: ${{ vars.AUDIO_STORAGE }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+          OPENAI_TTS_MODEL: ${{ vars.OPENAI_TTS_MODEL }}
+          DRILL_TTS: ${{ vars.DRILL_TTS }}
+          DRILL_VOICE: ${{ vars.DRILL_VOICE }}
+          DRILL_HOOKS: ${{ vars.DRILL_HOOKS }}
+        run: |
+          minutes=()
+          [ -n "${{ inputs.minutes }}" ] && minutes=(--minutes "${{ inputs.minutes }}")
+          if [ -n "${{ inputs.game_id }}" ]; then trivia-tutor jeopardy --game-id "${{ inputs.game_id }}" "${minutes[@]}"
+          elif [ -n "${{ inputs.date }}" ]; then trivia-tutor jeopardy --date "${{ inputs.date }}" "${minutes[@]}"
+          elif [ -n "${{ inputs.format }}" ] && [ "${{ inputs.format }}" != "scheduled" ]; then trivia-tutor daily --format "${{ inputs.format }}" "${minutes[@]}"
+          else trivia-tutor daily "${minutes[@]}"; fi
+      - run: scripts/commit_and_push.sh "New episode" docs podcast/reviews
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: script
+          path: |
+            output/*.txt
+            output/*.json
+          if-no-files-found: ignore

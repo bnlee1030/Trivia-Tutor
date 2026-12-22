@@ -1,0 +1,360 @@
+{
+ "id": "us-state-capitals",
+ "title": "US state capitals",
+ "description": "All 50, with the ones that aren't the state's biggest city in tier 2.",
+ "subject": "geography/us-states",
+ "reverse": true,
+ "group": "Memorize",
+ "cards": [
+  {
+   "front": "Capital of Alabama",
+   "back": "Montgomery",
+   "tier": 2,
+   "reverse_front": "Montgomery is the capital of which state?",
+   "reverse_back": "Alabama"
+  },
+  {
+   "front": "Capital of Alaska",
+   "back": "Juneau",
+   "tier": 2,
+   "reverse_front": "Juneau is the capital of which state?",
+   "reverse_back": "Alaska"
+  },
+  {
+   "front": "Capital of Arizona",
+   "back": "Phoenix",
+   "tier": 1,
+   "reverse_front": "Phoenix is the capital of which state?",
+   "reverse_back": "Arizona"
+  },
+  {
+   "front": "Capital of Arkansas",
+   "back": "Little Rock",
+   "tier": 1,
+   "reverse_front": "Little Rock is the capital of which state?",
+   "reverse_back": "Arkansas"
+  },
+  {
+   "front": "Capital of California",
+   "back": "Sacramento",
+   "tier": 2,
+   "reverse_front": "Sacramento is the capital of which state?",
+   "reverse_back": "California"
+  },
+  {
+   "front": "Capital of Colorado",
+   "back": "Denver",
+   "tier": 1,
+   "reverse_front": "Denver is the capital of which state?",
+   "reverse_back": "Colorado"
+  },
+  {
+   "front": "Capital of Connecticut",
+   "back": "Hartford",
+   "tier": 2,
+   "reverse_front": "Hartford is the capital of which state?",
+   "reverse_back": "Connecticut"
+  },
+  {
+   "front": "Capital of Delaware",
+   "back": "Dover",
+   "tier": 2,
+   "reverse_front": "Dover is the capital of which state?",
+   "reverse_back": "Delaware"
+  },
+  {
+   "front": "Capital of Florida",
+   "back": "Tallahassee",
+   "tier": 2,
+   "reverse_front": "Tallahassee is the capital of which state?",
+   "reverse_back": "Florida"
+  },
+  {
+   "front": "Capital of Georgia",
+   "back": "Atlanta",
+   "tier": 1,
+   "reverse_front": "Atlanta is the capital of which state?",
+   "reverse_back": "Georgia"
+  },
+  {
+   "front": "Capital of Hawaii",
+   "back": "Honolulu",
+   "tier": 1,
+   "reverse_front": "Honolulu is the capital of which state?",
+   "reverse_back": "Hawaii"
+  },
+  {
+   "front": "Capital of Idaho",
+   "back": "Boise",
+   "tier": 1,
+   "reverse_front": "Boise is the capital of which state?",
+   "reverse_back": "Idaho"
+  },
+  {
+   "front": "Capital of Illinois",
+   "back": "Springfield",
+   "tier": 2,
+   "reverse_front": "Springfield is the capital of which state?",
+   "reverse_back": "Illinois"
+  },
+  {
+   "front": "Capital of Indiana",
+   "back": "Indianapolis",
+   "tier": 1,
+   "reverse_front": "Indianapolis is the capital of which state?",
+   "reverse_back": "Indiana"
+  },
+  {
+   "front": "Capital of Iowa",
+   "back": "Des Moines",
+   "tier": 1,
+   "reverse_front": "Des Moines is the capital of which state?",
+   "reverse_back": "Iowa"
+  },
+  {
+   "front": "Capital of Kansas",
+   "back": "Topeka",
+   "tier": 2,
+   "reverse_front": "Topeka is the capital of which state?",
+   "reverse_back": "Kansas"
+  },
+  {
+   "front": "Capital of Kentucky",
+   "back": "Frankfort",
+   "tier": 2,
+   "reverse_front": "Frankfort is the capital of which state?",
+   "reverse_back": "Kentucky"
+  },
+  {
+   "front": "Capital of Louisiana",
+   "back": "Baton Rouge",
+   "tier": 2,
+   "reverse_front": "Baton Rouge is the capital of which state?",
+   "reverse_back": "Louisiana"
+  },
+  {
+   "front": "Capital of Maine",
+   "back": "Augusta",
+   "tier": 2,
+   "reverse_front": "Augusta is the capital of which state?",
+   "reverse_back": "Maine"
+  },
+  {
+   "front": "Capital of Maryland",
+   "back": "Annapolis",
+   "tier": 2,
+   "reverse_front": "Annapolis is the capital of which state?",
+   "reverse_back": "Maryland"
+  },
+  {
+   "front": "Capital of Massachusetts",
+   "back": "Boston",
+   "tier": 1,
+   "reverse_front": "Boston is the capital of which state?",
+   "reverse_back": "Massachusetts"
+  },
+  {
+   "front": "Capital of Michigan",
+   "back": "Lansing",
+   "tier": 2,
+   "reverse_front": "Lansing is the capital of which state?",
+   "reverse_back": "Michigan"
+  },
+  {
+   "front": "Capital of Minnesota",
+   "back": "Saint Paul",
+   "tier": 1,
+   "reverse_front": "Saint Paul is the capital of which state?",
+   "reverse_back": "Minnesota"
+  },
+  {
+   "front": "Capital of Mississippi",
+   "back": "Jackson",
+   "tier": 1,
+   "reverse_front": "Jackson is the capital of which state?",
+   "reverse_back": "Mississippi"
+  },
+  {
+   "front": "Capital of Missouri",
+   "back": "Jefferson City",
+   "tier": 2,
+   "reverse_front": "Jefferson City is the capital of which state?",
+   "reverse_back": "Missouri"
+  },
+  {
+   "front": "Capital of Montana",
+   "back": "Helena",
+   "tier": 2,
+   "reverse_front": "Helena is the capital of which state?",
+   "reverse_back": "Montana"
+  },
+  {
+   "front": "Capital of Nebraska",
+   "back": "Lincoln",
+   "tier": 2,
+   "reverse_front": "Lincoln is the capital of which state?",
+   "reverse_back": "Nebraska"
+  },
+  {
+   "front": "Capital of Nevada",
+   "back": "Carson City",
+   "tier": 2,
+   "reverse_front": "Carson City is the capital of which state?",
+   "reverse_back": "Nevada"
+  },
+  {
+   "front": "Capital of New Hampshire",
+   "back": "Concord",
+   "tier": 2,
+   "reverse_front": "Concord is the capital of which state?",
+   "reverse_back": "New Hampshire"
+  },
+  {
+   "front": "Capital of New Jersey",
+   "back": "Trenton",
+   "tier": 2,
+   "reverse_front": "Trenton is the capital of which state?",
+   "reverse_back": "New Jersey"
+  },
+  {
+   "front": "Capital of New Mexico",
+   "back": "Santa Fe",
+   "tier": 1,
+   "reverse_front": "Santa Fe is the capital of which state?",
+   "reverse_back": "New Mexico"
+  },
+  {
+   "front": "Capital of New York",
+   "back": "Albany",
+   "tier": 2,
+   "reverse_front": "Albany is the capital of which state?",
+   "reverse_back": "New York"
+  },
+  {
+   "front": "Capital of North Carolina",
+   "back": "Raleigh",
+   "tier": 1,
+   "reverse_front": "Raleigh is the capital of which state?",
+   "reverse_back": "North Carolina"
+  },
+  {
+   "front": "Capital of North Dakota",
+   "back": "Bismarck",
+   "tier": 2,
+   "reverse_front": "Bismarck is the capital of which state?",
+   "reverse_back": "North Dakota"
+  },
+  {
+   "front": "Capital of Ohio",
+   "back": "Columbus",
+   "tier": 1,
+   "reverse_front": "Columbus is the capital of which state?",
+   "reverse_back": "Ohio"
+  },
+  {
+   "front": "Capital of Oklahoma",
+   "back": "Oklahoma City",
+   "tier": 1,
+   "reverse_front": "Oklahoma City is the capital of which state?",
+   "reverse_back": "Oklahoma"
+  },
+  {
+   "front": "Capital of Oregon",
+   "back": "Salem",
+   "tier": 2,
+   "reverse_front": "Salem is the capital of which state?",
+   "reverse_back": "Oregon"
+  },
+  {
+   "front": "Capital of Pennsylvania",
+   "back": "Harrisburg",
+   "tier": 2,
+   "reverse_front": "Harrisburg is the capital of which state?",
+   "reverse_back": "Pennsylvania"
+  },
+  {
+   "front": "Capital of Rhode Island",
+   "back": "Providence",
+   "tier": 1,
+   "reverse_front": "Providence is the capital of which state?",
+   "reverse_back": "Rhode Island"
+  },
+  {
+   "front": "Capital of South Carolina",
+   "back": "Columbia",
+   "tier": 2,
+   "reverse_front": "Columbia is the capital of which state?",
+   "reverse_back": "South Carolina"
+  },
+  {
+   "front": "Capital of South Dakota",
+   "back": "Pierre",
+   "tier": 2,
+   "reverse_front": "Pierre is the capital of which state?",
+   "reverse_back": "South Dakota"
+  },
+  {
+   "front": "Capital of Tennessee",
+   "back": "Nashville",
+   "tier": 1,
+   "reverse_front": "Nashville is the capital of which state?",
+   "reverse_back": "Tennessee"
+  },
+  {
+   "front": "Capital of Texas",
+   "back": "Austin",
+   "tier": 1,
+   "reverse_front": "Austin is the capital of which state?",
+   "reverse_back": "Texas"
+  },
+  {
+   "front": "Capital of Utah",
+   "back": "Salt Lake City",
+   "tier": 1,
+   "reverse_front": "Salt Lake City is the capital of which state?",
+   "reverse_back": "Utah"
+  },
+  {
+   "front": "Capital of Vermont",
+   "back": "Montpelier",
+   "tier": 2,
+   "reverse_front": "Montpelier is the capital of which state?",
+   "reverse_back": "Vermont"
+  },
+  {
+   "front": "Capital of Virginia",
+   "back": "Richmond",
+   "tier": 1,
+   "reverse_front": "Richmond is the capital of which state?",
+   "reverse_back": "Virginia"
+  },
+  {
+   "front": "Capital of Washington",
+   "back": "Olympia",
+   "tier": 2,
+   "reverse_front": "Olympia is the capital of which state?",
+   "reverse_back": "Washington"
+  },
+  {
+   "front": "Capital of West Virginia",
+   "back": "Charleston",
+   "tier": 2,
+   "reverse_front": "Charleston is the capital of which state?",
+   "reverse_back": "West Virginia"
+  },
+  {
+   "front": "Capital of Wisconsin",
+   "back": "Madison",
+   "tier": 2,
+   "reverse_front": "Madison is the capital of which state?",
+   "reverse_back": "Wisconsin"
+  },
+  {
+   "front": "Capital of Wyoming",
+   "back": "Cheyenne",
+   "tier": 1,
+   "reverse_front": "Cheyenne is the capital of which state?",
+   "reverse_back": "Wyoming"
+  }
+ ]
+}

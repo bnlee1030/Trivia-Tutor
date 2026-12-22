@@ -1,0 +1,72 @@
+name: Topic episode
+run-name: "Topic episode: ${{ inputs.topic }}"
+
+# Started from the app, or from the Actions tab: Actions -> Topic episode -> Run workflow.
+on:
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "What should the hosts teach you? e.g. 'The Office (US TV show)' or 'Cassowary'"
+        required: true
+      context:
+        description: "Optional: where it sits, e.g. 'Science & Nature > Birds'"
+        required: false
+      topic_id:
+        description: "Optional: study-guide topic id, e.g. history/royalty-and-monarchs"
+        required: false
+      minutes:
+        description: "Target length in minutes"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  episode:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q .
+      - name: Fetch your library (flashcard progress, ratings, mailbag)
+        run: git fetch -q --depth=1 origin library:refs/remotes/origin/library || echo "No library branch yet"
+      - name: Make episode
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+          TTS_PROVIDER: ${{ vars.TTS_PROVIDER }}
+          VOICE_A: ${{ vars.VOICE_A }}
+          VOICE_B: ${{ vars.VOICE_B }}
+          HOST_A_NAME: ${{ vars.HOST_A_NAME }}
+          HOST_B_NAME: ${{ vars.HOST_B_NAME }}
+          PODCAST_TITLE: ${{ vars.PODCAST_TITLE }}
+          PODCAST_EMAIL: ${{ vars.PODCAST_EMAIL }}
+          SITE_URL: ${{ vars.SITE_URL }}
+          AUDIO_STORAGE: ${{ vars.AUDIO_STORAGE }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+          OPENAI_TTS_MODEL: ${{ vars.OPENAI_TTS_MODEL }}
+          TOPIC: ${{ inputs.topic }}
+          CONTEXT: ${{ inputs.context }}
+          TOPIC_ID: ${{ inputs.topic_id }}
+        run: |
+          args=(topic)
+          [ -n "${{ inputs.minutes }}" ] && args+=(--minutes "${{ inputs.minutes }}")
+          [ -n "$CONTEXT" ] && args+=(--context "$CONTEXT")
+          [ -n "$TOPIC_ID" ] && args+=(--topic-id "$TOPIC_ID")
+          trivia-tutor "${args[@]}" "$TOPIC"
+      - run: scripts/commit_and_push.sh "New topic episode" docs podcast/reviews
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: script
+          path: |
+            output/*.txt
+            output/*.json
+          if-no-files-found: ignore
