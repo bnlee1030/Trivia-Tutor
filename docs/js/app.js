@@ -589,6 +589,54 @@ const routes = [
   [/^#\/review\/(.+)$/, (m, t) => [learn.reviewView(decodeURIComponent(m[1])), () => learn.reviewMount(t, () => t === renderToken)], "practice"],
 ];
 
+// ---- going back. An installed app has no browser button, so every screen below a tab gets its own.
+
+const TABS = /^#\/(learn|abridged|pop|practice|jeopardy|listen)?$/;
+const trail = [{ hash: location.hash || "#/", y: 0 }]; // screens opened since the app started, and how far down each was
+let returnTo = 0;
+history.scrollRestoration = "manual";
+
+function moved() {
+  const hash = location.hash || "#/";
+  returnTo = 0;
+  if (trail.at(-2)?.hash === hash) {
+    trail.pop();
+    returnTo = trail.at(-1).y;
+  } else if (trail.at(-1).hash !== hash) {
+    trail.push({ hash, y: 0 });
+  }
+  render();
+}
+
+// Note how far down this screen is before leaving it. A link to the screen we just came from counts as
+// going back, so Back never bounces between the same two screens.
+document.addEventListener("click", (e) => {
+  trail.at(-1).y = window.scrollY;
+  const link = e.target.closest?.('a[href^="#"]');
+  if (link && trail.at(-2)?.hash === link.hash) { e.preventDefault(); history.back(); }
+}, true);
+
+function addBack(hash, tab) {
+  if (TABS.test(hash)) return;
+  let bar = $(".crumbs", view);
+  if (!bar) {
+    bar = document.createElement("div");
+    bar.className = "crumbs";
+    view.prepend(bar);
+  }
+  // Opened straight from a link, there's nothing to go back to: go up a level instead.
+  const up = $$("a", bar).at(-1)?.getAttribute("href") || (tab === "settings" ? "#/" : `#/${tab}`);
+  if (/^Back to/.test(bar.textContent.trim())) bar.textContent = "";
+  else if (!bar.classList.contains("row")) bar.innerHTML = `<span>${bar.innerHTML}</span>`;
+  bar.classList.add("has-back");
+  bar.insertAdjacentHTML("afterbegin", `<button class="go-back"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4M10 6l-6 6 6 6"/></svg>Back</button>`);
+  $(".go-back", bar).addEventListener("click", () => {
+    if (trail.length > 1) return history.back();
+    trail[0] = { hash: up, y: 0 };
+    location.replace(up);
+  });
+}
+
 async function render() {
   const token = ++renderToken;
   const hash = location.hash || "#/";
@@ -601,10 +649,17 @@ async function render() {
       const html = await htmlP;
       if (token !== renderToken) return;
       view.innerHTML = html;
-      window.scrollTo(0, 0);
+      addBack(hash, tab);
+      const y = returnTo;
+      returnTo = 0;
+      window.scrollTo(0, y);
       await mount?.(token);
+      if (y && token === renderToken && window.scrollY < y) window.scrollTo(0, y); // lists drawn after the page
     } catch (err) {
-      if (token === renderToken) view.innerHTML = `<p class="error">${esc(err.message)}</p>`;
+      if (token === renderToken) {
+        view.innerHTML = `<p class="error">${esc(err.message)}</p>`;
+        addBack(hash, tab);
+      }
       console.error(err);
     }
     return;
@@ -612,7 +667,7 @@ async function render() {
   location.hash = "#/";
 }
 
-window.addEventListener("hashchange", render);
+window.addEventListener("hashchange", moved);
 learn.startSync();
 render();
 

@@ -82,7 +82,7 @@ export function findShows(shows, { q = "", letter = "A", kind = -1 } = {}) {
 export async function azView() {
   const { kinds } = await index();
   return `
-    <div class="crumbs row between"><span><a href="#/abridged">Abridged</a>, Television</span><span id="az-count"></span></div>
+    <div class="crumbs row between"><span><a href="#/abridged">Abridged</a></span><span id="az-count"></span></div>
     <input id="az-q" type="search" class="filter" placeholder="A show, an actor or a character" aria-label="Find a show" autocomplete="off" value="${esc(at.q)}">
     <div class="kinds">${["All", ...kinds].map((k, i) => `<button data-kind="${i - 1}">${esc(k)}</button>`).join("")}</div>
     <div class="letters">${[..."#ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((l) => `<button data-letter="${l}">${l}</button>`).join("")}</div>
@@ -129,7 +129,7 @@ export async function showView(id) {
   const quick = minutes(s.quick), deep = minutes(s.deep);
   const quizBtn = `<a class="btn primary wide" data-quiz href="${quizHref("show:" + id)}">Quiz me on ${s.clues.length} real clues</a>`;
   return `
-    <div class="crumbs row between"><span><a href="#/abridged">Abridged</a>, Television</span><span>${quick} min, or ${quick + deep} in full</span></div>
+    <div class="crumbs row between"><span><a href="#/abridged">Abridged</a></span><span>${quick} min, or ${quick + deep} in full</span></div>
     <article class="paper">
       <header class="cover ${look.color}"><h1>${inline(s.title)}</h1><p>${esc(s.about)}${/since \d{4}\.|everything after/.test(s.about) ? "" : " This gives away the ending."}</p>${showIcon(look)}</header>
       <div class="overview">${overviewHTML(s.quick)}<p class="checked">${esc(s.checked)}</p>${quizBtn}</div>
