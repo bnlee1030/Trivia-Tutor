@@ -586,6 +586,14 @@
     {
      "id": "people-and-culture/newspapers-magazines-and-media",
      "name": "Newspapers, Magazines & Media"
+    },
+    {
+     "id": "people-and-culture/colleges-and-education",
+     "name": "Colleges & Education"
+    },
+    {
+     "id": "people-and-culture/philosophy-and-psychology",
+     "name": "Philosophy & Psychology"
     }
    ]
   },

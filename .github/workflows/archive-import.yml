@@ -3,7 +3,7 @@ run-name: "Archive import"
 
 # One-time history load. Imports dataset files committed under imports/ and/or downloaded from
 # the links given below (or none, if the archive is already in the repo), fills the gap to today
-# from J-Archive, then sorts categories into topics, builds the study guide (with Pavlovs) and
+# from J-Archive, then sorts clues into topics, builds the study guide (with Pavlovs) and
 # writes a Claude study guide for every topic.
 on:
   workflow_dispatch:
@@ -36,7 +36,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -q .
+      - run: pip install -q '.[sort]'
       - name: Download dataset links
         env:
           URLS: ${{ inputs.urls }}
@@ -64,9 +64,8 @@ jobs:
         if: inputs.fill_gaps
         run: trivia-tutor archive sync --backfill --max-games 3000 --minutes 120
       - run: scripts/commit_and_push.sh "Fill archive gaps" docs/data
-      - name: Sort categories into topics
-        if: env.HAS_KEY == 'true'
-        run: trivia-tutor archive classify --wait 150
+      - name: Sort clues into topics (free)
+        run: trivia-tutor archive sort
       - name: Build study guide and Pavlovs
         run: trivia-tutor archive stats
       - run: scripts/commit_and_push.sh "Build study guide" docs/data

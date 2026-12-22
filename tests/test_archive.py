@@ -1,9 +1,8 @@
 import json
-from types import SimpleNamespace
 
 import pytest
 
-from trivia_tutor import analyze, archive, jarchive
+from trivia_tutor import analyze, archive, jarchive, sorter
 from trivia_tutor.jarchive import Category, Clue, Game
 
 
@@ -29,7 +28,6 @@ def fake_site(tmp_path, monkeypatch):
     monkeypatch.setattr(archive, "REQUEST_DELAY_S", 0)
     monkeypatch.setattr(analyze, "DATA", data)
     monkeypatch.setattr(analyze, "CATEGORY_TOPICS_JSON", data / "category_topics.json")
-    monkeypatch.setattr(analyze, "STATE_JSON", data / "classify_state.json")
     monkeypatch.setattr(analyze, "STATS_DIR", data / "stats")
 
     games = {
@@ -82,34 +80,27 @@ def test_norm_answer():
     assert analyze.display_answer("(Abraham) Lincoln") == "Lincoln"
 
 
-def test_classify_batch_roundtrip(fake_site, monkeypatch):
+def test_sort_archive(fake_site):
     archive.sync(max_games=10)
-    submitted = {}
-
-    class Batches:
-        def create(self, requests):
-            submitted["requests"] = requests
-            return SimpleNamespace(id="b1")
-
-        def retrieve(self, bid):
-            return SimpleNamespace(id=bid, processing_status="ended")
-
-        def results(self, bid):
-            req = submitted["requests"][0]
-            prompt = req["params"]["messages"][0]["content"]
-            names = [line.split(". ", 1)[1].split(" (sample")[0] for line in prompt.splitlines() if line[:1].isdigit()]
-            topic = {"ROYALS": "history/royalty-and-monarchs", "KINGS & QUEENS": "history/royalty-and-monarchs",
-                     "BIRDS": "science-and-nature/birds"}
-            text = json.dumps({"results": [{"n": i, "topic": topic[n]} for i, n in enumerate(names)]})
-            msg = SimpleNamespace(content=[SimpleNamespace(type="text", text=text)])
-            return [SimpleNamespace(custom_id=req["custom_id"], result=SimpleNamespace(type="succeeded", message=msg))]
-
-    fake = SimpleNamespace(messages=SimpleNamespace(batches=Batches()))
-    monkeypatch.setattr(analyze.anthropic, "Anthropic", lambda: fake)
-    from trivia_tutor.config import Settings
-
-    assert "submitted batch b1" in analyze.classify(Settings())
-    assert "1 succeeded" in analyze.classify(Settings())
-    assert "nothing to do" in analyze.classify(Settings())
+    (fake_site / "taxonomy.json").write_text("{}")
+    sorter.sort_archive()
+    topics = sorter.load_topics()
+    by_clue = {r.clue: t for r, t in zip(archive.iter_rows(), topics)}
+    assert by_clue["Largest living bird"] == "science-and-nature/birds"
+    assert by_clue["Henry VIII's last wife"] == "history/royalty-and-monarchs"
     mapping = json.loads((fake_site / "category_topics.json").read_text())
     assert mapping["BIRDS"] == "science-and-nature/birds"
+    # A season file that has changed since the sort makes the sort stale, not silently misaligned.
+    p = fake_site / "archive" / "s11.tsv"
+    p.write_text(p.read_text() + p.read_text().splitlines()[0] + "\n")
+    assert sorter.load_topics() is None
+
+
+def test_seed_rules():
+    ids = set(analyze.subtopics())
+    assert all(t in ids or t.endswith("/*") for t, _ in sorter.SEEDS)
+    for cat, topic in {"WORLD CAPITALS": "geography/world-capitals", "STATE CAPITALS": "geography/us-states",
+                       "THE OLD TESTAMENT": "religion-and-mythology/the-bible", "STAR WARS": "", "POTPOURRI": "",
+                       "SHAKESPEAREAN CHARACTERS": "literature/shakespeare", "SCIENCE": "science-and-nature/*",
+                       "BEFORE & AFTER": sorter.WORDPLAY, "KINGS & QUEENS": "history/royalty-and-monarchs"}.items():
+        assert sorter.seed_topic(cat) == topic, cat

@@ -14,7 +14,7 @@ Episodes (each one: script -> fact-check -> audio with music, pauses, captions, 
 The archive and study guide:
     trivia-tutor archive import ~/Downloads/jeopardy.zip   # one-time history load from a dataset
     trivia-tutor archive sync                   # pick up new games from J-Archive (add --backfill for gaps)
-    trivia-tutor archive classify               # sort category names into topics (Claude batch)
+    trivia-tutor archive sort                   # sort every clue into a topic (free, about a minute)
     trivia-tutor archive stats                  # rebuild the study-guide data, including Pavlovs
     trivia-tutor archive guides                 # Claude-written study guide per topic (batch)
     trivia-tutor archive search cassowary
@@ -31,7 +31,7 @@ import time
 from datetime import date, datetime, timezone
 from pathlib import Path
 
-from . import analyze, archive, drill, feed, importer, jarchive, podcast, quality
+from . import analyze, archive, drill, feed, importer, jarchive, podcast, quality, sorter
 from . import show as showmod
 from .config import Settings
 
@@ -159,11 +159,12 @@ def cmd_archive(s: Settings, args) -> int:
             return 2
         result = importer.import_records(importer.read_records(Path(q) for q in args.query))
         print(json.dumps(result, indent=1))
-    elif args.action in ("classify", "guides"):
-        step = analyze.classify if args.action == "classify" else analyze.guides
+    elif args.action == "sort":
+        print(sorter.sort_archive())
+    elif args.action == "guides":
         deadline = time.monotonic() + args.wait * 60
         while True:
-            msg = step(s)
+            msg = analyze.guides(s)
             print(msg, flush=True)
             if "nothing to do" in msg or time.monotonic() > deadline:
                 break
@@ -221,11 +222,11 @@ def main(argv: list[str] | None = None) -> int:
     tu.add_argument("--no-pr", action="store_true", help="write the changes locally instead of opening a pull request")
 
     a = sub.add_parser("archive", help="build and analyze the local J-Archive copy")
-    a.add_argument("action", choices=["import", "sync", "classify", "stats", "guides", "search"])
+    a.add_argument("action", choices=["import", "sync", "sort", "stats", "guides", "search"])
     a.add_argument("query", nargs="*")
     a.add_argument("--max-games", type=int, default=300)
     a.add_argument("--backfill", action="store_true", help="sync: check every season, not just the latest two")
-    a.add_argument("--wait", type=float, default=0, help="classify/guides: keep going up to this many minutes until done")
+    a.add_argument("--wait", type=float, default=0, help="guides: keep going up to this many minutes until done")
     a.add_argument("--minutes", type=float, default=40, help="time budget for sync")
     a.add_argument("--limit", type=int, default=25)
 

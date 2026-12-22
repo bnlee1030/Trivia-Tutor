@@ -1,13 +1,13 @@
 """Turn the clue archive into a study guide.
 
-1. classify      Claude sorts every distinct category name into the topic taxonomy (docs/data/taxonomy.json).
-2. build_stats   Counts everything and writes JSON for the app under docs/data/stats/, including
+1. build_stats   Counts everything and writes JSON for the app under docs/data/stats/, including
                  "Pavlovs": clue words that reliably point to one answer (Mercutio -> Romeo and Juliet).
-3. guides        Claude writes a study guide per topic from those stats (docs/data/stats/guides/).
+                 Each clue's topic comes from sorter.py.
+2. guides        Claude writes a study guide per topic from those stats (docs/data/stats/guides/).
 
-Steps 1 and 3 use the Message Batches API (half price, asynchronous). Each call advances the job one
-step: submit a batch, or collect it once it has finished. So a scheduled workflow can just call them
-every run, and they only ever send work that hasn't been done yet.
+Step 2 uses the Message Batches API (half price, asynchronous). Each call advances the job one step:
+submit a batch, or collect it once it has finished. So a scheduled workflow can just call it every
+run, and it only ever sends work that hasn't been done yet.
 """
 
 from __future__ import annotations
@@ -22,16 +22,14 @@ from typing import Callable
 
 import anthropic
 
-from . import archive
+from . import archive, sorter
 from .config import Settings
 
 DATA = archive.DATA_DIR
 TAXONOMY_JSON = DATA / "taxonomy.json"
 CATEGORY_TOPICS_JSON = DATA / "category_topics.json"
-STATE_JSON = DATA / "classify_state.json"
 STATS_DIR = DATA / "stats"
 
-BATCH_SIZE = 100  # category names per classification request
 RECENT_SEASONS = 10
 MIN_ANSWER_COUNT = 4  # answers asked fewer times than this don't get Pavlovs
 GUIDE_MIN_CLUES = 30
@@ -55,8 +53,7 @@ def topic_file(tid: str) -> str:
     return tid.replace("/", "--")
 
 
-def norm_category(name: str) -> str:
-    return re.sub(r"\s+", " ", name.strip().upper())
+norm_category = sorter.norm_category
 
 
 _ARTICLE = re.compile(r"^(the|a|an)\s+", re.I)
@@ -184,91 +181,7 @@ def _batch_step(client, state_path, build: Callable[[], tuple[list[dict], dict]]
     return f"{label}: submitted batch {batch.id} with {len(requests)} requests"
 
 
-# ------------------------------------------------------------------ 1. classification
-
-
-def _category_samples() -> dict[str, list[str]]:
-    samples: dict[str, list[str]] = defaultdict(list)
-    for r in archive.iter_rows():
-        key = norm_category(r.category)
-        if len(samples[key]) < 3 and r.answer:
-            samples[key].append(r.answer)
-    return samples
-
-
-def _classify_prompt(items: list[tuple[str, list[str]]], topic_ids: list[str]) -> str:
-    lines = "\n".join(f"{i}. {name} (sample answers: {'; '.join(ans)})" for i, (name, ans) in enumerate(items))
-    return f"""Sort these Jeopardy! category names into trivia topics. The sample answers show what each category was really about; use them, because many category names are puns.
-
-Topic ids:
-{chr(10).join(topic_ids)}
-
-Rules:
-- Pick the single best topic id for each category, based on the subject matter of its answers.
-- Pure wordplay categories (rhymes, anagrams, "before & after", letter games) go to words-and-language/wordplay-and-puns or words-and-language/rhymes-and-letter-games, unless the answers clearly share one subject.
-- Use other/miscellaneous only as a last resort.
-
-Categories:
-{lines}
-
-Return one entry per category, using the category's number."""
-
-
-def _classify_schema(topic_ids: list[str]) -> dict:
-    return {
-        "type": "object",
-        "properties": {
-            "results": {
-                "type": "array",
-                "items": {
-                    "type": "object",
-                    "properties": {"n": {"type": "integer"}, "topic": {"type": "string", "enum": topic_ids}},
-                    "required": ["n", "topic"],
-                    "additionalProperties": False,
-                },
-            }
-        },
-        "required": ["results"],
-        "additionalProperties": False,
-    }
-
-
-def classify(s: Settings, max_new: int = 60000) -> str:
-    client = anthropic.Anthropic()
-    topic_ids = list(subtopics())
-    mapping: dict[str, str] = _load(CATEGORY_TOPICS_JSON, {})
-
-    def build():
-        samples = _category_samples()
-        todo = [name for name in samples if name not in mapping][:max_new]
-        chunks = {f"c{i // BATCH_SIZE}": todo[i:i + BATCH_SIZE] for i in range(0, len(todo), BATCH_SIZE)}
-        requests = [{
-            "custom_id": cid,
-            "params": {
-                "model": s.claude_model,
-                "max_tokens": 16000,
-                "output_config": {"effort": "low", "format": {"type": "json_schema", "schema": _classify_schema(topic_ids)}},
-                "messages": [{"role": "user", "content": _classify_prompt([(n, samples[n]) for n in names], topic_ids)}],
-            },
-        } for cid, names in chunks.items()]
-        return requests, {"chunks": chunks}
-
-    def apply(cid, text, meta):
-        names = meta["chunks"].get(cid, [])
-        try:
-            for item in json.loads(text)["results"]:
-                if 0 <= item["n"] < len(names) and item["topic"] in topic_ids:
-                    mapping[names[item["n"]]] = item["topic"]
-        except (json.JSONDecodeError, KeyError, TypeError):
-            return False
-        _save(CATEGORY_TOPICS_JSON, mapping, compact=True)
-        return True
-
-    msg = _batch_step(client, STATE_JSON, build, apply, "classify")
-    return f"{msg} ({len(mapping)} categories classified so far)"
-
-
-# ------------------------------------------------------------------ 2. statistics
+# ------------------------------------------------------------------ 1. statistics
 
 
 def _sample(r: archive.Row) -> list:
@@ -281,7 +194,10 @@ def build_stats() -> dict:
     rows = list(archive.iter_rows())
     if not rows:
         return {}
-    rows.sort(key=lambda r: r.air_date, reverse=True)  # newest first so examples are recent
+    # Topic per clue; if the sort is missing or older than the archive, fall back to the category's usual topic.
+    clue_topics = sorter.load_topics() or [mapping.get(norm_category(r.category), "") for r in rows]
+    tagged = sorted(zip(rows, clue_topics), key=lambda rt: rt[0].air_date, reverse=True)  # newest first so examples are recent
+    rows = [r for r, _ in tagged]
     latest_season = rows[0].season
     recent_from = latest_season - RECENT_SEASONS + 1
 
@@ -299,11 +215,10 @@ def build_stats() -> dict:
     pairs: list[tuple[str, str]] = []
     games = set()
 
-    for r in rows:
+    for r, topic in tagged:
         games.add(r.game_id)
         recent = r.season >= recent_from
         cat = norm_category(r.category)
-        topic = mapping.get(cat, "")
         cat_count[cat] += 1
         cat_recent[cat] += recent
         span = cat_span.setdefault(cat, [r.air_date, r.air_date])
@@ -399,7 +314,7 @@ def build_stats() -> dict:
     return overview
 
 
-# ------------------------------------------------------------------ 3. topic study guides
+# ------------------------------------------------------------------ 2. topic study guides
 
 GUIDES_DIR = STATS_DIR / "guides"
 GUIDES_STATE = DATA / "guides_state.json"

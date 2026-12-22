@@ -1,7 +1,7 @@
 name: Archive sync
 run-name: "Archive sync"
 
-# Daily: add new games from J-Archive, sort any new categories into topics, rebuild the study guide.
+# Daily: add new games from J-Archive, sort them into topics, rebuild the study guide.
 # Runs before the morning Jeopardy! episode. Use "backfill" to fill older gaps.
 on:
   schedule:
@@ -37,12 +37,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -q .
+      - run: pip install -q '.[sort]'
       - name: Download new games from J-Archive
         run: trivia-tutor archive sync --max-games "${{ inputs.max_games || '400' }}" --minutes 35 ${{ inputs.backfill && '--backfill' || '' }}
-      - name: Sort new categories into topics
-        if: env.HAS_KEY == 'true'
-        run: trivia-tutor archive classify --wait 20
+      - name: Sort clues into topics (free)
+        run: trivia-tutor archive sort
       - name: Rebuild study guide
         run: trivia-tutor archive stats
       - name: Refresh topic study guides that are out of date
