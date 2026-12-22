@@ -41,6 +41,7 @@ related: Hamlet; Gertrude
 about: Queen in *Hamlet*
 related: Hamlet; Claudius; Ophelia
 not: Ederle|Stein|swam|Toklas|Whitney|Berg|Lawrence|Channel
+namesake: yes
 
 **Hamlet's mother**, who married her dead husband's brother, **Claudius**, less than two months after the funeral. "**Frailty**, thy name is woman," says her son, and "the funeral **baked meats** did coldly furnish forth the marriage tables."
 Watching the play within the play, she says, **"The lady doth protest too much, methinks."** She describes Ophelia's drowning. She dies when she drinks to Hamlet from a cup that Claudius has **poisoned** for him. **Glenn Close** and Julie Christie have played her on film. John Updike's novel ***Gertrude and Claudius*** tells her side.
@@ -267,6 +268,7 @@ The king's **jester**, and the only one who can tell Lear the truth and get away
 # Gloucester
 about: Character in *King Lear*, and a royal title
 related: King Lear; Richard III
+namesake: yes
 
 In *King Lear*, the old **Earl** of Gloucester believes his bad son, **Edmund**, and turns on his good one, **Edgar**. For helping Lear, he has his **eyes gouged out** by Cornwall: "Out, **vile jelly!**" Edgar, in disguise, leads him to what he says is the cliff at **Dover**, and saves him from suicide by a trick. He says that he **"stumbled when I saw"**.
 **Richard III** is Duke of Gloucester when his play begins. The one in **Massachusetts** is a fishing port, the setting of Kipling's *Captains Courageous* and of *The Perfect Storm*.

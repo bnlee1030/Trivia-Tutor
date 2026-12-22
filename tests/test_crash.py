@@ -41,10 +41,17 @@ def test_every_lesson_with_pages_is_complete():
         assert {p["term"] for p in pages} <= set(lessons[lesson_id].terms)
         assert {analyze.norm_answer(t) for t in counted} <= set(index["lessons"][lesson_id])
         assert all(index["lessons"][lesson_id][analyze.norm_answer(p["term"])] == p["id"] for p in pages)
+    filtered = {p["id"] for pages in crash.load().values() for p in pages if "only" in p or "not" in p}
     for page_id, title in index["titles"].items():
         page = json.loads((DATA / "crash" / "pages" / f"{page_id}.json").read_text(encoding="utf-8"))
         assert re.fullmatch(r"[a-z0-9-]+", page_id) and page["title"] == title
-        assert page["clues"], f"{title} has no clues"
+        assert page["clues"] or page_id in filtered, f"{title} has no clues"
         dates = [c[2] for c in page["clues"]]
         assert dates == sorted(dates, reverse=True)
         assert all(to in index["titles"] and to != page_id for to, _ in page["related"])
+
+
+def test_a_common_first_name_links_only_between_related_pages():
+    def links(x):
+        return json.loads((DATA / "crash" / "pages" / f"{x}.json").read_text(encoding="utf-8"))["links"].values()
+    assert "gertrude" in links("hamlet") and "gertrude" not in links("sons-and-lovers")

@@ -14,7 +14,7 @@ from .abridged import curl
 
 SRC = archive.ROOT / "crash"
 OUT = archive.ROOT / "docs" / "data" / "crash"
-HEADERS = {"id", "title", "about", "related", "only", "not", "nolink"}
+HEADERS = {"id", "title", "about", "related", "only", "not", "nolink", "namesake"}
 
 
 def slug(text: str) -> str:
@@ -109,8 +109,8 @@ def build() -> dict:
             t = t.replace("*", "")
             keys[norm(t)] = keys.get(norm(t), False) or not t.islower()
         links = {k: near[k] for k, name in sorted(keys.items()) if k in near and k not in skip and near[k] != x
-                 # "cat" or "a train" in bold is mostly just a word, so those link only between related pages
-                 and (name or near[k] in related or norm(by_id[near[k]]["term"]) in {norm(t) for t in p["related"]}
+                 # "cat" or "a train" in bold is mostly just a word, and Gertrude is lots of people, so those link only between related pages
+                 and (name and "namesake" not in by_id[near[k]] or near[k] in related or norm(by_id[near[k]]["term"]) in {norm(t) for t in p["related"]}
                       or norm(p["term"]) in {norm(t) for t in by_id[near[k]]["related"]})}
         mine = sorted((rows[i] for i in clues[x]), key=lambda r: (r.air_date, r.clue), reverse=True)
         n_clues += len(mine)
