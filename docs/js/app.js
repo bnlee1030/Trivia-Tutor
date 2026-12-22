@@ -12,6 +12,7 @@ import * as decks from "./decks.js";
 import * as trainer from "./trainer.js";
 import * as pop from "./pop.js";
 import * as abridged from "./abridged.js";
+import * as crash from "./crash.js";
 
 const view = $("#view");
 let renderToken = 0;
@@ -579,6 +580,7 @@ const routes = [
   [/^#\/abridged$/, () => [abridged.shelfView(), null], "learn"],
   [/^#\/shows$/, () => [abridged.azView(), abridged.azMount], "learn"],
   [/^#\/show\/(.+)$/, (m) => [abridged.showView(decodeURIComponent(m[1])), abridged.showMount], "learn"],
+  [/^#\/term\/(.+)$/, (m) => [crash.termView(decodeURIComponent(m[1])), crash.termMount], "learn"],
   [/^#\/lesson\/(.+)$/, (m, t) => { const id = decodeURIComponent(m[1]); return [train.lessonView(id), () => train.lessonMount(id, t, () => t === renderToken)]; }, "learn"],
   [/^#\/practice$/, (m, t) => [learn.learnView(), () => learn.learnMount(t, render)], "practice"],
   [/^#\/quiz\/(.+)$/, (m, t) => [train.quizView(decodeURIComponent(m[1])), () => train.quizMount(t, () => t === renderToken, render)], "practice"],

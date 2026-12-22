@@ -14,6 +14,7 @@ import hashlib
 import json
 import re
 import shutil
+import unicodedata
 from collections import Counter, defaultdict
 from dataclasses import dataclass, field
 
@@ -118,6 +119,55 @@ class Matcher:
         return surname if surname and surname[:1].isupper() and len(words) <= 3 and len(words[-1]) > 4 else None
 
 
+RANKS = set("president king queen prince princess captain capt general sir lord lady saint st dr mr mrs pope emperor mount mt".split())
+NICKNAMES = [{"james", "jimmy", "jim"}, {"william", "bill", "will"}, {"robert", "bob", "rabbie"}, {"joseph", "joe"}, {"carl", "karl"}, {"edvard", "edward"}, {"stephen", "grover"}, {"albert", "al"}]
+
+
+def _plain_words(text: str) -> list[str]:
+    ascii_only = unicodedata.normalize("NFD", text.lower()).encode("ascii", "ignore").decode()
+    return re.findall(r"[a-z]+", ascii_only)
+
+
+def someone_else(answer: str, term: str) -> bool:
+    """The archive writes an optional first name as "(John) Irving". Is it a different first name from the term's?"""
+    m = re.match(r"\(([^)]+)\)\s*[\w'’-]+$", answer.strip())
+    words = _plain_words(term)
+    # Only for a person's plain "First Last": not pairs, things, titles or hyphenated names.
+    if not m or len(words) < 2 or not term[0].isupper() or re.search(r"[&-]| and |^(The|A|An) ", term) or words[0] in RANKS:
+        return False
+    names = [w for w in _plain_words(m[1]) if w not in RANKS]
+    if not names or not re.search("[A-Z]", m[1]) or set(names) & set(words):
+        return False
+    given, first = names[0], words[0]
+    size = 3 if min(len(given), len(first)) > 2 else 1  # "Alexander" for Alexandre, "J." for James
+    return given[:size] != first[:size] and not any({given, first} <= n for n in NICKNAMES)
+
+
+class ClueFinder:
+    """Every past clue whose answer is one of a lesson's terms."""
+
+    def __init__(self, rows: list[archive.Row], topics: list[str]):
+        self.rows, self.topics = rows, topics
+        self.keys = [analyze.norm_answer(r.answer) for r in rows]
+        self.by_answer: dict[str, list[int]] = defaultdict(list)
+        for i, k in enumerate(self.keys):
+            self.by_answer[k].append(i)
+        self.surnames: dict[str, set[str]] = defaultdict(set)
+        for k in self.by_answer:
+            if 1 < len(k.split()) <= 3:
+                self.surnames[k.split()[-1]].add(k)
+
+    def __call__(self, lesson: Lesson):
+        """Pairs of (row number, term)."""
+        match = Matcher(lesson.terms)
+        areas = {t.split("/")[0] for t in lesson.topics}
+        for key in match.candidates(self.surnames):
+            for i in self.by_answer.get(key, ()):
+                term = match(key, self.topics[i] in lesson.topics, self.topics[i].split("/")[0] in areas)
+                if term and not someone_else(self.rows[i].answer, term):
+                    yield i, term
+
+
 # ------------------------------------------------------------------ choosing practice clues
 
 
@@ -175,19 +225,12 @@ def build() -> dict:
     check_lessons(lessons, names)
 
     recent_from = max(r.season for r in rows) - analyze.RECENT_SEASONS + 1
-    keys = [analyze.norm_answer(r.answer) for r in rows]
+    find = ClueFinder(rows, topics)
+    keys = find.keys
     by_topic: dict[str, list[int]] = defaultdict(list)
     for i, t in enumerate(topics):
         if t and keys[i]:
             by_topic[t].append(i)
-
-    by_answer: dict[str, list[int]] = defaultdict(list)
-    for i, k in enumerate(keys):
-        by_answer[k].append(i)
-    surname_index: dict[str, set[str]] = defaultdict(set)
-    for k in by_answer:
-        if 1 < len(k.split()) <= 3:
-            surname_index[k.split()[-1]].add(k)
 
     def topic_groups(t: str) -> dict[str, list[archive.Row]]:
         groups = defaultdict(list)
@@ -204,20 +247,15 @@ def build() -> dict:
     index, covered = [], set()
     unmatched: dict[str, list[str]] = {}
     for x in lessons:
-        match = Matcher(x.terms)
         groups: dict[str, list[archive.Row]] = defaultdict(list)
         n_clues: Counter = Counter()
         n_recent = 0
-        areas = {t.split("/")[0] for t in x.topics}
-        for key in match.candidates(surname_index):
-            for i in by_answer.get(key, ()):
-                term = match(key, topics[i] in x.topics, topics[i].split("/")[0] in areas)
-                if term:
-                    n_clues[term] += 1
-                    if topics[i] in x.topics:  # quiz on the subject itself, not the same name in another setting
-                        groups[term].append(rows[i])
-                    covered.add(i)
-                    n_recent += rows[i].season >= recent_from
+        for i, term in find(x):
+            n_clues[term] += 1
+            if topics[i] in x.topics:  # quiz on the subject itself, not the same name in another setting
+                groups[term].append(rows[i])
+            covered.add(i)
+            n_recent += rows[i].season >= recent_from
         counts = {t: n_clues[t] for t in x.terms if n_clues[t]}
         unmatched[x.id] = [t for t in x.terms if not n_clues[t]]
         area = x.area or names[x.topics[0]][0]

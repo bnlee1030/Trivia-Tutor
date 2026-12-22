@@ -139,11 +139,16 @@ export async function areaView(name) {
 // ------------------------------------------------------------------ one lesson
 
 let openLesson = null;
+let openPages = {};
+
+/** The crash course page of each answer in a lesson, for the lessons that have them. */
+const termPages = (id) => getJSON("data/crash/index.json").then((x) => x.lessons[id] || {}).catch(() => ({}));
 
 export async function lessonView(id) {
-  const [l, mem, index] = await Promise.all([trainer.lesson(id), decks.memIndex(), trainer.lessonIndex()]);
+  const [l, mem, index, pages] = await Promise.all([trainer.lesson(id), decks.memIndex(), trainer.lessonIndex(), termPages(id)]);
   const info = index.lessons.find((x) => x.id === id);
   openLesson = l;
+  openPages = pages;
   const flash = mem.decks.filter((d) => l.topics.includes(d.subject));
   const taught = Object.keys(l.counts).length;
   return `
@@ -151,7 +156,7 @@ export async function lessonView(id) {
     <article class="paper">
     <header class="cover ${areaColor(l.area)}"><h1>${esc(l.title)}</h1><p>${esc(l.about)}</p>${sprig()}</header>
     <div class="inset">
-    ${taught >= 20 ? `<p class="muted small">Tap any <strong class="demo">underlined answer</strong> to see how it's been asked. These ${fmtNum(taught)} answers were correct responses to ${fmtNum(l.clues)} clues.</p>` : ""}
+    ${taught >= 20 ? `<p class="muted small">Tap any <strong class="demo">underlined answer</strong> ${Object.keys(pages).length ? "for a crash course on it and every clue it answered" : "to see how it's been asked"}. These ${fmtNum(taught)} answers were correct responses to ${fmtNum(l.clues)} clues.</p>` : ""}
     <div class="prose lesson-body" id="lesson-body">${md(l.body)}</div>
     <section class="recall">
       <div><b>Now try to recall it</b><br><span class="muted small">10 real clues from this lesson. Anything you miss becomes a flashcard.</span></div>
@@ -177,6 +182,8 @@ export async function lessonMount(id, token, isCurrent) {
   for (const el of $$("#lesson-body strong")) {
     const n = byKey[decks.normAnswer(el.textContent)];
     if (!n) { el.classList.add("plain"); continue; }
+    const page = openPages[decks.normAnswer(el.textContent)];
+    if (page) { el.innerHTML = `<a href="#/term/${enc(page)}">${el.innerHTML}</a>`; continue; }
     el.tabIndex = 0;
     el.setAttribute("role", "button");
     const open = () => termSheet(l, el.textContent, n);

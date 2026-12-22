@@ -21,7 +21,7 @@ def curl(t: str) -> str:
     """Straight quotes to typographic ones."""
     t = re.sub(r'(^|[\s(\u2014])(\**)"', r"\1\2“", t).replace('"', "”")
     t = re.sub(r"(^|[\s(“])(\**)'(?=\w)", r"\1\2‘", t)
-    return re.sub(r"‘(?=\d|em\b)", "’", t).replace("'", "’")
+    return re.sub(r"‘(?=\d|em\b|bout\b)", "’", t).replace("'", "’")
 
 
 def parse_short(text: str, file: str) -> list[dict]:

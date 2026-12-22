@@ -20,6 +20,7 @@ The archive and study guide:
     trivia-tutor archive guides                 # Claude-written study guide per topic (batch)
     trivia-tutor archive search cassowary
     trivia-tutor pop                            # rebuild the Pop tab's questions after editing pop/*.md (free)
+    trivia-tutor crash                          # rebuild the crash course pages after editing crash/ (free)
     trivia-tutor abridged                       # rebuild the TV overviews after editing abridged/tv/ (free)
     trivia-tutor feed                           # rebuild feed.xml from episodes.json
 """
@@ -34,7 +35,7 @@ import time
 from datetime import date, datetime, timezone
 from pathlib import Path
 
-from . import abridged, analyze, archive, drill, feed, importer, jarchive, podcast, pop, quality, sorter, trainer
+from . import abridged, analyze, archive, crash, drill, feed, importer, jarchive, podcast, pop, quality, sorter, trainer
 from . import show as showmod
 from .config import Settings
 
@@ -166,6 +167,7 @@ def cmd_archive(s: Settings, args) -> int:
         print(sorter.sort_archive())
     elif args.action == "trainer":
         result = trainer.build()
+        result["crash_courses"] = crash.build()["pages"]  # new clues belong on these pages too
         unmatched = result.pop("unmatched")
         print(json.dumps(result, indent=1))
         if args.query:  # e.g. "archive trainer unmatched": list taught answers with no real clue behind them
@@ -191,6 +193,11 @@ def cmd_archive(s: Settings, args) -> int:
 def cmd_feed(s: Settings, args) -> int:
     feed.write_feed(s)
     print(f"Wrote {s.feed_path}")
+    return 0
+
+
+def cmd_crash(s: Settings, args) -> int:
+    print(json.dumps(crash.build()))
     return 0
 
 
@@ -252,13 +259,14 @@ def main(argv: list[str] | None = None) -> int:
 
     sub.add_parser("feed", help="rebuild feed.xml from docs/episodes.json")
 
+    sub.add_parser("crash", help="rebuild the crash course pages from crash/")
     sub.add_parser("abridged", help="rebuild the Abridged TV overviews from abridged/tv/")
     sub.add_parser("pop", help="rebuild the Pop tab's questions from pop/*.md")
 
     args = p.parse_args(argv)
     s = Settings()
     return {"daily": cmd_daily, "drill": cmd_drill, "jeopardy": cmd_jeopardy, "topic": cmd_topic, "study-hall": cmd_study_hall,
-            "weekly-review": cmd_weekly, "tune": cmd_tune, "archive": cmd_archive, "feed": cmd_feed, "pop": cmd_pop, "abridged": cmd_abridged}[args.cmd](s, args)
+            "weekly-review": cmd_weekly, "tune": cmd_tune, "archive": cmd_archive, "feed": cmd_feed, "pop": cmd_pop, "abridged": cmd_abridged, "crash": cmd_crash}[args.cmd](s, args)
 
 
 if __name__ == "__main__":

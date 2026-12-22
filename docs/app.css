@@ -197,6 +197,9 @@ form.row { margin-top: 10px; }
 .overview h2 { margin: 26px 0 8px; padding-top: 18px; border-top: 1px solid #B9AB91; }
 .overview > h2:first-child { padding-top: 0; border: 0; }
 .overview h1 { margin: 6px 0 0; }
+#term-body p a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+#term-body .key { text-decoration: none; font-weight: 700; }
+.lesson-body strong a { color: inherit; text-decoration: inherit; }
 .sub { font-style: italic; font-size: 16px; color: var(--muted); }
 .person { margin: 0 0 14px; }
 .person h3 { margin: 0; font-size: 18px; font-weight: 700; }

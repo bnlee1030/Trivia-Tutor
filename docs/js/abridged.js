@@ -12,7 +12,7 @@ const index = () => (indexP ??= getJSON("data/abridged/index.json").catch((e) =>
 
 // ------------------------------------------------------------------ text
 
-const inline = (t) => esc(t).replace(/\\\*/g, "&#42;").replace(/\*\*(.+?)\*\*/g, '<span class="key">$1</span>').replace(/\*(.+?)\*/g, "<i>$1</i>");
+export const inline = (t) => esc(t).replace(/\\\*/g, "&#42;").replace(/\*\*\*(.+?)\*\*\*/g, '<span class="key"><i>$1</i></span>').replace(/\*\*(.+?)\*\*/g, '<span class="key">$1</span>').replace(/\*(.+?)\*/g, "<i>$1</i>");
 const plain = (t) => t.replace(/\\\*/g, "*");
 const row = (a, b) => `<div class="pair"><span>${inline(a)}</span><span>${inline(b)}</span></div>`;
 
