@@ -104,8 +104,14 @@ def build() -> dict:
             raise ValueError(f"{p['term']}: no page for related {', '.join(missing)}")
         related = [t if t in by_id else near[norm(t)] for t in p["related"]]
         skip = {norm(t) for t in p["nolink"]}
-        keys = {norm(t.replace("*", "")) for t in re.findall(r"\*\*\*?(.+?)\*\*", p["body"])}
-        links = {k: near[k] for k in sorted(keys - skip) if k in near and near[k] != x}
+        keys: dict[str, bool] = {}  # bold words, and whether any of them is a name
+        for t in re.findall(r"\*\*\*?(.+?)\*\*", p["body"]):
+            t = t.replace("*", "")
+            keys[norm(t)] = keys.get(norm(t), False) or not t.islower()
+        links = {k: near[k] for k, name in sorted(keys.items()) if k in near and k not in skip and near[k] != x
+                 # "cat" or "a train" in bold is mostly just a word, so those link only between related pages
+                 and (name or near[k] in related or norm(by_id[near[k]]["term"]) in {norm(t) for t in p["related"]}
+                      or norm(p["term"]) in {norm(t) for t in by_id[near[k]]["related"]})}
         mine = sorted((rows[i] for i in clues[x]), key=lambda r: (r.air_date, r.clue), reverse=True)
         n_clues += len(mine)
         find_list.append([x, p["name"], curl(p["about"]).replace("*", ""), len(mine), [curl(t) for t in names_in(p)]])

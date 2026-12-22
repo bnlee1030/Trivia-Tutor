@@ -146,6 +146,7 @@ He first saw **Beatrice** when he was nine, and loved her all his life from a di
 # The Divine Comedy
 about: Poem, Dante, about 1308 to 1321
 related: Dante; Virgil; beatrice-dante
+nolink: Ulysses
 
 Dante travels through **hell, purgatory and heaven** in the days around **Easter 1300**. He called it just the *Comedy*, because it ends happily. **Boccaccio** added the "Divine". It has **100 cantos**, in a rhyme pattern called **terza rima**.
 ## Inferno

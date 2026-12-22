@@ -151,6 +151,7 @@ Julian Barnes's novel ***Flaubert's Parrot*** is about a man obsessed with him.
 # Madame Bovary
 about: Novel, Gustave Flaubert, 1857
 related: Gustave Flaubert; Anna Karenina
+nolink: Emma
 
 **Emma**, a doctor's wife in a dull Normandy town, has read too many romances and wants a life like the ones in them. The subtitle is ***Provincial Customs***.
 ## The plot

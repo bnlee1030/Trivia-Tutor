@@ -514,6 +514,7 @@ Readers were desperate to know how it ended. The story goes that crowds at the d
 # Bleak House
 about: Novel, Charles Dickens, 1853
 related: Charles Dickens
+nolink: Jo
 
 An attack on the slow, greedy court of **Chancery**. The case of **Jarndyce and Jarndyce**, over a will, has dragged on so long that nobody understands it, and legal costs finally eat up the whole estate. It opens in **fog**.
 **Esther Summerson**, who tells half of the story, is taken in by kind **John Jarndyce** at Bleak House. She doesn't know that her mother is proud **Lady Dedlock**. The lawyer **Tulkinghorn** finds out and is murdered. **Inspector Bucket**, one of the first detectives in English fiction, proves that a French maid did it. **Krook**, a rag dealer, dies of **spontaneous combustion**, and the poor crossing sweeper **Jo** dies too. **Gillian Anderson** was Lady Dedlock on TV in 2005.
