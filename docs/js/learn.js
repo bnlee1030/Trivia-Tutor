@@ -1,10 +1,11 @@
-// The Learn tab: decks, level progress, and the spaced-repetition review screen.
+// The Practice tab: quizzes, flashcard decks, level progress, and the spaced-repetition review screen.
 import { $, $$, esc, fmtDate, fmtNum, getJSON, slug, toast } from "./util.js";
 import { hasClaude, hasGitHub } from "./settings.js";
 import * as srs from "./srs.js";
 import * as decks from "./decks.js";
 import * as gh from "./github.js";
 import * as claude from "./claude.js";
+import { strengthsHTML } from "./train.js";
 
 const SUGGESTED = [
   "Oscar Best Picture winners by year", "US vice presidents in order", "Books of the Bible",
@@ -69,16 +70,18 @@ function deckRow(href, title, sub, stat, total) {
 export async function learnView() {
   const stats = deckStats();
   const due = decks.allDueCards().length;
-  const [mem, topics] = await Promise.all([decks.memIndex(), getJSON("data/stats/topics.json").catch(() => [])]);
+  const [mem, topics, strengths] = await Promise.all([decks.memIndex(), getJSON("data/stats/topics.json").catch(() => []), strengthsHTML()]);
   const gens = Object.values(decks.genDecks());
   const tags = srs.tagNames();
   const s = srs.settings();
   return `
-    <h1>Learn</h1>
+    <h1>Practice</h1>
+    ${strengths}
+    <h2>Flashcards</h2>
     <section class="card hero">
       <div><b class="big">${due}</b> card${due === 1 ? "" : "s"} due for review</div>
       <div class="row">
-        ${due ? `<a class="btn primary" href="#/review/all">Review now</a>` : `<span class="muted">All caught up. Start a deck below.</span>`}
+        ${due ? `<a class="btn primary" href="#/review/all">Review now</a>` : `<span class="muted">All caught up. Take a quiz, or start a deck below.</span>`}
         <label class="inline">New cards per deck per day
           <select id="new-per-day">${[5, 10, 20, 30, 50].map((n) => `<option ${n === s.newPerDay ? "selected" : ""}>${n}</option>`).join("")}</select>
         </label>
@@ -108,7 +111,7 @@ export async function learnView() {
 
     <h2>Jeopardy! clues by subject</h2>
     <p class="muted">Real clues, sorted into plain subjects whatever the category was called. You start on the $200 row and climb as you master each level.</p>
-    ${topics.length ? `<div class="list">${topics.map((t) => deckRow(`#/deck/${encodeURIComponent("subject:" + t.id)}`, t.name, `${t.parent} · ${fmtNum(t.clues)} clues`, stats["subject:" + t.id], 0)).join("")}</div>`
+    ${topics.length ? `<details class="extras"><summary>Show all ${topics.length} subjects</summary><div class="list">${topics.map((t) => deckRow(`#/deck/${encodeURIComponent("subject:" + t.id)}`, t.name, `${t.parent} · ${fmtNum(t.clues)} clues`, stats["subject:" + t.id], 0)).join("")}</div></details>`
       : `<div class="empty">Appears once the clue archive is imported and sorted into subjects.</div>`}`;
 }
 
@@ -145,7 +148,7 @@ export async function deckView(id) {
   const deck = await decks.loadDeck(id);
   if (!deck) return `<h1>Deck not found</h1>`;
   if (deck.kind === "subject" && deck.needsArchive) {
-    return `<div class="crumbs"><a href="#/learn">Learn</a></div><h1>${esc(deck.title)}</h1>
+    return `<div class="crumbs"><a href="#/practice">Practice</a></div><h1>${esc(deck.title)}</h1>
       <div class="empty">This deck is built from the clue archive on your phone. <a href="#/settings">Download the archive</a> first (once), then come back.</div>`;
   }
   const counts = decks.deckCounts(deck);
@@ -154,7 +157,7 @@ export async function deckView(id) {
   const canStudy = counts.due + counts.learning + newLeft > 0;
   const reverseOn = srs.settings().reverse?.[deck.id];
   return `
-    <div class="crumbs"><a href="#/learn">Learn</a>${deck.subtitle ? ` › ${esc(deck.subtitle)}` : ""}</div>
+    <div class="crumbs"><a href="#/practice">Practice</a>${deck.subtitle ? ` › ${esc(deck.subtitle)}` : ""}</div>
     <h1>${esc(deck.title)}</h1>
     ${deck.description ? `<p class="muted">${esc(deck.description)}</p>` : ""}
     <section class="card">
@@ -164,7 +167,7 @@ export async function deckView(id) {
         <div><b>${fmtNum(deck.cards.length)}</b><small>cards</small></div>
       </div>
       <div class="row">
-        ${canStudy ? `<a class="btn primary" href="#/review/${encodeURIComponent(deck.id)}">Study now</a>` : `<span class="muted">Done for today. Come back tomorrow, or raise new cards per day on the Learn tab.</span>`}
+        ${canStudy ? `<a class="btn primary" href="#/review/${encodeURIComponent(deck.id)}">Study now</a>` : `<span class="muted">Done for today. Come back tomorrow, or raise new cards per day on the Practice tab.</span>`}
         ${deck.reverse ? `<label class="inline"><input type="checkbox" id="reverse" ${reverseOn ? "checked" : ""}> Also quiz in reverse</label>` : ""}
       </div>
     </section>
@@ -202,7 +205,7 @@ export function deckMount(id, rerender) {
       decks.removeGenDeck(id.slice(4));
       gh.deleteLibraryFile(`decks/${id.slice(4)}.json`).catch(() => {});
     } else srs.deleteTag(id.slice(4));
-    location.hash = "#/learn";
+    location.hash = "#/practice";
   });
 }
 
@@ -218,7 +221,7 @@ export async function reviewView(id) {
     list = deck ? decks.buildQueue([deck]) : [];
   }
   session = { id, queue: list, done: 0, again: 0, startedWith: list.length };
-  return `<div class="crumbs"><a href="#/learn">Learn</a>${id === "all" ? " › Due cards" : ` › <a href="#/deck/${encodeURIComponent(id)}">Deck</a>`}</div>
+  return `<div class="crumbs"><a href="#/practice">Practice</a>${id === "all" ? " › Due cards" : ` › <a href="#/deck/${encodeURIComponent(id)}">Deck</a>`}</div>
     <div id="review"></div>`;
 }
 
@@ -239,7 +242,7 @@ export function reviewMount(token, isCurrent) {
     root.innerHTML = `<section class="card done">
       <h2>Done for now</h2>
       <p>${session.done} review${session.done === 1 ? "" : "s"}${session.again ? `, ${session.again} to see again soon` : ""}.</p>
-      <div class="row"><a class="btn primary" href="#/learn">Back to Learn</a>
+      <div class="row"><a class="btn primary" href="#/">Back to Today</a>
       ${session.id !== "all" ? `<a class="btn" href="#/deck/${encodeURIComponent(session.id)}">Deck progress</a>` : ""}</div>
     </section>`;
   };
@@ -298,11 +301,12 @@ export function reviewMount(token, isCurrent) {
   };
 
   if (!session.queue.length) {
-    root.innerHTML = `<div class="empty">Nothing to review right now. <a href="#/learn">Pick a deck</a>.</div>`;
+    root.innerHTML = `<div class="empty">Nothing to review right now. <a href="#/practice">Pick a deck</a>.</div>`;
     return;
   }
   // Show each clue's plain subject ("Shakespeare") next to its creative category name.
-  decks.categorySubjects().then(async (mapping) => {
+  const needsLookup = session.queue.some((c) => c.meta?.kind === "clue" && !c.meta.subjectName && !c.meta.subject);
+  (needsLookup ? decks.categorySubjects() : Promise.resolve({})).then(async (mapping) => {
     for (const c of session.queue) {
       if (c.meta?.kind === "clue" && !c.meta.subjectName) {
         const tid = c.meta.subject || mapping[decks.normCategory(c.meta.category)];

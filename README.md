@@ -1,6 +1,17 @@
 # Trivia Tutor
 
-A phone app for getting good at trivia and Jeopardy!. It's a web app you install on your home screen. It has three parts:
+A trivia trainer for your phone, built on 544,110 real Jeopardy! clues. It's a web app you install on your home screen.
+
+**How it's organised.** You *learn* by subject, because facts stick when they sit next to related ones. You *practise* mixed, because a real board jumps between subjects. What comes next is chosen by how often Jeopardy! asks about something and how often you miss it.
+
+- **Today.** A short daily plan: review your misses, read one lesson, take a 10-clue mixed quiz, listen to the drill.
+- **Learn.** 80 written lessons across 17 subject areas: world capitals, monarchs, Bible stories, Shakespeare, presidents, painters, movies, food, the elements and so on.
+  - Tap a bold answer to see how often it's been asked, its giveaway words and real clues.
+  - Each lesson ends with a quiz on real clues. Anything you miss becomes a flashcard.
+  - The areas and lessons are ranked by how much they come up, and every topic in each area is listed with its clue count.
+- **Practice.** Mixed quizzes, quizzes by subject (weakest first) and the flashcard decks below.
+
+Also in the app:
 
 - **Topic library.** Look up anything (*The Office*, *Tudors*, *cassowary*) or browse a topic tree: Science & Nature › Birds › Flightless birds › Cassowary. Every topic page has:
   - **Notes:** a trivia-ready fact sheet Claude writes in a few seconds and saves to your library.
@@ -8,12 +19,12 @@ A phone app for getting good at trivia and Jeopardy!. It's a web app you install
   - **Go deeper:** subtopics you can drill into. Tap ✨ Suggest for ideas, or add your own.
   - **🎧 Make podcast:** a conversation between two hosts that teaches the topic, including the answers Jeopardy! has used before.
 - **Jeopardy! episodes.** The latest game, or any game back to 1984. You can view every clue as flashcards or turn the game into a podcast. A new episode is also made automatically every weekday morning.
-- **Learn (flashcards with spaced repetition).** Cards come back just before you'd forget them.
+- **Flashcards with spaced repetition** (in Practice). Cards come back just before you'd forget them.
   - **Jeopardy! clues by subject:** every real clue, filed under a plain subject (Shakespeare, US Presidents, World Capitals…) whatever the category was called. You start on the $200 row. Each level unlocks only once you know 80% of the core of the level below, and within a level the answers Jeopardy! repeats most come first.
   - **Memorize:** 16 hand-checked decks (938 cards) for the lists you simply have to know: US state capitals, world capitals, presidents in order, chemical elements, rivers, state nicknames, Shakespeare, Greek and Roman mythology, kings and queens of England, constitutional amendments, operas, classic books, animal names, anniversaries and birthstones, the Greek alphabet, geography superlatives. Most can also quiz you in reverse.
   - **Make a deck for any list** with Claude (Oscar Best Picture winners, Books of the Bible, …).
   - **Your own decks:** tap ☆ on any revealed clue to save it to Favorites, or "+ Deck" to file it in a deck you name. Your progress and decks sync across devices through your library.
-- **Study guide.** Built from the whole J-Archive:
+- **What Jeopardy! asks** (in Learn). Built from the whole J-Archive:
   - **Rankings:** the most important topics (recent seasons weighted higher), the most frequent categories, and the most frequent answers.
   - **Pavlovs:** clue words that almost always point to one answer, such as *Mercutio* → *Romeo and Juliet* or *Elsinore* → *Hamlet*. They're calculated from every archived clue, and you can search the full list.
   - **A page for each topic,** such as *Shakespeare* or *Royalty & Monarchs*. It has:
@@ -28,7 +39,7 @@ A short audio quiz, about 10 minutes, ready around 6am Eastern for the walk to w
 
 | Segment | What's in it |
 |---|---|
-| Your flashcards | Cards due today in the app's Learn tab |
+| Your flashcards | Cards due today in the app's Practice tab |
 | Last night's game | 10 clues spread across the board, easiest first, Final Jeopardy! last |
 | Topic of the day | Answers Jeopardy! repeats most in one high-value topic, picked like Study Hall |
 | Remember these? | Clues from the drills 1, 3, 7, 14 and 30 days ago: spaced repetition with nothing to tap |
@@ -100,23 +111,23 @@ Everything is free and runs on GitHub. There's no server to pay for.
 | Your library (notes, subtopics) | JSON files on the repo's `library` branch, so they sync across devices |
 | Podcasts | GitHub Actions: Claude writes the script, text-to-speech voices it, ffmpeg mixes it, and the MP3 goes to a GitHub Release |
 | Clue archive (`docs/data/archive/`) | Loaded once from a downloaded dataset (*Archive import*). After that, a daily job pulls only new games from J-Archive (*Archive sync*). One file per season. |
-| Study guide (`docs/data/stats/`) | GitHub Actions: Claude sorts category names into ~120 topics, the statistics and Pavlovs are calculated, and Claude writes each topic's study guide |
+| Study guide (`docs/data/stats/`) | GitHub Actions: every clue is sorted into one of 126 topics by a small text classifier (`trivia_tutor/sorter.py`, free), then the statistics and Pavlovs are calculated. With an Anthropic key, Claude also writes a study guide per topic. |
+| Lessons (`lessons/*.md`) | Plain text you can edit. `trivia-tutor archive trainer` ties each **bold** answer to real clues and builds the lesson and quiz files in `docs/data/lessons/` and `docs/data/practice/` (free) |
 
 ## Setup (about 15 minutes, once)
 
 1. **Merge into `main`.** GitHub only runs scheduled jobs and "Run workflow" from the default branch.
 2. **Add repository secrets.** Go to Settings → Secrets and variables → Actions → *New repository secret*:
-   - `ANTHROPIC_API_KEY` from https://platform.claude.com. Claude writes the scripts and sorts the study guide.
+   - `ANTHROPIC_API_KEY` from https://platform.claude.com. Claude writes the podcast scripts and the optional study guides.
    - `OPENAI_API_KEY` from https://platform.openai.com, used for the podcast voices.
      - Or use `ELEVENLABS_API_KEY` and set the variable `TTS_PROVIDER=elevenlabs`.
 3. **Turn on GitHub Pages.** Go to Settings → Pages → *Deploy from a branch* → `main`, folder `/docs`.
-4. **Finish loading the history (once).** The clue archive is already in the repo: 544,110 clues from seasons 1–42 (September 1984 to July 2026), imported from the fan-compiled [jeopardy_clue_dataset](https://github.com/jwolle1/jeopardy_clue_dataset). The most frequent answers, categories and Pavlovs are already built.
+4. **Finish loading the history (once).** The clue archive is already in the repo: 544,110 clues from seasons 1–42 (September 1984 to July 2026), imported from the fan-compiled [jeopardy_clue_dataset](https://github.com/jwolle1/jeopardy_clue_dataset). The topics, statistics, lessons and quizzes are already built.
 
-   Go to Actions → *Archive import* → *Run workflow* and leave the form empty. One run, about 1–4 hours (mostly waiting on Claude's half-price batch jobs):
+   Go to Actions → *Archive import* → *Run workflow* and leave the form empty. The study guides are the slow part (Claude's half-price batch jobs):
    - downloads the newer games (season 43 onward) from J-Archive
-   - sorts every category into topics
-   - rebuilds the study guide and Pavlovs by topic
-   - writes the topic study guides
+   - sorts the new clues into topics and rebuilds the statistics, lessons and quizzes
+   - writes the topic study guides, if you've added an Anthropic key
 
    After that, *Archive sync* runs every morning and adds only new games. To refresh from a newer dataset release later, put its file in `imports/` (or paste its link into the workflow form) and run *Archive import* again; dates already in the archive are skipped.
 
@@ -139,7 +150,7 @@ These go under Settings → Secrets and variables → Actions → *Variables*.
 | Variable | What it does | Default |
 |---|---|---|
 | `CLAUDE_MODEL` | Model for podcast scripts | `claude-opus-5-5` |
-| `CLASSIFY_MODEL` | Model for sorting categories into topics | same as `CLAUDE_MODEL` |
+| `CLASSIFY_MODEL` | Model for the topic study guides | same as `CLAUDE_MODEL` |
 | `HOST_A_NAME` / `HOST_B_NAME` | Host names | Maya / Theo |
 | `VOICE_A` / `VOICE_B` | Voices. OpenAI options include `coral`, `ash`, `sage`, `verse`, `ballad`, `nova`, `onyx`. For ElevenLabs, use voice IDs. | coral / ash |
 | `TTS_PROVIDER` | `openai` or `elevenlabs` | openai |
@@ -155,9 +166,7 @@ These go under Settings → Secrets and variables → Actions → *Variables*.
   - Set `CLAUDE_MODEL=claude-sonnet-5-5` to halve the Claude part, bringing a daily show to about $20–25 a month. Shorter episodes also help.
   - The app's Listen tab shows each episode's estimated cost and the monthly total, so you can see the real numbers.
   - Topic podcasts are made only when you ask for one; weekly tuning is a few cents.
-- **Study-guide sorting:** a one-time pass over roughly 50,000 distinct category names. It uses the half-price Batch API, at about $10–20 with Opus 5.5.
-  - Set `CLASSIFY_MODEL=claude-haiku-5-5` to make it a few dollars.
-  - After that, only new categories are sorted.
+- **Lessons, quizzes, topic sorting:** free. No API calls.
 - **Topic study guides:** about 120 guides, a few dollars in total. Each is rewritten only when its topic's top answers change, and no more than every 90 days.
 - **Hosting:** GitHub Pages and Actions are free for public repos.
 
@@ -171,13 +180,15 @@ export ANTHROPIC_API_KEY=... OPENAI_API_KEY=...
 trivia-tutor archive import ~/Downloads/jeopardy.zip   # one-time history load
 trivia-tutor archive sync                    # new games from J-Archive (--backfill to fill older gaps)
 trivia-tutor archive search cassowary
-trivia-tutor archive classify --wait 120 && trivia-tutor archive stats && trivia-tutor archive guides --wait 60
+trivia-tutor archive sort && trivia-tutor archive stats && trivia-tutor archive trainer   # free, about 2 minutes
+trivia-tutor archive trainer unmatched       # also list taught answers that no clue has used
+trivia-tutor archive guides --wait 60        # optional, uses your Anthropic key
 trivia-tutor daily --format study-hall --script-only   # write + fact-check a script, no audio
 trivia-tutor jeopardy --date 1996-02-14 --no-publish   # full episode locally (output/)
 trivia-tutor tune --no-pr                    # see what the weekly tuning would change
 trivia-tutor topic "Cassowary" --context "Science & Nature > Birds" --no-publish
 pytest
-node --test tests/js/srs.test.mjs          # spaced-repetition scheduler and level gating
+node --test tests/js/*.mjs                  # scheduler, lesson order, quizzes, sync
 python3 scripts/make_decks.py               # rebuild the built-in memorization decks after editing them
 
 python3 -m http.server -d docs 8000          # the app, at http://localhost:8000 (set the repo in Settings)
@@ -185,6 +196,7 @@ python3 -m http.server -d docs 8000          # the app, at http://localhost:8000
 
 ## Notes
 
+- Topic sorting is automatic and not perfect. On category names it hadn't seen, it picked the exact topic 75% of the time and the right area 85% of the time, so rankings are reliable but a single clue can be filed oddly.
 - J-Archive is run by volunteers, which is why the history comes from a one-time dataset import. The daily sync only checks the latest two seasons, makes one request every 1.5 seconds, and skips any date already in the archive.
 - Clue data comes from J-Archive and is presented for personal study. *Jeopardy!* is a trademark of its owners, and this project isn't affiliated with the show.
 - The repo has to stay public: GitHub Pages and the podcast MP3 downloads need it.

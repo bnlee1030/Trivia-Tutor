@@ -16,6 +16,7 @@ The archive and study guide:
     trivia-tutor archive sync                   # pick up new games from J-Archive (add --backfill for gaps)
     trivia-tutor archive sort                   # sort every clue into a topic (free, about a minute)
     trivia-tutor archive stats                  # rebuild the study-guide data, including Pavlovs
+    trivia-tutor archive trainer                # rebuild lessons and practice clues for the app (free)
     trivia-tutor archive guides                 # Claude-written study guide per topic (batch)
     trivia-tutor archive search cassowary
     trivia-tutor feed                           # rebuild feed.xml from episodes.json
@@ -31,7 +32,7 @@ import time
 from datetime import date, datetime, timezone
 from pathlib import Path
 
-from . import analyze, archive, drill, feed, importer, jarchive, podcast, quality, sorter
+from . import analyze, archive, drill, feed, importer, jarchive, podcast, quality, sorter, trainer
 from . import show as showmod
 from .config import Settings
 
@@ -161,6 +162,13 @@ def cmd_archive(s: Settings, args) -> int:
         print(json.dumps(result, indent=1))
     elif args.action == "sort":
         print(sorter.sort_archive())
+    elif args.action == "trainer":
+        result = trainer.build()
+        unmatched = result.pop("unmatched")
+        print(json.dumps(result, indent=1))
+        if args.query:  # e.g. "archive trainer unmatched": list taught answers with no real clue behind them
+            for lesson, terms in unmatched.items():
+                print(f"{lesson}: {'; '.join(terms)}")
     elif args.action == "guides":
         deadline = time.monotonic() + args.wait * 60
         while True:
@@ -222,7 +230,7 @@ def main(argv: list[str] | None = None) -> int:
     tu.add_argument("--no-pr", action="store_true", help="write the changes locally instead of opening a pull request")
 
     a = sub.add_parser("archive", help="build and analyze the local J-Archive copy")
-    a.add_argument("action", choices=["import", "sync", "sort", "stats", "guides", "search"])
+    a.add_argument("action", choices=["import", "sync", "sort", "stats", "trainer", "guides", "search"])
     a.add_argument("query", nargs="*")
     a.add_argument("--max-games", type=int, default=300)
     a.add_argument("--backfill", action="store_true", help="sync: check every season, not just the latest two")

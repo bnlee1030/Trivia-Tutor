@@ -4,9 +4,11 @@ import * as gh from "./github.js";
 import * as archive from "./archive.js";
 import * as claude from "./claude.js";
 import * as learn from "./learn.js";
+import * as train from "./train.js";
 import { listenView, listenMount, loadEpisodes } from "./listen.js";
 import * as srs from "./srs.js";
 import * as decks from "./decks.js";
+import * as trainer from "./trainer.js";
 
 const view = $("#view");
 let renderToken = 0;
@@ -32,13 +34,15 @@ async function taxonomyNode(path) {
 
 // ------------------------------------------------------------------ small components
 
-// Plain subject names for creative category titles ("THE BARD" -> Shakespeare), loaded in the background.
+// Plain subject names for creative category titles ("THE BARD" -> Shakespeare). The list covers every category
+// ever used (2 MB), so it's only loaded by the screens that show it.
 let subjectOf = () => "";
-Promise.all([decks.categorySubjects(), getJSON("data/taxonomy.json").catch(() => ({ topics: [] }))]).then(([mapping, tx]) => {
+async function loadSubjects() {
+  const [mapping, tx] = await Promise.all([decks.categorySubjects(), taxonomy()]);
   const names = {};
   for (const top of tx.topics) for (const ch of top.children) names[ch.id] = ch.name;
   subjectOf = (category) => names[mapping[decks.normCategory(category)]] || "";
-});
+}
 
 // Every clue on screen is registered so its ☆ / + Deck buttons can save the full card.
 const clueCards = new Map();
@@ -99,27 +103,6 @@ function podcastControls(id, minutes) {
 
 // ------------------------------------------------------------------ views
 
-async function homeView() {
-  const recent = gh.recentEntries().slice(0, 8);
-  const tx = await taxonomy();
-  return `
-    ${setupBanner()}
-    <form id="lookup" class="lookup">
-      <input id="lookup-q" type="search" placeholder="Look up anything: The Office, cassowary, Tudors…" autocomplete="off" enterkeyhint="go">
-      <button class="btn primary">Go</button>
-    </form>
-    <div class="tiles">
-      <a class="tile" href="#/jeopardy"><span>📺</span><b>Latest Jeopardy!</b><small>Clues + podcast</small></a>
-      <a class="tile" href="#/study"><span>📈</span><b>Study guide</b><small>What gets asked most</small></a>
-      <a class="tile" href="#/explore"><span>🧭</span><b>Explore topics</b><small>Browse and go deeper</small></a>
-      <a class="tile" href="#/learn"><span>🃏</span><b>Learn</b><small>${decks.allDueCards().length ? `${decks.allDueCards().length} cards due` : "Flashcards that stick"}</small></a>
-    </div>
-    <h2>Recently opened</h2>
-    ${recent.length ? `<div class="list">${recent.map((r) => `<a class="item" href="${pathToHash(r.path)}"><b>${esc(r.path[r.path.length - 1])}</b><small>${esc(r.path.slice(0, -1).join(" › "))}</small></a>`).join("")}</div>`
-      : empty(`Nothing yet. Try looking up a show you've never watched, or start from <a href="#/explore">Explore</a>.`)}
-    <h2>Popular starting points</h2>
-    <div class="chips">${tx.topics.slice(0, 16).map((t) => `<a class="chip" href="${pathToHash([t.name])}">${esc(t.name)}</a>`).join("")}</div>`;
-}
 function homeMount() {
   $("#lookup")?.addEventListener("submit", (e) => {
     e.preventDefault();
@@ -131,16 +114,20 @@ function homeMount() {
 async function exploreView() {
   const tx = await taxonomy();
   const stats = await statsTopics();
+  const recent = gh.recentEntries().slice(0, 8);
   const counts = {};
   for (const t of stats || []) counts[t.parent] = (counts[t.parent] || 0) + t.clues;
   return `
+    <div class="crumbs"><a href="#/learn">Learn</a></div>
     <h1>Explore</h1>
+    ${setupBanner()}
     <p class="muted">Pick a subject, then keep drilling down: Science &amp; Nature › Birds › Flightless birds › Cassowary. Every topic gets notes, real past clues and a podcast button.</p>
     <div class="list">${tx.topics.map((t) => `
       <a class="item" href="${pathToHash([t.name])}">
         <b>${esc(t.name)}</b>
         <small>${t.children.length} subtopics${counts[t.name] ? ` · ${fmtNum(counts[t.name])} Jeopardy! clues` : ""}</small>
-      </a>`).join("")}</div>`;
+      </a>`).join("")}</div>
+    ${recent.length ? `<h2>Recently opened</h2><div class="chips">${recent.map((r) => `<a class="chip" href="${pathToHash(r.path)}">${esc(r.path[r.path.length - 1])}</a>`).join("")}</div>` : ""}`;
 }
 
 // The topic page: notes, Jeopardy! history, subtopics, podcast.
@@ -153,6 +140,8 @@ async function topicView(path) {
   return `
     <div class="crumbs"><a href="#/explore">Explore</a>${crumbs ? " › " + crumbs : ""}</div>
     <h1>${esc(name)}</h1>
+    ${tnode?.child ? `<section class="card"><div class="row between"><h3>Learn it</h3><a class="btn small primary" href="${train.quizHref("topic:" + tnode.child.id)}">Quiz me</a></div>
+      <div id="topic-lessons" class="list"></div></section>` : ""}
     <section class="card">
       <h3>Podcast</h3>
       <p class="muted">Two hosts teach you ${esc(name)}${path.length > 1 ? ` (in the context of ${esc(path.slice(0, -1).join(" › "))})` : ""}, plus how it shows up on Jeopardy!</p>
@@ -164,7 +153,7 @@ async function topicView(path) {
     </section>
     ${tnode?.child ? `
       <section class="card"><h3>Flashcards</h3><div id="flash-links" class="list"></div></section>
-      <section class="card"><h3>Study guide</h3><div id="guide" class="prose"><p class="muted">Loading…</p></div></section>
+      <section class="card" id="guide-card" hidden><h3>Study guide</h3><div id="guide" class="prose"></div></section>
       <section class="card"><h3>Pavlovs: if you see this, think that</h3><div id="pavlovs"><p class="muted">Loading…</p></div></section>
       <section class="card"><h3>Jeopardy! cheat sheet</h3><div id="cheat"><p class="muted">Loading…</p></div></section>` : ""}
     ${tnode ? "" : `<section class="card"><h3>On Jeopardy!</h3><div id="past"><p class="muted">Searching past clues…</p></div></section>`}
@@ -199,6 +188,12 @@ async function topicMount(path, token) {
     renderChildren();
   });
 
+  if (tnode?.child) trainer.lessonIndex().then(({ lessons }) => {
+    if (token !== renderToken) return;
+    const mine = lessons.filter((l) => l.topics.includes(tnode.child.id));
+    $("#topic-lessons").innerHTML = mine.map((l) => `<a class="item" href="${train.lessonHref(l.id)}"><b>${esc(l.title)}</b><small>${esc(l.about)}</small></a>`).join("");
+  }).catch(() => {});
+
   // Cheat sheet for taxonomy subtopics, past-clue search for everything else.
   if (tnode?.child) {
     try {
@@ -218,12 +213,12 @@ async function topicMount(path, token) {
       });
       fetch(`data/stats/guides/${tnode.child.id.replace("/", "--")}.md`).then((r) => (r.ok ? r.text() : "")).then((text) => {
         if (token !== renderToken) return;
-        $("#guide").innerHTML = text ? md(text) : `<p class="muted">Not written yet. Claude writes one for each topic after the archive import; meanwhile, “Write notes” above uses the same data.</p>`;
-      });
+        if (text) { $("#guide").innerHTML = md(text); $("#guide-card").hidden = false; }
+      }).catch(() => {});
     } catch {
       if (token === renderToken) {
         const msg = `<p class="muted">Not built yet. It appears once the clue archive is imported and sorted into topics (see Study).</p>`;
-        $("#cheat").innerHTML = msg; $("#pavlovs").innerHTML = msg; $("#guide").innerHTML = msg;
+        $("#cheat").innerHTML = msg; $("#pavlovs").innerHTML = msg;
       }
     }
   } else if (!tnode) {
@@ -233,7 +228,7 @@ async function topicMount(path, token) {
         ? `<p class="muted">Download the clue archive once to search every past clue (works offline after).</p><a class="btn" href="#/settings">Download archive</a>`
         : `<p class="muted">The clue archive is still being built on GitHub.</p>`;
     } else {
-      const { results, count, searched, total } = await archive.search(name);
+      const [{ results, count, searched, total }] = await Promise.all([archive.search(name), loadSubjects()]);
       pastClues = results;
       if (token === renderToken) {
         $("#past").innerHTML = (results.length
@@ -358,7 +353,7 @@ async function studyView(tab = "topics") {
         <div class="item"><b><span class="rank">${i + 1}</span>${esc(c.name)}</b>
         <small>${fmtNum(c.count)} clues · ${c.first.slice(0, 4)}–${c.last.slice(0, 4)}${c.recent ? ` · ${fmtNum(c.recent)} recent` : ""}</small></div>`).join("")}</div>`;
   } else {
-    const answers = await getJSON("data/stats/answers.json").catch(() => []);
+    const [answers] = await Promise.all([getJSON("data/stats/answers.json").catch(() => []), loadSubjects()]);
     body = `<p class="muted">The most frequent correct responses in Jeopardy! history. Tap for example clues.</p>
       <div class="answers">${answers.slice(0, 250).map((a, i) => `
         <details class="ans">
@@ -369,7 +364,8 @@ async function studyView(tab = "topics") {
         </details>`).join("")}</div>`;
   }
   return `
-    <h1>Study guide</h1>
+    <div class="crumbs"><a href="#/learn">Learn</a></div>
+    <h1>What Jeopardy! asks</h1>
     <div class="stats">
       <div><b>${fmtNum(overview.clues)}</b><small>clues</small></div>
       <div><b>${fmtNum(overview.games)}</b><small>games</small></div>
@@ -563,17 +559,20 @@ async function settingsMount() {
 // ------------------------------------------------------------------ router
 
 const routes = [
-  [/^#?\/?$/, () => [homeView(), homeMount], "home"],
-  [/^#\/explore$/, () => [exploreView(), null], "explore"],
-  [/^#\/t\/(.+)$/, (m, t) => { const p = m[1].split("/").map(decodeURIComponent); return [topicView(p), () => topicMount(p, t)]; }, "explore"],
-  [/^#\/study(?:\/(\w+))?$/, (m) => [studyView(m[1]), studyMount], "study"],
+  [/^#?\/?$/, () => [train.todayView(), homeMount], "home"],
+  [/^#\/explore$/, () => [exploreView(), null], "learn"],
+  [/^#\/t\/(.+)$/, (m, t) => { const p = m[1].split("/").map(decodeURIComponent); return [topicView(p), () => topicMount(p, t)]; }, "learn"],
+  [/^#\/study(?:\/(\w+))?$/, (m) => [studyView(m[1]), studyMount], "learn"],
   [/^#\/jeopardy$/, () => [jeopardyView(), jeopardyMount], "jeopardy"],
   [/^#\/game\/(-?\d+)$/, (m) => [gameView(m[1]), () => gameMount(m[1])], "jeopardy"],
   [/^#\/listen$/, (m, t) => [listenView(), () => listenMount(t, () => t === renderToken)], "listen"],
   [/^#\/settings$/, () => [settingsView(), settingsMount], "settings"],
-  [/^#\/learn$/, (m, t) => [learn.learnView(), () => learn.learnMount(t, render)], "learn"],
-  [/^#\/deck\/(.+)$/, (m) => { const id = decodeURIComponent(m[1]); return [learn.deckView(id), () => learn.deckMount(id, render)]; }, "learn"],
-  [/^#\/review\/(.+)$/, (m, t) => [learn.reviewView(decodeURIComponent(m[1])), () => learn.reviewMount(t, () => t === renderToken)], "learn"],
+  [/^#\/learn(?:\/(asked))?$/, (m) => [train.learnView(m[1]), () => train.learnMount()], "learn"],
+  [/^#\/lesson\/(.+)$/, (m, t) => { const id = decodeURIComponent(m[1]); return [train.lessonView(id), () => train.lessonMount(id, t, () => t === renderToken)]; }, "learn"],
+  [/^#\/practice$/, (m, t) => [learn.learnView(), () => learn.learnMount(t, render)], "practice"],
+  [/^#\/quiz\/(.+)$/, (m, t) => [train.quizView(decodeURIComponent(m[1])), () => train.quizMount(t, () => t === renderToken, render)], "practice"],
+  [/^#\/deck\/(.+)$/, (m) => { const id = decodeURIComponent(m[1]); return [learn.deckView(id), () => learn.deckMount(id, render)]; }, "practice"],
+  [/^#\/review\/(.+)$/, (m, t) => [learn.reviewView(decodeURIComponent(m[1])), () => learn.reviewMount(t, () => t === renderToken)], "practice"],
 ];
 
 async function render() {

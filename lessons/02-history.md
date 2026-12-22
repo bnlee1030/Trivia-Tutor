@@ -352,7 +352,7 @@ about: The battles, generals and turning points of modern war.
 
 ## World War II in Europe
 - It began with the invasion of **Poland** on September 1, 1939. The tactic was **blitzkrieg**.
-- **Dunkirk** (1940): the British army is evacuated by small boats. **The Maginot Line** failed France.
+- **Dunkirk** (1940): the British army is evacuated, with help from small boats. **The Maginot Line** failed France.
 - **Stalingrad** was the turning point in the east. **Leningrad** endured a siege of nearly 900 days.
 - **Rommel**, the Desert Fox, lost to **Montgomery** at **El Alamein**.
 - **D-Day**, June 6, 1944: **Normandy**. The beaches were Utah, **Omaha**, Gold, Juno and Sword.
@@ -392,7 +392,7 @@ about: Revolutions, the Cold War, and the leaders who are answers.
 
 ## China and Asia
 - **Mao** led **the Long March** and the Cultural Revolution. **Chiang Kai-shek** fled to **Taiwan**.
-- **Ho Chi Minh** once worked in a London hotel kitchen. **Pol Pot** led the **Khmer Rouge** in Cambodia.
+- **Ho Chi Minh** is said to have worked in a London hotel kitchen. **Pol Pot** led the **Khmer Rouge** in Cambodia.
 - **Gandhi** led the Salt March and was killed in 1948. **Nehru** was the first prime minister, and his daughter was **Indira Gandhi**.
 - **Benazir Bhutto** of Pakistan was the first woman elected to lead a Muslim country.
 - **Corazon Aquino** replaced **Ferdinand Marcos** in the Philippines.

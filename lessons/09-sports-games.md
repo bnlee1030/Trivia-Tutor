@@ -38,7 +38,7 @@ about: Host cities, individual greats, and the vocabulary of smaller sports.
 - The modern games began in **Athens** in 1896, thanks to **Pierre de Coubertin**. The rings are blue, yellow, black, green and red. **Greece** always marches in first. The winter games began at **Chamonix** in 1924.
 - 1936 **Berlin**: **Jesse Owens** won four golds. 1968 **Mexico City**: raised fists, **Bob Beamon**'s **long jump**. 1972 **Munich**: the massacre, and **Mark Spitz** with seven golds. 1976 **Montreal**: **Nadia Comaneci**'s perfect 10. 1980 **Lake Placid**: the Miracle on Ice. 1980 **Moscow**: the US boycott. 1984 **Los Angeles**: **Mary Lou Retton**, **Carl Lewis**. 1992 **Barcelona**: the Dream Team. 1996 **Atlanta**. 2000 **Sydney**. 2008 **Beijing**: **Michael Phelps** won eight.
 - **Michael Phelps** has 23 golds, the most ever. **Usain Bolt**: Jamaica, 9.58 seconds. **Simone Biles**: the most decorated gymnast. **Jim Thorpe**: stripped of his 1912 medals and later restored. **Wilma Rudolph**: had polio as a child. **Babe Didrikson**: did everything. **Bonnie Blair** and **Eric Heiden**: **speed skating**. **Greg Louganis**: **diving**. **Peggy Fleming**, **Dorothy Hamill**, **Kristi Yamaguchi**: **figure skating**. **Jackie Joyner-Kersee**: the **heptathlon**.
-- **The decathlon** has 10 events, the heptathlon 7. **The pentathlon**: **fencing**, swimming, riding, shooting, running. **The biathlon**: skiing and shooting. **The marathon**: 26 miles, 385 yards. **Curling**: brooms and stones, Scotland. **Luge**: feet first. **Skeleton**: head first. **Judo** means "gentle way".
+- **The decathlon** has 10 events, the heptathlon 7. The modern **pentathlon**: **fencing**, swimming, shooting, running, and (until 2024) riding. **The biathlon**: skiing and shooting. **The marathon**: 26 miles, 385 yards. **Curling**: brooms and stones, Scotland. **Luge**: feet first. **Skeleton**: head first. **Judo** means "gentle way".
 - Fencing uses **the foil**, **the épée** and **the saber**.
 
 ## Tennis
@@ -68,7 +68,7 @@ topics: sports-and-games/board-games-cards-and-toys, sports-and-games/video-game
 about: Monopoly squares, chess pieces, poker hands and toy box facts.
 
 ## Board games
-- **Monopoly**: streets from **Atlantic City**; **Boardwalk** is the priciest and **Mediterranean Avenue** the cheapest; four railroads; **$200** for passing **Go**. Tokens include **the top hat**, the thimble (retired) and a Scottie dog.
+- **Monopoly**: streets from **Atlantic City**; **Boardwalk** is the priciest and **Mediterranean Avenue** the cheapest; four railroads; **$200** for passing **Go**. Tokens include **the top hat** and a Scottie dog.
 - **Clue**: **Colonel Mustard**, Miss **Scarlet**, **Professor Plum**, Mrs. **Peacock**, Mr. Green, Mrs. White; six weapons, nine rooms, and the victim is Mr. **Boddy**. In Britain it's Cluedo.
 - **Scrabble**: 100 tiles, **Q** and **Z** are worth **10**, seven letters earn a 50-point bonus. **Risk**: world conquest, 42 territories. **Trivial Pursuit**: Canadian; pink is entertainment, blue geography, yellow history, orange sports. **Candy Land**: Gumdrops. **Operation**: Cavity Sam, a red **nose**. **Battleship**; **Sorry!**; **Yahtzee**, five dice; **Twister**: right hand **red**. **Life**; **Jenga**; **Parcheesi**, from India; **Catan**: sheep and wheat.
 

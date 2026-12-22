@@ -68,6 +68,8 @@ jobs:
         run: trivia-tutor archive sort
       - name: Build study guide and Pavlovs
         run: trivia-tutor archive stats
+      - name: Rebuild lessons and practice clues (free)
+        run: trivia-tutor archive trainer
       - run: scripts/commit_and_push.sh "Build study guide" docs/data
       - name: Write topic study guides
         if: env.HAS_KEY == 'true'

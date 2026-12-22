@@ -34,6 +34,8 @@ export const fmtNum = (n) => Number(n || 0).toLocaleString();
 export function md(src) {
   const inline = (s) =>
     esc(s)
+      .replace(/\\\*/g, "&#42;")
+      .replace(/\*\*\*(.+?)\*\*\*/g, "<strong><em>$1</em></strong>")
       .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
       .replace(/(^|[^*])\*(?!\s)(.+?)\*(?!\*)/g, "$1<em>$2</em>");
   const out = [];

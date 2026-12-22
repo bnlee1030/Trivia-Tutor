@@ -38,7 +38,10 @@ about: The terms the show asks for by definition.
 - **A simile** uses "like" or "as"; **a metaphor** doesn't. **An oxymoron**: jumbo shrimp. **A palindrome**: racecar. **Onomatopoeia**: buzz. **Alliteration**: repeated first sounds. **Hyperbole**: exaggeration. **A euphemism**: "passed away". **Personification**. **A malapropism**: the wrong similar word. **A spoonerism**: swapped sounds. **An anagram**. **A homophone**: sounds the same. **A portmanteau**: brunch. **A cliché**. **A synonym** and **an antonym**. **A pangram** uses every letter. **An acronym** makes a word from initials.
 
 ## Words asked again and again
-- **Penultimate**: next to last. **Gluttony**: overeating, one of the seven deadly sins with **pride**, **envy**, **wrath**, **sloth**, **greed** and **lust**. **Taboo**; **aloof**; **bias**; **voracious**; **quixotic**: like Don Quixote. **Mediocre**; **melancholy**; **behemoth**; **gregarious**; **laconic**: from Sparta; **draconian**: from a harsh Athenian; **ambidextrous**; **ubiquitous**: everywhere; **obsequious**: fawning; **ephemeral**: short-lived; **nepotism**: from "nephew"; **a sycophant**: a flatterer; **a curmudgeon**: a grouch; **an octogenarian**: in the 80s.
+- **Penultimate**: next to last. **Ubiquitous**: found everywhere. **Ephemeral**: short-lived. **Voracious**: having a huge appetite. **Gregarious**: sociable. **Aloof**: distant. **Mediocre**: so-so. **Melancholy**: sadness. **Ambidextrous**: good with both hands. **Obsequious**: fawning.
+- **Laconic**: using few words, from Laconia, where Sparta was. **Draconian**: harsh, from an Athenian lawgiver. **Quixotic**: hopelessly idealistic, like Don Quixote. **Nepotism**: favoring relatives, from "nephew". **Behemoth**: something huge, from the Book of Job.
+- **A sycophant**: a flatterer. **A curmudgeon**: a grouch. **An octogenarian**: someone in their 80s. **Bias**: prejudice, or a diagonal cut of cloth.
+- The seven deadly sins: **pride**, **envy**, **wrath**, **sloth**, **greed**, **lust** and **gluttony**.
 
 ## -ologies
 - **Entomology**: insects. **Etymology**: words. **Ornithology**: birds. **Ichthyology**: fish. **Herpetology**: reptiles. **Paleontology**: fossils. **Seismology**: earthquakes. **Meteorology**: weather. **Cardiology**: heart. **Dermatology**: skin. **Oncology**: cancer. **Hematology**: blood. **Nephrology**: kidneys. **Mycology**: fungi. **Numismatics**: coins. **Philately**: stamps. **Theology**: God. **Graphology**: handwriting. **Cryptology**: codes. **Oenology**: wine.
@@ -75,6 +78,7 @@ about: Who said it: the wits, the presidents and the last words.
 
 # How to read a clue
 id: how-to-read-clues
+area: Playing the game
 topics: words-and-language/wordplay-and-puns, words-and-language/rhymes-and-letter-games
 about: The skill side: category types, pointer words, quotation marks and wagering.
 
@@ -88,8 +92,8 @@ Clues often stack an obscure fact and an easy one. If you hear "Tupelo-born" and
 
 ## Category types
 - **Quotation marks** in a category title mean those letters or that word appear in the response. In "CAT"EGORY, every response contains C-A-T.
-- **Before & After** joins two phrases by a shared word: "a sheepdog film star who's a melon" hints at **Lassie**-style mashups. A classic pattern: *Dancing with the Stars and Stripes Forever*.
-- **Rhyme Time** needs two or more rhyming words: a fat feline is **a fat cat**; a chubby rodent is a stout **trout** if it's a fish.
+- **Before & After** joins two phrases that share a word: *Dancing with the Stars* plus "The Stars and Stripes Forever" makes *Dancing with the Stars and Stripes Forever*. Solve the easier half first, then see what it can hook onto.
+- **Rhyme Time** needs two or more rhyming words: an overweight feline is **a fat cat**. Take the plainest synonym for each part.
 - **Crossword Clues** give you the letter count. **Anagrams** give you the letters. **Homophones** want words that sound alike, such as bear and **bare**.
 - **Common Bonds** gives three things and asks what links them. **Potpourri** can be anything. **Potent Potables** is drinks.
 - **Letter-count categories**, such as 4-letter words, rule out most wrong guesses, so count before you answer.

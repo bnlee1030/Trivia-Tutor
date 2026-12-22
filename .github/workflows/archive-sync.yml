@@ -44,6 +44,8 @@ jobs:
         run: trivia-tutor archive sort
       - name: Rebuild study guide
         run: trivia-tutor archive stats
+      - name: Rebuild lessons and practice clues (free)
+        run: trivia-tutor archive trainer
       - name: Refresh topic study guides that are out of date
         if: env.HAS_KEY == 'true'
         run: trivia-tutor archive guides --wait 20

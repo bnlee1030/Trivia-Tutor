@@ -222,10 +222,12 @@ export function buildQueue(decks, now = Date.now()) {
   return queue;
 }
 
+const LEARN_AHEAD = 20 * 60e3; // cards still being learned can come up this early, so a fresh miss is reviewable at once
+
 /** Every card due anywhere, rebuilt from the copies stored with each card's review state. */
 export function allDueCards(now = Date.now()) {
   return Object.entries(srs.getStore().cards)
-    .filter(([, st]) => st.card && st.due <= now)
+    .filter(([, st]) => st.card && st.due <= (srs.isLearning(st) ? now + LEARN_AHEAD : now))
     .sort((a, b) => a[1].due - b[1].due)
     .map(([id, st]) => ({ id, ...st.card }));
 }

@@ -9,12 +9,17 @@ const RELEARN_STEPS = [10 * MIN];
 
 export const GRADES = ["again", "hard", "good", "easy"];
 
+// topics:  {topic id: {recent: "1101" (last answers, newest last), right, total, seen: [clue hashes], t}}
+// lessons: {lesson id: {read: first read, right, total (latest quiz), t}}
+// days:    {"2026-01-31": {review, lesson, quiz}} counts of what you did, for the daily plan and streak
+const EMPTY = () => ({ cards: {}, tags: {}, daily: {}, topics: {}, lessons: {}, days: {}, settings: { newPerDay: 20, reverse: {} }, updated: 0 });
+
 function load() {
   try {
     const s = JSON.parse(localStorage.getItem(KEY) || "null");
-    if (s && s.cards) return s;
+    if (s && s.cards) return { ...EMPTY(), ...s };
   } catch {}
-  return { cards: {}, tags: {}, daily: {}, settings: { newPerDay: 20, reverse: {} }, updated: 0 };
+  return EMPTY();
 }
 
 let store = load();
@@ -89,7 +94,8 @@ export const isKnown = (st) => st && st.step < 0;          // graduated at least
 export const isMastered = (st) => st && st.step < 0 && st.ivl >= 21;
 export const isDue = (st, now = Date.now()) => st && st.due <= now;
 
-const today = () => new Date().toLocaleDateString("en-CA");
+export const dayKey = (d = new Date()) => d.toLocaleDateString("en-CA");
+const today = () => dayKey();
 
 export function newSeenToday(deckId) {
   const d = store.daily[today()] || {};
@@ -104,8 +110,59 @@ export function grade(card, g) {
     const t = today();
     store.daily = { [t]: { ...(store.daily[t] || {}), [card.deck]: newSeenToday(card.deck) + 1 } };
   }
+  countDay("review");
   persist();
   return store.cards[card.id];
+}
+
+// ------------------------------------------------------------------ quizzes, lessons and the daily plan
+
+const RECENT = 20, SEEN = 120, DAYS_KEPT = 400;
+
+function countDay(what) {
+  const d = (store.days[today()] ||= {});
+  d[what] = (d[what] || 0) + 1;
+  const keys = Object.keys(store.days).sort();
+  for (const k of keys.slice(0, Math.max(0, keys.length - DAYS_KEPT))) delete store.days[k];
+}
+
+export const topicState = (id) => store.topics[id] || null;
+export const lessonState = (id) => store.lessons[id] || null;
+export const dayCounts = (key = today()) => store.days[key] || {};
+
+/** One quiz answer. `hash` identifies the clue so it isn't asked again soon. */
+export function recordAnswer(topicId, hash, right) {
+  const s = store.topics[topicId] || { recent: "", right: 0, total: 0, seen: [] };
+  store.topics[topicId] = {
+    recent: (s.recent + (right ? "1" : "0")).slice(-RECENT), right: s.right + (right ? 1 : 0), total: s.total + 1,
+    seen: [...s.seen.filter((h) => h !== hash), hash].slice(-SEEN), t: Date.now(),
+  };
+  persist();
+}
+
+export function markLessonRead(id) {
+  const s = store.lessons[id];
+  if (!s) countDay("lesson");
+  else if (dayKey(new Date(s.t)) !== today()) countDay("lesson"); // a re-read on a later day counts too
+  store.lessons[id] = { ...(s || {}), read: s?.read || Date.now(), t: Date.now() };
+  persist();
+}
+
+export function recordQuiz(kind, id, right, total) {
+  countDay("quiz");
+  if (kind === "lesson") store.lessons[id] = { ...(store.lessons[id] || { read: Date.now() }), right, total, t: Date.now() };
+  persist();
+}
+
+/** Days in a row with any practice, counting today only once you've done something today. */
+export function streak(now = new Date()) {
+  const active = (d) => Object.keys(store.days[dayKey(d)] || {}).length > 0;
+  const d = new Date(now);
+  d.setHours(12, 0, 0, 0);
+  if (!active(d)) d.setDate(d.getDate() - 1);
+  let n = 0;
+  while (active(d)) { n++; d.setDate(d.getDate() - 1); }
+  return n;
 }
 
 // ------------------------------------------------------------------ tags (favorites and your own decks)
@@ -142,6 +199,15 @@ export function merge(remote) {
   for (const [name, t] of Object.entries(remote.tags || {})) {
     const mine = store.tags[name];
     if (!mine || (t.updated || 0) > (mine.updated || 0)) { store.tags[name] = t; changed = true; }
+  }
+  for (const part of ["topics", "lessons"]) {
+    for (const [id, s] of Object.entries(remote[part] || {})) {
+      if (!store[part][id] || (s.t || 0) > (store[part][id].t || 0)) { store[part][id] = s; changed = true; }
+    }
+  }
+  for (const [day, counts] of Object.entries(remote.days || {})) {
+    const mine = (store.days[day] ||= {});
+    for (const [k, n] of Object.entries(counts)) if (n > (mine[k] || 0)) { mine[k] = n; changed = true; }
   }
   if (changed) persist();
   return changed;

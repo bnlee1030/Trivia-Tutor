@@ -120,7 +120,7 @@ about: Currencies, coins and the terms on the business page.
 
 ## American money
 - **The penny**: Lincoln, mostly **zinc**. **The nickel**: **Jefferson**, **Monticello**. **The dime**: **Franklin Roosevelt**, chosen for the March of Dimes. **The quarter**: Washington. **The half dollar**: **Kennedy**.
-- **Susan B. Anthony** was the first real woman on a circulating US coin. **Sacagawea** came later. Buildings on bills: **the Lincoln Memorial** ($5), the Treasury ($10), **the White House** ($20), **the Capitol** ($50), **Independence Hall** ($100). The $2 shows the signing of the Declaration.
+- **Susan B. Anthony** was the first real woman on a circulating US coin. **Sacagawea** came later. Buildings on bills: **the Lincoln Memorial** ($5), the Treasury ($10), **the White House** ($20), **the Capitol** ($50), **Independence Hall** ($100). The $2 shows Trumbull's painting of the Declaration of Independence.
 - Mottoes: "**In God We Trust**", "**E pluribus unum**" ("out of many, one"). Coins are made in **Philadelphia** and **Denver**. Gold is at **Fort Knox**, Kentucky.
 
 ## British money
@@ -201,7 +201,7 @@ about: Dates, origins, anniversaries and birthstones.
 ## American holidays through the year
 - January: **New Year's Day**; **Martin Luther King, Jr.** Day, third Monday. February 2 is **Groundhog Day**, with **Punxsutawney Phil**. **Presidents' Day**: third Monday of February.
 - **Memorial Day**: last Monday in **May**, once Decoration Day. **Flag Day**: **June** 14. **Juneteenth**: June 19, from **Galveston**, a federal holiday since 2021.
-- **Labor Day**: first Monday in **September**. **Columbus Day**: second Monday in **October**. **Halloween**: October 31. **Veterans Day**: **November** 11, once **Armistice Day**. **Thanksgiving**: fourth Thursday in November, fixed by Lincoln as a national day in 1863.
+- **Labor Day**: first Monday in **September**. **Columbus Day**: second Monday in **October**. **Halloween**: October 31. **Veterans Day**: **November** 11, once **Armistice Day**. **Thanksgiving**: fourth Thursday in November; Lincoln made it a national observance in 1863.
 - **Arbor Day** began in **Nebraska**. **Earth Day** is **April** 22. **Mother's Day** is the second Sunday in May; **Father's Day** the third in June.
 
 ## Christian calendar
@@ -246,7 +246,7 @@ about: Three smaller subjects that come up most weeks.
 ## Philosophers
 - **Socrates** wrote nothing. **Plato**: ***The Republic***, the **cave**. **Aristotle**: the Lyceum. **Diogenes** looked for an honest man with a lamp.
 - **René Descartes**: "I think, therefore I am." **Thomas Hobbes**: ***Leviathan***, life is "nasty, brutish, and short". **John Locke**: *tabula rasa*, life, liberty and property. **Rousseau**: ***The Social Contract***. **Spinoza** ground **lenses**. **Voltaire**; **David Hume**, Scottish.
-- **Immanuel Kant**: ***Critique of Pure Reason***, never left **Königsberg**. **Jeremy Bentham** and **John Stuart Mill**: **utilitarianism**. **Nietzsche**: "God is **dead**", the superman. **Kierkegaard**: Danish, the leap of faith. **Marx** and **Engels**: "Workers of the world, unite!" **Sartre**: **existentialism**, "Hell is other people." **Thomas Aquinas**; **Bertrand Russell**.
+- **Immanuel Kant**: ***Critique of Pure Reason***, hardly ever left **Königsberg**. **Jeremy Bentham** and **John Stuart Mill**: **utilitarianism**. **Nietzsche**: "God is **dead**", the superman. **Kierkegaard**: Danish, the leap of faith. **Marx** and **Engels**: "Workers of the world, unite!" **Sartre**: **existentialism**, "Hell is other people." **Thomas Aquinas**; **Bertrand Russell**.
 
 ## Psychology
 - **Sigmund Freud**: Vienna, **the id**, the ego, **the superego**, **the Oedipus complex**, the talking cure. **Carl Jung**: Swiss, introvert and extrovert, the **collective unconscious**. **Pavlov**: conditioning. **B.F. Skinner**: a box. **Abraham Maslow**: a **pyramid** of needs. **Rorschach**: **inkblots**. **Stockholm syndrome**: hostages. **Jean Piaget**: child development.

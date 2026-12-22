@@ -164,13 +164,13 @@ label.inline select { padding: 5px 8px; font-size: 14px; }
 .flash .back.hidden { display: none; }
 .flash .answer { font-size: 19px; }
 .tag-row { margin-top: 4px; }
-.btn.wide { width: 100%; padding: 14px; font-size: 17px; }
+.btn.wide { width: 100%; text-align: center; padding: 14px; font-size: 17px; }
 .grades { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
 .grade { display: flex; flex-direction: column; align-items: center; padding: 10px 4px; }
 .grade small { font-weight: 400; color: var(--muted); font-size: 12px; }
 .g-again { border-color: var(--bad); }
 .g-good { border-color: var(--accent); }
-.done { text-align: center; }
+.card.done { text-align: center; }
 .sheet { position: fixed; inset: 0; background: rgba(0,0,0,.45); z-index: 20; display: flex; align-items: flex-end; }
 .sheet-body { background: var(--surface); width: 100%; max-width: 720px; margin: 0 auto; border-radius: 18px 18px 0 0; padding: 18px 16px calc(18px + var(--safe-b)); max-height: 80vh; overflow: auto; }
 .check { display: flex; gap: 10px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--line); }
@@ -187,3 +187,50 @@ details.extras > summary { cursor: pointer; color: var(--accent); font-size: 14p
 .transcript p { margin: 0; padding: 5px 6px; border-radius: 6px; cursor: pointer; }
 .transcript p b { color: var(--muted); font-weight: 600; margin-right: 4px; }
 .transcript p.now { background: var(--gold-soft); }
+
+/* Trainer: Today, lessons, quizzes */
+.plan { padding: 4px 14px; }
+.step { display: flex; align-items: center; gap: 12px; padding: 13px 0; color: var(--fg); border-top: 1px solid var(--line); }
+.step:first-child { border-top: 0; }
+.step-text { flex: 1; min-width: 0; }
+.step-text b, .step-text small { display: block; }
+.step-text small { color: var(--muted); }
+.tick { flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 14px; background: var(--gold-soft); }
+.step.done .tick { background: var(--accent); color: var(--accent-fg); }
+.step.done .step-text b { color: var(--muted); }
+.go { flex: none; color: var(--accent); font-weight: 600; font-size: 15px; }
+.item.lesson b { padding-right: 58px; }
+.done-mark { position: absolute; right: 12px; top: 12px; font-size: 12px; font-weight: 700; color: var(--accent); }
+details.area { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); margin: 8px 0; padding: 0 12px; }
+details.area > summary { list-style: none; cursor: pointer; display: flex; align-items: center; padding: 12px 0; }
+details.area > summary::-webkit-details-marker { display: none; }
+details.area > summary::after { content: "›"; font-size: 22px; line-height: 1; color: var(--muted); transition: transform .15s; }
+details.area[open] > summary::after { transform: rotate(90deg); }
+details.area[open] { padding-bottom: 14px; }
+details.area .item, details.area .chip { background: var(--bg); }
+.area-head { flex: 1; }
+.area-head b, .area-head small { display: block; }
+.area-head small, .chip small { color: var(--muted); }
+.area-actions { margin: 12px 0 0; }
+.lesson-body { font-size: 17px; line-height: 1.55; }
+.lesson-body h3 { font-size: 19px; margin: 26px 0 8px; }
+.lesson-body ul { padding-left: 18px; }
+.lesson-body li { margin: 8px 0; }
+.lesson-body strong, .demo { font-weight: 650; text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 3px; cursor: pointer; }
+.lesson-body strong.plain { text-decoration: none; cursor: default; }
+.sample { border-top: 1px solid var(--line); padding-top: 10px; margin-top: 10px; }
+.quiz-title { font-size: 20px; margin-bottom: 4px; }
+.qdots { display: flex; gap: 5px; margin: 10px 0; }
+.qdots i { flex: 1; height: 5px; border-radius: 3px; background: var(--line); }
+.qdots .ok { background: var(--accent); }
+.qdots .bad { background: var(--bad); }
+.qdots .now { background: var(--gold); }
+.quiz-card { min-height: 230px; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.miss { border-color: var(--bad); color: var(--bad); }
+.center { text-align: center; margin-top: 10px; }
+.center-row { justify-content: center; }
+.score { font-size: 54px; font-weight: 800; line-height: 1.1; }
+.score small { font-size: 26px; color: var(--muted); }
+.linkish { appearance: none; border: 0; background: none; color: var(--accent); font: inherit; font-size: 13px; font-weight: 600; padding: 6px 0 0; cursor: pointer; }
+.quiz-chips { margin-top: 10px; }
