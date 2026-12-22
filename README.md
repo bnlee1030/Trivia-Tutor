@@ -22,17 +22,41 @@ A phone app for getting good at trivia and Jeopardy!. It's a web app you install
 
 Podcasts appear in the app's **Listen** tab and in a regular podcast feed you can follow in Apple Podcasts.
 
-## The podcast
+## The Daily Drill (what runs every morning)
 
-A daily show with two AI hosts, Maya and Theo, that runs with no input from you.
+A short audio quiz, about 10 minutes, ready around 6am Eastern for the walk to work. One narrator. At each tick you answer out loud, then you hear the answer.
 
-**The weekly schedule** (edit `podcast/show.json`):
-
-| Day | Show |
+| Segment | What's in it |
 |---|---|
-| Tue–Sat | **Last night's game**, category by category, every correct response |
-| Mon | **Study Hall**: one high-value topic the curator picks. It favors what ranks high in the study guide, where your flashcards are weakest, and what you've rated up, and skips anything covered in the last 60 days. The episode says why it was picked. |
-| Sun | **The week in review**: the week's key answers, connected |
+| Your flashcards | Cards due today in the app's Learn tab |
+| Last night's game | 10 clues spread across the board, easiest first, Final Jeopardy! last |
+| Topic of the day | Answers Jeopardy! repeats most in one high-value topic, picked like Study Hall |
+| Remember these? | Clues from the drills 1, 3, 7, 14 and 30 days ago: spaced repetition with nothing to tap |
+| Pavlov of the day | One trigger word and the answer it points to |
+| Recap | Today's answers, rapid-fire |
+
+- **No new game?** On weekends there isn't one, so the drill gives more topic clues instead.
+- **Audio only:** clues that need a picture or video are skipped.
+- **Cost:** it's **free to run**. The clues and answers come straight from the archive, so no AI writes the drill. The voice is [Piper](https://github.com/OHF-Voice/piper1-gpl), an open-source voice that runs on GitHub's machine.
+  - The one optional extra: Claude Haiku adds a one-line memory hook after each answer, about a cent a day. Set the variable `DRILL_HOOKS=0` to turn it off.
+- **Other voices:** set the variable `DRILL_TTS` to `kokoro` (more natural, slower to set up), `edge` (Microsoft Edge's voices: excellent, but an unofficial service that could stop working) or `openai` (paid). `DRILL_VOICE` picks the voice:
+  - Piper: e.g. `en_US-lessac-medium`, `en_US-ryan-high`
+  - Kokoro: e.g. `af_heart`, `am_michael`
+  - Edge: e.g. `en-US-AvaMultilingualNeural`, `en-US-AndrewMultilingualNeural`
+- **Where to listen:** in the app's Listen tab ("▶ Play today's drill"), or in any podcast app through the feed, with chapters and a transcript.
+- **Make one now:** run `trivia-tutor drill`, or use *Make today's drill now* in the Listen tab.
+
+## The two-host podcast (optional)
+
+A longer show with two AI hosts, Maya and Theo. It uses Claude and paid voices, so it isn't on the schedule by default. You can make topic episodes from any topic page, or put these formats back on the schedule.
+
+**The formats** (schedule them in `podcast/show.json`, or run them by hand):
+
+| When | Show |
+|---|---|
+| e.g. Tue–Sat | **Last night's game** (`jeopardy`), category by category, every correct response |
+| e.g. Mon | **Study Hall** (`study-hall`): one high-value topic the curator picks. It favors what ranks high in the study guide, where your flashcards are weakest, and what you've rated up, and skips anything covered in the last 60 days. The episode says why it was picked. |
+| e.g. Sun | **The week in review** (`weekly-review`): the week's key answers, connected |
 
 You can also ask for a topic episode on anything, any time, from a topic page.
 
@@ -129,7 +153,8 @@ These go under Settings → Secrets and variables → Actions → *Variables*.
 ## Cost (rough estimates)
 
 - **Notes:** a few cents each.
-- **Podcasts:** roughly $1–1.50 for a 30-minute episode on Opus 5.5: the script, the fact-check with web searches, the review, and about $0.45 of voices.
+- **Daily Drill:** free (open-source voice), plus about a cent a day if the Haiku memory hooks are on.
+- **Two-host podcasts (optional):** roughly $1–1.50 for a 30-minute episode on Opus 5.5: the script, the fact-check with web searches, the review, and about $0.45 of voices.
   - A daily show comes to about $30–45 a month.
   - Set `CLAUDE_MODEL=claude-sonnet-5-5` to halve the Claude part, bringing a daily show to about $20–25 a month. Shorter episodes also help.
   - The app's Listen tab shows each episode's estimated cost and the monthly total, so you can see the real numbers.

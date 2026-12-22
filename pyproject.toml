@@ -17,6 +17,9 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]
+# Free voices for the daily drill. Piper is the default; Kokoro is heavier (PyTorch) but more natural.
+voices = ["piper-tts>=1.9", "edge-tts>=7"]
+kokoro = ["kokoro>=0.9", "numpy"]
 
 [project.scripts]
 trivia-tutor = "trivia_tutor.cli:main"

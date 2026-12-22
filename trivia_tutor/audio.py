@@ -16,6 +16,7 @@ import re
 import shutil
 import subprocess
 import tempfile
+import threading
 import wave
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
@@ -105,7 +106,87 @@ class ElevenLabsTTS:
         dest.write_bytes(resp.content)
 
 
+# ---- free voices (run on the machine itself; no API key, no per-use cost)
+
+CACHE_DIR = Path(os.environ.get("TRIVIA_TUTOR_CACHE", Path.home() / ".cache" / "trivia-tutor"))
+
+
+class PiperTTS:
+    """Piper: open-source, fast on a plain CPU, decent quality. Voice models download once (~60 MB)."""
+    limit = 2000
+    default_voice = "en_US-lessac-medium"
+
+    def __init__(self, voice: str = ""):
+        from piper_tts import PiperVoice
+        from piper_tts.download_voices import download_voice
+
+        name = voice or self.default_voice
+        model_dir = CACHE_DIR / "piper"
+        model_dir.mkdir(parents=True, exist_ok=True)
+        if not (model_dir / f"{name}.onnx").exists():
+            name = download_voice(name, model_dir)
+        self.voice = PiperVoice.load(model_dir / f"{name}.onnx")
+        self.lock = threading.Lock()  # the phonemizer isn't thread-safe
+
+    def synth(self, speaker: str, text: str, dest: Path) -> None:
+        with self.lock, wave.open(str(dest), "wb") as w:
+            self.voice.synthesize_wav(text, w)
+
+
+class KokoroTTS:
+    """Kokoro: open-weights 82M-parameter model, very natural; heavier install (PyTorch) and slower on CPU."""
+    limit = 1500
+    default_voice = "af_heart"
+
+    def __init__(self, voice: str = ""):
+        from kokoro import KPipeline
+
+        self.pipeline = KPipeline(lang_code="a")
+        self.voice = voice or self.default_voice
+        self.lock = threading.Lock()
+
+    def synth(self, speaker: str, text: str, dest: Path) -> None:
+        import numpy as np
+
+        with self.lock:
+            parts = [audio for _, _, audio in self.pipeline(text, voice=self.voice)]
+        pcm = (np.clip(np.concatenate([np.asarray(p) for p in parts]), -1, 1) * 32767).astype("<i2")
+        with wave.open(str(dest), "wb") as w:
+            w.setnchannels(1)
+            w.setsampwidth(2)
+            w.setframerate(24000)
+            w.writeframes(pcm.tobytes())
+
+
+class EdgeTTS:
+    """Microsoft Edge's online neural voices via the edge-tts package. Free and excellent, but unofficial:
+    it uses an endpoint Microsoft doesn't publish for this, so it could stop working."""
+    limit = 3000
+    default_voice = "en-US-AvaMultilingualNeural"
+
+    def __init__(self, voice: str = ""):
+        self.voice = voice or self.default_voice
+
+    def synth(self, speaker: str, text: str, dest: Path) -> None:
+        import asyncio
+
+        import edge_tts
+
+        asyncio.run(edge_tts.Communicate(text, self.voice).save(str(dest)))
+
+
+FREE_VOICES = {"piper": PiperTTS, "kokoro": KokoroTTS, "edge": EdgeTTS}
+
+
+def free_tts(provider: str, voice: str = ""):
+    if provider not in FREE_VOICES:
+        raise ValueError(f"Unknown free voice {provider!r} (use one of {', '.join(FREE_VOICES)})")
+    return FREE_VOICES[provider](voice)
+
+
 def _tts(s: Settings, show: dict):
+    if s.tts_provider in FREE_VOICES:
+        return free_tts(s.tts_provider, s.voice_a)
     if s.tts_provider == "elevenlabs":
         voices = {"A": s.voice_a or ELEVENLABS_DEFAULT_VOICES[0], "B": s.voice_b or ELEVENLABS_DEFAULT_VOICES[1]}
         return ElevenLabsTTS(s, voices)

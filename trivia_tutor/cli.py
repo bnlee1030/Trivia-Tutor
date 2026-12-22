@@ -2,6 +2,7 @@
 
 Episodes (each one: script -> fact-check -> audio with music, pauses, captions, chapters -> review -> publish):
     trivia-tutor daily                       # whatever podcast/show.json schedules for today (the cron runs this)
+    trivia-tutor drill                       # the short daily audio quiz (free voice by default)
     trivia-tutor jeopardy                    # most recent game on J-Archive
     trivia-tutor jeopardy --date 1996-02-14  # a specific air date
     trivia-tutor topic "The TV show Succession"
@@ -30,7 +31,7 @@ import time
 from datetime import date, datetime, timezone
 from pathlib import Path
 
-from . import analyze, archive, feed, importer, jarchive, podcast, quality
+from . import analyze, archive, drill, feed, importer, jarchive, podcast, quality
 from . import show as showmod
 from .config import Settings
 
@@ -113,10 +114,21 @@ def cmd_weekly(s: Settings, args) -> int:
     return 0
 
 
+def cmd_drill(s: Settings, args) -> int:
+    today = datetime.now(timezone.utc).date()
+    if not getattr(args, "force", False) and not args.no_publish and (drill.drills_dir(s) / f"{today.isoformat()}.json").exists():
+        print("Today's drill is already published. (Use --force to redo it.)")
+        return 0
+    drill.produce(s, showmod.load_show(), today=today, publish=not args.no_publish)
+    return 0
+
+
 def cmd_daily(s: Settings, args) -> int:
     show = showmod.load_show()
     fmt = args.format or showmod.todays_format(show)
     print(f"Today's show: {fmt}")
+    if fmt == "drill":
+        return cmd_drill(s, args)
     if fmt == "jeopardy":
         args.date = args.game_id = None
         args.force = False
@@ -183,7 +195,7 @@ def main(argv: list[str] | None = None) -> int:
         sp.add_argument("--no-review", action="store_true", help="skip the editorial review")
 
     d = sub.add_parser("daily", help="today's scheduled episode (see podcast/show.json)")
-    d.add_argument("--format", choices=["jeopardy", "study-hall", "weekly-review"], help="override the schedule")
+    d.add_argument("--format", choices=["drill", "jeopardy", "study-hall", "weekly-review"], help="override the schedule")
     d.add_argument("--force", action="store_true")
     common(d)
 
@@ -199,6 +211,9 @@ def main(argv: list[str] | None = None) -> int:
     t.add_argument("--topic-id", help="taxonomy id, e.g. history/royalty-and-monarchs, to pull its cheat sheet")
     common(t)
 
+    dr = sub.add_parser("drill", help="the short daily audio quiz")
+    dr.add_argument("--no-publish", action="store_true", help="make the MP3 locally but don't publish it")
+    dr.add_argument("--force", action="store_true", help="redo today's drill")
     common(sub.add_parser("study-hall", help="a topic the curator picks for you"))
     common(sub.add_parser("weekly-review", help="revisit the week's episodes"))
 
@@ -218,7 +233,7 @@ def main(argv: list[str] | None = None) -> int:
 
     args = p.parse_args(argv)
     s = Settings()
-    return {"daily": cmd_daily, "jeopardy": cmd_jeopardy, "topic": cmd_topic, "study-hall": cmd_study_hall,
+    return {"daily": cmd_daily, "drill": cmd_drill, "jeopardy": cmd_jeopardy, "topic": cmd_topic, "study-hall": cmd_study_hall,
             "weekly-review": cmd_weekly, "tune": cmd_tune, "archive": cmd_archive, "feed": cmd_feed}[args.cmd](s, args)
 
 

@@ -42,6 +42,12 @@ class Settings:
     voice_a: str = field(default_factory=lambda: _env("VOICE_A", ""))
     voice_b: str = field(default_factory=lambda: _env("VOICE_B", ""))
 
+    # --- Daily drill (single narrator, free voice by default) ---
+    drill_tts: str = field(default_factory=lambda: _env("DRILL_TTS", "piper"))  # piper | kokoro | edge | openai
+    drill_voice: str = field(default_factory=lambda: _env("DRILL_VOICE", ""))
+    drill_hooks_model: str = field(default_factory=lambda: _env("DRILL_HOOKS_MODEL", "claude-haiku-5-5"))
+    drill_hooks: bool = field(default_factory=lambda: _env("DRILL_HOOKS", "1") != "0")
+
     # --- Paths ---
     docs_dir: Path = ROOT / "docs"
     output_dir: Path = field(default_factory=lambda: Path(_env("OUTPUT_DIR", str(ROOT / "output"))))

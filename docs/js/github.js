@@ -126,6 +126,14 @@ export async function startJeopardyPodcast({ date = "", gameId = "", minutes = 3
   });
 }
 
+export async function startDrill() {
+  const ref = await defaultBranch();
+  await gh("/actions/workflows/daily-jeopardy.yml/dispatches", {
+    method: "POST",
+    body: JSON.stringify({ ref, inputs: { format: "drill" } }),
+  });
+}
+
 export async function recentRuns() {
   const res = await gh("/actions/runs?per_page=20");
   return (res?.workflow_runs || []).filter((r) => /(daily-jeopardy|topic-episode)\.yml/.test(r.path || ""));

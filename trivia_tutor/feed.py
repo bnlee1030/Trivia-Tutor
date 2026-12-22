@@ -20,7 +20,7 @@ from .jarchive import Game
 @dataclass
 class Episode:
     id: str  # stable slug, also the GUID
-    kind: str  # "jeopardy" | "topic"
+    kind: str  # "jeopardy" | "topic" | "drill"
     title: str
     description: str
     published: str  # ISO 8601 UTC

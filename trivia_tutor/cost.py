@@ -18,7 +18,7 @@ PRICES = {  # model: (input $/MTok, output $/MTok)
     "claude-haiku-5-5": (0.10, 0.50),
 }
 WEB_SEARCH_PER_1K = 10.0
-TTS_PER_MINUTE = {"openai": 0.015, "elevenlabs": 0.30}
+TTS_PER_MINUTE = {"openai": 0.015, "elevenlabs": 0.30, "piper": 0.0, "kokoro": 0.0, "edge": 0.0}
 
 
 def _get(obj, name, default=0):

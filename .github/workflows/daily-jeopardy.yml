@@ -3,15 +3,15 @@ run-name: "Episode: ${{ inputs.game_id && format('Jeopardy! game {0}', inputs.ga
 
 on:
   schedule:
-    # 13:17 UTC (~8am Eastern), every day. What runs is set by the schedule in podcast/show.json:
-    # last night's game Tuesday-Saturday, Study Hall on Monday, the week in review on Sunday.
-    - cron: "17 13 * * *"
+    # 11:17 UTC (~6am Eastern), every day, so it's ready for the walk to work. What runs is set by the
+    # schedule in podcast/show.json: by default the Daily Drill (short, free voice) every day.
+    - cron: "17 11 * * *"
   workflow_dispatch:
     inputs:
       format:
         description: "Which show (leave as scheduled to follow podcast/show.json)"
         type: choice
-        options: [scheduled, jeopardy, study-hall, weekly-review]
+        options: [scheduled, drill, jeopardy, study-hall, weekly-review]
         default: scheduled
       date:
         description: "Air date (YYYY-MM-DD). Leave blank for the latest archived game."
@@ -37,7 +37,14 @@ jobs:
         with:
           python-version: "3.12"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - run: pip install -q .
+      - name: Cache voice models
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/trivia-tutor
+          key: voices-${{ vars.DRILL_TTS || 'piper' }}-${{ vars.DRILL_VOICE || 'default' }}
+      - run: pip install -q ".[voices]"
+      - if: vars.DRILL_TTS == 'kokoro'
+        run: sudo apt-get install -y -qq espeak-ng && pip install -q --extra-index-url https://download.pytorch.org/whl/cpu ".[kokoro]"
       - name: Fetch your library (flashcard progress, ratings, mailbag)
         run: git fetch -q --depth=1 origin library:refs/remotes/origin/library || echo "No library branch yet"
       - name: Make episode
@@ -57,6 +64,9 @@ jobs:
           AUDIO_STORAGE: ${{ vars.AUDIO_STORAGE }}
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
           OPENAI_TTS_MODEL: ${{ vars.OPENAI_TTS_MODEL }}
+          DRILL_TTS: ${{ vars.DRILL_TTS }}
+          DRILL_VOICE: ${{ vars.DRILL_VOICE }}
+          DRILL_HOOKS: ${{ vars.DRILL_HOOKS }}
         run: |
           minutes=()
           [ -n "${{ inputs.minutes }}" ] && minutes=(--minutes "${{ inputs.minutes }}")

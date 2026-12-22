@@ -5,7 +5,7 @@ import { hasGitHub } from "./settings.js";
 import * as gh from "./github.js";
 
 const FORMAT_LABEL = {
-  jeopardy: "📺 Jeopardy!", "study-hall": "📚 Study Hall", "weekly-review": "🗓 Week in review", topic: "🧠 Topic",
+  drill: "🎯 Daily drill", jeopardy: "📺 Jeopardy!", "study-hall": "📚 Study Hall", "weekly-review": "🗓 Week in review", topic: "🧠 Topic",
 };
 
 export async function loadEpisodes() {
@@ -48,6 +48,19 @@ export async function listenView() {
   return `
     <h1>Listen</h1>
     <div id="jobs"></div>
+    ${(() => {
+      const today = new Date().toISOString().slice(0, 10);
+      const drill = eps.find((e) => e.format === "drill");
+      const fresh = drill && drill.published.slice(0, 10) === today;
+      return `<section class="card drill-card">
+        <h3>🎯 Daily drill</h3>
+        <p class="muted small">About 10 minutes, ready around 6am Eastern: your due flashcards, last night's game, a topic of the day, and clues from earlier drills coming back. Answer out loud at the tick.</p>
+        <div class="row">
+          ${fresh ? `<button class="btn primary" id="play-drill">▶ Play today's drill</button>` : ""}
+          ${hasGitHub() ? `<button class="btn" id="make-drill">${fresh ? "Remake" : "Make today's drill now"}</button>` : ""}
+        </div>
+      </section>`;
+    })()}
     ${thisMonth.length ? `<p class="muted small">This month: ${thisMonth.length} episode${thisMonth.length === 1 ? "" : "s"}${spend ? ` · about $${spend.toFixed(2)} in API costs (estimate)` : ""}</p>` : ""}
     <section class="card">
       <h3>Ask the hosts</h3>
@@ -174,6 +187,17 @@ export async function listenMount(token, isCurrent) {
     $("#ask-q").value = "";
     drawMailbag();
     try { await saveShared("user/mailbag.json", "tt-mailbag", mailbag, "Mailbag question"); toast("Sent to the Mailbag"); }
+    catch (err) { toast(err.message); }
+  });
+
+  $("#play-drill")?.addEventListener("click", () => {
+    const card = $(".episode[data-ep^='drill-']");
+    card?.scrollIntoView({ behavior: "smooth", block: "center" });
+    $("audio", card)?.play().catch(() => {});
+  });
+  $("#make-drill")?.addEventListener("click", async (e) => {
+    e.currentTarget.disabled = true;
+    try { await gh.startDrill(); toast("Making your drill: about 5 minutes."); }
     catch (err) { toast(err.message); }
   });
 
