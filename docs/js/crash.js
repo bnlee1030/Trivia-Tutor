@@ -60,7 +60,7 @@ export async function termView(id) {
       <header class="cover band ${BOOKS[t.area]?.color || "ox"}"><h1>${esc(t.title)}</h1><p>${inline(t.about)}</p></header>
       <div class="overview" id="term-body">${linked(overviewHTML(t.body), t.links)}
         ${t.related.length ? `<h2>Read next</h2><div class="chips">${t.related.map(([to, name]) => `<a class="chip" href="${termHref(to)}">${esc(name)}</a>`).join("")}</div>` : ""}
-        <h2>${n === 1 ? "The one clue it answered" : `All ${fmtNum(n)} clues it answered`}</h2>
+        ${n ? `<h2>${n === 1 ? "The one clue it answered" : `All ${fmtNum(n)} clues it answered`}</h2>` : ""}
         <div id="clues">${t.clues.slice(0, FIRST).map(clueHTML).join("")}</div>
         ${n > FIRST ? `<button class="btn wide" id="more-clues">Show all ${fmtNum(n)}</button>` : ""}
         <p class="more"><a href="${pathToHash([t.title])}">Make your own notes or a podcast on this</a></p>
