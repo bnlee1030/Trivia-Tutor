@@ -38,8 +38,9 @@ def test_every_lesson_with_pages_is_complete():
     lessons = {x.id: x for x in trainer.load_lessons()}
     for lesson_id, pages in crash.load().items():
         counted = json.loads((DATA / "lessons" / f"{lesson_id}.json").read_text(encoding="utf-8"))["counts"]
-        assert set(counted) <= {p["term"] for p in pages} <= set(lessons[lesson_id].terms)
-        assert index["lessons"][lesson_id] == {analyze.norm_answer(p["term"]): crash.slug(p["term"]) for p in pages}
+        assert {p["term"] for p in pages} <= set(lessons[lesson_id].terms)
+        assert {analyze.norm_answer(t) for t in counted} <= set(index["lessons"][lesson_id])
+        assert all(index["lessons"][lesson_id][analyze.norm_answer(p["term"])] == p["id"] for p in pages)
     for page_id, title in index["titles"].items():
         page = json.loads((DATA / "crash" / "pages" / f"{page_id}.json").read_text(encoding="utf-8"))
         assert re.fullmatch(r"[a-z0-9-]+", page_id) and page["title"] == title

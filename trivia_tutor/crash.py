@@ -14,7 +14,7 @@ from .abridged import curl
 
 SRC = archive.ROOT / "crash"
 OUT = archive.ROOT / "docs" / "data" / "crash"
-HEADERS = {"title", "about", "related", "only", "not"}
+HEADERS = {"id", "title", "about", "related", "only", "not", "nolink"}
 
 
 def slug(text: str) -> str:
@@ -33,7 +33,9 @@ def parse(text: str, file: str) -> list[dict]:
         for x in page["body"].splitlines():
             if x.replace("***", "**").count("**") % 2 or (x.startswith("- ") and x.count(" | ") != 1):
                 raise ValueError(f"{file}: {term}: can't read this line: {x}")
-        page["related"] = [x.strip() for x in meta.get("related", "").split(";") if x.strip()]
+        for k in ("related", "nolink"):
+            page[k] = [x.strip() for x in meta.get(k, "").split(";") if x.strip()]
+        page["id"] = meta.get("id") or slug(page["term"])
         pages.append(page)
     return pages
 
@@ -58,40 +60,63 @@ def names_in(page: dict) -> list[str]:
     return sorted({x for x in clean if re.match(r"(the |a |an )?[^\W\d_a-z]", x) and len(x.split()) < 9} - {page["term"]})
 
 
+def area_of(lesson: trainer.Lesson) -> str:
+    return lesson.area or analyze.subtopics()[lesson.topics[0]][0]
+
+
 def build() -> dict:
+    """An answer taught in two lessons of one subject is written up once, and both lessons open that page.
+    If it means something else in the second lesson, write a page there too and give it an id: line."""
     written = load()
+    norm = analyze.norm_answer
     lessons = {x.id: x for x in trainer.load_lessons()}
+    area = {k: area_of(x) for k, x in lessons.items()}
+    by_id: dict[str, dict] = {}
+    own: dict[str, dict[str, str]] = {}  # lesson -> name -> page written for that lesson
+    shared: dict[str, dict[str, str]] = {}  # subject -> name -> page, first lesson wins
+    for lesson_id, pages in written.items():
+        if stray := {p["term"] for p in pages} - set(lessons[lesson_id].terms):
+            raise ValueError(f"{lesson_id}: not underlined in the lesson: {', '.join(sorted(stray))}")
+        for p in pages:
+            if p["id"] in by_id:
+                raise ValueError(f"Written up twice: {p['term']} ({p['id']})")
+            by_id[p["id"]] = {**p, "lesson": lesson_id, "name": curl(p.get("title", p["term"]))}
+            own.setdefault(lesson_id, {})[norm(p["term"])] = p["id"]
+            shared.setdefault(area[lesson_id], {}).setdefault(norm(p["term"]), p["id"])
+    used = {k: {norm(t): x for t in lesson.terms if (x := own.get(k, {}).get(norm(t)) or shared.get(area[k], {}).get(norm(t)))}
+            for k, lesson in lessons.items()}
+
     rows = list(archive.iter_rows())
     find = trainer.ClueFinder(rows, sorter.load_topics())
+    clues: dict[str, set[int]] = {x: set() for x in by_id}
+    for lesson_id, pages_here in used.items():
+        if pages_here:
+            for i, term in find(lessons[lesson_id]):
+                if (x := pages_here.get(norm(term))) and wanted(by_id[x], rows[i]):
+                    clues[x].add(i)
+
     (OUT / "pages").mkdir(parents=True, exist_ok=True)
-    titles, by_lesson, find_list, n_clues = {}, {}, [], 0
-    for lesson_id, pages in written.items():
-        lesson = lessons[lesson_id]
-        if stray := {p["term"] for p in pages} - set(lesson.terms):
-            raise ValueError(f"{lesson_id}: not underlined in the lesson: {', '.join(sorted(stray))}")
-        clues: dict[str, list[archive.Row]] = {}
-        for i, term in find(lesson):
-            clues.setdefault(term, []).append(rows[i])
-        names = {p["term"]: curl(p.get("title", p["term"])) for p in pages}
-        for p in pages:
-            s = slug(p["term"])
-            if s in titles:
-                raise ValueError(f"Written up twice: {p['term']}")
-            if missing := set(p["related"]) - set(names):
-                raise ValueError(f"{p['term']}: no page for related {', '.join(missing)}")
-            mine = sorted((r for r in clues.get(p["term"], []) if wanted(p, r)), key=lambda r: r.air_date, reverse=True)
-            titles[s] = names[p["term"]]
-            n_clues += len(mine)
-            find_list.append([s, names[p["term"]], curl(p["about"]).replace("*", ""), len(mine), [curl(x) for x in names_in(p)]])
-            page = {"id": s, "title": names[p["term"]], "about": curl(p["about"]), "body": curl(p["body"]),
-                    "lesson": [lesson.id, lesson.title], "area": lesson.area or analyze.subtopics()[lesson.topics[0]][0],
-                    "related": [[slug(x), names[x]] for x in p["related"]],
-                    "clues": [[r.clue, r.category, r.air_date, r.value] for r in mine]}
-            trainer._write(OUT / "pages" / f"{s}.json", page)
-        by_lesson[lesson_id] = {analyze.norm_answer(t): slug(t) for t in names}
+    find_list, n_clues = [], 0
+    for x, p in by_id.items():
+        lesson = lessons[p["lesson"]]
+        near = {**shared[area[lesson.id]], **used[lesson.id]}
+        if missing := [t for t in p["related"] if t not in by_id and norm(t) not in near]:
+            raise ValueError(f"{p['term']}: no page for related {', '.join(missing)}")
+        related = [t if t in by_id else near[norm(t)] for t in p["related"]]
+        skip = {norm(t) for t in p["nolink"]}
+        keys = {norm(t.replace("*", "")) for t in re.findall(r"\*\*\*?(.+?)\*\*", p["body"])}
+        links = {k: near[k] for k in sorted(keys - skip) if k in near and near[k] != x}
+        mine = sorted((rows[i] for i in clues[x]), key=lambda r: (r.air_date, r.clue), reverse=True)
+        n_clues += len(mine)
+        find_list.append([x, p["name"], curl(p["about"]).replace("*", ""), len(mine), [curl(t) for t in names_in(p)]])
+        trainer._write(OUT / "pages" / f"{x}.json", {
+            "id": x, "title": p["name"], "about": curl(p["about"]), "body": curl(p["body"]),
+            "lesson": [lesson.id, lesson.title], "area": area[lesson.id],
+            "related": [[t, by_id[t]["name"]] for t in related], "links": links,
+            "clues": [[r.clue, r.category, r.air_date, r.value] for r in mine]})
     for f in (OUT / "pages").glob("*.json"):
-        if f.stem not in titles:
+        if f.stem not in by_id:
             f.unlink()
     trainer._write(OUT / "find.json", find_list)
-    trainer._write(OUT / "index.json", {"titles": titles, "lessons": by_lesson})
-    return {"pages": len(titles), "lessons": len(by_lesson), "clues": n_clues}
+    trainer._write(OUT / "index.json", {"titles": {x: p["name"] for x, p in by_id.items()}, "lessons": {k: v for k, v in used.items() if v}})
+    return {"pages": len(by_id), "lessons": len(written), "clues": n_clues}
