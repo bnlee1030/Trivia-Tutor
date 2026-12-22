@@ -69,6 +69,7 @@ id: pittsburgh-city
 about: City in western Pennsylvania
 related: Philadelphia; Harrisburg
 not: Penguins|Steelers.*won
+nolink: Ohio
 
 The **Allegheny** and the **Monongahela** meet here to form the **Ohio**, at the point called the **Golden Triangle**. The French built **Fort Duquesne** there. The British took it in **1758** and renamed it for Prime Minister **William Pitt**.
 ## What to know

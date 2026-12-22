@@ -35,6 +35,7 @@ It was picked in **1824** because it's halfway between the two old Spanish towns
 about: Capital of Texas
 related: San Antonio
 not: Powers|Steve|Stephen (F\. )?Austin\]|Jane|[Cc]ar
+nolink: Colorado
 
 It was called **Waterloo** until **1839**, when it was renamed for **Stephen F. Austin**, "the Father of Texas". It's on the **Colorado** River, the Texas one. The capitol, of pink granite, is **taller** than the one in Washington.
 It's the **"Live Music Capital of the World"**, home of the TV show ***Austin City Limits*** and the festival **South by Southwest**. Its slogan is **"Keep Austin Weird"**. More than a million **bats** fly out from under the Congress Avenue Bridge on summer evenings. The University of Texas has the **LBJ** Library, and the tower from which **Charles Whitman** shot people in **1966**. **Dell** and **Whole Foods** began here, and **Tesla** moved in.
@@ -82,6 +83,7 @@ It's named for the scout **Kit Carson**. It boomed with the silver of the **Coms
 about: Capital of South Dakota
 related: Bismarck; Montpelier
 not: Cardin|Curie|Trudeau|Renoir|Pierre and
+nolink: Missouri
 
 Locals say **"peer"**. It's on the **Missouri**, near the middle of the state, and is the second-smallest capital by population. It began as **Fort Pierre**, named for the fur trader **Pierre Chouteau** Jr. No **interstate** highway goes there. French explorers buried a lead **plate** here in 1743, and schoolchildren found it in 1913.
 
@@ -150,6 +152,7 @@ The center of the city is on a narrow strip of land between two **lakes**, **Men
 about: Capital of North Dakota
 related: Pierre; Helena
 not: Otto|Iron|Prussia|battleship|sank
+nolink: Missouri
 
 It was **Edwinton** until **1873**, when the railroad renamed it for the German chancellor **Otto von Bismarck**, hoping for **German** money and settlers. It's on the **Missouri**, across from **Mandan**. Its capitol is a plain 19-story tower, the "Skyscraper on the Prairie". The battleship *Bismarck* was sunk in **1941**.
 

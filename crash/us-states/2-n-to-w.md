@@ -1,6 +1,7 @@
 # Nebraska
 about: The 37th state, 1867
 related: Kansas; Iowa; Wyoming
+nolink: Missouri
 
 The **Cornhusker State**, and the only one whose legislature has **one house**, or is **unicameral**. The capital is **Lincoln**, and the largest city is **Omaha**. The name means **"flat water"**, for the **Platte** River, "a mile wide and an inch deep".
 ## What to know

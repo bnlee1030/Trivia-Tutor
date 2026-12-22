@@ -329,6 +329,7 @@ The **Missouri Compromise** of **1820** let it in as a slave state, with Maine a
 about: The 41st state, 1889
 related: Idaho; Wyoming; Nebraska
 not: Joe|Hannah|Montie
+nolink: Missouri
 
 The **Treasure State**, or **Big Sky Country**, the fourth-largest. The capital is **Helena**, and the largest city is **Billings**. The name is Spanish for **"mountainous"**, and the motto is *Oro y plata*, "gold and silver".
 ## What to know
