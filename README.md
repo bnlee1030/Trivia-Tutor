@@ -10,7 +10,7 @@ A trivia trainer for your phone, built on 544,110 real Jeopardy! clues. It's a w
   - Each lesson ends with a quiz on real clues. Anything you miss becomes a flashcard.
   - The areas and lessons are ranked by how much they come up, and every topic in each area is listed with its clue count.
   - *Abridged* (the other half of Learn) is for TV you'll never watch: full overviews and quizzes for 19 big shows, and short entries for 829 more, searchable by show, actor or character. The text lives in `abridged/tv/`. Edit it, then run `trivia-tutor abridged`. See `abridged/README.md`.
-  - *Crash courses* sit behind the underlined answers in a lesson: what it is, the plot or life story, and every past clue it answered. So far all the Geography, History and Literature lessons have them. The text lives in `crash/`. Edit it, then run `trivia-tutor crash`. See `crash/README.md`.
+  - *Crash courses* sit behind the underlined answers in a lesson: what it is, the plot or life story, and every past clue it answered. So far all the Geography, History, Religion & Mythology and Literature lessons have them. The text lives in `crash/`. Edit it, then run `trivia-tutor crash`. See `crash/README.md`.
 - **Pop.** Bar trivia, kept separate from the Jeopardy! material: 26 categories of movies, TV, music, celebrities, brands, New York and more.
   - *Trivia night* is five rounds of four questions. Each category also has a cheat sheet and its own quiz.
   - Scores here don't affect which Jeopardy! lessons come up, but anything you miss joins the same flashcard review.
