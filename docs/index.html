@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Trivia Tutor</title>
   <meta name="description" content="A trivia trainer: short lessons, quizzes on real Jeopardy! clues, flashcards and podcasts.">
-  <meta name="theme-color" content="#0e163a">
+  <meta name="theme-color" content="#17100C">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -14,21 +14,18 @@
   <link rel="icon" href="icons/icon-192.png">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <link rel="alternate" type="application/rss+xml" title="Trivia Tutor podcast" href="feed.xml">
+  <link rel="preload" href="fonts/old-standard-tt-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="app.css">
 </head>
 <body>
-  <header class="top">
-    <a href="#/" class="brand"><span class="t">TRIVIA</span> TUTOR</a>
-    <a href="#/settings" class="gear" aria-label="Settings">⚙︎</a>
-  </header>
   <main id="view" aria-live="polite"><p class="muted">Loading…</p></main>
-  <nav class="tabs">
-    <a href="#/" data-tab="home"><span>☀️</span>Today</a>
-    <a href="#/learn" data-tab="learn"><span>📖</span>Learn</a>
-    <a href="#/pop" data-tab="pop"><span>🍿</span>Pop</a>
-    <a href="#/practice" data-tab="practice"><span>🃏</span>Practice</a>
-    <a href="#/jeopardy" data-tab="jeopardy"><span>📺</span>Jeopardy!</a>
-    <a href="#/listen" data-tab="listen"><span>🎧</span>Listen</a>
+  <nav class="tabs" aria-label="Main">
+    <a href="#/" data-tab="home"><span data-icon="today"></span>Today</a>
+    <a href="#/learn" data-tab="learn"><span data-icon="learn"></span>Learn</a>
+    <a href="#/pop" data-tab="pop"><span data-icon="pop"></span>Pop</a>
+    <a href="#/practice" data-tab="practice"><span data-icon="practice"></span>Practice</a>
+    <a href="#/jeopardy" data-tab="jeopardy"><span data-icon="jeopardy"></span>Jeopardy!</a>
+    <a href="#/listen" data-tab="listen"><span data-icon="listen"></span>Listen</a>
   </nav>
   <div id="toast" role="status"></div>
   <script type="module" src="js/app.js"></script>

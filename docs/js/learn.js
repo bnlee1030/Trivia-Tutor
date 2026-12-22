@@ -176,7 +176,7 @@ export async function deckView(id) {
     <p class="muted small">Each ${deck.kind === "subject" ? "level" : "tier"} unlocks when you know 80% of the core (first 40 cards) of the one before it. ${deck.kind === "subject" ? "Within a level, the answers Jeopardy! repeats most come first." : ""}</p>
     <div class="list">${levels.map((l) => `
       <div class="item level ${l.unlocked ? "" : "locked"}">
-        <b>${l.unlocked ? "" : "🔒 "}${esc(l.name)}</b>
+        <b>${l.unlocked ? "" : ""}${esc(l.name)}</b>
         ${bar(l.known, l.total)}
         <small>${fmtNum(l.known)} of ${fmtNum(l.total)} learned · ${fmtNum(l.mastered)} mastered${l.unlocked && l.coreKnown < 0.8 ? ` · core ${Math.round(l.coreKnown * 100)}% (next unlocks at 80%)` : ""}</small>
       </div>`).join("")}</div>`}
@@ -258,7 +258,7 @@ export function reviewMount(token, isCurrent) {
       <div class="rv-top"><span>${session.queue.length + 1} left</span>${st ? "" : `<span class="badge new">new</span>`}${m.level ? `<span class="badge">L${m.level}</span>` : ""}</div>
       <section class="card flash" id="flash">
         ${meta ? `<div class="clue-meta">${meta}</div>` : ""}
-        <div class="front">${esc(card.front)}</div>
+        <div class="front ${card.front.length > 130 ? "long" : ""}">${esc(card.front)}</div>
         <div class="back hidden" id="back">
           <div class="answer">${esc(card.back)}</div>
           ${m.note ? `<p class="muted">${esc(m.note)}</p>` : ""}

@@ -5,6 +5,7 @@ import * as decks from "./decks.js";
 import * as trainer from "./trainer.js";
 import { loadEpisodes } from "./listen.js";
 import { openTagSheet } from "./learn.js";
+import { BOOKS, areaColor, areaSpine, candle, icon, moth, quizAt, quizTop, sprig } from "./look.js";
 
 const enc = encodeURIComponent;
 export const lessonHref = (id) => `#/lesson/${enc(id)}`;
@@ -19,14 +20,14 @@ const bar = (share) => `<span class="pbar"><span style="width:${Math.min(100, 10
 function lessonStatus(l) {
   const s = srs.lessonState(l.id);
   if (!s) return "";
-  return s.total ? `<span class="done-mark">✓ ${s.right}/${s.total}</span>` : `<span class="done-mark">✓ read</span>`;
+  return s.total ? `<span class="done-mark">${s.right} of ${s.total}</span>` : `<span class="done-mark">Read</span>`;
 }
 
 const lessonRow = (l) => `
   <a class="item lesson" href="${lessonHref(l.id)}" data-filter="${esc(`${l.title} ${l.about} ${l.area}`.toLowerCase())}">
     <b>${esc(l.title)}</b>${lessonStatus(l)}
     <small>${esc(l.about)}</small>
-    <small>${l.minutes} min${l.answers >= 20 ? ` · answers to ${fmtNum(l.clues)} past clues` : ""}</small>
+    <small>${l.minutes} min${l.answers >= 20 ? `, answers to ${fmtNum(l.clues)} past clues` : ""}</small>
   </a>`;
 
 // ------------------------------------------------------------------ Today
@@ -43,35 +44,20 @@ export async function todayView() {
   const acc = trainer.accuracy(topics.map((t) => t.id));
   const ep = eps[0];
 
-  const step = (n, done, title, sub, href, action) => `
-    <a class="step ${done ? "done" : ""}" href="${href}">
-      <span class="tick">${done ? "✓" : n}</span>
-      <span class="step-text"><b>${title}</b><small>${sub}</small></span>
-      <span class="go">${action}</span>
-    </a>`;
   const reviewed = day.review || 0;
+  const tile = (cls, href, title, sub, art = "") => `<a class="tile ${cls}" href="${href}">${art}<span class="tile-text"><b>${title}</b><small>${sub}</small></span></a>`;
+  const stats = [streak ? `${streak} day streak` : "No streak yet", `${read} of ${index.lessons.length} lessons read`, acc ? `${pct(acc.share)} right` : ""].filter(Boolean);
   return `
-    <h1>Today</h1>
-    <section class="card plan">
-      ${step(1, !due, "Review your misses", due ? `${due} card${due === 1 ? "" : "s"} due` : reviewed ? "All caught up" : "Nothing due. Clues you miss show up here.", due ? "#/review/all" : "#/practice", due ? "Start" : "")}
-      ${step(2, Boolean(day.lesson), day.lesson ? `Learned: ${esc(readToday.map((l) => l.title).join(", ") || "a lesson")}` : esc(next.title), day.lesson ? `Up next: ${esc(next.title)}` : `${next.minutes} min lesson · ${esc(next.area)}`, lessonHref(next.id), day.lesson ? "More" : "Read")}
-      ${step(3, Boolean(day.quiz), "Mixed quiz", "10 real clues across subjects, more from your weak spots", quizHref("mixed"), day.quiz ? "Again" : "Play")}
-      ${step(4, Boolean(day.pop), "Pop culture trivia night", "Five quick rounds of bar trivia", "#/play/night", day.pop ? "Again" : "Play")}
-      ${ep ? step("🎧", false, esc(ep.title), "Listen when you're on the move", "#/listen", "Listen")
-        : step("🎧", false, "Podcast", "The daily drill and any episodes you've made", "#/listen", "Open")}
-    </section>
-
-    <div class="stats">
-      <div><b>${streak}</b><small>day streak</small></div>
-      <div><b>${read}/${index.lessons.length}</b><small>lessons read</small></div>
-      <div><b>${acc ? pct(acc.share) : "–"}</b><small>quiz score</small></div>
+    <div class="page-head"><h1>Today</h1><a href="#/settings">Settings</a></div>
+    <p class="muted">${stats.join(". ")}.</p>
+    <form id="lookup"><input id="lookup-q" type="search" class="filter" placeholder="Look up anything: cassowary, Tudors" aria-label="Look up anything" autocomplete="off" enterkeyhint="go"></form>
+    <div class="tiles today">
+      ${tile("next ox", lessonHref(next.id), esc(next.title), day.lesson ? `Up next. You’ve read ${readToday.length === 1 ? "one" : readToday.length || "one"} today` : `Your next lesson, ${next.minutes} min`, sprig())}
+      ${tile("mixed sg", quizHref("mixed"), "Mixed quiz", day.quiz ? "Done. Play again" : "10 real clues", `<img src="art/bust.webp" alt="">`)}
+      ${tile("bk", due ? "#/review/all" : "#/practice", "Review", due ? `${due} card${due === 1 ? "" : "s"} due` : reviewed ? "All caught up" : "Nothing due", icon("practice", 30, 1.1))}
+      ${tile("si", "#/listen", "Podcast", ep ? esc(ep.title) : "The daily drill", icon("listen", 30, 1.1))}
+      ${tile("night tp", "#/play/night", "Pop culture trivia night", day.pop ? "Done today. Play again" : "Five quick rounds of bar trivia", `<img src="art/moths.webp" alt="">`)}
     </div>
-
-    <form id="lookup" class="lookup">
-      <input id="lookup-q" type="search" placeholder="Look up anything: cassowary, Tudors…" autocomplete="off" enterkeyhint="go">
-      <button class="btn">Go</button>
-    </form>
-
     <h2>Lessons to do next</h2>
     <p class="muted small">Chosen by how often Jeopardy! asks about it and how you've been scoring, changing subject each time.</p>
     <div class="list">${ranked.slice(1, 5).map(lessonRow).join("")}</div>`;
@@ -79,66 +65,75 @@ export async function todayView() {
 
 // ------------------------------------------------------------------ Learn
 
-export async function learnView(sort = "subjects") {
-  const [index, topics, tx] = await Promise.all([trainer.lessonIndex(), topicStats(), getJSON("data/taxonomy.json")]);
-  const { lessons } = index;
-  const segs = [["subjects", "By subject"], ["asked", "Most asked first"]]
-    .map(([id, label]) => `<a class="seg ${sort === id ? "on" : ""}" href="#/learn${id === "asked" ? "/asked" : ""}">${label}</a>`).join("");
+/** The title of the Learn tab, with its two halves: lessons by subject, and Abridged. */
+export const learnHead = (on) => `<div class="page-head"><h1>Learn</h1><nav class="halves" aria-label="Learn">
+  ${[["subjects", "Subjects", "#/learn"], ["abridged", "Abridged", "#/abridged"]].map(([id, name, href]) => `<a href="${href}" ${id === on ? 'aria-current="page"' : ""}>${name}</a>`).join("")}</nav></div>`;
 
-  let body;
-  if (sort === "asked") {
-    body = `<div class="list" id="lessons">${lessons.map(lessonRow).join("")}</div>`;
-  } else {
-    const total = topics.reduce((a, t) => a + t.clues, 0) || 1;
-    const areas = tx.topics.map((a) => {
-      const ts = topics.filter((t) => t.parent === a.name);
-      return { name: a.name, topics: ts, share: ts.reduce((x, t) => x + t.clues, 0) / total, score: ts.reduce((x, t) => x + t.score, 0), lessons: lessons.filter((l) => l.area === a.name) };
-    }).filter((a) => a.topics.length).sort((a, b) => b.score - a.score);
-    const start = lessons.filter((l) => l.id === trainer.START_HERE);
-    body = `
-      <div class="list">${start.map(lessonRow).join("")}</div>
-      <div id="lessons">${areas.map((a) => {
-        const read = a.lessons.filter((l) => srs.lessonState(l.id)).length;
-        const acc = trainer.accuracy(a.topics.map((t) => t.id));
-        return `<details class="area" data-area="${esc(a.name)}">
-          <summary><span class="area-head"><b>${esc(a.name)}</b><small>${(100 * a.share).toFixed(1)}% of clues · ${read}/${a.lessons.length} lesson${a.lessons.length === 1 ? "" : "s"} read${acc ? ` · ${pct(acc.share)} right` : ""}</small></span></summary>
-          <div class="list">${a.lessons.map(lessonRow).join("")}</div>
-          <p class="area-actions"><a class="btn small primary" href="${quizHref("area:" + a.name)}">Quiz me on ${esc(a.name)}</a></p>
-          <h4>Every topic in ${esc(a.name)}</h4>
-          <div class="chips">${a.topics.map((t) => `<a class="chip" href="${pathToHash([t.parent, t.name])}">${esc(t.name)} <small>${fmtNum(t.clues)}</small></a>`).join("")}</div>
-        </details>`;
-      }).join("")}</div>`;
-  }
+async function areaList() {
+  const [topics, tx, { lessons }] = await Promise.all([topicStats(), getJSON("data/taxonomy.json"), trainer.lessonIndex()]);
+  const total = topics.reduce((a, t) => a + t.clues, 0) || 1;
+  return tx.topics.map((a) => {
+    const ts = topics.filter((t) => t.parent === a.name);
+    const mine = lessons.filter((l) => l.area === a.name);
+    return { name: a.name, topics: ts, share: ts.reduce((x, t) => x + t.clues, 0) / total, lessons: mine,
+      read: mine.filter((l) => srs.lessonState(l.id)).length, acc: trainer.accuracy(ts.map((t) => t.id)) };
+  }).filter((a) => a.topics.length).sort((a, b) => b.share - a.share);
+}
+
+export async function learnView(sort = "subjects") {
+  const [index, topics, areas] = await Promise.all([trainer.lessonIndex(), topicStats(), areaList()]);
+  const { lessons } = index;
+  const start = lessons.find((l) => l.id === trainer.START_HERE);
+  const spine = (a) => areaSpine(a.name, `#/area/${enc(a.name)}`, `${(100 * a.share).toFixed(1)}%`, `${a.name}, ${(100 * a.share).toFixed(1)} percent of clues, ${a.read} of ${a.lessons.length} lessons read`);
+  const shelved = areas.filter((a) => BOOKS[a.name]);
+  const shelf = (from, to, before = "", after = "") => `<div class="shelf">${before}${shelved.slice(from, to).map(spine).join("")}${after}</div><div class="board"></div>`;
   return `
-    <h1>Learn</h1>
-    <p class="muted">${lessons.length} short lessons. Together they teach the correct responses to ${pct(index.covered / index.clues)} of the ${fmtNum(index.clues)} clues in the archive.</p>
-    <input id="lesson-filter" type="search" class="filter" placeholder="Find a lesson: monarchs, Bible, opera…">
-    <div class="segs">${segs}</div>
-    ${body}
-    <h2>What Jeopardy! asks</h2>
-    <div class="list">
-      <a class="item" href="#/study"><b>All ${topics.length} topics, ranked</b><small>Every clue sorted into plain subjects, plus trigger words, category names and top answers</small></a>
-      <a class="item" href="#/explore"><b>Explore anything</b><small>Drill down into any topic, with notes and podcasts on request</small></a>
+    ${learnHead("subjects")}
+    <input id="lesson-filter" type="search" class="filter" placeholder="Find a lesson: monarchs, Bible, opera" aria-label="Find a lesson" autocomplete="off">
+    <div class="list" id="lesson-hits" ${sort === "asked" ? "" : "hidden"}>${lessons.map(lessonRow).join("")}<p class="none" hidden>No lesson mentions that. Try Today’s search to look up anything.</p></div>
+    <div id="shelves" ${sort === "asked" ? "hidden" : ""}>
+      <div class="bookcase"><div class="dentils"></div>
+        ${shelf(0, 5, "", `<img class="bust" src="art/bust.webp" alt="">`)}
+        ${shelf(5, 10, candle(0.9))}
+        ${shelf(10, 16)}
+      </div>
+      <p class="lede">Each book is a subject. The number is its share of all Jeopardy! clues, so start from the top left.</p>
+      ${start && !srs.lessonState(start.id) ? `<h2>Start here</h2><div class="list">${lessonRow(start)}</div>` : ""}
+      <h2>More ways in</h2>
+      <div class="list">
+        <a class="item" href="#/learn/asked"><b>All ${lessons.length} lessons, most asked first</b><small>Together they teach the answers to ${pct(index.covered / index.clues)} of ${fmtNum(index.clues)} past clues</small></a>
+        <a class="item" href="#/study"><b>What Jeopardy! asks</b><small>All ${topics.length} topics ranked, trigger words, category names and top answers</small></a>
+        <a class="item" href="#/explore"><b>Explore anything</b><small>Drill down into any topic, with notes and podcasts on request</small></a>
+      </div>
     </div>`;
 }
 
-const openAreas = new Set(); // stays open when you come back from a lesson
-
-export function learnMount() {
-  const boxes = $$("details.area");
-  for (const d of boxes) {
-    d.open = openAreas.has(d.dataset.area);
-    d.addEventListener("toggle", () => { if (!$("#lesson-filter").value) openAreas[d.open ? "add" : "delete"](d.dataset.area); });
-  }
+export function learnMount(sort) {
   $("#lesson-filter").addEventListener("input", (e) => {
     const words = e.target.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
-    for (const el of $$("a.lesson")) el.style.display = words.every((w) => el.dataset.filter.includes(w)) ? "" : "none";
-    for (const d of boxes) {
-      const any = $$("a.lesson", d).some((el) => el.style.display !== "none");
-      d.style.display = any || !words.length ? "" : "none";
-      d.open = words.length ? any : openAreas.has(d.dataset.area);
-    }
+    const rows = $$("#lesson-hits a.lesson");
+    for (const el of rows) el.hidden = !words.every((w) => el.dataset.filter.includes(w));
+    const list = Boolean(words.length) || sort === "asked";
+    $("#lesson-hits").hidden = !list;
+    $("#shelves").hidden = list;
+    $("#lesson-hits .none").hidden = rows.some((el) => !el.hidden);
   });
+}
+
+/** One book off the shelf: its lessons, a quiz and every topic in it. */
+export async function areaView(name) {
+  const a = (await areaList()).find((x) => x.name === name);
+  if (!a) throw new Error("That subject isn't on the shelf.");
+  return `
+    <div class="crumbs row between"><a href="#/learn">Learn</a><span>${a.read} of ${a.lessons.length} read</span></div>
+    <article class="paper">
+      <header class="cover ${areaColor(name)}"><h1>${esc(name)}</h1><p>${(100 * a.share).toFixed(1)}% of all clues.${a.acc ? ` You’ve got ${pct(a.acc.share)} of your recent ones right.` : ""}</p>${sprig()}</header>
+      <div class="list inset">${a.lessons.map(lessonRow).join("")}</div>
+      <div class="inset"><a class="btn primary wide" href="${quizHref("area:" + a.name)}">Quiz me on ${esc(a.name)}</a></div>
+    </article>
+    <h2>Every topic in ${esc(a.name)}</h2>
+    <p class="muted small">Each one opens a cheat sheet. The number is how many past clues it has.</p>
+    <div class="chips">${a.topics.map((t) => `<a class="chip" href="${pathToHash([t.parent, t.name])}">${esc(t.name)} <small>${fmtNum(t.clues)}</small></a>`).join("")}</div>`;
 }
 
 // ------------------------------------------------------------------ one lesson
@@ -146,21 +141,23 @@ export function learnMount() {
 let openLesson = null;
 
 export async function lessonView(id) {
-  const [l, mem] = await Promise.all([trainer.lesson(id), decks.memIndex()]);
+  const [l, mem, index] = await Promise.all([trainer.lesson(id), decks.memIndex(), trainer.lessonIndex()]);
+  const info = index.lessons.find((x) => x.id === id);
   openLesson = l;
   const flash = mem.decks.filter((d) => l.topics.includes(d.subject));
   const taught = Object.keys(l.counts).length;
   return `
-    <div class="crumbs"><a href="#/learn">Learn</a> › ${esc(l.area)}</div>
-    <h1>${esc(l.title)}</h1>
-    <p class="muted">${esc(l.about)}</p>
-    ${taught >= 20 ? `<p class="muted small">Tap any <strong class="demo">bold answer</strong> to see how it's been asked. These ${fmtNum(taught)} answers were correct responses to ${fmtNum(l.clues)} clues.</p>` : ""}
-    <article class="prose lesson-body" id="lesson-body">${md(l.body)}</article>
-    <section class="card hero">
+    <div class="crumbs row between"><span><a href="#/learn">Learn</a>, ${BOOKS[l.area] ? `<a href="#/area/${enc(l.area)}">${esc(l.area)}</a>` : esc(l.area)}</span><span>${l.minutes || info?.minutes || 3} min</span></div>
+    <article class="paper">
+    <header class="cover ${areaColor(l.area)}"><h1>${esc(l.title)}</h1><p>${esc(l.about)}</p>${sprig()}</header>
+    <div class="inset">
+    ${taught >= 20 ? `<p class="muted small">Tap any <strong class="demo">underlined answer</strong> to see how it's been asked. These ${fmtNum(taught)} answers were correct responses to ${fmtNum(l.clues)} clues.</p>` : ""}
+    <div class="prose lesson-body" id="lesson-body">${md(l.body)}</div>
+    <section class="recall">
       <div><b>Now try to recall it</b><br><span class="muted small">10 real clues from this lesson. Anything you miss becomes a flashcard.</span></div>
       <a class="btn primary wide" href="${quizHref("lesson:" + l.id)}" id="lesson-quiz">Quiz me</a>
-      <button class="btn" id="mark-read">${srs.lessonState(l.id) ? "✓ Read" : "Mark as read"}</button>
-    </section>
+      <button class="btn wide" id="mark-read">${srs.lessonState(l.id) ? "Read" : "Mark as read"}</button>
+    </section></div></article>
     ${flash.length ? `<h2>Lists to memorize</h2><div class="list">${flash.map((d) => `<a class="item" href="#/deck/mem:${d.id}"><b>${esc(d.title)}</b><small>${d.count} flashcards</small></a>`).join("")}</div>` : ""}
     <h2>Go deeper</h2>
     <div class="chips" id="lesson-topics"></div>`;
@@ -170,7 +167,7 @@ export async function lessonMount(id, token, isCurrent) {
   const l = openLesson;
   $("#mark-read").addEventListener("click", (e) => {
     srs.markLessonRead(l.id);
-    e.target.textContent = "✓ Read";
+    e.target.textContent = "Read";
     toast("Marked as read");
   });
   $("#lesson-quiz").addEventListener("click", () => srs.markLessonRead(l.id));
@@ -230,8 +227,9 @@ let quiz = null;
 
 export async function quizView(key) {
   quiz = { ...(await trainer.buildQuiz(key, await topicStats())), key, at: 0, right: 0, missed: [] };
-  const back = quiz.kind === "lesson" ? `<a href="${lessonHref(quiz.id)}">Back to the lesson</a>` : `<a href="#/practice">Practice</a>`;
-  return `<div class="crumbs">${back}</div><h1 class="quiz-title">${esc(quiz.title)}</h1><div id="quiz"></div>`;
+  const back = quiz.kind === "lesson" ? `<a href="${lessonHref(quiz.id)}">Back to the lesson</a>`
+    : quiz.kind === "show" ? `<a href="#/show/${enc(quiz.id)}">Back to the overview</a>` : `<a href="#/practice">Practice</a>`;
+  return `${quizTop(back, quiz.title)}<div id="quiz"></div>`;
 }
 
 export function quizMount(token, isCurrent, rerender) {
@@ -245,18 +243,19 @@ export function quizMount(token, isCurrent, rerender) {
     if (q.at >= q.clues.length) return finish();
     const c = q.clues[q.at];
     const worth = c.round === "FJ" ? "Final Jeopardy!" : c.value && !c.dd ? `$${c.value}` : c.dd ? "Daily Double" : "";
+    quizAt(`${q.at + 1} of ${q.clues.length}`, q.at, q.clues.length);
     root.innerHTML = `
-      <div class="qdots" aria-label="Question ${q.at + 1} of ${q.clues.length}">${q.clues.map((_, i) => `<i class="${i < q.at ? (q.missed.includes(q.clues[i]) ? "bad" : "ok") : i === q.at ? "now" : ""}"></i>`).join("")}</div>
       <section class="card flash quiz-card">
-        <div class="clue-meta"><b>${esc(c.category)}</b>${worth ? ` · ${esc(worth)}` : ""}</div>
-        <div class="front">${esc(c.clue)}</div>
-        <div class="back hidden" id="back"><div class="answer">${esc(c.answer)}</div><small class="muted" id="where"></small></div>
+        <div class="clue-meta"><i>${esc(c.category)}</i>${worth ? `<span class="worth">${esc(worth)}</span>` : ""}</div>
+        <div class="front ${c.clue.length > 130 ? "long" : ""}">${esc(c.clue)}</div>
+        <div class="back hidden" id="back"><div class="answer">${esc(c.answer)}</div><small class="stamp" id="where"></small></div>
+        ${moth}
       </section>
       <div id="controls"><button class="btn primary wide" id="reveal">Show answer</button>
         <p class="muted small center">Say your answer first, then check.</p></div>`;
     const reveal = () => {
       $("#back").classList.remove("hidden");
-      $("#where").textContent = `${topicNames[c.topic] || ""} · ${fmtDate(c.date)}`;
+      $("#where").innerHTML = `${esc(fmtDate(c.date))}${topicNames[c.topic] ? `<span>${esc(topicNames[c.topic])}</span>` : ""}`;
       $("#controls").innerHTML = `<div class="two"><button class="btn wide miss" id="miss">Missed it</button><button class="btn primary wide" id="got">Got it</button></div>`;
       $("#got").addEventListener("click", () => rate(true));
       $("#miss").addEventListener("click", () => rate(false));
@@ -278,6 +277,7 @@ export function quizMount(token, isCurrent, rerender) {
 
   const finish = async () => {
     document.onkeydown = null;
+    quizAt("Finished", 1, 1);
     srs.recordQuiz(q.kind, q.id, q.right, q.clues.length);
     const index = await trainer.lessonIndex().catch(() => ({ lessons: [] }));
     if (!isCurrent()) return;
@@ -288,7 +288,7 @@ export function quizMount(token, isCurrent, rerender) {
       <section class="card done">
         <div class="score">${q.right}<small>/${q.clues.length}</small></div>
         <p>${q.missed.length ? `${q.missed.length} miss${q.missed.length === 1 ? "" : "es"} saved as flashcards. They'll come back until they stick.` : "A clean sweep."}</p>
-        <div class="row center-row"><button class="btn primary" id="again">Another ${q.clues.length}</button><a class="btn" href="#/">Today</a></div>
+        <div class="row center-row"><button class="btn primary" id="again">${q.kind === "show" ? "Play again" : `Another ${q.clues.length}`}</button><a class="btn" href="#/">Today</a></div>
       </section>
       ${q.missed.length ? `<h2>What you missed</h2><div class="list">${q.missed.map((c, i) => `<div class="item"><b>${esc(c.answer)}</b><small>${esc(c.clue)}</small><button class="linkish" data-save="${i}">+ Add to a deck</button></div>`).join("")}</div>` : ""}
       ${helpful.length && q.kind !== "lesson" ? `<h2>Lessons that would help</h2><div class="list">${helpful.map(lessonRow).join("")}</div>` : ""}

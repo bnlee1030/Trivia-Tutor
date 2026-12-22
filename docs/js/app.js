@@ -1,4 +1,5 @@
 import { $, $$, esc, fmtDate, fmtNum, getJSON, md, pathKey, pathToHash, toast } from "./util.js";
+import { icon } from "./look.js";
 import { getSettings, hasClaude, hasGitHub, saveSettings } from "./settings.js";
 import * as gh from "./github.js";
 import * as archive from "./archive.js";
@@ -10,9 +11,11 @@ import * as srs from "./srs.js";
 import * as decks from "./decks.js";
 import * as trainer from "./trainer.js";
 import * as pop from "./pop.js";
+import * as abridged from "./abridged.js";
 
 const view = $("#view");
 let renderToken = 0;
+for (const el of $$(".tabs [data-icon]")) el.innerHTML = icon(el.dataset.icon);
 
 // ------------------------------------------------------------------ shared data
 
@@ -84,6 +87,9 @@ document.addEventListener("click", (e) => {
   toast(on ? "Saved to Favorites" : "Removed from Favorites");
 });
 
+// Games imported from the dataset have no show number, so they go by their date.
+const gameName = (show, date) => (show ? `Show #${show}` : fmtDate(date));
+
 const sampleToClue = (s) => ({ clue: s[0], answer: s[1], category: s[2], date: s[3] });
 
 const empty = (msg) => `<div class="empty">${msg}</div>`;
@@ -99,7 +105,7 @@ function setupBanner() {
 function podcastControls(id, minutes) {
   const opts = [8, 15, 25, 40].map((m) => `<option value="${m}" ${m === minutes ? "selected" : ""}>${m} min</option>`).join("");
   return `<div class="row"><select id="${id}-min" aria-label="Length">${opts}</select>
-    <button class="btn primary" id="${id}">🎧 Make podcast</button></div>`;
+    <button class="btn primary" id="${id}">Make podcast</button></div>`;
 }
 
 // ------------------------------------------------------------------ views
@@ -149,7 +155,7 @@ async function topicView(path) {
       ${podcastControls("pod", getSettings().podcastMinutes)}
     </section>
     <section class="card">
-      <div class="row between"><h3>Notes</h3><button class="btn small" id="write-notes">${entry.notes ? "Rewrite" : "✨ Write notes"}</button></div>
+      <div class="row between"><h3>Notes</h3><button class="btn small" id="write-notes">${entry.notes ? "Rewrite" : "Write notes"}</button></div>
       <div id="notes" class="prose">${entry.notes ? md(entry.notes) : `<p class="muted">No notes yet. Tap “Write notes” for the trivia-ready version: key facts, how Jeopardy! asks about it, and memory hooks.</p>`}</div>
     </section>
     ${tnode?.child ? `
@@ -159,7 +165,7 @@ async function topicView(path) {
       <section class="card"><h3>Jeopardy! cheat sheet</h3><div id="cheat"><p class="muted">Loading…</p></div></section>` : ""}
     ${tnode ? "" : `<section class="card"><h3>On Jeopardy!</h3><div id="past"><p class="muted">Searching past clues…</p></div></section>`}
     <section class="card">
-      <div class="row between"><h3>Go deeper</h3><button class="btn small" id="suggest">✨ Suggest</button></div>
+      <div class="row between"><h3>Go deeper</h3><button class="btn small" id="suggest">Suggest</button></div>
       <div id="children" class="chips"></div>
       <form id="add-child" class="row"><input id="child-name" placeholder="Add a subtopic, e.g. Cassowary"><button class="btn">Add</button></form>
     </section>`;
@@ -271,7 +277,7 @@ async function topicMount(path, token) {
       entry = await gh.saveEntry(key, { ...entry, path, children: [...new Set([...(entry.children || []), ...more])] });
       renderChildren();
     } catch (err) { toast(err.message); }
-    finally { btn.disabled = false; btn.textContent = "✨ Suggest"; }
+    finally { btn.disabled = false; btn.textContent = "Suggest"; }
   });
 
   $("#add-child").addEventListener("submit", async (e) => {
@@ -402,11 +408,11 @@ async function jeopardyView() {
     <h1>Jeopardy!</h1>
     <section class="card">
       <h3>Latest game</h3>
-      ${latest ? `<p><b>Show #${esc(latest[2])}</b> · ${esc(fmtDate(latest[1]))}</p>
+      ${latest ? `<p><b>${esc(gameName(latest[2], latest[1]))}</b>${latest[2] ? ` · ${esc(fmtDate(latest[1]))}` : ""}</p>
         <div class="row"><a class="btn" href="#/game/${latest[0]}">View clues</a>
-        <button class="btn primary" data-pod-game="${latest[0]}">🎧 Podcast</button></div>`
+        <button class="btn primary" data-pod-game="${latest[0]}">Podcast</button></div>`
         : `<p class="muted">The archive isn't built yet, but you can still request the newest game:</p>
-           <button class="btn primary" data-pod-latest>🎧 Podcast of the latest game</button>`}
+           <button class="btn primary" data-pod-latest>Podcast of the latest game</button>`}
     </section>
     <section class="card">
       <h3>Any date</h3>
@@ -439,8 +445,8 @@ async function jeopardyMount() {
     const d = $("#date").value;
     const game = Object.values(idx.seasons || {}).flat().find((g) => g[1] === d);
     $("#date-result").innerHTML = game
-      ? `<div class="item"><b>Show #${esc(game[2])}</b> · ${esc(fmtDate(d))}<div class="row"><a class="btn" href="#/game/${game[0]}">View clues</a><button class="btn primary" id="date-pod">🎧 Podcast</button></div></div>`
-      : `<p class="muted">That date isn't in the local archive (no show that day, or not synced yet). You can still try: GitHub will look it up on J-Archive.</p><button class="btn primary" id="date-pod">🎧 Podcast for ${esc(fmtDate(d))}</button>`;
+      ? `<div class="item"><b>${esc(gameName(game[2], d))}</b>${game[2] ? `<small>${esc(fmtDate(d))}</small>` : ""}<div class="row"><a class="btn" href="#/game/${game[0]}">View clues</a><button class="btn primary" id="date-pod">Podcast</button></div></div>`
+      : `<p class="muted">That date isn't in the local archive (no show that day, or not synced yet). You can still try: GitHub will look it up on J-Archive.</p><button class="btn primary" id="date-pod">Podcast for ${esc(fmtDate(d))}</button>`;
     $("#date-pod").addEventListener("click", () => podGame(game ? game[0] : "", game ? "" : d));
   });
 
@@ -448,7 +454,7 @@ async function jeopardyMount() {
   if (sel) {
     const show = () => {
       $("#season-games").innerHTML = idx.seasons[sel.value].map((g) =>
-        `<a class="item" href="#/game/${g[0]}"><b>Show #${esc(g[2])}</b><small>${esc(fmtDate(g[1]))}</small></a>`).join("");
+        `<a class="item" href="#/game/${g[0]}"><b>${esc(gameName(g[2], g[1]))}</b>${g[2] ? `<small>${esc(fmtDate(g[1]))}</small>` : ""}</a>`).join("");
     };
     sel.addEventListener("change", show);
     show();
@@ -474,11 +480,11 @@ async function gameView(gameId) {
   }
   return `
     <div class="crumbs"><a href="#/jeopardy">Jeopardy!</a> › Season ${esc(meta.season)}</div>
-    <h1>Show #${esc(meta.show)}</h1>
-    <p class="muted">${esc(fmtDate(meta.date))} · ${clues.length} clues · tap a clue to reveal the response</p>
+    <h1>${esc(gameName(meta.show, meta.date))}</h1>
+    <p class="muted">${meta.show ? `${esc(fmtDate(meta.date))} · ` : ""}${clues.length} clues · tap a clue to reveal the response</p>
     <section class="card">
       ${ep ? `<b>${esc(ep.title)}</b><audio controls preload="none" src="${esc(ep.audio_url)}"></audio>`
-        : `<div class="row"><button class="btn primary" id="game-pod">🎧 Make a podcast of this game</button></div>`}
+        : `<div class="row"><button class="btn primary" id="game-pod">Make a podcast of this game</button></div>`}
     </section>
     ${html || empty("No clues stored for this game.")}`;
 }
@@ -568,7 +574,11 @@ const routes = [
   [/^#\/game\/(-?\d+)$/, (m) => [gameView(m[1]), () => gameMount(m[1])], "jeopardy"],
   [/^#\/listen$/, (m, t) => [listenView(), () => listenMount(t, () => t === renderToken)], "listen"],
   [/^#\/settings$/, () => [settingsView(), settingsMount], "settings"],
-  [/^#\/learn(?:\/(asked))?$/, (m) => [train.learnView(m[1]), () => train.learnMount()], "learn"],
+  [/^#\/learn(?:\/(asked))?$/, (m) => [train.learnView(m[1]), () => train.learnMount(m[1])], "learn"],
+  [/^#\/area\/(.+)$/, (m) => [train.areaView(decodeURIComponent(m[1])), null], "learn"],
+  [/^#\/abridged$/, () => [abridged.shelfView(), null], "learn"],
+  [/^#\/shows$/, () => [abridged.azView(), abridged.azMount], "learn"],
+  [/^#\/show\/(.+)$/, (m) => [abridged.showView(decodeURIComponent(m[1])), abridged.showMount], "learn"],
   [/^#\/lesson\/(.+)$/, (m, t) => { const id = decodeURIComponent(m[1]); return [train.lessonView(id), () => train.lessonMount(id, t, () => t === renderToken)]; }, "learn"],
   [/^#\/practice$/, (m, t) => [learn.learnView(), () => learn.learnMount(t, render)], "practice"],
   [/^#\/quiz\/(.+)$/, (m, t) => [train.quizView(decodeURIComponent(m[1])), () => train.quizMount(t, () => t === renderToken, render)], "practice"],
@@ -585,7 +595,7 @@ async function render() {
   for (const [re, fn, tab] of routes) {
     const m = hash.match(re);
     if (!m) continue;
-    $$(".tabs a").forEach((a) => a.classList.toggle("on", a.dataset.tab === tab));
+    $$(".tabs a").forEach((a) => { a.classList.toggle("on", a.dataset.tab === tab); a.dataset.tab === tab ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"); });
     const [htmlP, mount] = fn(m, token);
     try {
       const html = await htmlP;

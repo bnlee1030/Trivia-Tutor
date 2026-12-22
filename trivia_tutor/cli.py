@@ -20,6 +20,7 @@ The archive and study guide:
     trivia-tutor archive guides                 # Claude-written study guide per topic (batch)
     trivia-tutor archive search cassowary
     trivia-tutor pop                            # rebuild the Pop tab's questions after editing pop/*.md (free)
+    trivia-tutor abridged                       # rebuild the TV overviews after editing abridged/tv/ (free)
     trivia-tutor feed                           # rebuild feed.xml from episodes.json
 """
 
@@ -33,7 +34,7 @@ import time
 from datetime import date, datetime, timezone
 from pathlib import Path
 
-from . import analyze, archive, drill, feed, importer, jarchive, podcast, pop, quality, sorter, trainer
+from . import abridged, analyze, archive, drill, feed, importer, jarchive, podcast, pop, quality, sorter, trainer
 from . import show as showmod
 from .config import Settings
 
@@ -193,6 +194,11 @@ def cmd_feed(s: Settings, args) -> int:
     return 0
 
 
+def cmd_abridged(s: Settings, args) -> int:
+    print(json.dumps(abridged.build()))
+    return 0
+
+
 def cmd_pop(s: Settings, args) -> int:
     print(json.dumps(pop.build()))
     return 0
@@ -246,12 +252,13 @@ def main(argv: list[str] | None = None) -> int:
 
     sub.add_parser("feed", help="rebuild feed.xml from docs/episodes.json")
 
+    sub.add_parser("abridged", help="rebuild the Abridged TV overviews from abridged/tv/")
     sub.add_parser("pop", help="rebuild the Pop tab's questions from pop/*.md")
 
     args = p.parse_args(argv)
     s = Settings()
     return {"daily": cmd_daily, "drill": cmd_drill, "jeopardy": cmd_jeopardy, "topic": cmd_topic, "study-hall": cmd_study_hall,
-            "weekly-review": cmd_weekly, "tune": cmd_tune, "archive": cmd_archive, "feed": cmd_feed, "pop": cmd_pop}[args.cmd](s, args)
+            "weekly-review": cmd_weekly, "tune": cmd_tune, "archive": cmd_archive, "feed": cmd_feed, "pop": cmd_pop, "abridged": cmd_abridged}[args.cmd](s, args)
 
 
 if __name__ == "__main__":

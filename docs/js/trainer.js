@@ -100,7 +100,7 @@ export function pickClues(clues, n, { rand = Math.random, state = srs.topicState
 const byLevel = (a, b) => clueLevel(a) - clueLevel(b);
 
 /**
- * Build a quiz. key: "mixed", "area:<area name>", "topic:<topic id>" or "lesson:<lesson id>".
+ * Build a quiz. key: "mixed", "area:<area name>", "topic:<topic id>", "lesson:<lesson id>" or "show:<show id>".
  * Returns {title, kind, id, clues} with clues easiest first, like working down the board.
  */
 export async function buildQuiz(key, topics, n = QUIZ_SIZE) {
@@ -109,6 +109,11 @@ export async function buildQuiz(key, topics, n = QUIZ_SIZE) {
   if (kind === "lesson") {
     const l = await lesson(id);
     return { title: l.title, kind, id, clues: pickClues(l.practice.map((p) => unpack(p, l.topics)), n).sort(byLevel) };
+  }
+  if (kind === "show") { // hand-picked clues that the overview answers, always the same ones
+    const s = await getJSON(`data/abridged/shows/${encodeURIComponent(id)}.json`);
+    const topic = /sitcom|comedy/i.test(s.about) ? "television/sitcoms" : "television/tv-shows";
+    return { title: s.title.replace(/\\\*/g, "*"), kind, id, clues: s.clues.slice(0, n).map(([clue, answer, category, date, round, value]) => ({ clue, answer, category, date, round, value, dd: false, topic })) };
   }
   if (kind === "topic") {
     const t = topics.find((x) => x.id === id);

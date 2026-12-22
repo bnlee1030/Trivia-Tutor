@@ -5,7 +5,7 @@ import { hasGitHub } from "./settings.js";
 import * as gh from "./github.js";
 
 const FORMAT_LABEL = {
-  drill: "🎯 Daily drill", jeopardy: "📺 Jeopardy!", "study-hall": "📚 Study Hall", "weekly-review": "🗓 Week in review", topic: "🧠 Topic",
+  drill: "Daily drill", jeopardy: "Jeopardy!", "study-hall": "Study Hall", "weekly-review": "Week in review", topic: "Topic",
 };
 
 export async function loadEpisodes() {
@@ -53,10 +53,10 @@ export async function listenView() {
       const drill = eps.find((e) => e.format === "drill");
       const fresh = drill && drill.published.slice(0, 10) === today;
       return `<section class="card drill-card">
-        <h3>🎯 Daily drill</h3>
+        <h3>Daily drill</h3>
         <p class="muted small">About 10 minutes, ready around 6am Eastern: your due flashcards, last night's game, a topic of the day, and clues from earlier drills coming back. Answer out loud at the tick.</p>
         <div class="row">
-          ${fresh ? `<button class="btn primary" id="play-drill">▶ Play today's drill</button>` : ""}
+          ${fresh ? `<button class="btn primary" id="play-drill">Play today's drill</button>` : ""}
           ${hasGitHub() ? `<button class="btn" id="make-drill">${fresh ? "Remake" : "Make today's drill now"}</button>` : ""}
         </div>
       </section>`;
@@ -81,15 +81,15 @@ function episodeCard(e) {
   ].filter(Boolean).join(" · ");
   return `
     <section class="card episode" data-ep="${esc(e.id)}">
-      <div class="ep-kind">${FORMAT_LABEL[fmt] || "🎧"} · ${esc(fmtDate(e.published))} · ${Math.round(e.duration_s / 60)} min</div>
+      <div class="ep-kind">${FORMAT_LABEL[fmt] || "Episode"} · ${esc(fmtDate(e.published))} · ${Math.round(e.duration_s / 60)} min</div>
       <h3>${esc(e.title)}</h3>
       <p class="muted">${esc(e.description)}</p>
       ${e.why ? `<p class="muted small">Picked because ${esc(e.why)}.</p>` : ""}
       <audio controls preload="none" src="${esc(e.audio_url)}"></audio>
       ${e.chapters || e.transcript ? `<details class="extras"><summary>Chapters &amp; transcript</summary><div class="extras-body"><p class="muted small">Loading…</p></div></details>` : ""}
       <div class="row rate">
-        <button class="btn small" data-rate="1" aria-label="Good episode">👍</button>
-        <button class="btn small" data-rate="-1" aria-label="Not great">👎</button>
+        <button class="btn small" data-rate="1" aria-label="Good episode">Good</button>
+        <button class="btn small" data-rate="-1" aria-label="Not great">Not great</button>
         <input class="note" placeholder="What worked or didn't? (optional)" maxlength="300">
         ${e.game_id ? `<a class="small" href="#/game/${e.game_id}">Every clue →</a>` : ""}
       </div>
@@ -211,7 +211,7 @@ export async function listenMount(token, isCurrent) {
       const failed = runs.filter((r) => r.conclusion === "failure" && Date.now() - new Date(r.created_at) < 86400e3);
       $("#jobs").innerHTML = [...active, ...failed].map((r) => `
         <div class="job ${r.status === "completed" ? "bad" : ""}">
-          <span>${r.status === "completed" ? "⚠️ Failed" : r.status === "queued" ? "⏳ Queued" : "⚙️ Making"}</span>
+          <span>${r.status === "completed" ? "Failed" : r.status === "queued" ? "Queued" : "Making"}</span>
           <b>${esc(r.display_title || r.name)}</b>
           <a href="${esc(r.html_url)}" target="_blank" rel="noopener">details</a>
         </div>`).join("");

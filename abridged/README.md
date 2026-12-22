@@ -39,3 +39,6 @@ A sentence or two of plot, with **likely answers** in bold.
 
 `@` puts several cast members on one line, and `*` gives each its own line.
 Recent shows (2025 and 2026) go stale quickly, so check their dates and awards again before relying on them.
+
+`tv/quizzes.json` holds each big show's ten quiz clues, the coverage note and how often the show has been the answer.
+After any edit, run `trivia-tutor abridged` to rebuild `docs/data/abridged/` for the app. A new big show also needs a spine: add it to `SHOWS` in `docs/js/look.js` and put `show-<id>.webp` in `docs/art/`.

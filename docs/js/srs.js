@@ -151,7 +151,8 @@ export function markLessonRead(id, what = "lesson") {
 
 export function recordQuiz(kind, id, right, total) {
   countDay("quiz");
-  if (kind === "lesson") store.lessons[id] = { ...(store.lessons[id] || { read: Date.now() }), right, total, t: Date.now() };
+  if (kind === "show") id = "show/" + id; // the Abridged overviews are kept next to the lessons
+  if (kind === "lesson" || kind === "show") store.lessons[id] = { ...(store.lessons[id] || { read: Date.now() }), right, total, t: Date.now() };
   persist();
 }
 

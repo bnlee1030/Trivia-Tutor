@@ -6,6 +6,7 @@ import * as srs from "./srs.js";
 import { fnv } from "./decks.js";
 import { accuracy, strength } from "./trainer.js";
 import { openTagSheet } from "./learn.js";
+import { moth, quizAt, quizTop } from "./look.js";
 
 export const QUIZ_SIZE = 10;
 export const ROUND_SIZE = 4;
@@ -83,19 +84,17 @@ const pct = (x) => `${Math.round(100 * x)}%`;
 export async function hubView() {
   const cats = await load();
   const total = cats.reduce((a, c) => a + c.questions.length, 0);
+  const colors = ["sg", "bk", "si", "ox", "tp"];
   const tile = (c) => {
     const acc = accuracy([topicId(c.id)]);
     const read = srs.lessonState(topicId(c.id));
-    return `<a class="tile pop-tile" href="${catHref(c.id)}"><span>${c.icon}</span><b>${esc(c.title)}</b>
+    return `<a class="tile pop-tile ${colors[cats.indexOf(c) % 5]}" href="${catHref(c.id)}"><b>${esc(c.title)}</b>
       <small>${acc ? `${pct(acc.share)} right lately` : read ? "Cheat sheet read" : `${c.questions.length} questions`}</small></a>`;
   };
   return `
     <h1>Pop culture</h1>
     <p class="muted">Bar trivia, not Jeopardy!: ${total} questions on movies, TV, music, celebrities and New York.</p>
-    <section class="card hero">
-      <div><b>🍻 Trivia night</b><br><span class="muted small">Five rounds of four, like a night at the bar. Harder where you've been doing well, and more from what you miss.</span></div>
-      <a class="btn primary wide" href="${playHref("night")}">Play</a>
-    </section>
+    <a class="tile night tp" href="${playHref("night")}"><img src="art/moths.webp" alt=""><span class="tile-text"><b>Trivia night</b><small>Five rounds of four questions</small></span></a>
     ${groupsOf(cats).map((g) => `<h2>${esc(g)}</h2><div class="tiles">${cats.filter((c) => c.group === g).map(tile).join("")}</div>`).join("")}`;
 }
 
@@ -107,20 +106,19 @@ export async function catView(id) {
   const names = { 1: "Easy", 2: "Medium", 3: "Hard" };
   return `
     <div class="crumbs"><a href="#/pop">Pop culture</a> › ${esc(cat.group)}</div>
-    <h1>${cat.icon} ${esc(cat.title)}</h1>
+    <h1>${esc(cat.title)}</h1>
     <p class="muted">${esc(cat.about)}</p>
     <a class="btn primary wide" href="${playHref("cat:" + id)}">Quiz me</a>
     ${acc ? `<p class="muted small center">${acc.right} of your last ${acc.total} right</p>` : ""}
     <h2>Cheat sheet</h2>
-    <article class="prose lesson-body pop-notes">${md(cat.notes)}</article>
-    <button class="btn" id="pop-read">${srs.lessonState(topicId(id)) ? "✓ Read" : "Mark as read"}</button>
+    <article class="card prose lesson-body pop-notes">${md(cat.notes)}<button class="btn wide" id="pop-read">${srs.lessonState(topicId(id)) ? "Read" : "Mark as read"}</button></article>
     <h2>All ${qs.length} questions</h2>
     <p class="muted small">Tap one to see the answer.${cat.ask ? ` ${esc(cat.ask)}${cat.ask.endsWith("?") ? "" : "."}` : ""}</p>
-    ${[1, 2, 3].map((l) => `<h4>${names[l]}</h4>${qs.filter((q) => q.level === l).map((q) => `<details class="qa"><summary>${esc(q.q)}</summary><p><b>${esc(q.answer)}</b>${q.extra ? `<br><small class="muted">${esc(q.extra)}</small>` : ""}</p></details>`).join("")}`).join("")}`;
+    ${[1, 2, 3].map((l) => `<h4>${names[l]}</h4><div class="answers">${qs.filter((q) => q.level === l).map((q) => `<details class="qa"><summary>${esc(q.q)}</summary><p><b>${esc(q.answer)}</b>${q.extra ? `<br><small class="muted">${esc(q.extra)}</small>` : ""}</p></details>`).join("")}</div>`).join("")}`;
 }
 
 export function catMount(id) {
-  $("#pop-read").addEventListener("click", (e) => { srs.markLessonRead(topicId(id), "popRead"); e.target.textContent = "✓ Read"; });
+  $("#pop-read").addEventListener("click", (e) => { srs.markLessonRead(topicId(id), "popRead"); e.target.textContent = "Read"; });
 }
 
 // ------------------------------------------------------------------ playing
@@ -129,8 +127,7 @@ let game = null;
 
 export async function playView(key) {
   game = { ...build(key, await load()), key, round: 0, at: 0, missed: [], scores: [] };
-  return `<div class="crumbs">${game.night ? `<a href="#/pop">Pop culture</a>` : `<a href="${catHref(game.rounds[0].cat.id)}">Back to the cheat sheet</a>`}</div>
-    <h1 class="quiz-title">${esc(game.title)}</h1><div id="play"></div>`;
+  return `${quizTop(game.night ? `<a href="#/pop">Pop culture</a>` : `<a href="${catHref(game.rounds[0].cat.id)}">Back to the cheat sheet</a>`, game.title)}<div id="play"></div>`;
 }
 
 export function playMount(isCurrent, rerender) {
@@ -141,10 +138,11 @@ export function playMount(isCurrent, rerender) {
     if (!isCurrent()) return;
     const { cat, questions } = g.rounds[g.round];
     const last = g.scores[g.round - 1];
+    quizAt(`Round ${g.round + 1} of ${g.rounds.length}`, g.round, g.rounds.length);
     root.innerHTML = `<section class="card done">
       ${last ? `<p class="muted">${esc(g.rounds[g.round - 1].cat.title)}: ${last.filter(Boolean).length} of ${last.length}</p>` : ""}
-      <p class="round-no">Round ${g.round + 1} of ${g.rounds.length} · ${esc(cat.group)}</p>
-      <h2>${cat.icon} ${esc(cat.title)}</h2>
+      <p class="round-no">${esc(cat.group)}</p>
+      <h2>${esc(cat.title)}</h2>
       <p class="muted">${questions.length} questions, easiest first</p>
       <button class="btn primary wide" id="go">Start round</button></section>`;
     $("#go").addEventListener("click", show);
@@ -156,13 +154,15 @@ export function playMount(isCurrent, rerender) {
     const { questions } = g.rounds[g.round];
     const marks = (g.scores[g.round] ||= []);
     const q = questions[g.at];
+    const all = g.rounds.reduce((a, r) => a + r.questions.length, 0), done = g.scores.flat().length;
+    quizAt(`${g.night ? `Round ${g.round + 1}, ` : ""}${g.at + 1} of ${questions.length}`, done, all);
     root.innerHTML = `
-      <div class="qdots" aria-label="Question ${g.at + 1} of ${questions.length}">${questions.map((_, i) => `<i class="${i < g.at ? (marks[i] ? "ok" : "bad") : i === g.at ? "now" : ""}"></i>`).join("")}</div>
       <section class="card flash quiz-card">
-        <div class="clue-meta">${g.night ? `Round ${g.round + 1} · ` : ""}<b>${esc(q.category)}</b></div>
+        <div class="clue-meta"><i>${esc(q.category)}</i></div>
         ${q.ask ? `<p class="muted ask">${esc(q.ask)}</p>` : ""}
-        <div class="front">${esc(q.q)}</div>
+        <div class="front ${q.q.length > 130 ? "long" : ""}">${esc(q.q)}</div>
         <div class="back hidden" id="back"><div class="answer">${esc(q.answer)}</div>${q.extra ? `<small class="muted">${esc(q.extra)}</small>` : ""}</div>
+        ${moth}
       </section>
       <div id="controls"><button class="btn primary wide" id="reveal">Show answer</button>
         <p class="muted small center">Say your answer first, then check.</p></div>`;
@@ -192,6 +192,7 @@ export function playMount(isCurrent, rerender) {
 
   const finish = () => {
     document.onkeydown = null;
+    quizAt("Finished", 1, 1);
     const all = g.scores.flat(), right = all.filter(Boolean).length;
     srs.recordPop();
     root.innerHTML = `
@@ -200,7 +201,7 @@ export function playMount(isCurrent, rerender) {
         <p>${g.missed.length ? `${g.missed.length} miss${g.missed.length === 1 ? "" : "es"} saved as flashcards. They'll come back until they stick.` : "A clean sweep."}</p>
         <div class="row center-row"><button class="btn primary" id="again">Play again</button><a class="btn" href="#/pop">All categories</a></div>
       </section>
-      ${g.night ? `<h2>By round</h2><div class="list">${g.rounds.map((r, i) => `<a class="item" href="${catHref(r.cat.id)}"><b>${r.cat.icon} ${esc(r.cat.title)}</b><small>${g.scores[i].filter(Boolean).length} of ${g.scores[i].length} · open the cheat sheet</small></a>`).join("")}</div>` : ""}
+      ${g.night ? `<h2>By round</h2><div class="list">${g.rounds.map((r, i) => `<a class="item" href="${catHref(r.cat.id)}"><b>${esc(r.cat.title)}</b><small>${g.scores[i].filter(Boolean).length} of ${g.scores[i].length}. Open the cheat sheet</small></a>`).join("")}</div>` : ""}
       ${g.missed.length ? `<h2>What you missed</h2><div class="list">${g.missed.map((q, i) => `<div class="item"><b>${esc(q.answer)}</b><small>${esc(q.q)}</small><button class="linkish" data-save="${i}">+ Add to a deck</button></div>`).join("")}</div>` : ""}`;
     $("#again").addEventListener("click", rerender);
     $$("[data-save]").forEach((b) => b.addEventListener("click", () => openTagSheet(toCard(g.missed[+b.dataset.save]))));

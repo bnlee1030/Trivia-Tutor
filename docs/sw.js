@@ -1,10 +1,12 @@
 // Offline support: the app shell is cached; data files are network-first with a cached fallback.
 // The clue archive is cached separately by js/archive.js. Bump VERSION when shell files change.
-const VERSION = "tt-shell-v8";
+const VERSION = "tt-shell-v9";
 const SHELL = [
   "./", "index.html", "app.css", "manifest.webmanifest",
-  "js/app.js", "js/util.js", "js/learn.js", "js/train.js", "js/trainer.js", "js/pop.js", "js/listen.js", "js/srs.js", "js/decks.js", "js/settings.js", "js/github.js", "js/archive.js", "js/claude.js",
+  "js/app.js", "js/util.js", "js/learn.js", "js/train.js", "js/trainer.js", "js/pop.js", "js/abridged.js", "js/look.js", "js/listen.js", "js/srs.js", "js/decks.js", "js/settings.js", "js/github.js", "js/archive.js", "js/claude.js",
   "vendor/anthropic-sdk-1.8.0.js", "icons/icon-192.png", "data/taxonomy.json", "data/pop.json",
+  "fonts/old-standard-tt-latin-400-normal.woff2", "fonts/old-standard-tt-latin-400-italic.woff2", "fonts/old-standard-tt-latin-700-normal.woff2",
+  "art/bust.webp", "art/moth.webp", "art/moths.webp",
 ];
 
 self.addEventListener("install", (e) => {
