@@ -1,0 +1,382 @@
+{
+ "id": "us-presidents",
+ "title": "US presidents in order",
+ "description": "All 47 presidencies with years. Cleveland and Trump each served two non-consecutive terms.",
+ "subject": "history/us-presidents",
+ "reverse": true,
+ "group": "Memorize",
+ "cards": [
+  {
+   "front": "1st U.S. president",
+   "back": "George Washington",
+   "note": "1789-1797",
+   "tier": 1,
+   "reverse_front": "George Washington was which number president?",
+   "reverse_back": "1st"
+  },
+  {
+   "front": "2nd U.S. president",
+   "back": "John Adams",
+   "note": "1797-1801",
+   "tier": 1,
+   "reverse_front": "John Adams was which number president?",
+   "reverse_back": "2nd"
+  },
+  {
+   "front": "3rd U.S. president",
+   "back": "Thomas Jefferson",
+   "note": "1801-1809",
+   "tier": 1,
+   "reverse_front": "Thomas Jefferson was which number president?",
+   "reverse_back": "3rd"
+  },
+  {
+   "front": "4th U.S. president",
+   "back": "James Madison",
+   "note": "1809-1817",
+   "tier": 1,
+   "reverse_front": "James Madison was which number president?",
+   "reverse_back": "4th"
+  },
+  {
+   "front": "5th U.S. president",
+   "back": "James Monroe",
+   "note": "1817-1825",
+   "tier": 1,
+   "reverse_front": "James Monroe was which number president?",
+   "reverse_back": "5th"
+  },
+  {
+   "front": "6th U.S. president",
+   "back": "John Quincy Adams",
+   "note": "1825-1829",
+   "tier": 2,
+   "reverse_front": "John Quincy Adams was which number president?",
+   "reverse_back": "6th"
+  },
+  {
+   "front": "7th U.S. president",
+   "back": "Andrew Jackson",
+   "note": "1829-1837",
+   "tier": 1,
+   "reverse_front": "Andrew Jackson was which number president?",
+   "reverse_back": "7th"
+  },
+  {
+   "front": "8th U.S. president",
+   "back": "Martin Van Buren",
+   "note": "1837-1841",
+   "tier": 2,
+   "reverse_front": "Martin Van Buren was which number president?",
+   "reverse_back": "8th"
+  },
+  {
+   "front": "9th U.S. president",
+   "back": "William Henry Harrison",
+   "note": "1841",
+   "tier": 2,
+   "reverse_front": "William Henry Harrison was which number president?",
+   "reverse_back": "9th"
+  },
+  {
+   "front": "10th U.S. president",
+   "back": "John Tyler",
+   "note": "1841-1845",
+   "tier": 3,
+   "reverse_front": "John Tyler was which number president?",
+   "reverse_back": "10th"
+  },
+  {
+   "front": "11th U.S. president",
+   "back": "James K. Polk",
+   "note": "1845-1849",
+   "tier": 2,
+   "reverse_front": "James K. Polk was which number president?",
+   "reverse_back": "11th"
+  },
+  {
+   "front": "12th U.S. president",
+   "back": "Zachary Taylor",
+   "note": "1849-1850",
+   "tier": 3,
+   "reverse_front": "Zachary Taylor was which number president?",
+   "reverse_back": "12th"
+  },
+  {
+   "front": "13th U.S. president",
+   "back": "Millard Fillmore",
+   "note": "1850-1853",
+   "tier": 3,
+   "reverse_front": "Millard Fillmore was which number president?",
+   "reverse_back": "13th"
+  },
+  {
+   "front": "14th U.S. president",
+   "back": "Franklin Pierce",
+   "note": "1853-1857",
+   "tier": 3,
+   "reverse_front": "Franklin Pierce was which number president?",
+   "reverse_back": "14th"
+  },
+  {
+   "front": "15th U.S. president",
+   "back": "James Buchanan",
+   "note": "1857-1861",
+   "tier": 3,
+   "reverse_front": "James Buchanan was which number president?",
+   "reverse_back": "15th"
+  },
+  {
+   "front": "16th U.S. president",
+   "back": "Abraham Lincoln",
+   "note": "1861-1865",
+   "tier": 1,
+   "reverse_front": "Abraham Lincoln was which number president?",
+   "reverse_back": "16th"
+  },
+  {
+   "front": "17th U.S. president",
+   "back": "Andrew Johnson",
+   "note": "1865-1869",
+   "tier": 2,
+   "reverse_front": "Andrew Johnson was which number president?",
+   "reverse_back": "17th"
+  },
+  {
+   "front": "18th U.S. president",
+   "back": "Ulysses S. Grant",
+   "note": "1869-1877",
+   "tier": 1,
+   "reverse_front": "Ulysses S. Grant was which number president?",
+   "reverse_back": "18th"
+  },
+  {
+   "front": "19th U.S. president",
+   "back": "Rutherford B. Hayes",
+   "note": "1877-1881",
+   "tier": 3,
+   "reverse_front": "Rutherford B. Hayes was which number president?",
+   "reverse_back": "19th"
+  },
+  {
+   "front": "20th U.S. president",
+   "back": "James A. Garfield",
+   "note": "1881",
+   "tier": 3,
+   "reverse_front": "James A. Garfield was which number president?",
+   "reverse_back": "20th"
+  },
+  {
+   "front": "21st U.S. president",
+   "back": "Chester A. Arthur",
+   "note": "1881-1885",
+   "tier": 3,
+   "reverse_front": "Chester A. Arthur was which number president?",
+   "reverse_back": "21st"
+  },
+  {
+   "front": "22nd U.S. president",
+   "back": "Grover Cleveland",
+   "note": "1885-1889",
+   "tier": 2,
+   "reverse_front": "Grover Cleveland was which number president?",
+   "reverse_back": "22nd and 24th"
+  },
+  {
+   "front": "23rd U.S. president",
+   "back": "Benjamin Harrison",
+   "note": "1889-1893",
+   "tier": 3,
+   "reverse_front": "Benjamin Harrison was which number president?",
+   "reverse_back": "23rd"
+  },
+  {
+   "front": "24th U.S. president",
+   "back": "Grover Cleveland",
+   "note": "1893-1897",
+   "tier": 2
+  },
+  {
+   "front": "25th U.S. president",
+   "back": "William McKinley",
+   "note": "1897-1901",
+   "tier": 2,
+   "reverse_front": "William McKinley was which number president?",
+   "reverse_back": "25th"
+  },
+  {
+   "front": "26th U.S. president",
+   "back": "Theodore Roosevelt",
+   "note": "1901-1909",
+   "tier": 1,
+   "reverse_front": "Theodore Roosevelt was which number president?",
+   "reverse_back": "26th"
+  },
+  {
+   "front": "27th U.S. president",
+   "back": "William Howard Taft",
+   "note": "1909-1913",
+   "tier": 2,
+   "reverse_front": "William Howard Taft was which number president?",
+   "reverse_back": "27th"
+  },
+  {
+   "front": "28th U.S. president",
+   "back": "Woodrow Wilson",
+   "note": "1913-1921",
+   "tier": 1,
+   "reverse_front": "Woodrow Wilson was which number president?",
+   "reverse_back": "28th"
+  },
+  {
+   "front": "29th U.S. president",
+   "back": "Warren G. Harding",
+   "note": "1921-1923",
+   "tier": 2,
+   "reverse_front": "Warren G. Harding was which number president?",
+   "reverse_back": "29th"
+  },
+  {
+   "front": "30th U.S. president",
+   "back": "Calvin Coolidge",
+   "note": "1923-1929",
+   "tier": 2,
+   "reverse_front": "Calvin Coolidge was which number president?",
+   "reverse_back": "30th"
+  },
+  {
+   "front": "31st U.S. president",
+   "back": "Herbert Hoover",
+   "note": "1929-1933",
+   "tier": 2,
+   "reverse_front": "Herbert Hoover was which number president?",
+   "reverse_back": "31st"
+  },
+  {
+   "front": "32nd U.S. president",
+   "back": "Franklin D. Roosevelt",
+   "note": "1933-1945",
+   "tier": 1,
+   "reverse_front": "Franklin D. Roosevelt was which number president?",
+   "reverse_back": "32nd"
+  },
+  {
+   "front": "33rd U.S. president",
+   "back": "Harry S. Truman",
+   "note": "1945-1953",
+   "tier": 1,
+   "reverse_front": "Harry S. Truman was which number president?",
+   "reverse_back": "33rd"
+  },
+  {
+   "front": "34th U.S. president",
+   "back": "Dwight D. Eisenhower",
+   "note": "1953-1961",
+   "tier": 1,
+   "reverse_front": "Dwight D. Eisenhower was which number president?",
+   "reverse_back": "34th"
+  },
+  {
+   "front": "35th U.S. president",
+   "back": "John F. Kennedy",
+   "note": "1961-1963",
+   "tier": 1,
+   "reverse_front": "John F. Kennedy was which number president?",
+   "reverse_back": "35th"
+  },
+  {
+   "front": "36th U.S. president",
+   "back": "Lyndon B. Johnson",
+   "note": "1963-1969",
+   "tier": 1,
+   "reverse_front": "Lyndon B. Johnson was which number president?",
+   "reverse_back": "36th"
+  },
+  {
+   "front": "37th U.S. president",
+   "back": "Richard Nixon",
+   "note": "1969-1974",
+   "tier": 1,
+   "reverse_front": "Richard Nixon was which number president?",
+   "reverse_back": "37th"
+  },
+  {
+   "front": "38th U.S. president",
+   "back": "Gerald Ford",
+   "note": "1974-1977",
+   "tier": 1,
+   "reverse_front": "Gerald Ford was which number president?",
+   "reverse_back": "38th"
+  },
+  {
+   "front": "39th U.S. president",
+   "back": "Jimmy Carter",
+   "note": "1977-1981",
+   "tier": 1,
+   "reverse_front": "Jimmy Carter was which number president?",
+   "reverse_back": "39th"
+  },
+  {
+   "front": "40th U.S. president",
+   "back": "Ronald Reagan",
+   "note": "1981-1989",
+   "tier": 1,
+   "reverse_front": "Ronald Reagan was which number president?",
+   "reverse_back": "40th"
+  },
+  {
+   "front": "41st U.S. president",
+   "back": "George H. W. Bush",
+   "note": "1989-1993",
+   "tier": 1,
+   "reverse_front": "George H. W. Bush was which number president?",
+   "reverse_back": "41st"
+  },
+  {
+   "front": "42nd U.S. president",
+   "back": "Bill Clinton",
+   "note": "1993-2001",
+   "tier": 1,
+   "reverse_front": "Bill Clinton was which number president?",
+   "reverse_back": "42nd"
+  },
+  {
+   "front": "43rd U.S. president",
+   "back": "George W. Bush",
+   "note": "2001-2009",
+   "tier": 1,
+   "reverse_front": "George W. Bush was which number president?",
+   "reverse_back": "43rd"
+  },
+  {
+   "front": "44th U.S. president",
+   "back": "Barack Obama",
+   "note": "2009-2017",
+   "tier": 1,
+   "reverse_front": "Barack Obama was which number president?",
+   "reverse_back": "44th"
+  },
+  {
+   "front": "45th U.S. president",
+   "back": "Donald Trump",
+   "note": "2017-2021",
+   "tier": 1,
+   "reverse_front": "Donald Trump was which number president?",
+   "reverse_back": "45th and 47th"
+  },
+  {
+   "front": "46th U.S. president",
+   "back": "Joe Biden",
+   "note": "2021-2025",
+   "tier": 1,
+   "reverse_front": "Joe Biden was which number president?",
+   "reverse_back": "46th"
+  },
+  {
+   "front": "47th U.S. president",
+   "back": "Donald Trump",
+   "note": "2025-",
+   "tier": 1
+  }
+ ]
+}

@@ -1,0 +1,370 @@
+{
+ "id": "us-state-nicknames",
+ "title": "US state nicknames",
+ "description": "The Show-Me State, the Hoosier State and the other 48.",
+ "subject": "geography/us-states",
+ "reverse": true,
+ "group": "Memorize",
+ "cards": [
+  {
+   "front": "The Yellowhammer State",
+   "back": "Alabama",
+   "note": "Also the Heart of Dixie",
+   "tier": 2,
+   "reverse_front": "Nickname of Alabama",
+   "reverse_back": "Yellowhammer State"
+  },
+  {
+   "front": "The Last Frontier",
+   "back": "Alaska",
+   "tier": 1,
+   "reverse_front": "Nickname of Alaska",
+   "reverse_back": "The Last Frontier"
+  },
+  {
+   "front": "The Grand Canyon State",
+   "back": "Arizona",
+   "tier": 1,
+   "reverse_front": "Nickname of Arizona",
+   "reverse_back": "Grand Canyon State"
+  },
+  {
+   "front": "The Natural State",
+   "back": "Arkansas",
+   "tier": 2,
+   "reverse_front": "Nickname of Arkansas",
+   "reverse_back": "Natural State"
+  },
+  {
+   "front": "The Golden State",
+   "back": "California",
+   "tier": 1,
+   "reverse_front": "Nickname of California",
+   "reverse_back": "Golden State"
+  },
+  {
+   "front": "The Centennial State",
+   "back": "Colorado",
+   "note": "Admitted in 1876, 100 years after independence",
+   "tier": 1,
+   "reverse_front": "Nickname of Colorado",
+   "reverse_back": "Centennial State"
+  },
+  {
+   "front": "The Constitution State",
+   "back": "Connecticut",
+   "note": "Also the Nutmeg State",
+   "tier": 2,
+   "reverse_front": "Nickname of Connecticut",
+   "reverse_back": "Constitution State"
+  },
+  {
+   "front": "The First State",
+   "back": "Delaware",
+   "note": "First to ratify the Constitution",
+   "tier": 1,
+   "reverse_front": "Nickname of Delaware",
+   "reverse_back": "First State"
+  },
+  {
+   "front": "The Sunshine State",
+   "back": "Florida",
+   "tier": 1,
+   "reverse_front": "Nickname of Florida",
+   "reverse_back": "Sunshine State"
+  },
+  {
+   "front": "The Peach State",
+   "back": "Georgia",
+   "tier": 1,
+   "reverse_front": "Nickname of Georgia",
+   "reverse_back": "Peach State"
+  },
+  {
+   "front": "The Aloha State",
+   "back": "Hawaii",
+   "tier": 1,
+   "reverse_front": "Nickname of Hawaii",
+   "reverse_back": "Aloha State"
+  },
+  {
+   "front": "The Gem State",
+   "back": "Idaho",
+   "tier": 2,
+   "reverse_front": "Nickname of Idaho",
+   "reverse_back": "Gem State"
+  },
+  {
+   "front": "The Prairie State",
+   "back": "Illinois",
+   "note": "Also the Land of Lincoln",
+   "tier": 2,
+   "reverse_front": "Nickname of Illinois",
+   "reverse_back": "Prairie State"
+  },
+  {
+   "front": "The Hoosier State",
+   "back": "Indiana",
+   "tier": 1,
+   "reverse_front": "Nickname of Indiana",
+   "reverse_back": "Hoosier State"
+  },
+  {
+   "front": "The Hawkeye State",
+   "back": "Iowa",
+   "tier": 2,
+   "reverse_front": "Nickname of Iowa",
+   "reverse_back": "Hawkeye State"
+  },
+  {
+   "front": "The Sunflower State",
+   "back": "Kansas",
+   "tier": 2,
+   "reverse_front": "Nickname of Kansas",
+   "reverse_back": "Sunflower State"
+  },
+  {
+   "front": "The Bluegrass State",
+   "back": "Kentucky",
+   "tier": 1,
+   "reverse_front": "Nickname of Kentucky",
+   "reverse_back": "Bluegrass State"
+  },
+  {
+   "front": "The Pelican State",
+   "back": "Louisiana",
+   "tier": 2,
+   "reverse_front": "Nickname of Louisiana",
+   "reverse_back": "Pelican State"
+  },
+  {
+   "front": "The Pine Tree State",
+   "back": "Maine",
+   "tier": 2,
+   "reverse_front": "Nickname of Maine",
+   "reverse_back": "Pine Tree State"
+  },
+  {
+   "front": "The Old Line State",
+   "back": "Maryland",
+   "tier": 3,
+   "reverse_front": "Nickname of Maryland",
+   "reverse_back": "Old Line State"
+  },
+  {
+   "front": "The Bay State",
+   "back": "Massachusetts",
+   "tier": 2,
+   "reverse_front": "Nickname of Massachusetts",
+   "reverse_back": "Bay State"
+  },
+  {
+   "front": "The Great Lakes State",
+   "back": "Michigan",
+   "note": "Also the Wolverine State",
+   "tier": 2,
+   "reverse_front": "Nickname of Michigan",
+   "reverse_back": "Great Lakes State"
+  },
+  {
+   "front": "The North Star State",
+   "back": "Minnesota",
+   "note": "Also Land of 10,000 Lakes, Gopher State",
+   "tier": 2,
+   "reverse_front": "Nickname of Minnesota",
+   "reverse_back": "North Star State"
+  },
+  {
+   "front": "The Magnolia State",
+   "back": "Mississippi",
+   "tier": 2,
+   "reverse_front": "Nickname of Mississippi",
+   "reverse_back": "Magnolia State"
+  },
+  {
+   "front": "The Show-Me State",
+   "back": "Missouri",
+   "tier": 1,
+   "reverse_front": "Nickname of Missouri",
+   "reverse_back": "Show-Me State"
+  },
+  {
+   "front": "The Treasure State",
+   "back": "Montana",
+   "note": "Also Big Sky Country",
+   "tier": 2,
+   "reverse_front": "Nickname of Montana",
+   "reverse_back": "Treasure State"
+  },
+  {
+   "front": "The Cornhusker State",
+   "back": "Nebraska",
+   "tier": 2,
+   "reverse_front": "Nickname of Nebraska",
+   "reverse_back": "Cornhusker State"
+  },
+  {
+   "front": "The Silver State",
+   "back": "Nevada",
+   "note": "Also Battle Born State",
+   "tier": 2,
+   "reverse_front": "Nickname of Nevada",
+   "reverse_back": "Silver State"
+  },
+  {
+   "front": "The Granite State",
+   "back": "New Hampshire",
+   "tier": 2,
+   "reverse_front": "Nickname of New Hampshire",
+   "reverse_back": "Granite State"
+  },
+  {
+   "front": "The Garden State",
+   "back": "New Jersey",
+   "tier": 1,
+   "reverse_front": "Nickname of New Jersey",
+   "reverse_back": "Garden State"
+  },
+  {
+   "front": "The Land of Enchantment",
+   "back": "New Mexico",
+   "tier": 2,
+   "reverse_front": "Nickname of New Mexico",
+   "reverse_back": "Land of Enchantment"
+  },
+  {
+   "front": "The Empire State",
+   "back": "New York",
+   "tier": 1,
+   "reverse_front": "Nickname of New York",
+   "reverse_back": "Empire State"
+  },
+  {
+   "front": "The Tar Heel State",
+   "back": "North Carolina",
+   "tier": 2,
+   "reverse_front": "Nickname of North Carolina",
+   "reverse_back": "Tar Heel State"
+  },
+  {
+   "front": "The Peace Garden State",
+   "back": "North Dakota",
+   "tier": 3,
+   "reverse_front": "Nickname of North Dakota",
+   "reverse_back": "Peace Garden State"
+  },
+  {
+   "front": "The Buckeye State",
+   "back": "Ohio",
+   "tier": 1,
+   "reverse_front": "Nickname of Ohio",
+   "reverse_back": "Buckeye State"
+  },
+  {
+   "front": "The Sooner State",
+   "back": "Oklahoma",
+   "tier": 2,
+   "reverse_front": "Nickname of Oklahoma",
+   "reverse_back": "Sooner State"
+  },
+  {
+   "front": "The Beaver State",
+   "back": "Oregon",
+   "tier": 2,
+   "reverse_front": "Nickname of Oregon",
+   "reverse_back": "Beaver State"
+  },
+  {
+   "front": "The Keystone State",
+   "back": "Pennsylvania",
+   "tier": 1,
+   "reverse_front": "Nickname of Pennsylvania",
+   "reverse_back": "Keystone State"
+  },
+  {
+   "front": "The Ocean State",
+   "back": "Rhode Island",
+   "tier": 2,
+   "reverse_front": "Nickname of Rhode Island",
+   "reverse_back": "Ocean State"
+  },
+  {
+   "front": "The Palmetto State",
+   "back": "South Carolina",
+   "tier": 2,
+   "reverse_front": "Nickname of South Carolina",
+   "reverse_back": "Palmetto State"
+  },
+  {
+   "front": "The Mount Rushmore State",
+   "back": "South Dakota",
+   "tier": 2,
+   "reverse_front": "Nickname of South Dakota",
+   "reverse_back": "Mount Rushmore State"
+  },
+  {
+   "front": "The Volunteer State",
+   "back": "Tennessee",
+   "tier": 1,
+   "reverse_front": "Nickname of Tennessee",
+   "reverse_back": "Volunteer State"
+  },
+  {
+   "front": "The Lone Star State",
+   "back": "Texas",
+   "tier": 1,
+   "reverse_front": "Nickname of Texas",
+   "reverse_back": "Lone Star State"
+  },
+  {
+   "front": "The Beehive State",
+   "back": "Utah",
+   "tier": 2,
+   "reverse_front": "Nickname of Utah",
+   "reverse_back": "Beehive State"
+  },
+  {
+   "front": "The Green Mountain State",
+   "back": "Vermont",
+   "tier": 2,
+   "reverse_front": "Nickname of Vermont",
+   "reverse_back": "Green Mountain State"
+  },
+  {
+   "front": "The Old Dominion",
+   "back": "Virginia",
+   "tier": 2,
+   "reverse_front": "Nickname of Virginia",
+   "reverse_back": "Old Dominion"
+  },
+  {
+   "front": "The Evergreen State",
+   "back": "Washington",
+   "tier": 2,
+   "reverse_front": "Nickname of Washington",
+   "reverse_back": "Evergreen State"
+  },
+  {
+   "front": "The Mountain State",
+   "back": "West Virginia",
+   "tier": 2,
+   "reverse_front": "Nickname of West Virginia",
+   "reverse_back": "Mountain State"
+  },
+  {
+   "front": "The Badger State",
+   "back": "Wisconsin",
+   "tier": 2,
+   "reverse_front": "Nickname of Wisconsin",
+   "reverse_back": "Badger State"
+  },
+  {
+   "front": "The Equality State",
+   "back": "Wyoming",
+   "note": "First to give women the vote (1869, as a territory); also Cowboy State",
+   "tier": 2,
+   "reverse_front": "Nickname of Wyoming",
+   "reverse_back": "Equality State"
+  }
+ ]
+}

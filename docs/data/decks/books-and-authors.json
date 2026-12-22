@@ -1,0 +1,431 @@
+{
+ "id": "books-and-authors",
+ "title": "Classic books & authors",
+ "description": "The novels Jeopardy! asks about most, and who wrote them.",
+ "subject": "literature/classic-novels",
+ "reverse": false,
+ "group": "Memorize",
+ "cards": [
+  {
+   "front": "Author of Pride and Prejudice",
+   "back": "Jane Austen",
+   "tier": 1
+  },
+  {
+   "front": "Author of Emma",
+   "back": "Jane Austen",
+   "tier": 2
+  },
+  {
+   "front": "Author of Sense and Sensibility",
+   "back": "Jane Austen",
+   "tier": 2
+  },
+  {
+   "front": "Author of Jane Eyre",
+   "back": "Charlotte Bronte",
+   "tier": 1
+  },
+  {
+   "front": "Author of Wuthering Heights",
+   "back": "Emily Bronte",
+   "tier": 1
+  },
+  {
+   "front": "Author of Moby-Dick",
+   "back": "Herman Melville",
+   "note": "Opens \"Call me Ishmael\"",
+   "tier": 1
+  },
+  {
+   "front": "Author of The Scarlet Letter",
+   "back": "Nathaniel Hawthorne",
+   "tier": 1
+  },
+  {
+   "front": "Author of The Great Gatsby",
+   "back": "F. Scott Fitzgerald",
+   "tier": 1
+  },
+  {
+   "front": "Author of To Kill a Mockingbird",
+   "back": "Harper Lee",
+   "tier": 1
+  },
+  {
+   "front": "Author of Nineteen Eighty-Four",
+   "back": "George Orwell",
+   "tier": 1
+  },
+  {
+   "front": "Author of Animal Farm",
+   "back": "George Orwell",
+   "tier": 1
+  },
+  {
+   "front": "Author of Brave New World",
+   "back": "Aldous Huxley",
+   "tier": 1
+  },
+  {
+   "front": "Author of The Catcher in the Rye",
+   "back": "J.D. Salinger",
+   "tier": 1
+  },
+  {
+   "front": "Author of Of Mice and Men",
+   "back": "John Steinbeck",
+   "tier": 1
+  },
+  {
+   "front": "Author of The Grapes of Wrath",
+   "back": "John Steinbeck",
+   "tier": 1
+  },
+  {
+   "front": "Author of East of Eden",
+   "back": "John Steinbeck",
+   "tier": 2
+  },
+  {
+   "front": "Author of The Sun Also Rises",
+   "back": "Ernest Hemingway",
+   "tier": 1
+  },
+  {
+   "front": "Author of A Farewell to Arms",
+   "back": "Ernest Hemingway",
+   "tier": 2
+  },
+  {
+   "front": "Author of For Whom the Bell Tolls",
+   "back": "Ernest Hemingway",
+   "tier": 2
+  },
+  {
+   "front": "Author of The Old Man and the Sea",
+   "back": "Ernest Hemingway",
+   "tier": 1
+  },
+  {
+   "front": "Author of Adventures of Huckleberry Finn",
+   "back": "Mark Twain",
+   "tier": 1
+  },
+  {
+   "front": "Author of The Adventures of Tom Sawyer",
+   "back": "Mark Twain",
+   "tier": 1
+  },
+  {
+   "front": "Author of Little Women",
+   "back": "Louisa May Alcott",
+   "tier": 1
+  },
+  {
+   "front": "Author of Frankenstein",
+   "back": "Mary Shelley",
+   "tier": 1
+  },
+  {
+   "front": "Author of Dracula",
+   "back": "Bram Stoker",
+   "tier": 1
+  },
+  {
+   "front": "Author of Great Expectations",
+   "back": "Charles Dickens",
+   "tier": 1
+  },
+  {
+   "front": "Author of A Tale of Two Cities",
+   "back": "Charles Dickens",
+   "note": "Opens \"It was the best of times, it was the worst of times\"",
+   "tier": 1
+  },
+  {
+   "front": "Author of Oliver Twist",
+   "back": "Charles Dickens",
+   "tier": 1
+  },
+  {
+   "front": "Author of David Copperfield",
+   "back": "Charles Dickens",
+   "tier": 2
+  },
+  {
+   "front": "Author of Bleak House",
+   "back": "Charles Dickens",
+   "tier": 2
+  },
+  {
+   "front": "Author of War and Peace",
+   "back": "Leo Tolstoy",
+   "tier": 1
+  },
+  {
+   "front": "Author of Anna Karenina",
+   "back": "Leo Tolstoy",
+   "note": "Opens \"Happy families are all alike\"",
+   "tier": 1
+  },
+  {
+   "front": "Author of Crime and Punishment",
+   "back": "Fyodor Dostoevsky",
+   "tier": 1
+  },
+  {
+   "front": "Author of The Brothers Karamazov",
+   "back": "Fyodor Dostoevsky",
+   "tier": 2
+  },
+  {
+   "front": "Author of Don Quixote",
+   "back": "Miguel de Cervantes",
+   "tier": 1
+  },
+  {
+   "front": "Author of Les Miserables",
+   "back": "Victor Hugo",
+   "tier": 1
+  },
+  {
+   "front": "Author of The Hunchback of Notre-Dame",
+   "back": "Victor Hugo",
+   "tier": 2
+  },
+  {
+   "front": "Author of The Count of Monte Cristo",
+   "back": "Alexandre Dumas",
+   "tier": 1
+  },
+  {
+   "front": "Author of The Three Musketeers",
+   "back": "Alexandre Dumas",
+   "tier": 1
+  },
+  {
+   "front": "Author of Madame Bovary",
+   "back": "Gustave Flaubert",
+   "tier": 2
+  },
+  {
+   "front": "Author of Ulysses",
+   "back": "James Joyce",
+   "tier": 2
+  },
+  {
+   "front": "Author of Mrs Dalloway",
+   "back": "Virginia Woolf",
+   "tier": 2
+  },
+  {
+   "front": "Author of To the Lighthouse",
+   "back": "Virginia Woolf",
+   "tier": 3
+  },
+  {
+   "front": "Author of One Hundred Years of Solitude",
+   "back": "Gabriel Garcia Marquez",
+   "tier": 2
+  },
+  {
+   "front": "Author of Beloved",
+   "back": "Toni Morrison",
+   "tier": 2
+  },
+  {
+   "front": "Author of Invisible Man",
+   "back": "Ralph Ellison",
+   "tier": 2
+  },
+  {
+   "front": "Author of Their Eyes Were Watching God",
+   "back": "Zora Neale Hurston",
+   "tier": 2
+  },
+  {
+   "front": "Author of The Sound and the Fury",
+   "back": "William Faulkner",
+   "tier": 2
+  },
+  {
+   "front": "Author of As I Lay Dying",
+   "back": "William Faulkner",
+   "tier": 3
+  },
+  {
+   "front": "Author of Catch-22",
+   "back": "Joseph Heller",
+   "tier": 1
+  },
+  {
+   "front": "Author of Slaughterhouse-Five",
+   "back": "Kurt Vonnegut",
+   "tier": 1
+  },
+  {
+   "front": "Author of Fahrenheit 451",
+   "back": "Ray Bradbury",
+   "tier": 1
+  },
+  {
+   "front": "Author of Lord of the Flies",
+   "back": "William Golding",
+   "tier": 1
+  },
+  {
+   "front": "Author of The Lord of the Rings",
+   "back": "J.R.R. Tolkien",
+   "tier": 1
+  },
+  {
+   "front": "Author of The Hobbit",
+   "back": "J.R.R. Tolkien",
+   "tier": 1
+  },
+  {
+   "front": "Author of Gulliver's Travels",
+   "back": "Jonathan Swift",
+   "tier": 1
+  },
+  {
+   "front": "Author of Robinson Crusoe",
+   "back": "Daniel Defoe",
+   "tier": 1
+  },
+  {
+   "front": "Author of Treasure Island",
+   "back": "Robert Louis Stevenson",
+   "tier": 1
+  },
+  {
+   "front": "Author of Strange Case of Dr Jekyll and Mr Hyde",
+   "back": "Robert Louis Stevenson",
+   "tier": 1
+  },
+  {
+   "front": "Author of The Picture of Dorian Gray",
+   "back": "Oscar Wilde",
+   "tier": 1
+  },
+  {
+   "front": "Author of Heart of Darkness",
+   "back": "Joseph Conrad",
+   "tier": 2
+  },
+  {
+   "front": "Author of Middlemarch",
+   "back": "George Eliot",
+   "note": "George Eliot was Mary Ann Evans",
+   "tier": 2
+  },
+  {
+   "front": "Author of Silas Marner",
+   "back": "George Eliot",
+   "tier": 3
+  },
+  {
+   "front": "Author of Tess of the d'Urbervilles",
+   "back": "Thomas Hardy",
+   "tier": 2
+  },
+  {
+   "front": "Author of Far from the Madding Crowd",
+   "back": "Thomas Hardy",
+   "tier": 3
+  },
+  {
+   "front": "Author of Vanity Fair",
+   "back": "William Makepeace Thackeray",
+   "tier": 2
+  },
+  {
+   "front": "Author of The Call of the Wild",
+   "back": "Jack London",
+   "tier": 1
+  },
+  {
+   "front": "Author of The Age of Innocence",
+   "back": "Edith Wharton",
+   "tier": 2
+  },
+  {
+   "front": "Author of Uncle Tom's Cabin",
+   "back": "Harriet Beecher Stowe",
+   "tier": 1
+  },
+  {
+   "front": "Author of The Jungle",
+   "back": "Upton Sinclair",
+   "tier": 2
+  },
+  {
+   "front": "Author of Babbitt",
+   "back": "Sinclair Lewis",
+   "tier": 3
+  },
+  {
+   "front": "Author of Main Street",
+   "back": "Sinclair Lewis",
+   "tier": 3
+  },
+  {
+   "front": "Author of Gone with the Wind",
+   "back": "Margaret Mitchell",
+   "tier": 1
+  },
+  {
+   "front": "Author of Lolita",
+   "back": "Vladimir Nabokov",
+   "tier": 2
+  },
+  {
+   "front": "Author of On the Road",
+   "back": "Jack Kerouac",
+   "tier": 2
+  },
+  {
+   "front": "Author of The Bell Jar",
+   "back": "Sylvia Plath",
+   "tier": 2
+  },
+  {
+   "front": "Author of Things Fall Apart",
+   "back": "Chinua Achebe",
+   "tier": 2
+  },
+  {
+   "front": "Author of The Handmaid's Tale",
+   "back": "Margaret Atwood",
+   "tier": 1
+  },
+  {
+   "front": "Author of The Color Purple",
+   "back": "Alice Walker",
+   "tier": 2
+  },
+  {
+   "front": "Author of The Stranger",
+   "back": "Albert Camus",
+   "tier": 2
+  },
+  {
+   "front": "Author of The Metamorphosis",
+   "back": "Franz Kafka",
+   "note": "Gregor Samsa wakes up as an insect",
+   "tier": 1
+  },
+  {
+   "front": "Author of In Search of Lost Time",
+   "back": "Marcel Proust",
+   "note": "The madeleine",
+   "tier": 2
+  },
+  {
+   "front": "Author of Candide",
+   "back": "Voltaire",
+   "tier": 2
+  }
+ ]
+}
