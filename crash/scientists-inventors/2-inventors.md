@@ -43,6 +43,7 @@ He applied for a patent on the **telephone** on **February 14, 1876**, the same 
 # the telephone
 about: Bell's device of 1876
 related: Alexander Graham Bell; Watson
+nolink: Connecticut
 
 The name is Greek for "**far voice**". **Alexander Graham Bell** patented it in **1876**, patent No. 174,465. **Elisha Gray** had a similar **device** and fought him over it all the way to the Supreme Court. The Italian American **Antonio Meucci** had one earlier but couldn't afford the patent. The first exchange opened in **New Haven**, **Connecticut**, in **1878**. **Rutherford Hayes** was the first president with one in the White House.
 
@@ -190,6 +191,7 @@ It's made from **latex**, the milky sap of a tree from **Brazil**. **Joseph Prie
 # Samuel Colt
 about: Maker of the revolver
 related: Eli Whitney
+nolink: Connecticut
 
 He invented the **revolver**, a pistol with a turning **cylinder** that fires several shots without reloading. He's said to have got the idea at 16, from watching a **ship's wheel** on a **voyage** to **India**. He got his patent in **1836**. His first factory failed, but the **Texas Rangers** liked his guns, and an army order for the Mexican War made his fortune. His great works was in **Hartford**, **Connecticut**. He also invented an underwater **mine** set off by electricity. As a young man he toured giving shows of **laughing gas**. He died in 1862, before the famous **.45** came out.
 
