@@ -55,3 +55,10 @@ def test_a_common_first_name_links_only_between_related_pages():
     def links(x):
         return json.loads((DATA / "crash" / "pages" / f"{x}.json").read_text(encoding="utf-8"))["links"].values()
     assert "gertrude" in links("hamlet") and "gertrude" not in links("sons-and-lovers")
+
+
+def test_a_name_with_two_pages():
+    def links(x):
+        return json.loads((DATA / "crash" / "pages" / f"{x}.json").read_text(encoding="utf-8"))["links"]
+    assert links("mississippi-river")["ohio"] == "ohio-river"  # its own lesson comes first
+    assert links("ozarks")["missouri"] == "missouri-state"
