@@ -306,3 +306,6 @@ details.extras { margin: 8px 0; } details.extras > summary { color: var(--accent
 #toast { position: fixed; left: 50%; bottom: calc(92px + var(--safe-b)); transform: translateX(-50%) translateY(20px); background: var(--gilt); color: var(--ink); padding: 11px 18px; border-radius: 12px; width: max-content; max-width: calc(100% - 32px); opacity: 0; pointer-events: none; transition: .25s; z-index: 30; }
 #toast.show { opacity: 1; transform: translateX(-50%); }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+.crumbs.has-back.row > span:last-child:has(a) { min-width: 0; flex-shrink: 1; white-space: normal; text-align: right; } .crumbs.has-back.row > span:last-child a { white-space: normal; }
+.crumbs.has-back.row > span:not(:last-child) { flex-shrink: 0; white-space: nowrap; }
+.find + .list { margin-top: 14px; }

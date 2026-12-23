@@ -1,9 +1,9 @@
 # Abridged
 
-Overviews of shows, films, books and stage works, for answering trivia about things you'll never watch or read.
-There is a folder per category: `tv/`, `film/` and `books/` so far. `stage/` would follow the same formats.
+Overviews of shows, films, books, stage works, poems, art, albums, classical music and games, for answering trivia about things you'll never watch, read or hear.
+There is a folder per category: `tv/`, `film/`, `books/`, `stage/`, `poems/`, `art/`, `albums/`, `classical/` and `games/`.
 
-Big shows get a file each, in the format below. Other shows, all movies and all books use the compact format further down.
+Big shows get a file each, in the format below. Other shows, and everything in the other folders, use the compact format further down.
 
 ## Format
 
@@ -85,3 +85,39 @@ One to four short sentences: the plot with its ending, the setting, the famous l
 The books were chosen by how often they come up in the clue archive, plus well-known recent ones and prize winners.
 Most titles and authors were checked against a public Goodreads dataset, and years against the crash courses where there is one.
 The plots, characters and quotes were written from memory, so fix any that look wrong.
+
+## Stage
+
+`stage/` has plays, musicals, operas and ballets. It works just like `books/`, with a file per shelf and the same headings:
+
+```
+# Title | Genre, Place | Playwright, composer or team | Year
+```
+
+- The year is the first staging anywhere, so it can be earlier than Broadway's.
+- Two works can share a title if the years differ, such as the play, the opera and the ballet of "Romeo and Juliet".
+- Joint credits are split, so each person gets a page: `Jule Styne and Stephen Sondheim`. Pairs known as one name, such as Rodgers and Hammerstein, stay together. They're listed in `TEAMS` in `trivia_tutor/abridged.py`.
+- Write `various songwriters` for a show made of many people's hits.
+- Put the big songs in the text, in bold and quotes, and use `@` for characters or the actors who made the parts famous.
+- A work links to its crash course when a page has the same title and says it's a play, musical, opera or ballet. For other pages, add the title to `STAGE_PAGES`. People are matched by full name, with exceptions in `NAME_PAGES`.
+
+The works were chosen by how often they come up in the clue archive, plus Pulitzer and Tony winners and recent hits.
+The text was written from memory. Years and credits were compared with the archive's clues where a clue gives them, so fix any that look wrong.
+
+## Poems, art, albums, classical music and games
+
+These five folders also work like `books/`: a file per shelf, and `# Title | Genre, Place | Maker | Year` headings.
+
+- `poems/` has nursery rhymes too, and books of poems. Epics that read like stories, such as "The Odyssey", are in `books/`.
+- `art/` has paintings, sculpture and monuments. Say where the work hangs, in bold if clues ask for it.
+- `albums/` gives the hits in bold and quotes, then the cover or the story. The genre is one or two words, with no place.
+- `classical/` leaves operas and ballets to `stage/`.
+- `games/` has video games, comic books, comic strips, and board and card games. The maker can be a company.
+- Two works can share a title if the year or the maker differs. Rodin, Klimt, Munch and Brancusi all have a "Kiss".
+- Links to crash courses are set in `LIBRARIES` in `trivia_tutor/abridged.py`. Titles and names are matched when the page's description fits the category, and exceptions go in `pages` and `people`. `None` means no link.
+- Bands have "and" in their names, so album credits are split only for the pairs listed in `album_people`.
+
+To add another library, make the folder, add it to `LIBRARIES`, and add it to `LIBS` in `docs/js/abridged.js`. That gives it pages, a card and search.
+
+The works were chosen by how often they come up in the clue archive, plus well-known recent ones.
+The text was written from memory. It was compared with the archive's clues that name each title, so fix any that look wrong.

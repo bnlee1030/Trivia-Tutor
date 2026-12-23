@@ -1,8 +1,8 @@
-"""Build the Abridged shelf: overviews of TV shows, movies and books, for trivia about things you'll never watch or read.
+"""Build the Abridged shelf: overviews of TV shows, movies, books, stage works, poems, art, albums, classical music and games.
 
 Everything is written by hand in abridged/ (see abridged/README.md for the formats). In tv/, big shows have a file each and
 a ten-clue quiz in quizzes.json, and the rest are short entries in medium.md and brief/*.md. In film/, every movie is a
-short entry under its year, and in books/ under its shelf. This turns them into docs/data/abridged/ for the app. Free: no API calls.
+short entry under its year, and in every other folder under its shelf. This turns them into docs/data/abridged/ for the app. Free: no API calls.
 """
 
 from __future__ import annotations
@@ -17,8 +17,110 @@ from . import archive
 SRC = archive.ROOT / "abridged" / "tv"
 FILMS = archive.ROOT / "abridged" / "film"
 BOOKS = archive.ROOT / "abridged" / "books"
+STAGE = archive.ROOT / "abridged" / "stage"
 OUT = archive.ROOT / "docs" / "data" / "abridged"
 OTHER_TITLES = {"In Search of Lost Time": "Remembrance of Things Past"}  # what the crash course calls it
+STAGE_PAGES = {  # crash courses whose heading doesn't say what kind of work it is
+    "Henry IV, Part 1": "henry-iv", "Henry IV, Part 2": "henry-iv", "Mourning Becomes Electra": "mourning-becomes-electra", "Oklahoma!": "oklahoma-musical",
+    "Guys and Dolls": "guys-and-dolls", "The Music Man": "music-man", "West Side Story": "west-side-story", "The Phantom of the Opera": "phantom-of-the-opera",
+    "Sunset Boulevard": "sunset-boulevard", "Sweeney Todd": "sweeney-todd", "Into the Woods": "into-the-woods", "Miss Saigon": "miss-saigon", "Rent": "rent",
+    "The Producers": "producers", "Wicked": "wicked", "Hadestown": "hadestown", "The Lion King": "lion-king", "Rigoletto": "rigoletto",
+    "Madama Butterfly": "madame-butterfly", "La Bohème": "la-boh-me", "Tosca": "tosca", "Turandot": "turandot", "The Magic Flute": "magic-flute",
+    "Lohengrin": "lohengrin", "The Pirates of Penzance": "pirates-of-penzance", "Boléro": "bolero",
+}
+NAME_PAGES = {  # crash courses on people, under a shorter name. None: the page with that name is about someone else
+    "John Ford": None, "Tom Jones": None, "Robert E. Lee": None, "Bill Russell": None,
+    "Adolphe Adam": "adam-composer", "Ludwig van Beethoven": "beethoven", "Irving Berlin": "irving-berlin", "Hector Berlioz": "berlioz", "Georges Bizet": "bizet",
+    "Claude Debussy": "debussy", "George Gershwin": "george-gershwin", "Charles Gounod": "gounod", "George Frideric Handel": "handel",
+    "Engelbert Humperdinck": "humperdinck-composer", "Ruggero Leoncavallo": "leoncavallo", "Niccolò Machiavelli": "machiavelli", "Wolfgang Amadeus Mozart": "mozart",
+    "Modest Mussorgsky": "mussorgsky", "Vaslav Nijinsky": "nijinsky", "Sergei Prokofiev": "prokofiev", "Giacomo Puccini": "puccini", "Maurice Ravel": "ravel",
+    "Nikolai Rimsky-Korsakov": "rimsky-korsakov", "Gioachino Rossini": "rossini", "Camille Saint-Saëns": "saint-sa-ns", "Igor Stravinsky": "stravinsky",
+    "Pyotr Ilyich Tchaikovsky": "tchaikovsky", "Giuseppe Verdi": "verdi", "Richard Wagner": "richard-wagner",
+}
+# The other libraries, which are built the same way. "work" is what a crash course's description has to say for it to be about the
+# work, "person" is the same for its maker, and "pages" and "people" are the exceptions, by title (or key) and name.
+LIBRARIES = {
+    "poems": {
+        "work": r"^(poems?|sonnets?)\b|\bpoem\b",
+        "person": r"\b(poet|writer|author|novelist|playwright)\b",
+        "pages": {
+            "The Canterbury Tales": "canterbury-tales",
+            "Ode on a Grecian Urn": "grecian-urn", "To a Skylark": "skylark", "Ode to a Nightingale": "nightingale",
+            "Auld Lang Syne": "auld-lang-syne",
+        },
+        "people": {
+            "Dorothy Parker": "dorothy-parker", "Gertrude Stein": "gertrude-stein",
+        },
+    },
+    "art": {
+        "work": r"\b(painting|portrait|statue|mural|sculpture|fresco)\b",
+        "person": r"\b(paint(er|ing)s?|sculptor|artist|printmaker|engraver|muralist|impressionist)\b",
+        "pages": {
+            "The Colossus of Rhodes": "colossus-of-rhodes", "The Bayeux Tapestry": "bayeux-tapestry", "david-1504": "david-statue", "Pietà": "piet",
+            "Las Meninas": "las-meninas", "Girl with a Pearl Earring": "girl-with-a-pearl-earring",
+            "Liberty Leading the People": "liberty-leading-the-people", "The Kiss": "kiss-klimt", "The Starry Night": "starry-night",
+            "Haystacks": "haystacks", "The Thinker": "thinker", "Water Lilies": "water-lilies", "The Scream": "scream",
+            "American Gothic": "american-gothic", "Mount Rushmore": "mount-rushmore", "Nighthawks": "nighthawks",
+            "Christina's World": "christinas-world", "The Gateway Arch": "gateway-arch", "Vietnam Veterans Memorial": "vietnam-veterans-memorial",
+            "the-last-supper-1594": None,
+        },
+        "people": {
+            "Georges Braque": "braque", "Alexander Calder": "alexander-calder", "Salvador Dalí": "salvador-dal", "Albrecht Dürer": "albrecht-d-rer",
+            "El Greco": "el-greco", "Paul Gauguin": "paul-gauguin", "Maya Lin": "maya-lin", "René Magritte": "rene-magritte",
+            "Henri Matisse": "henri-matisse", "Pablo Picasso": "pablo-picasso", "Jackson Pollock": "jackson-pollock", "Rembrandt": "rembrandt",
+            "Norman Rockwell": "norman-rockwell", "Eero Saarinen": "eero-saarinen", "Jan van Eyck": "jan-van-eyck",
+            "Vincent van Gogh": "vincent-van-gogh", "Hans Holbein the Younger": "hans-holbein", "Christo and Jeanne-Claude": "christo",
+        },
+    },
+    "albums": {
+        "work": r"\balbum\b",
+        "person": r"\b(singer|band|rapper|musician|songwriter|guitarist|trumpeter|saxophonist|duo|group|rockers?|trio|album|queen|king|star|voice)\b",
+        "pages": {
+            "A Love Supreme": "love-supreme", "Sgt. Pepper's Lonely Hearts Club Band": "sgt-peppers-lonely-hearts-club-band", "Tommy": "tommy-opera",
+            "American Pie": "american-pie", "Jolene": "jolene", "The Gambler": "gambler", "The Bodyguard": "bodyguard",
+        },
+        "people": {
+            "Aerosmith": "aerosmith", "Billy Joel": "billy-joel", "Bruce Springsteen": "bruce-springsteen", "Carrie Underwood": "carrie-underwood",
+            "David Bowie": "david-bowie", "Duke Ellington": "duke-ellington", "Ella Fitzgerald": "ella-fitzgerald", "Elton John": "elton-john",
+            "George Harrison": "george-harrison", "John Lennon": "john-lennon", "Johnny Cash": "johnny-cash", "Kelly Clarkson": "kelly-clarkson",
+            "Madonna": "madonna-singer", "Pink Floyd": "pink-floyd", "Robert Johnson": "robert-johnson", "Thelonious Monk": "thelonious-monk",
+            "Willie Nelson": "willie-nelson", "Woody Guthrie": "woody-guthrie", "Parliament": None,
+        },
+    },
+    "classical": {
+        "work": r"\b(symphony|concertos?|suite|tone poem|oratorio|waltz|march(es)?)\b",
+        "person": r"\b(composer|symphony|march king|waltz king)\b",
+        "pages": {
+            "Brandenburg Concertos": "brandenburg", "Moonlight Sonata": "moonlight-sonata", "Eroica Symphony": "eroica", "Peer Gynt": "peer-gynt-art",
+            "1812 Overture": "1812-overture", "New World Symphony": "new-world-symphony", "Clair de lune": "clair-de-lune", "Boléro": "bolero",
+            "Peter and the Wolf": "peter-and-the-wolf",
+        },
+        "people": {
+            "Leonard Bernstein": "leonard-bernstein", "Philip Glass": "philip-glass", "Scott Joplin": "scott-joplin", "Franz Liszt": "franz-liszt",
+            "Wolfgang Amadeus Mozart": "mozart", "Niccolò Paganini": "paganini", "Robert Schumann": "schumann", "Antonio Vivaldi": "vivaldi",
+            "Johann Strauss II": "johann-strauss", "Johann Strauss I": None,
+        },
+    },
+    "games": {
+        "work": r"\b(game|strip|superhero|arcade|comic)\b",
+        "person": r"\b(cartoonist|designer)\b",
+        "pages": {
+            "Pong": "pong", "Donkey Kong": "donkey-kong", "Tetris": "tetris", "The Legend of Zelda": "legend-of-zelda",
+            "Sonic the Hedgehog": "sonic-the-hedgehog", "Tamagotchi": "tamagotchi", "The Sims": "sims", "Halo": "halo-game", "Pokémon Go": "pokemon-go",
+            "Fortnite": "fortnite", "Superman": "superman", "Batman": "batman", "The Flash": "flash", "Green Lantern": "green-lantern",
+            "Wonder Woman": "wonder-woman", "Aquaman": "aquaman", "Captain America": "captain-america", "Mad": "mad-magazine",
+            "Spider-Man": "spider-man", "Thor": "thor-comics", "Iron Man": "iron-man", "The X-Men": "x-men", "Daredevil": "daredevil",
+            "Black Panther": "black-panther", "The Walking Dead": "walking-dead", "Dick Tracy": "dick-tracy", "Beetle Bailey": "beetle-bailey",
+            "Garfield": "garfield-cat", "The Far Side": "far-side", "Calvin and Hobbes": "calvin-and-hobbes", "Dilbert": "dilbert",
+            "Backgammon": "backgammon", "Clue": "clue", "Yahtzee": "yahtzee", "Operation": "operation-game", "Twister": "twister",
+            "Battleship": "battleship", "Uno": "uno", "Rubik's Cube": "rubiks-cube", "Jenga": "jenga", "Gin Rummy": "gin-rummy",
+        },
+        "people": {
+            "Al Capp": "al-capp", "Atari": "atari", "Garry Trudeau": "garry-trudeau", "Gary Larson": "gary-larson", "Microsoft": "microsoft",
+            "Stan Lee": "stan-lee",
+        },
+    },
+}
 KINDS = ["Comedy", "Drama", "Cartoons & kids", "Reality & talk", "Miniseries & British"]
 
 
@@ -100,7 +202,7 @@ def film_about(genre: str, director: str) -> str:
     """"Drama, French" and "Jean Renoir" become "French drama by Jean Renoir"."""
     kind_, _, place = genre.partition(", ")
     if place:
-        kind_ = f"{place} {kind_ if kind_[:7] in ('Western', 'Christm') else kind_[0].lower() + kind_[1:]}"
+        kind_ = f"{place} {kind_ if kind_[:7] in ('Western', 'Christm') or kind_[:2].isupper() else kind_[0].lower() + kind_[1:]}"
     return f"{kind_[0].upper()}{kind_[1:]} by {director}"
 
 
@@ -109,10 +211,10 @@ def film_key(title: str, year: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", re.sub(r"[\u0300-\u036f'’.*\\]", "", plain)).strip("-") + f"-{year}"
 
 
-def load_books() -> list[dict]:
-    """Every book, shelf by shelf, oldest first. A heading reads "# Title | Genre, Place | Author | Year"."""
+def load_books(src=BOOKS) -> list[dict]:
+    """Every book (or stage work), shelf by shelf, oldest first. A heading reads "# Title | Genre, Place | Author | Year"."""
     books = []
-    for p in sorted(BOOKS.glob("*.md")):
+    for p in sorted(src.glob("*.md")):
         shelf, _, text = p.read_text(encoding="utf-8").removeprefix("## ").partition("\n")
         mine = []
         for b in parse_short(text, p.name):
@@ -122,8 +224,12 @@ def load_books() -> list[dict]:
             genre, by, when, year, bc = m.groups()
             about = film_about(genre, by).removesuffix(" by unknown")
             mine.append(b | {"shelf": shelf, "by": "" if by == "unknown" else by, "when": when, "year": -int(year) if bc else int(year),
-                             "about": about, "key": film_key(b["title"], "").strip("-")})
+                             "about": about, "key": film_key(b["title"], "").strip("-") if src == BOOKS else film_key(b["title"], str(abs(int(year))))})
         books += sorted(mine, key=lambda b: b["year"])
+    twice = {k for k, n in Counter(b["key"] for b in books).items() if n > 1}
+    for b in books:
+        if b["key"] in twice and src not in (BOOKS, STAGE):  # two works of one year called The Kiss
+            b["key"] += "-" + film_key(last_name(b["by"]), "").strip("-")
     return books
 
 
@@ -148,9 +254,97 @@ def book_terms(books: list[dict]) -> dict[str, str]:
     return out
 
 
+# Teams that are known as one name. Other joint credits are split, so each person's works are listed together.
+TEAMS = ["Rodgers and Hammerstein", "Rodgers and Hart", "Lerner and Loewe", "Kander and Ebb", "Comden and Green", "Gilbert and Sullivan", "Olsen and Johnson"]
+SHARED = {"George and Ira Gershwin": ["George Gershwin", "Ira Gershwin"], "Ruth and Augustus Goetz": ["Ruth and Augustus Goetz"],
+          "Karey and Wayne Kirkpatrick": ["Karey and Wayne Kirkpatrick"], "Gloria and Emilio Estefan": ["Gloria and Emilio Estefan"]}
+NOBODY = ("", "Anonymous", "various songwriters", "Various artists")
+
+
+def album_people(by: str) -> list[str]:
+    """Bands have "and" in their names, so only these are split."""
+    if by in ("Ella Fitzgerald and Louis Armstrong", "Stan Getz and João Gilberto", "John Lennon and Yoko Ono", "Robert Plant and Alison Krauss", "Lady Gaga and Bradley Cooper"):
+        return by.split(" and ")
+    return [] if by in NOBODY else [{"Prince and the Revolution": "Prince", "Tom Petty and the Heartbreakers": "Tom Petty"}.get(by, by)]
+
+
+def makers(by: str) -> list[str]:
+    return [by] if by in ("Alfred, Lord Tennyson", "Christo and Jeanne-Claude") else people(by)
+
+
+def filed_under(name: str, lib: str) -> str:
+    """Where a name goes in the list. Bands and game companies go by the whole name."""
+    if lib in ("albums", "games") or name in ("Leonardo da Vinci", "El Greco"):
+        return re.sub("^The ", "", name)
+    if m := re.search(r"\bvan (Gogh|Dyck|Eyck|der Weyden)$", name):
+        return m.group(0)
+    return last_name(name.split(" and ")[0]) if name in TEAMS else last_name(name)
+
+
+def people(by: str) -> list[str]:
+    """"Leonard Bernstein, Comden and Green" is Bernstein, and Comden and Green."""
+    if by in NOBODY:
+        return []
+    if by in SHARED:
+        return SHARED[by]
+    out = []
+    for team in TEAMS:
+        if team in by:
+            out, by = [team], by.replace(team, "")
+    return [n for n in re.split(r", | and ", by) if n.strip()] + out
+
+
+def stage_terms(works: list[dict]) -> dict[str, str]:
+    """Stage works with a crash course: key -> its page. The page has to be about that kind of work, so a film's or a king's can't match."""
+    p = OUT.parent / "crash" / "find.json"
+    pages = json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
+    ids = {id_ for id_, *_ in pages}
+    by_title: dict[str, list] = {}
+    for id_, title, about, *_ in pages:
+        by_title.setdefault(plain_title(title), []).append((id_, about))
+    want = {"play": r"\b(play|comedy|tragedy)\b", "opera": r"\b(opera|operetta|operas)\b", "musical": r"\b(musical|rock opera)\b", "ballet": "ballet"}
+    out = {}
+    for w in works:
+        kind_ = next((k for k in ("ballet", "opera", "musical") if k in w["about"].lower().split(" by ")[0]), "play")
+        theirs = [id_ for id_, about in by_title.get(plain_title(w["title"]), []) if re.search(want[kind_], about, re.I) and not re.match("Character|Film|Movie", about)]
+        if page := STAGE_PAGES.get(w["title"] if w["by"] != "Luigi Pirandello" else ""):
+            theirs = [page] if page in ids else []
+        if theirs:
+            out[w["key"]] = theirs[0]
+    return out
+
+
+def library_terms(works: list[dict], lib: dict) -> dict[str, str]:
+    """Works in one of the LIBRARIES with a crash course: key -> its page."""
+    p = OUT.parent / "crash" / "find.json"
+    pages = json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
+    ids, titles = {row[0] for row in pages}, {}
+    for id_, title, about, *_ in pages:
+        if re.search(lib["work"], about, re.I) and not re.match("Character|Film|Movie", about):
+            titles.setdefault(plain_title(title), id_)
+    found = {w["key"]: lib["pages"].get(w["key"], lib["pages"].get(w["title"], titles.get(plain_title(w["title"])))) for w in works}
+    return {k: id_ for k, id_ in found.items() if id_ in ids}
+
+
+def maker_pages(names, lib: dict) -> dict[str, str]:
+    """Poets, painters, bands and so on with a crash course, under the full name or the last. Its description has to fit."""
+    p = OUT.parent / "crash" / "find.json"
+    by_name: dict[str, str] = {}
+    for id_, title, about, *_ in json.loads(p.read_text(encoding="utf-8")) if p.exists() else []:
+        if re.search(lib["person"], about, re.I):
+            by_name.setdefault(plain_title(title), id_)
+    out = {}
+    for name in names:
+        page = lib["people"].get(name, by_name.get(plain_title(name), by_name.get(plain_title(last_name(name)))))
+        if page:
+            out[name] = page
+    return out
+
+
 def last_name(by: str) -> str:
     """"Ursula K. Le Guin" files under Le Guin."""
-    return re.search(r"(\b(?:[Ll]e|[Dd]u|Van|García) )?\S+$", re.sub(r",? (Jr\.|II|fils)$", "", by)).group(0)
+    by = re.sub(r" the (Elder|Younger)$", "", by)
+    return re.search(r"(\b(?:[Ll]e|[Dd]u|Van|García) )?\S+$", re.sub(r",? (Jr\.|II?|fils)$", "", by)).group(0)
 
 
 def film_terms() -> dict[str, str]:
@@ -187,19 +381,28 @@ def build_films() -> int:
     return len(films)
 
 
-def build_books() -> int:
-    books = load_books()
+def build_books(src=BOOKS, name="books") -> int:
+    """books.json, or another library's file, which has the same shape."""
+    books = load_books(src)
     unique(books)
-    terms = book_terms(books)
+    lib = LIBRARIES.get(name)
+    terms = library_terms(books, lib) if lib else book_terms(books) if src == BOOKS else stage_terms(books)
+    credit = {"books": lambda by: [by] if by not in NOBODY else [], "stage": people, "albums": album_people}.get(name, makers)
+    written = Counter(a for b in books for a in credit(b["by"]))
     crash = OUT.parent / "crash" / "find.json"
-    people = {row[1]: row[0] for row in json.loads(crash.read_text(encoding="utf-8"))} if crash.exists() else {}
-    written = Counter(b["by"] for b in books if b["by"] not in ("", "Anonymous"))
+    if lib:
+        pages = {curl(a): page for a, page in maker_pages(written, lib).items()}
+    else:
+        pages = {row[1]: row[0] for row in json.loads(crash.read_text(encoding="utf-8"))} if crash.exists() else {}
+    if pages and src == STAGE:
+        pages |= {curl(name_): page for name_, page in NAME_PAGES.items()}
     out = [{"title": curl(b["title"]), "when": b["when"], "about": curl(b["about"]), "by": curl(b["by"]), "shelf": curl(b["shelf"]), "key": b["key"]}
-           | lines(b) | ({"term": terms[b["key"]]} if b["key"] in terms else {}) for b in books]
-    authors = [{"name": curl(a), "key": film_key(a, "").strip("-"), "books": n} | ({"term": people[curl(a)]} if curl(a) in people else {})
-               for a, n in sorted(written.items(), key=lambda x: (film_key(last_name(x[0]), ""), x[0]))]
+           | lines(b) | ({"term": terms[b["key"]]} if b["key"] in terms else {})
+           | ({"who": [curl(a) for a in credit(b["by"])]} if credit(b["by"]) not in ([], [b["by"]]) else {}) for b in books]
+    authors = [{"name": curl(a), "key": film_key(a, "").strip("-"), "books": n} | ({"term": pages[curl(a)]} if pages.get(curl(a)) else {})
+               for a, n in sorted(written.items(), key=lambda x: (film_key(filed_under(x[0], name), ""), x[0]))]
     unique(authors)
-    (OUT / "books.json").write_text(dump({"shelves": list(dict.fromkeys(b["shelf"] for b in out)), "authors": authors, "books": out}), encoding="utf-8")
+    (OUT / f"{name}.json").write_text(dump({"shelves": list(dict.fromkeys(b["shelf"] for b in out)), "authors": authors, "books": out}), encoding="utf-8")
     return len(books)
 
 
@@ -220,4 +423,7 @@ def build() -> dict:
     index.sort(key=lambda e: e["key"])
     unique(index)
     (OUT / "index.json").write_text(dump({"kinds": KINDS, "shows": index}), encoding="utf-8")
-    return {"shows": len(index), "in_depth": len(big), "films": build_films(), "books": build_books()}
+    counts = {"shows": len(index), "in_depth": len(big), "films": build_films(), "books": build_books(), "stage": build_books(STAGE, "stage")}
+    counts |= {name: build_books(SRC.parent / name, name) for name in LIBRARIES}
+    (OUT / "counts.json").write_text(dump(counts), encoding="utf-8")  # so the front page needn't load every library
+    return counts
