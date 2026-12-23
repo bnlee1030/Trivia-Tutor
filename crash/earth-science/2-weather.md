@@ -2,142 +2,144 @@
 about: High, wispy ice clouds
 related: cumulus; stratus; nimbus
 
-Latin for "**curl**" of hair. Above 20,000 feet, of **ice** crystals; "**mares' tails**". Rain may come in a day. **Luke Howard**, a London druggist, named the clouds, **1802–03**.
+These **highest** clouds are thin and wispy, and made of **ice** crystals. The name **comes** from the Latin **meaning** "**curl**". They form above 20,000 feet, and may be called **mares' tails**. **Luke Howard**, an Englishman, gave clouds their Latin names in **1802–03**.
 
 # cumulus
 about: Puffy, cottony clouds
 related: cirrus; nimbus
 
-Latin for "**heap**", as in accumulate. Fair weather. Grown tall, with an **anvil** top, they're **cumulonimbus**: thunder, "cloud **nine**" in the old atlas.
+These are the puffy white clouds of nice weather, and look like cotton. The name is Latin for "**heap**", as in "accumulate". They're **associated** with rising warm air. When one grows tall and **dense**, with a flat **anvil** top, it's a **cumulonimbus**, which brings thunder. Other **names** built from it are cirrocumulus, altocumulus and stratocumulus.
 
 # stratus
 about: Flat gray sheet of cloud
 related: cirrus; Fog
 
-Latin for "**layer**", or spread out. **Drizzle**. On the ground it's **fog**. **Cirro-** and **alto-** are higher ones. A **Dodge** car.
+This low cloud forms a flat, gray, **horizontal** layer, and may bring **drizzle**. The name is from the Latin for "**layer**". It's one of the **lowest** clouds, and when it touches the ground it's **fog**. Clues mention its seven **letters**.
 
 # nimbus
 about: Rain cloud, or halo
 related: cumulus
 
-Latin for "**rainstorm**". **Nimbo-**stratus. In art, a saint's **halo**. **Harry Potter's** broom was a **2000**.
+It's a **rain** cloud. The word is Latin for "**rainstorm**", and it's in the names **cumulonimbus** and **nimbostratus**. In art it's the **halo** around a holy person's head. **Harry Potter's** first broom was a Nimbus **2000**.
 
 # Fog
 about: Cloud on the ground
 related: stratus; humidity
 
-When the air cools to its **dew point**. **San Francisco**: the **Golden Gate**; locals call it **Karl**. The **Grand Banks**. London's was **smog**; "**pea soup**"; that of December **1952** killed thousands. **Carl Sandburg's** comes on little **cat** feet. **Mist** is thinner; you can see over **five-eighths** of a mile. ***The Fog of War*** is on **McNamara**.
+This **weather** **condition** is a cloud that touches the ground, caused by **condensation** of water in cool air. It lowers **visibility**, and is officially **dense** when you can't see past an eighth of a mile, or a quarter by some rules. It closes airport **runways**. **San Francisco** and the **Grand Banks** are known for it. **London's** "**pea soup**" kind was mixed with smoke, and "**smog**" was coined for that. **Carl Sandburg** wrote that it comes on little **cat feet**. ***The Fog of War*** is a film about **Robert McNamara**.
 
 # A hurricane
 about: Atlantic storm with an eye
 related: a typhoon; a cyclone; tornadoes
 
-Winds of **74** mph or more. **June 1 to November 30**. From **Hurakan**, a **Taíno** god of storm. Calm **eye**, worst in the **eyewall**. **Counterclockwise** north of the equator. **Saffir–Simpson**, 1–5. Names since **1953**, men's since **1979**, with no **Q, U, X, Y, Z**; bad ones are **retired**. **Galveston**, **1900**, over 8,000 dead; **Camille**; **Andrew**, 1992; **Katrina**, **2005**; **Sandy**, 2012; **Maria**; **Harvey**; **Ian**. A **New Orleans** rum drink. **Rubin Carter**, boxer, and **Dylan's** song. **Miami's** teams. A **lamp**.
+It's a **tropical** storm of the Atlantic with winds in **excess** of **74** miles an hour and a calm **eye** at the **center**. The word **comes** from the name of a **Caribbean** god of storms. The season is **June 1 to November 30**. The **Saffir–Simpson** scale rates them from 1 to 5. They've had women's names since 1953 and men's as well since 1979, and the names of the worst are retired.
+
+One that struck **Galveston**, **Texas**, in **1900** killed at least 6,000 people, the worst natural disaster in US history. **Katrina** flooded **New Orleans** in **2005**. **Rubin "Hurricane" Carter** was a boxer wrongly jailed for murder, and **Bob Dylan** wrote a song about him. It's also a New Orleans rum **drink**.
 
 # a typhoon
 about: Western Pacific hurricane
 related: A hurricane; a cyclone
 
-From Chinese for "**great wind**", and Greek **Typhon**, father of monsters. The **Philippines** gets the most; **Haiyan**, 2013; **Tip**, 1979, the biggest known. "**Kamikaze**", divine wind, sank **Kublai Khan's** fleets, 1274 and **1281**. **Halsey's** fleet, 1944, as in ***The Caine Mutiny***. **Conrad's** story. "**Super**" over 150 mph.
+It's what people call a hurricane in the western **Pacific** and the **China** Sea. This kind of **tropical** **storm** is **classified** as one when its winds reach 74 miles an **hour**. The name is partly from the **Cantonese** for "**great wind**". The **Philippines** and Japan are often hit. In the 1200s these **storms** sank the **Mongol** fleets sent against Japan, and the Japanese called them the "divine wind", or **kamikaze**. **Joseph Conrad** wrote a story with the title.
 
 # a cyclone
 about: Indian Ocean storm, or any spinning low
 related: A hurricane; a typhoon
 
-Greek for "**circle**", or a coiled snake. **Bhola**, **Bangladesh**, **1970**: 300,000 or more dead. **Coney Island's** roller coaster, 1927. **Iowa State**. **Dorothy's**. **Clockwise** in the south, by the **Coriolis** effect. **Pecos Bill** rode one. **Nargis**, Burma, 2008.
+It's any storm with **circular** **wind** **motion** around a center of low **pressure**. The **term** comes from the Greek for the **coil of a snake**. A **tropical** one is called a **hurricane** in the Atlantic and a typhoon in the Pacific. In the Indian Ocean this is the usual name, and one in **1970** killed over 300,000 people in what's now **Bangladesh**. They turn counterclockwise in the Northern **Hemisphere** and clockwise in the Southern. The one that carries off **Dorothy** is really a tornado. It's also a wooden **roller coaster** at **Coney Island**, opened in 1927.
 
 # tornadoes
 about: Twisters of the Plains
 related: A hurricane; Fujita
 
-Spanish for "**thunderstorm**", and "to turn". The US has about **1,200** a year, most of any land; **Tornado Alley**: **Texas**, **Oklahoma**, **Kansas**. The **Enhanced Fujita** scale, EF0–5. Up to 300 mph. **Tri-State**, **1925**, 695 dead; the **outbreak** of **April 1974**, 148, **Xenia**; **Joplin**, **2011**. On water, a **waterspout**. ***Twister***, 1996. **Green** sky, a train's roar.
+These are the most **violent** of all **storms**, spinning columns of air that can reach 300 miles an hour. The US has about 1,200 a year, more than any other country, and "**Tornado Alley**" runs through **Texas**, **Oklahoma** and **Kansas**. The **Fujita** scale, now the **Enhanced** Fujita, rates them from 0 to 5. The deadliest one **struck** Missouri, Illinois and Indiana in **1925**. Over 300 hit in the **Super Outbreak** of 2011. Over water it's a **waterspout**. The 1996 film ***Twister*** is about people who chase them.
 
 # Fujita
 about: Professor of the tornado scale
 related: tornadoes; Beaufort
 
-**Tetsuya "Ted"**, of **Chicago**, **1971**, "Mr. **Tornado**". By **damage**. He found **microbursts**, that crash planes. He'd seen **Nagasaki's** and Hiroshima's ruins.
+**Ted** Fujita, a professor at the University of **Chicago**, created the scale for **tornadoes** in **1971**. It runs from **F0** to **F5** and goes by the **damage** they do. An improved version, with **EF** numbers, has been used since 2007. He was born in **Japan**, and was nicknamed "Mr. **Tornado**". He also discovered **microbursts**, sudden downdrafts that can make planes crash.
 
 # Beaufort
 about: Admiral of the wind scale
 related: an anemometer; Fujita
 
-Sir **Francis**, Irish-born, **1805**. **0**, calm, to **12**, hurricane; 8 is a **gale**. By the look of the sea and sails. He got **Darwin** on the ***Beagle***. The **sea** is north of Alaska.
+**Francis** Beaufort, a **commander** and later admiral in the British navy, devised this **wind** scale in **1805**. It runs from **0**, calm, to **12**, hurricane, and **8** is a **gale**. It describes what the wind does to the sea and sails. The Beaufort **Sea**, north of Alaska and Canada, is named for him. He also helped get **Charles Darwin** his place on the ***Beagle***.
 
 # A barometer
 about: Air pressure gauge
 related: an anemometer; a hygrometer
 
-**Evangelista Torricelli**, **1643**, with **mercury**; 29.92 **inches** is normal. **Aneroid**, "without **liquid**". **Falling** means a storm. **Pascal** had his brother-in-law carry one up the **Puy de Dôme**. **Rising**, fair. Also a sign of opinion.
+This **weather** **instrument** **measures** air **pressure**. **Evangelista Torricelli** **invented** it in **1643**, with a tube of **mercury**. The **aneroid** kind has a sealed **metal** **chamber** and no liquid. When the reading **falls**, a storm is on the way, and when it rises, fair weather. Normal is about **29.92** inches. We also use the word for anything that shows changes, as in public opinion.
 
 # an anemometer
 about: Wind speed gauge
 related: A barometer; Beaufort
 
-Greek ***anemos***, "**wind**", as in **anemone**. Spinning **cups**, **Robinson**, Ireland, 1846; first by **Alberti**, 1450. A **vane** shows direction.
+This **instrument** **measures** **wind** speed. The usual **device** has **cups** that spin around in the wind. The name is from the Greek for "**wind**", like the **anemone**, or windflower. A weather **vane** shows the wind's direction instead.
 
 # a hygrometer
 about: Humidity gauge
 related: humidity
 
-A human **hair** stretches in damp air: **Saussure**, 1783. **Leonardo** weighed wool. **Cigar** boxes and piano rooms have one. Greek for "**wet**".
+This instrument measures **humidity**. The name is from the Greek for "**wet**". An old kind uses a human **hair**, which gets longer in damp air. People keep one in a **cigar** box or near a piano. Don't confuse it with a **hydrometer**, which measures the density of liquids.
 
 # humidity
 about: Water vapor in the air
 related: a hygrometer; Fog
 
-**Relative**: the percent of what the air could hold. At **100**, dew, **fog** or rain. It isn't the **heat**, they say. A **sling psychrometer**. **Houston**, **New Orleans**. The **heat index**. Low makes static. **Hair** frizzes.
+It's the **amount** of **water vapor**, or **moisture**, in the air. The **relative** kind is a percentage of all the air could hold at that **temperature**; the **absolute** kind is the actual amount. At 100 percent you get dew, fog or rain. High levels keep sweat from drying, so people say, "It's not the **heat**". A **hygrometer** measures it, and one kind uses a hair that **increases** in length.
 
 # a seismograph
 about: Earthquake recorder
 related: Charles Richter; the epicenter
 
-Greek ***seismos***, "**shaking**". **John Milne**, in **Japan**, 1880. **Zhang Heng**, China, **AD 132**: eight **dragons** dropped balls into **toads'** mouths. **P** waves come before **S**. **Seattle's** Seahawks fans, the "**Beast Quake**", 2011.
+This **instrument** **records** **earthquakes**. The name is from the Greek for "**shake** **writer**". **Geologists** use several to locate a quake, and also to look for oil. Its record is a wavy line on paper or a screen. An early Chinese one, of **AD 132**, had eight **dragons** that dropped balls into the mouths of **toads** when the **Earth** **moved**.
 
 # El Niño
 about: Warm Pacific that upsets the weather
 related: The monsoon; The jet stream
 
-Spanish for "**the boy**", the Christ **child**: **Peruvian** fishermen saw it about **Christmas**. Warm water off **Peru**; fewer **anchovies**. Every 2 to 7 years. **1982–83**, **1997–98**. Rain in **California**, drought in **Australia**, fewer Atlantic hurricanes. **La Niña** is the cold one. **Chris Farley** did it.
+It's a **warming** of the Pacific **Ocean** off the **coast** of **Peru** that **occurs** every few years and upsets the weather around the world. The name is Spanish for "**the boy**" and refers to the **Christ child**, because fishermen noticed the **current** around **Christmas**. It can bring floods to **California** and drought to **Australia**. The cooler opposite is **La Niña**. **Chris Farley** played it on *Saturday Night Live*.
 
 # The monsoon
 about: Seasonal wind of South Asia
 related: El Niño; a typhoon
 
-Arabic ***mawsim***, "**season**". **India**, **June to September**: from the **southwest**, wet; from the northeast in winter, dry. **Cherrapunji** and **Mawsynram**, the wettest. **Arizona** has one. ***Monsoon Wedding***, **Mira Nair**, 2001. Rice hangs on it.
+This seasonal wind **changes** direction twice a year. It's best known in **India** and **Southeast** Asia, where the summer one, from June to September, **brings** **heavy** **rain** and the winter one is dry. The name is from the Arabic for "**season**". Farmers depend on this **weather** for their rice. ***Monsoon Wedding***, by **Mira Nair**, is a film of 2001. The US Southwest has a **rainy** season with the same name.
 
 # The jet stream
 about: Fast river of high air
 related: stratosphere; El Niño
 
-**Five** to nine miles up, west to **east**, over 100 mph, up to 250. **Wasaburo Ooishi**, Japan, 1920s; **B-29** crews ran into it. **Japan** sent **balloon** bombs on it: six died in **Oregon**, 1945. Flights to **Europe** are shorter. A dip brings cold.
+It's a narrow **band** of very fast **winds** in the **upper** **troposphere**, several miles up. In the Northern Hemisphere it blows from **west to east**. **Eastbound** planes ride it to gain **speed** and save fuel, so flights to Europe take less time than flights back. Its **wind** can go over 200 miles an hour. American bomber crews ran into it over **Japan** in the Second World War, and Japan sent **balloon** bombs to America on it. When it dips south, cold air comes with it.
 
 # troposphere
 about: Lowest layer of air, with the weather
 related: stratosphere
 
-To about **seven** miles, more at the equator. Greek for "**turning**". **75–80** percent of the air. It's colder as you go up: 3.5°F a thousand feet. The **tropopause** tops it.
+It's the lowest layer of the **Earth's** **atmosphere**, where **nearly** all **weather** **occurs**. It **extends** up about 7 miles, and higher at the equator. It has most of the air, and gets colder as you go up. The name is from the Greek for "**turning**". The **stratosphere** is above it.
 
 # stratosphere
 about: Second layer, with the ozone
 related: troposphere; the ozone layer
 
-**7 to 31** miles. **Warmer** as you go up. **Jets** fly in the bottom. **Auguste Piccard**, 1931, by balloon; **Felix Baumgartner** jumped from 24 miles, **2012**. A **Las Vegas** tower. **Prices** go there. **B-52**, the Stratofortress.
+This layer of the **Earth's** **atmosphere** **lies** between the troposphere and the **mesosphere**, from about 7 to 31 miles up. It holds the **ozone** layer, which makes it warmer toward the top. Airliners fly in its lowest part to avoid **storms**. In **2012** **Felix Baumgartner** jumped from it and broke the sound barrier. When prices rise very high, we say that they've gone into it.
 
 # the ozone layer
 about: Shield against ultraviolet
 related: stratosphere; ultraviolet; Oxygen
 
-**O3**. In the stratosphere. The **hole** over **Antarctica**, found by British scientists in **1985**. **CFCs**: **Molina** and **Rowland**, Nobel 1995. The **Montreal** Protocol, **1987**; it's healing. **Dobson** units. Low down, it's **smog**. Greek "to **smell**".
+This part of the **atmosphere** blocks most of the Sun's harmful **ultraviolet** rays. It's in the **stratosphere**. Ozone is a form of **oxygen** with three atoms. **Each** **spring** a "**hole**" **develops** in it over **Antarctica**, **discovered** by British scientists in **1985**. The cause was **CFCs**, chemicals used in spray cans and refrigerators. The **Montreal Protocol**, of **1987**, banned them, and it's slowly healing.
 
 # mesosphere
 about: Middle layer, where meteors burn
 related: thermosphere; stratosphere
 
-**31–53** miles. The **coldest**, −130°F. **Meteors** burn there. **Noctilucent** clouds, highest of all.
+It's the **middle** layer of the **atmosphere**, from about 30 to 50 miles up, between the stratosphere and the **thermosphere**. The name is from the Greek for "middle". It's the **coldest** layer. Most **meteors** burn up there.
 
 # thermosphere
 about: Hot, thin upper air
 related: mesosphere
 
-**53 to 375** miles. Up to 3,600°F, though you'd feel cold. The **space station** and the **auroras**. The **Kármán line**, 62 miles, is where space starts. Then the **exosphere**.
+This high layer of the atmosphere starts about 50 miles up. The name means "**heat**", because the thin gas there is warmed by the Sun to thousands of degrees. The **International Space Station** orbits in it, and the **auroras** glow there. Space is often said to begin at the **Kármán line**, 62 miles up.

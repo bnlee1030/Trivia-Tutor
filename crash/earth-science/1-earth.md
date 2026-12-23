@@ -2,261 +2,267 @@
 about: Earth's thin outer layer
 related: the mantle; plate tectonics
 
-Three to **five** miles thick under the **ocean**, about **25** under land, more beneath mountains. Less than 1 percent of Earth's volume. **Oxygen** and **silicon** make up three-quarters of it. Oceans' is **basalt**, land's **granite**. Below is the **Moho**, a boundary found by the Croatian **Mohorovičić**. With the top of the mantle it's the **lithosphere**. The Russians' **Kola** hole got 7½ miles down.
+It's the thin, **rocky**, **outermost** layer of the Earth. It's only about 5 miles thick under the oceans and about **25** miles under the **continents**. The boundary with the mantle below is the **Mohorovičić** **discontinuity**, or **Moho**. The most common elements in it are **oxygen** and **silicon**. The ocean floor is mostly **basalt**, and the land **granite**. With the top of the mantle it makes up the moving plates. The "**upper**" one is high **society**, and it's also the edge of a loaf or a **pie**.
 
 # the mantle
 about: Thick layer between crust and core
 related: The crust; magma
 
-About **1,800** miles thick, and **84** percent of Earth's volume. Hot rock that flows as slowly as nails grow, by **convection**, which moves the plates. The soft top part is the **asthenosphere**. **Olivine** and **peridotite**. **Diamonds** form there. A **squid's** or clam's is the skin that makes its shell. A shelf over a **fireplace** sounds the same, but is spelled with **el**. **Mickey** was a Yankee.
+It's the thick layer of hot rock **below** the crust and above the **core**. It's about 1,800 miles deep and makes up over 80 percent of the Earth's volume. The **Mohorovičić** **discontinuity** **separates** it from the crust, and the **Gutenberg** one is its **boundary** with the core. It's mostly **solid**, but flows very slowly, and that moves the plates. **Diamonds** form in it. It's also the part of a **clam** or squid that makes the shell. The shelf over a **fireplace** is spelled "**mantel**". **Mickey** Mantle was a **Yankee** star.
 
 # nickel
 id: nickel-element
 about: Ni, partner of iron in Earth's core
 related: iron; copper
 
-**Ni**, number **28**. The **core** is mostly iron with some of it. **Magnetic**. **Sudbury**, **Ontario**, has much, from a meteorite. The coin is **75** percent **copper**. German miners' ***Kupfernickel***, "Old **Nick's** copper", since it looked like copper ore and wasn't. **Stainless** steel. **New Caledonia**; Indonesia mines the most.
+With **iron**, this **metal** makes up the Earth's **core** and many **meteorites**. Its symbol is **Ni** and its number **28**. It's one of the few **magnetic** metals. It's used in **stainless steel**. A great deal is mined at **Sudbury**, Ontario. The US **coin** is really 75 percent **copper**; it has **Jefferson** on the front and **Monticello** on the back. The name comes from German miners, who blamed "Old **Nick**", a demon, for ore that looked like copper and wasn't.
 
 # continental drift
 about: Alfred Wegener's moving continents
 related: plate tectonics; Pangaea
 
-**Alfred Wegener**, a German **weatherman**, **1912**. South America and **Africa** fit; the same **fossils**, such as **Mesosaurus**, on both. He was laughed at, having no cause for it. He froze to death in **Greenland** in 1930. **Seafloor spreading**, in the 1960s, proved him right.
+This is **Alfred Wegener's** **theory** of **1912** that the continents were once joined and have slowly moved apart. He noticed that **South America** and **Africa** fit together like a puzzle, and that they have the same **fossils**. Most scientists laughed, since he couldn't say what moved them. He was a German **weather** scientist, and died on an expedition in **Greenland** in 1930. In the 1960s he was proved right, and the idea became part of **plate tectonics**.
 
 # Pangaea
 about: Supercontinent of all the land
 related: continental drift; plate tectonics
 
-Greek for "**all Earth**". About 335 to **200 million** years ago. It split into **Laurasia**, north, and **Gondwana**, south, which held Africa, South America, **India**, Australia and Antarctica. The ocean round it was **Panthalassa**. **Rodinia** came before.
+It's the **hypothetical** supercontinent that **combined** all of the Earth's land into one **mass**. The name is Greek, **meaning** "**all Earth**", and **Alfred Wegener** proposed it. It was **surrounded** by one great ocean, **Panthalassa**. **Scientists** think that it **broke** up about **200 million** years ago, into **Laurasia** in the north and **Gondwana**, or Gondwanaland, in the south.
 
 # plate tectonics
 about: Theory of Earth's moving plates
 related: continental drift; The San Andreas Fault
 
-Seven or so big plates, moving an **inch** or a few a year. They pull apart, as at the **Mid-Atlantic Ridge** and **Iceland**; crash, as **India** and Asia, making the **Himalayas**; dive under, **subduction**, making trenches and volcanoes; or slide by. The "**Ring of Fire**" rims the **Pacific**. **Marie Tharp** mapped the sea floor. Greek for "**builder**".
+This theory says that the Earth's outer shell is broken into large plates that slowly move. Where they pull apart, new crust forms, as at the ridge in the middle of the Atlantic **Ocean**. Where they crash, mountains rise; **India** hitting Asia made the **Himalayas**. Where one slides under another, called **subduction**, there are deep trenches and volcanoes. Most earthquakes happen along the edges, and the edge of the Pacific is the "**Ring of Fire**".
 
 # The San Andreas Fault
 about: California's great crack
 related: plate tectonics; the epicenter
 
-About **800** miles, where the **Pacific** plate slides northwest past the **North American**, some two inches a year. Named by **Andrew Lawson**, 1895, for a lake. **San Francisco**, **April 18, 1906**; **Loma Prieta**, **1989**, during the **World Series**. **Parkfield**. **Los Angeles** will slide by San Francisco in 15 million years or so. **Lex Luthor** wanted to sink the coast by it. A **Dwayne Johnson** film (2015).
+This **fracture** in the **Earth's** **crust** **runs** about 800 **miles** through **California**. The Pacific plate **slips** northwest past the North American plate along it, about two inches a year. It's a **strike-slip** kind, which means that the sides move past each other. It caused the **San Francisco** earthquake of **1906**, and the one of **1989** that stopped the **World Series**. In ***Superman*** **Lex Luthor** plans to use it to sink the coast. ***San Andreas***, 2015, is a disaster film with **Dwayne Johnson**.
 
 # Igneous
 about: Rock from cooled magma
 related: magma; granite; basalt; Sedimentary; Metamorphic
 
-Latin ***ignis***, "**fire**". One of the **three** kinds. **Intrusive**, or **plutonic**, cools slowly underground, with big crystals: **granite**, gabbro. **Extrusive**, or volcanic, quickly: **basalt**, **obsidian**, **pumice**, rhyolite. Most of the crust. **Half Dome** and **Devils Tower**.
+It's one of the three **main** **classes** of rock, and is **formed** when **molten** rock cools and hardens. The name is from the Latin for "**fire**". The two **types** are **plutonic**, which cools slowly underground, such as **granite**, and **volcanic**, which cools quickly at the surface, such as **basalt**, **obsidian** and **pumice**. Most of the **Earth's** crust is of this kind. The other two classes are **sedimentary** and **metamorphic**.
 
 # magma
 about: Melted rock underground
 related: lava; Igneous
 
-Above ground it's **lava**. 1,300 to 2,400°F. In a **chamber** under a volcano. **Yellowstone** sits over one. Greek for a **kneaded** paste. A **French** group sings in a made-up tongue.
+It's **molten** rock **beneath** the **Earth's** **surface**. When it comes out, it's called **lava**. When this **material** **cools** it **forms** igneous rock. It collects in a **chamber** under a volcano, and there's a huge one below **Yellowstone**. The word is Greek for something **kneaded**, like dough.
 
 # granite
 about: Speckled rock of quartz and feldspar
 related: Igneous; marble
 
-**Quartz**, **feldspar** and **mica**. **New Hampshire** is "the Granite State". **Mount Rushmore**, **El Capitan**, **Stone Mountain**, countertops and **curling** stones, from **Ailsa Craig**. Latin for "**grain**". **Aberdeen** is Scotland's city of it. Slightly radioactive. **Barre**, **Vermont**.
+This **hard**, **coarse**-grained rock is the most **common** **plutonic** rock in the **Earth's** **crust**. It's made of **quartz**, **feldspar** and **mica**. The name is from the Latin for "**grain**". **New Hampshire** is the "Granite State". **Mount Rushmore**, **Stone Mountain** and **El Capitan** are of it, and it's used for buildings, countertops and **tombstones**. **Curling** stones are made of it. Clue writers like the pun of taking something "for **granted**".
 
 # basalt
 about: Dark volcanic rock
 related: Igneous; lava
 
-Fine-grained, and most of the **ocean** floor; the commonest rock of the crust. The **Moon's** maria. It cools into six-sided **columns**: the **Giant's Causeway**, Northern **Ireland**, **Fingal's Cave**, **Devils Postpile**. **Hawaii**. The **Rosetta Stone** was once called it.
+This **hard**, dark rock is **formed** from cooled lava, and is the most **common** volcanic rock on the **Earth's** surface. The ocean floor is **primarily** made of it, and so are the dark plains of the **Moon**. It can crack into six-sided **columns** as it cools, as at the **Giant's Causeway** in Northern Ireland. The islands of **Hawaii** **consist** of it.
 
 # obsidian
 about: Volcanic glass
 related: pumice; Igneous
 
-Usually **black**, cooled too fast for crystals. Its edge is sharper than **steel**: **arrowheads**, and **Aztec** blades and mirrors. A "**dragonglass**" in ***Game of Thrones***, that kills White Walkers. Named for a Roman, **Obsius**. A cliff at **Yellowstone**.
+It's natural **glass**, usually black, formed when lava cools very fast. It breaks with edges sharper than steel, so **ancient** peoples made **arrowheads** and knives of it. The **Aztecs** and other **Mesoamericans** also polished this **rock** into **mirrors**. It's said to be named for a Roman, **Obsius**, who **discovered** it. In ***Game of Thrones*** it's called **dragonglass**, and it kills White Walkers.
 
 # pumice
 about: Rock that floats
 related: obsidian; lava
 
-Lava full of **gas** bubbles, a frozen froth. It's rubbed on **heels**, and put in **Lava** soap and stone-washed **jeans**. Rafts of it drift on the sea, as after **Krakatoa**. The Romans mixed it in **concrete**, as in the **Pantheon's** dome.
+This light **volcanic** rock is so **porous** that it **floats** on water. It's **formed** when **frothy** lava full of gas bubbles hardens. It's **igneous**, and a kind of glass. It's **abrasive**, so people rub it on rough **heels**, and it's used for **scouring** and polishing, and in **Lava** soap. After some eruptions, great rafts of it drift across the ocean.
 
 # Sedimentary
 about: Rock laid down in layers
 related: limestone; sandstone; shale; Igneous; Metamorphic
 
-Bits pressed and cemented, mostly under water. **Fossils** are in it. **Three-quarters** of the rock at the surface. The **Grand Canyon**, the **White Cliffs of Dover**. The oldest layer's at the bottom: **Steno**. **Conglomerate** has pebbles; also **chalk**, **coal** and rock **salt**. Latin for "**settle**".
+It's one of the three **main** **classes** of rock, **formed** when layers of **material** such as sand, mud and shells are pressed together, mostly under water. Its **types** include **limestone**, **sandstone** and **shale**. **Fossils** and nearly all **oil** **deposits** are found in it. A very thin layer is called a **lamina**. The walls of the **Grand Canyon** show it well. The name is from the Latin for "**settle**".
 
 # limestone
 about: Rock of shells, caves and pyramids
 related: marble; Stalactites; Sedimentary
 
-**Calcium carbonate**, from **shells** and coral. **Caves**, sinkholes: "**karst**". The **Great Pyramid**, the **Empire State** Building, from **Indiana**. Acid makes it **fizz**. In **cement** and **steel**. **Kentucky** bourbon's water and horses. Heat and pressure make it **marble**. **Coquina**.
+This sedimentary rock is **mostly** **calcium carbonate**, or **calcite**, from the shells of sea animals and coral **polyps**. **Chalk** is a soft **form** of it. Water slowly dissolves it and makes **caves**, where the dripping **stone** builds stalactites and **stalagmites**. The **Rock of Gibraltar** and the **White Cliffs of Dover** are kinds of it. It was used for the **Great Pyramid** and the **Empire State Building**. Under heat and pressure it turns into **marble**. It's needed to make **cement**.
 
 # sandstone
 about: Cemented grains of sand
 related: Sedimentary; Quartz
 
-Mostly **quartz**. **Uluru**, **Petra**, **Arches** and **Monument Valley**. New York's **brownstones** are of it. **Metamorphosed**, it's **quartzite**. The **White House**, painted. **Oil** and water collect in it.
+This **rock** is **formed** of grains of sand, mostly **quartz**, held **together** by other **minerals**. **Uluru**, in Australia, the buildings of **Petra** and the arches of **Utah** are made of it. **Brownstone**, the kind used for New York row houses, is one variety. Heat and pressure turn it into **quartzite**.
 
 # shale
 about: Layered mudrock that holds gas
 related: slate; Sedimentary
 
-From **mud** and clay; the commonest sedimentary rock. It splits thin. **Fracking**: the **Marcellus**, in Pennsylvania, and **Bakken**, in North Dakota. The **Burgess**, in **British Columbia**, has soft-bodied fossils of 508 million years ago, found by **Charles Walcott**. **Oil** kind, in Colorado. It turns to **slate**.
+It's the most **abundant** sedimentary rock in the **Earth's** **crust**, **formed** from mud and clay. It splits easily into thin layers. Heat and pressure turn it into **slate**. Some kinds hold **kerogen**, which **yields** **oil** when it's **heated**. **Fracking** breaks up this rock to get natural gas and oil out, as in the **Marcellus** formation of Pennsylvania and the **Bakken** of North Dakota. Canada's **Burgess** Shale is famous for its very old fossils.
 
 # Metamorphic
 about: Rock changed by heat and pressure
 related: marble; slate; Igneous; Sedimentary
 
-Greek for "**change** of form". **Limestone** to **marble**, **shale** to **slate**, sandstone to quartzite, granite to **gneiss**. **Schist** is under **Manhattan**. The oldest known, **Acasta** gneiss, in **Canada**, is 4 billion years old. **Garnets**.
+It's one of the three **main** **classes** of rock. It's been **transformed** by **heat** and **pressure** deep in the Earth. The name is from the Greek for "**change** of form". **Limestone** **becomes** **marble**, **shale** becomes **slate**, and granite becomes **gneiss**, a word that clue writers use for "nice". **Schist** is another of its **types**.
 
 # marble
 about: Sculptor's stone, once limestone
 related: limestone; Metamorphic
 
-**Carrara**, **Tuscany**: **Michelangelo's** ***David*** and ***Pietà***. **Pentelic**: the **Parthenon**; **Paros**. **Makrana**: the **Taj Mahal**. The **Lincoln** statue is of **Georgia**. **Vermont**. Glass balls for a game of **aggies**, taws and shooters. **Elgin** took some. **Lose** them and you're mad. A **rye** bread and cake.
+This **rock** is **limestone** that's been changed by heat and pressure. It's a favorite **material** for **sculptures** and **buildings**. **Michelangelo** used the kind from **Carrara**, in **Italy**, for his ***David***. The **Pentelic** **quarries** supplied it for the **Parthenon**, and the **Taj Mahal** is made of it. **Vermont** and **Georgia** are American sources. It's also a little glass ball for a children's **game**, and to **lose** yours is to go mad. **Lord Elgin** took some from Athens to London.
 
 # slate
 about: Gray rock of roofs and blackboards
 related: shale; Metamorphic
 
-Fine-grained; it splits in flat **sheets**. **Roofs**, **billiard** tables, **blackboards**. **Wales**, **Vermont** and **Pennsylvania**. A **clean** one is a new start; candidates run on one. An **online** magazine by **Michael Kinsley**, 1996. The film **clapper**. **Fred Flintstone's** boss.
+This gray rock forms when **shale** is put under heat and **pressure**. It splits into **thin** sheets, so it's used for **roofs**, and was used for school **blackboards**. The top of a good **billiard** **table** is made of it. **Wales** and **Vermont** are known for it. It's also a **shade** of gray, a list of **candidates**, and an online magazine founded in 1996. To start over is to have a "**clean**" one. **Mr. Slate** is **Fred Flintstone's** boss.
 
 # Mohs
 about: Scale of mineral hardness
 related: talc; diamond; Quartz
 
-**Friedrich Mohs**, German, **1812**. One to **ten**: **talc**, **gypsum**, **calcite**, **fluorite**, **apatite**, **orthoclase**, **quartz**, **topaz**, **corundum**, **diamond**. What scratches what. A **fingernail** is 2½, a **penny** 3½, glass 5½.
+**Friedrich** Mohs, a **German**, created this scale of **mineral** **hardness** in **1812**. It runs from **1**, **talc**, to **10**, **diamond**. In order they are talc, **gypsum**, calcite, fluorite, apatite, orthoclase, **quartz**, **topaz**, **corundum** and diamond. Each one can **scratch** the ones below it. A **fingernail** is about 2½.
 
 # talc
 about: Softest mineral
 related: Mohs; diamond
 
-**1** on Mohs. A **magnesium** silicate. **Baby** powder: **Johnson & Johnson** stopped, over **asbestos** and cancer suits, and uses **cornstarch**. **Soapstone** is mostly it; so are **Inuit** carvings, and **Rio's** ***Christ***.
+It's the **softest** mineral, number **1** on the Mohs **scale** of **hardness**. You can scratch it with a fingernail. It's ground up for **baby powder**, though **Johnson & Johnson** switched to cornstarch after lawsuits over cancer. The solid **variety** is **soapstone**, or **steatite**, which is easy to carve, and the ***Christ the Redeemer*** statue in **Rio** is covered with it.
 
 # diamond
 about: Hardest mineral, and April's birthstone
 related: The Hope Diamond; Carbon; Mohs; graphite
 
 ## Facts
-Pure **carbon**, **10** on Mohs. Greek ***adamas***, "**unbreakable**", though it burns, and can be split. Made 100 miles down, and brought up in **kimberlite** pipes, for **Kimberley**, **South Africa**. The four **Cs**: **cut**, **color**, **clarity**, **carat**, which is 200 **milligrams**. A **brilliant** cut has 57 or 58 **facets**. Nitrogen makes them yellow, **boron** blue.
-## Famous
-**Cullinan**, 3,106 carats, **1905**, whose largest cut is in the royal **scepter**; **Koh-i-Noor**, "mountain of light"; **Hope**; **Regent**; **Tiffany** Yellow. **De Beers**: "a diamond is **forever**", 1947, by **Frances Gerety**. **Antwerp** cuts; **Surat**. **Arkansas** has a park where you can dig. **Lab** made, **GE**, 1955. "**Blood**" ones.
+It's the **hardest** **natural** substance, number **10** on the Mohs **scale**, and is pure **carbon**. The name is from the Greek for "**unbreakable**". It forms over 100 miles down and comes up in volcanic pipes of **kimberlite**, named for **Kimberley**, **South Africa**. **Gems** are judged by the four **C's**: **cut**, **color**, **clarity** and **carat** weight. It's the birthstone for **April** and the gift for a **60th** anniversary.
+## Famous ones
+The **Cullinan**, found in **1905**, was the largest rough gem of its kind ever. The **Koh-i-Noor** and pieces of the Cullinan are in the British crown jewels. The blue **Hope** is in the Smithsonian. The **Orlov** was given to **Catherine the Great**. **De Beers** told the world that one is "**forever**". **Blood** ones are sold to pay for wars.
 ## Elsewhere
-**60th** anniversary, or 75th. **Marilyn Monroe**: a girl's **best friend**. **Baseball's** infield. A red **suit**. **Neil**; **Lucy** in the Sky. **Jubilee**: Victoria, 1897. **Delaware** is the state.
+**Marilyn Monroe** sang that they're a **girl's best friend**. It's a red **suit** in cards and the infield in **baseball**. **Lucy** is in the sky with them. **Delaware** is a small state with this nickname.
 ## Clues to expect
-- He bought Elizabeth Taylor a pear-shaped one of 69 carats | Richard Burton
+- He bought Elizabeth Taylor a 69-carat one | Richard Burton
 - Fitzgerald's story: "The Diamond as Big as" this | the Ritz
-- "Jim" sold railroads their goods, and ate for ten | Diamond Jim Brady
+- This singer had a hit with "Sweet Caroline" | Neil Diamond
+- You can dig for them and keep what you find at a park in this state | Arkansas
 
 # Quartz
 about: Commonest mineral of the land's surface
 related: Amethyst; sandstone; Mohs
 
-**Silicon dioxide**, **7** on Mohs. Second most common in the crust, after **feldspar**. **Sand** and glass. **Six**-sided crystals. **Amethyst**, purple; **citrine**, yellow; **rose**; **smoky**; **tigereye**; **agate**, **onyx** and **jasper** are fine-grained. It's **piezoelectric**: squeeze it, and get a charge; hence **watches**, 32,768 beats a second: **Seiko**, 1969. The Greeks thought it was **ice**. Crystal **balls**. **Arkansas**.
+It's one of the most common minerals in the **Earth's** crust, a **form** of **silica**, or silicon dioxide. **Sand** is **mainly** made of it, and it's one of the parts of **granite**. It's **7** on the Mohs scale. **Rock** crystal is the clear kind. **Amethyst** is the purple **variety**, **citrine** the yellow, and **rose** the pink; **agate** and **onyx** are kinds, too. If you send electricity through a crystal, it vibrates very steadily, so it's used in **watches** and clocks.
 
 # Coal
 about: Fuel from ancient swamps
 related: anthracite; peat; Jet
 
 ## What it is
-**Carbon** from plants of the **Carboniferous**, 300 million years ago. **Peat**, **lignite**, **bituminous**, soft, and **anthracite**, hard. Baked, **coke**, for steel. A **fossil** fuel.
+This black or brown **rock** is mostly **carbon**, and was formed from **plants** that grew in swamps about 300 million years ago. It's a **fossil fuel**, burned to make **electricity** and steel. From softest to hardest, the **grades** are **lignite**, **bituminous** and **anthracite**; **peat** is the first stage. When it's baked it turns into **coke**, used in making steel.
 ## Where
-**Wyoming** mines most in the US, **China** half of the world's. **West Virginia**; **Newcastle**, where you needn't carry it; the **Ruhr**; **Silesia**. A strike in **1902**, and **Theodore Roosevelt**; **John L. Lewis**; **Thatcher**, **1984–85**. **Centralia**, Pennsylvania, has burned since **1962**.
+**China** **produces** about half the world's supply. **Wyoming** leads the US, and **West Virginia** and **Kentucky** are known for it. "Carrying it to **Newcastle**" means doing something useless. **John L. Lewis** led the miners' union. A long British strike in **1984–85** failed against **Margaret Thatcher**. An underground fire has burned at **Centralia**, Pennsylvania, since 1962.
 ## Danger
-**Black lung**; **firedamp**; **canaries**, till 1986. **Monongah**, 1907, 362 dead. **Aberfan**, Wales, 1966.
+Miners can get **black lung** disease. They used to carry **canaries** to warn them of bad air. Burning it adds more **carbon dioxide** to the air than any other fuel.
 ## Clues to expect
-- Loretta Lynn was this man's daughter | a coal miner
-- Naughty children's Christmas gift | a lump of coal
-- Merle Travis's "Sixteen Tons" was a hit for him | Tennessee Ernie Ford
-- D.H. Lawrence's father dug it | coal
+- Loretta Lynn was the daughter of a man with this job | coal miner
+- Naughty children get a lump of it in these | Christmas stockings
+- In his No. 1 hit, "Sixteen Tons", you get another day older and deeper in debt | Tennessee Ernie Ford
 
 # peat
 about: Bog fuel, coal's first stage
 related: Coal; anthracite
 
-Half-rotted **moss**, **sphagnum**, in **bogs**. **Ireland** burned it; it smokes **Scotch**, **Islay's**. It kept bodies: **Tollund Man**, **Denmark**. **Seamus Heaney** wrote of it. Gardeners mix it in soil.
+It's partly rotted **moss** and other plants from a **bog**, and it's the first stage in the making of **coal**. In **Ireland** and Scotland people cut and dry it to burn for **fuel**. Its smoke gives some **Scotch** whisky its flavor. **Gardeners** mix it into soil. Bodies over 2,000 years old, such as Denmark's **Tollund Man**, have been found in it, very well preserved.
 
 # anthracite
 about: Hard coal
 related: Coal; peat
 
-Over **86** percent carbon; it burns hot and with little smoke. Shiny. Northeastern **Pennsylvania**: **Scranton**, **Lackawanna**; the **Molly Maguires**. "Black **diamonds**". The ad figure **Phoebe Snow** rode a clean train in white.
+It's the hardest and **highest** **ranking** **variety** of coal. It has the most **carbon** **content**, a shiny look, and burns with little smoke. Nearly all of **America's** is **mined** in northeastern **Pennsylvania**, around **Scranton**. The **Molly Maguires** were a secret group of Irish miners there in the 1870s.
 
 # Stalactites
 about: Cave icicles that hold tight to the ceiling
 related: stalagmites; limestone
 
-**Calcite**, left by dripping water, an inch or less in a century. **C** for **ceiling**. A joined pair is a **column**. **Carlsbad**, **Luray**, whose "organ" plays them. **Spelunkers**, or cavers.
+They're the stone "icicles" that hang from the **ceiling** of a cave. They have a **C**, for "ceiling", and people say that they hold **tight** to the roof. Dripping water leaves behind tiny bits of **calcite**, so they grow only an inch or so in a century. When one meets the **stalagmite** below, they make a **column**. **Carlsbad Caverns** and **Luray Caverns** have fine ones.
 
 # stalagmites
 about: Cave spikes growing up from the floor
 related: Stalactites
 
-**G** for **ground**. They **might** reach the ceiling. Greek for a **drip**. Look up from one, and its partner hangs above. Caves also grow "**soda straws**", "bacon" and "popcorn".
+These cave **formations** rise from the **floor**. They have a **G**, for "ground", and people say that they **might** reach the ceiling someday. They're built up of **calcite** by water dripping from the **stalactites** above. The word is from the Greek for "**drip**".
 
 # Ruby
 about: Red corundum, July's stone
 related: sapphire; corundum
 
-Red from **chromium**. **9** on Mohs. **July**. **40th** anniversary. "**Pigeon's blood**", from **Mogok**, **Burma**. The first **laser**, **Theodore Maiman**, 1960. **Dorothy's** slippers, silver in the book. The **Black Prince's**, in the crown, is a **spinel**. **Jack** shot **Oswald**. The **Rolling Stones'** Tuesday; **Dee**; **Kenny Rogers** begged one not to take her love to town. **Bridges**, 1960. A computer language from **Japan**.
+This red **gemstone** is a form of **corundum**, the same mineral as **sapphire**. It gets its **color** from **chromium**, and the name is from the Latin for "**red**". The most **prized** shade is "**pigeon's blood**", from Burma, now **Myanmar**. It's the **birthstone** for **July** and the gift for a **40th** anniversary. The first **laser**, in **1960**, used a rod of it.
+
+**Dorothy's** slippers are made of them in the film of ***The Wizard of Oz***, but are silver in the book. **Jack** Ruby shot **Lee Harvey Oswald**. "**Ruby Tuesday**" is a **Rolling Stones** song, and **Ruby Bridges** was the little girl who integrated a New Orleans school in 1960.
 
 # sapphire
 about: Blue corundum, September's stone
 related: Ruby; corundum
 
-Any color but red; blue from **iron** and **titanium**. **September**. **45th** anniversary; Elizabeth's jubilee of 65. **Kashmir**, **Sri Lanka**, **Montana**. **Diana's** ring, now **Kate's**. The **star** kind: the **Star of India**, stolen from New York's museum in **1964** by **Murph the Surf**. **Bombay** gin. **Watch** glass. **Sappho**, no kin.
+This **gem** is a **variety** of **corundum** in any color but red. The most **prized** is **cornflower** blue. It's the birthstone for **September** and the gift for a **45th** anniversary. Fine ones come from **Kashmir** and **Sri Lanka**, and **Montana** has some. A **star** one shows six rays; the **Star of India** was stolen from a New York museum in 1964 and found again. **Princess Diana's** engagement ring has one, and now **Catherine**, Princess of Wales, wears it. The word goes back to a **Sanskrit** one that has to do with **Saturn**.
 
 # corundum
 about: Mineral of rubies and sapphires
 related: Ruby; sapphire; Aluminum
 
-**Aluminum oxide**, **9** on Mohs. **Emery** is a rough kind, for nail boards. The word's from **Tamil**, or Sanskrit, for ruby.
+This mineral is a **form** of **aluminum oxide**. It's **9** on the Mohs scale, the **hardest** natural mineral after **diamond**. The red kind is **ruby**, and every other color is called **sapphire**. **Emery**, used on nail files, is a rough kind.
 
 # Emerald
 about: Green beryl, May's stone
 related: beryl; diamond
 
-**May**. **Chromium** makes it green. **Colombia**: **Muzo** and **Chivor**; its flaws are a "**garden**". **Cleopatra's** mines. **Nero** watched gladiators through one. **55th** anniversary. The **City** of Oz; **Ireland** is the Isle. The ash **borer** kills trees. A cut with **steps**. **Seattle** is a City of it. The **Mogul** weighs 217 carats.
+This green **gemstone** is a **variety** of **beryl**, and gets its **color** from tiny **amounts** of **chromium** or vanadium. Large ones without flaws are very **rare**. The best come from **Colombia**. It's the **birthstone** for **May** and the gift for a **55th** anniversary. **Cleopatra** loved these **gems**, and **Nero** is said to have watched the games through one. **Oz's** capital is the Emerald **City**, and **Ireland** is the Emerald **Isle**. **Seattle** is also called the Emerald City. The ash **borer** with this name is a beetle that kills trees.
 
 # beryl
 about: Mineral of emeralds and aquamarines
 related: Emerald
 
-**Beryllium** comes from it. **Aquamarine**, blue, **March**; **morganite**, pink, for **J.P. Morgan**; heliodor, yellow. Red, from **Utah**, is rarest. Old **eyeglasses** were made from it: German ***Brille***. **Markham** flew the Atlantic westward.
+This mineral has several gem **varieties**. The green one is **emerald**, the blue-green is **aquamarine**, and the pink is **morganite**, named for the banker **J.P. Morgan**. The metal **beryllium** comes from it. **Beryl Markham** was a pilot who wrote ***West with the Night***. Clues play on "**barrel**".
 
 # Amethyst
 about: Purple quartz, February's stone
 related: Quartz
 
-**February**. Greek for "**not drunk**": wine cups were made of it. **Bacchus** and a maiden, in a 16th-century poem. **Brazil** and **Uruguay**, in great **geodes**. **Bishops'** rings. **Iron** colors it, and **heat** turns it yellow. A British ship of the name got away down the **Yangtze**, 1949.
+This purple **gemstone** is a **variety** of **quartz**. The name is Greek for "**not intoxicated**", because people **believed** that it kept you from **drunkenness**. It's the **birthstone** for **February**. **Bishops** wear it in their rings, and it's linked with **St. Matthias**, who replaced **Judas** **Iscariot**. **Brazil** and Uruguay have great hollow rocks, or **geodes**, lined with it. Heat can turn it yellow.
 
 # Amber
 about: Fossil tree resin
 related: Pearls; Jet
 
-From **pines** 40 million years or so ago. **Baltic** coast: **Kaliningrad**; also the **Dominican Republic**. **Insects** in it: ***Jurassic Park***. Rubbed, it draws straw: Greek ***elektron***. It **floats** in salt water. The **Room**, given to **Peter the Great** by Prussia, looted by the Nazis in 1941 and lost, was remade in **2003**. ***Forever*** it, **Kathleen Winsor**, 1944. An **Alert** for lost children, for **Amber Hagerman**, **Texas**, 1996. **Heard**. The middle traffic light. **Ambergris** is a **whale's**.
+It's **fossilized** **resin** from ancient trees, and much of it comes from the shores of the **Baltic** Sea. It's usually **yellow** to orange, and may have an **insect** trapped inside, as in ***Jurassic Park***. The Greeks called it ***elektron***, because it picks up a static charge when it's rubbed. That gave us "**electricity**". A whole **room** of it, given to **Peter the Great**, was stolen by the Nazis and never found, and Russia built a copy.
+
+It's the first **color** in "**America** the **Beautiful**", in the line about **waves** of **grain**. The **Alert** for missing children is named for **Amber Hagerman**, of Texas. ***Forever Amber*** was a racy bestseller of 1944.
 
 # Pearls
 about: Gems from oysters
 related: oysters; Amber
 
-**June**, and the **30th** anniversary. **Nacre**, mother-of-pearl, laid round something that got in. **Kokichi Mikimoto**, **Japan**, cultured them, **1893**. **Biwa** ones are from a lake. **Baroque** are odd-shaped. **Tahiti's** black. **Cleopatra** drank one in vinegar. **La Peregrina**: **Elizabeth Taylor's**. Test them on your **teeth**: gritty. **Vermeer's** girl. **Barbara Bush**. Don't cast them before **swine**. **Bahrain** dived for them. **Steinbeck's** ***The Pearl***.
+These gems form inside **mollusks**, mainly **oysters**, when layers of **nacre**, or mother-of-pearl, build up around something that got in. **Kokichi Mikimoto**, of **Japan**, worked out a **process** to **culture**, or **cultivate**, them. They're the birthstone for **June** and the gift for a **30th** anniversary. Divers used to **fish** for them in the **waters** off **Bahrain** and **Sri Lanka**. Baroque ones have odd shapes, and the black ones come from **Tahiti**.
+
+**Cleopatra** is said to have dissolved one in vinegar and drunk it to win a bet. The Bible warns against casting them before **swine**. **Vermeer** painted a girl with an earring of one, and **Barbara Bush** was known for her **necklaces** of them.
 
 # oysters
 about: Shellfish that make pearls
 related: Pearls
 
-The eaten kind aren't the pearl kind. Months with an **R**. **Casanova** ate 50 for breakfast. **Rockefeller**, **New Orleans**, **Antoine's**. They change **sex**. **Chesapeake**, **Blue Point**, **Whitstable**. One filters 50 gallons a day. The world is **Pistol's**, in ***Merry Wives***. **Walrus** and Carpenter.
+Some of these shellfish make **pearls**, though the kinds we eat rarely make a good one. An old rule says to eat them only in months with an **R**. They're served raw on the half shell, or baked as **oysters Rockefeller**, from **Antoine's** in **New Orleans**. People think of them as an **aphrodisiac**, and **Casanova** ate dozens for breakfast. If the world is yours, it's "your oyster", a phrase from **Shakespeare**. In **Lewis Carroll's** poem the **Walrus and the Carpenter** eat them all.
 
 # Jet
 about: Black gem that is coal
 related: Coal; Amber
 
-Fossil wood of the **monkey puzzle** tree. **Whitby**, England. **Queen Victoria** wore it for **Albert**: mourning. "Jet-**black**". Black lignite. A magazine; a stream of water.
+This **organic** gem is a hard, very **dark** kind of **coal**, formed from ancient wood. The most famous comes from **Whitby**, in England. **Queen Victoria** wore **jewelry** made of it in mourning for **Albert**, and set a fashion. It gives its name to a **deep** **shade** of black. The word is also an **airplane**, a stream of water, and a magazine for Black readers.
 
 # Opals
 about: Gems of flashing color, October's stone
 related: Australia; Quartz
 
-**October**. **Silica** with **water**, up to 10 percent. **Coober Pedy**, **South Australia**, where people live **underground**; **Lightning Ridge**, black ones. **Fire** ones from **Mexico**. Walter **Scott's** ***Anne of Geierstein*** made them unlucky.
+These milky **stones** flash with many colors. They're a form of **silica** that contains water. Most of the world's come from **Australia**, and **Coober Pedy**, where people live underground to escape the heat, is a center for them. **Lightning Ridge** has **fine** black ones. The **fiery** red ones come from **Mexico**. They're the birthstone for **October**. A novel by **Walter Scott** is blamed for the idea that they bring bad **luck**.
 
 # Australia
 id: australia-opals
@@ -265,53 +271,55 @@ related: Opals
 only: opal|Opal|gem|mineral|mine|desert|driest|coal|gold|plate
 namesake: yes
 
-Its national gem. Over **90** percent of the world's. It also leads in **iron ore**, **lithium** and **bauxite**. The oldest bits of Earth, **zircons** of 4.4 billion years, are from the **Jack Hills**. The driest lived-in **continent**.
+This **country** produces over 90 percent of the world's **opals**, from places such as **Coober Pedy** and **Lightning Ridge**. It's also a top miner of **iron ore**, **lithium** and **gold**. It's the driest **continent** where people live; only **Antarctica** is drier. The oldest known bits of the Earth's crust, 4.4 billion years old, were found there. Its **native** animals include **marsupials** such as the kangaroo, and the deadly **Sydney** **funnel-web** spider. The Great Barrier Reef lies off **Queensland**.
 
 # Turquoise
 about: Blue-green stone of the Southwest
 related: Lapis lazuli
 
-French for "**Turkish**": it came through **Turkey** from **Persia**, **Nishapur**. **December**. **Copper** makes it blue, iron green. **Navajo** and **Zuni** silver, squash blossoms. **Tutankhamun's** mask; **Aztec** masks. **Arizona** and Nevada. The Sleeping **Beauty** mine. Egypt mined it in **Sinai**.
+This **bluish**-green **gemstone** gets its **color** from **copper**; it's a **phosphate** mineral. The name is French for "**Turkish**", because it came to Europe by way of Turkey. The most **prized** came from **Iran**. Today the best known is from the American **Southwest**, where the **Navajo** and **Zuni** set it in silver **jewelry**. The **Aztecs** covered masks with it, and it's in **Tutankhamun's**. It's the birthstone for **December**.
 
 # Lapis lazuli
 about: Deep blue stone flecked with gold
 related: Afghanistan; Turquoise
 
-**Lazurite**, with **pyrite** flecks. Mined at **Badakhshan**, **Afghanistan**, for 6,000 years. Ground up, it's **ultramarine**, "beyond the **sea**", dearer than gold: the **Virgin's** robe. Tut's eyebrows. **Azure** is from the name. **Cleopatra's** eye shadow. **Yeats** has a poem of the name.
+This **alliterative** **gemstone** is a deep blue **rock** with gold-colored **specks** of **pyrite**. The **color** comes from the **mineral** lazurite. It's been mined in **Afghanistan** for over 6,000 years. Ground up, it made **ultramarine**, the costly blue **pigment** that painters used for the **Virgin Mary's** robe. The Egyptians put it in **Tutankhamun's** mask. The word "**azure**" is related to its name.
 
 # Afghanistan
 id: afghanistan-lapis
 about: Home of the lapis mines
 related: Lapis lazuli
 
-**Sar-i Sang**, in the **Hindu Kush**. The **Wakhan** strip touches **China**. The **Khyber** Pass. **Emeralds** of the **Panjshir**.
+The world's best **lapis lazuli** has been mined in the mountains of this country's northeast for over 6,000 years. It also has **emeralds**, from the **Panjshir** Valley. The **Hindu Kush** range crosses it, and the **Khyber Pass** links it to **Pakistan**. The capital is **Kabul**.
 
 # The Hope Diamond
 about: Blue, "cursed" jewel at the Smithsonian
 related: diamond
 
-**45.52** carats, blue from **boron**; it glows **red** after ultraviolet light. From **India**, **Golconda**; **Tavernier** sold it to **Louis XIV**: the "French Blue", stolen in **1792**. **Henry Philip Hope**, a London banker. **Pierre Cartier** sold it, with a curse, to **Evalyn Walsh McLean**, 1911, who let her dog wear it. **Harry Winston** gave it in **1958**, by registered **mail**, for **$2.44**. The Museum of **Natural History**. ***Titanic's*** Heart of the Ocean.
+This blue **stone** of **45½ carats** is at the **Smithsonian**, in the National Museum of Natural History. The **jeweler** **Harry Winston** **donated** it in **1958**, and sent it by ordinary registered **mail**. It came from **India** and is believed to have been cut from the "**French Blue**", a **crown** jewel of **Louis XIV** that was stolen in **1792**, during the French Revolution. It's named for a London banker, **Henry Philip Hope**.
+
+It's supposed to be **unlucky** for its **owners**, a story used by **Pierre Cartier** to sell it to the socialite **Evalyn Walsh McLean**. The color comes from **boron**. It inspired the **priceless** necklace in the film ***Titanic***.
 
 # the epicenter
 about: Point above an earthquake
 related: The San Andreas Fault; Charles Richter; a seismograph
 
-The quake itself starts below, at the **focus**, or hypocenter. **Three** stations find it. Loosely, the middle of anything. **Tremors**, aftershocks.
+It's the point on the **Earth's** **surface** **directly** above the place where an **earthquake** starts. That starting place, underground, is the **focus**. Scientists **locate** it from the **difference** in the times when the **waves** reach at least **three** stations. In everyday talk it's the center of any trouble.
 
 # Charles Richter
 about: Caltech man of the earthquake scale
 related: a seismograph; the epicenter
 
-**1900–85**, of **Ohio**. **Pasadena**, **1935**, with **Beno Gutenberg**. **Logarithmic**: each step is **ten** times the shaking and 32 times the energy. Now the **moment magnitude**. The largest, **Chile**, **1960**, **9.5**; **Alaska**, Good Friday, 1964, 9.2. The **Mercalli** scale goes by damage. He was a **nudist**.
+This American, **1900–85**, worked out the scale of earthquake strength that's named for him, at **Caltech**, in **Pasadena**, in **1935**. **Beno Gutenberg** helped him. Each whole number means ten times more shaking. Scientists now use the **moment magnitude** scale. The strongest quake measured was in **Chile** in **1960**, at **9.5**. The **Mercalli** scale goes by the damage people see.
 
 # a tsunami
 about: Harbor wave from an undersea quake
 related: the epicenter; plate tectonics
 
-Japanese for "**harbor wave**". Up to **500** mph, and low at sea. The water **draws back** first. **December 26, 2004**, the **Indian Ocean**: 230,000 dead. **March 11, 2011**, **Fukushima**. **Lisbon**, 1755. **Lituya Bay**, Alaska, 1,720 feet, 1958. **Hilo** has a museum. Not **tidal**.
+It's a giant wave, or series of waves, usually caused by an undersea **earthquake**. The name is Japanese for "**harbor wave**". It can cross the open ocean at 500 miles an hour and hardly be noticed, then pile up at the shore. The water often **draws back** from the beach first. The one of **December 26, 2004**, in the **Indian Ocean** killed about 230,000 people. In **March 2011** one struck **Japan** and wrecked the **Fukushima** nuclear plant. It isn't a true **tidal** wave, though people used to call it that.
 
 # lava
 about: Melted rock above ground
 related: magma; basalt; pumice
 
-Hawaiian ***pahoehoe***, smooth and ropy, and ***aa***, rough. **Kilauea**. 2,000°F. **Pillow** kind, under water. A **lamp** of the 1960s, by **Edward Craven Walker**. A **soap**. **Pele**. Kids play that the **floor** is it.
+It's **molten** rock that has reached the Earth's **surface**. Underground it's **magma**. It's a thick **liquid**, about 2,000 degrees. The Hawaiian words for its two kinds are **pahoehoe**, which is smooth and ropy, and **aa**, which is rough. **Kilauea**, in Hawaii, has poured it out for years. The **lamp** with the name was a hit of the 1960s, and it's also a **soap** with pumice in it.
