@@ -2,67 +2,73 @@
 about: Judicial review, 1803
 related: John Marshall; James Madison
 
-**William Marbury**, a "**midnight** judge" of **John Adams**, didn't get his papers. **Marshall**, who as secretary of state had failed to send them, held the **Judiciary Act** of 1789 **unconstitutional** in part: a first. It is for judges to "say what the **law** is". The next law struck was in ***Dred Scott***.
+In this **1803** case the Supreme Court for the first time declared an act of Congress **unconstitutional**. That power is called **judicial review**. **William Marbury** was one of the "**midnight judges**" named by **John Adams** in his last days as president, and he sued because the new secretary of state, **James Madison**, wouldn't hand over his papers. Chief Justice **John Marshall** wrote that Marbury was in the right, but that the law he'd sued under went against the Constitution. He said it's the courts' job "to say what the **law** is". The next federal law was struck down in ***Dred Scott***, over 50 years later.
 
 # Dred Scott
 id: dred-scott-gov
 about: Slave denied citizenship, 1857
 related: Taney; slavery
 
-Of **St. Louis**. His owner, army doctor **John Emerson**, took him to **Illinois** and **Wisconsin** Territory, free land. Wife **Harriet**. He sued in **1846**. ***v. Sandford***, **March 6, 1857**, **7–2**: a Black man had "no **rights** which the white man was bound to respect"; the **Missouri Compromise** was void. **Chief Justice Taney**. **Buchanan** had been tipped off. It made **Lincoln** speak. Freed in **May 1857** by new owners, the **Blows**; worked as a hotel **porter**; died of **tuberculosis**, 1858. The **14th** Amendment undid it. The Old **Courthouse** by the Arch.
+He was an enslaved man from **St. Louis**, **Missouri**, whose owner, an army doctor, had taken him to live in **Illinois** and in **Wisconsin** Territory, where slavery was banned. He and his wife, **Harriet**, sued for their **freedom** in **1846**.
+
+The Supreme Court decided ***Dred Scott v. Sandford*** in **March 1857**, **7–2** against him. Chief Justice **Roger Taney** wrote that Black people weren't **citizens** and couldn't sue, and that Congress had no power to keep slavery out of the territories. That struck down the **Missouri Compromise**. It outraged the North, helped **Lincoln** rise, and is often called the court's worst decision. The **14th Amendment** overturned it.
+
+A new owner freed him soon after, and he worked as a hotel **porter**, but he died of **tuberculosis** in **1858**. His case was first tried at the Old **Courthouse** near the Gateway **Arch**.
 
 # Plessy v. Ferguson
 about: "Separate but equal", 1896
 related: Brown v. Board of Education
 
-**Homer Plessy**, one-eighth Black, sat in a white **railroad** car, **New Orleans**, **1892**, by plan. **7–1**. **John Marshall Harlan** alone dissented: "Our Constitution is **color-blind**". Pardoned in **2022**. Stood till **1954**.
+This **1896** case let states **segregate** people by race, as long as things were "**separate but equal**". **Homer Plessy**, who was one-eighth Black, had been arrested in **New Orleans** in **1892** for sitting in a whites-only **railroad** car, as a planned test of the law. The vote was 7–1. The lone dissenter was **John Marshall Harlan**, who wrote, "Our Constitution is **color-blind**." ***Brown v. Board of Education*** overturned it in **1954**. Louisiana's governor pardoned Plessy in 2022.
 
 # Brown v. Board of Education
 about: End of school segregation, 1954
 related: Plessy v. Ferguson; Topeka; Thurgood Marshall; Earl Warren
 
-**May 17, 1954**, **9–0**. **Oliver Brown**, a **welder** and pastor; **Linda**, his daughter, third grade. Five cases in one. "Separate educational facilities are inherently **unequal**". The **doll** test, **Kenneth** and **Mamie Clark**. "With all deliberate **speed**", 1955. **Little Rock**, 1957. "**Black Monday**" to foes.
+On **May 17, 1954**, the Supreme Court ruled **9–0** that **segregated** public schools were unconstitutional. The case was against the schools of **Topeka**, **Kansas**, on behalf of a third grader, **Linda Brown**, and it joined five cases in all. **Thurgood Marshall** argued it for the **NAACP**. Chief Justice **Earl Warren** wrote that separate schools are "inherently **unequal**". It overturned ***Plessy v. Ferguson***. Tests by **Kenneth and Mamie Clark**, in which Black children preferred white **dolls**, were part of the evidence. In 1955 the court said to act "with all deliberate **speed**", but many Southern states resisted, as at **Little Rock** in 1957.
 
 # Topeka
 id: topeka-gov
 about: Kansas city of the Brown case
 related: Brown v. Board of Education
 
-**Monroe** School, now a national park site. Capital of **Kansas**. The **Santa Fe** railroad's other end. **John Brown** is painted in the capitol, by **Curry**. For a month in 2010 it was "**Google**".
+It's the capital of **Kansas**. The ***Brown v. Board of Education*** case of **1954** was against its school board, and the former **Monroe** School is now a national historical park. A mural in the state capitol, by **John Steuart Curry**, shows the abolitionist **John Brown**. The **Santa Fe** railroad, "the Atchison, Topeka and", began there. In 2010 it called itself **Google** for a month, hoping to get fast Internet service.
 
 # Miranda
 id: miranda-gov
 about: Right to remain silent, 1966
 related: The Fifth; Earl Warren
 
-**Ernesto**, **Phoenix**, **Arizona**, **1963**; confessed to a **rape** after two hours. **5–4**, **Warren**. Convicted again. He sold signed warning **cards** for $1.50. **Stabbed** in a bar, **1976**; the suspect was read his rights. **Joe Friday** reads them. In ***The Tempest***, **Prospero's** daughter. A moon of **Uranus**. **Cynthia Nixon** on ***Sex and the City***.
+In ***Miranda v. Arizona***, **1966**, the Supreme Court ruled that police must tell suspects their **rights** before questioning them: the right to **remain silent**, and to have a **lawyer**. **Ernesto** Miranda had confessed in **Phoenix** without being told. The vote was **5–4**, and Chief Justice **Earl Warren** wrote the opinion. Miranda was tried again without the confession and convicted. After prison he sold signed cards with the warning on them, and he was killed in a bar fight in 1976. TV police such as **Joe Friday** made the words famous. The name is also that of **Prospero's** daughter in ***The Tempest***.
 
 # Gideon v. Wainwright
 about: Right to a free lawyer, 1963
 related: Miranda; Earl Warren
 
-**Clarence Earl Gideon**, **Panama City**, **Florida**, a **pool** hall break-in. Wrote to the Court in **pencil** from prison. **Abe Fortas** argued for him. Tried again and freed. ***Gideon's Trumpet***, **Anthony Lewis**; **Henry Fonda**. The Sixth Amendment.
+In this **1963** case the Supreme Court ruled that a state must give a **free lawyer** to anyone accused of a serious crime who can't afford one. **Clarence Earl Gideon** had been convicted of breaking into a **Florida** **pool hall** after defending himself. He wrote to the court in **pencil** from prison. **Abe Fortas**, later a justice, argued for him. With a lawyer at his second trial, he was found not guilty. The case rests on the **Sixth Amendment**. **Anthony Lewis** told the story in ***Gideon's Trumpet***, and **Henry Fonda** starred in the film.
 
 # Loving v. Virginia
 about: Interracial marriage, 1967
 related: Obergefell; Earl Warren
 
-**Richard** and **Mildred**, wed in **Washington**, 1958; police came to their bed. Told to leave for **25** years. She wrote to **Robert Kennedy**. **9–0**, **June 12**, now "**Loving Day**". Sixteen states had such laws. ***Loving***, **2016**, **Ruth Negga**. "**Virginia is for Lovers**".
+In this **1967** case the Supreme Court ruled **9–0** that states can't ban **marriage between races**. **Richard** Loving, who was white, and **Mildred**, who was Black and Native American, had married in Washington, D.C., in 1958. Police in **Virginia** arrested them in their own bedroom, and a judge ordered them to leave the state. She wrote to **Robert Kennedy**, who sent her to the **ACLU**. The date, **June 12**, is now kept as "**Loving Day**". The film ***Loving*** came out in 2016.
+
+Virginia's **Declaration of Rights**, written by **George Mason** in **1776**, was a model for the **Bill of Rights**.
 
 # Roe v. Wade
 about: Abortion right, 1973–2022
 related: Earl Warren; Ruth Bader Ginsburg
 
-**January 22, 1973**, **7–2**, **Harry Blackmun**. "**Jane Roe**", **Norma McCorvey**, of **Texas**, who later switched sides. **Henry Wade**, **Dallas** district attorney, who also tried **Jack Ruby**. **Sarah Weddington**, 26, argued. Privacy, by the **14th**. **Trimesters**. ***Dobbs v. Jackson***, **June 24, 2022**, **Alito**, ended it; a draft had **leaked**.
+On **January 22, 1973**, the Supreme Court ruled **7–2** that the Constitution protected a woman's right to an **abortion**. Justice **Harry Blackmun** wrote the opinion, based on a right to **privacy**. "**Jane Roe**" was **Norma McCorvey**, of **Texas**, who later turned against abortion. **Henry Wade** was the district attorney of **Dallas**. **Sarah Weddington** was only 26 when she argued the case. ***Planned Parenthood v. Casey***, 1992, kept the main point. The court overturned it on **June 24, 2022**, in ***Dobbs v. Jackson Women's Health Organization***, after a draft of the ruling had leaked.
 
 # Bush v. Gore
 about: Case that settled 2000
 related: William Rehnquist; Sandra Day O'Connor
 
-**December 12, 2000**, **5–4**: stopped **Florida's** recount. **537** votes. "**Hanging chads**", **butterfly** ballots, **Palm Beach**. **Katherine Harris**. **David Boies** against **Ted Olson**, who later teamed for gay marriage. **Al** gave in next day. ***Recount***, HBO.
+On **December 12, 2000**, the Supreme Court ruled **5–4** to stop the **recount** of votes in **Florida**, and so **George W. Bush** won the presidency. He'd carried the state by **537** votes. The fight was over punch-card ballots with "**hanging chads**" and the confusing "**butterfly**" ballot of Palm Beach County. **Ted Olson** argued for Bush and **David Boies** for Gore, and the two later worked together for same-sex marriage. **Al Gore** gave in the next day, though he'd won more votes nationwide. HBO's ***Recount*** tells the story.
 
 # Obergefell
 about: Same-sex marriage, 2015
 related: Loving v. Virginia
 
-**Jim**, of **Cincinnati**, **Ohio**; husband **John Arthur** was dying of **ALS**, and they wed on a plane in **Maryland**. ***v. Hodges***, **June 26**, **5–4**, **Anthony Kennedy**. **Massachusetts** was first, 2004. ***Windsor***, 2013.
+In ***Obergefell v. Hodges***, decided **June 26, 2015**, the Supreme Court ruled **5–4** that **same-sex couples** have the right to **marry** in every state. **Jim** Obergefell, of **Ohio**, sued to be named on the death certificate of his husband, **John Arthur**, who had **ALS**. They'd married on a plane on the ground in Maryland. Justice **Anthony Kennedy** wrote the opinion. **Massachusetts** had been the first state to allow it, in 2004.

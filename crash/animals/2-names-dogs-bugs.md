@@ -2,151 +2,155 @@
 about: Group of lions
 related: A tiger; a murder
 
-**Three** to 30: mostly related **females**, who do the hunting, and a male or two. Also the first of the **deadly sins**, that goes before **destruction**; **June's** parades; **Mr. Darcy's** fault; and ***The Pride of the Yankees***.
+It's a group of **lions**. It has up to 30 members, mostly **lionesses** that are related to each other and stay for life, plus their cubs and a male or two. The females do most of the **hunting**. The word also means high **self-esteem**. It's the first of the **seven deadly sins**, and the proverb says it goes before a **fall**. **Jane Austen** paired it with prejudice.
 
 # a murder
 about: Group of crows
 related: A pride; parliament
 
-An "**unkindness**" is of **ravens**. From the 1486 ***Book of St. Albans***. Crows know **faces**.
+It's a group of **crows**. The term comes from lists of fancy hunting words made in the 1400s, such as ***The Book of Saint Albans***. A group of their cousins the ravens is an **unkindness**. Crows are very clever, and can remember a human **face**. **Counting Crows** is a rock band.
 
 # a gaggle
 about: Geese on the ground
 related: A pride
 
-In flight, a **skein** or **wedge**. **V** shape saves work. A **gander** is a male, a **gosling** the young. Also reporters around a press secretary.
+It's a flock of **geese** on the **ground**. When they're **flying** they're a **skein** or a wedge, and they fly in a **V** to save energy. A male is a **gander** and a young one a **gosling**. The word is also used for a noisy group of people, such as reporters around a White House **press secretary**.
 
 # pod
 about: Group of whales
 related: The blue whale; A narwhal
 namesake: yes
 
-Also a **gam**, as when whalers met. **Orcas** live in one all their lives, led by a grandmother; **dolphins** too. **Peas** are in one. **HAL** wouldn't open its bay doors. Apple's music player.
+It's a group of **whales**, **dolphins** or porpoises. Another three-letter word for a group of whales is **gam**, which whalers also used for a visit between ships. **Orcas** stay in one family group for life, led by an old female. It's also the shell that holds **peas**, and the end of the name of Apple's music player. In ***2001***, **HAL** won't open the doors to its bay.
 
 # parliament
 about: Group of owls
 related: a murder
 namesake: yes
 
-**C.S. Lewis** used it in ***The Silver Chair***, after **Chaucer's** ***Parliament of Fowls***. A **cigarette**. **George Clinton's** funk.
+It's a group of **owls**. The term may come from their reputation for wisdom, and from **Chaucer's** poem "The Parliament of **Fowls**". **C.S. Lewis** used it for owls in ***The Silver Chair***. It's also Britain's **legislature**, a brand of **cigarette**, and **George Clinton's** funk band.
 
 # crash
 about: Group of rhinos
 related: A hippopotamus
 namesake: yes
 
-Up to 6,000 pounds each and bad eyesight. The horn is **keratin**, as in nails. The Best Picture of 2005. A **bloat** is of hippos, a **tower** of giraffes.
+It's a group of **rhinoceroses**. They can weigh 5,000 pounds and don't see well, so the name fits. The horn is made of **keratin**, the same stuff as your fingernails. A group of giraffes is a **tower**, and one of hippos a **bloat**. A film of this name won the Oscar for best picture of 2005.
 
 # stallion
 about: Male horse
 related: mare; foal
 
-Not **gelded**. At **stud**. ***The Black Stallion***. **Rocky** was the Italian one.
+It's an adult male **horse** that hasn't been castrated; one that has is a **gelding**. The best racers are kept for breeding, or "at **stud**". ***The Black Stallion*** is **Walter Farley's** novel of a boy and the horse he's shipwrecked with. The **Italian** one is **Rocky Balboa's** nickname.
 
 # mare
 about: Female horse
 related: filly; stallion
 
-Four or older. In foal **11** months. **Nightmare** isn't from it. ***Mare of Easttown*** has **Kate Winslet**. A **Moon** "sea" is said in two syllables.
+It's an adult female **horse**. She carries her young for about **11 months**. "**Nightmare**" doesn't come from it; that's from an old word for an evil spirit. Said as two syllables, the word is Latin for a **sea** on the **Moon**. **Kate Winslet** played a detective by this name in **Easttown**.
 
 # foal
 about: Baby horse
 related: colt; filly; mare
 
-Stands within an **hour** or two. Under a year. A **colt** or a **filly**. **January 1** is every Thoroughbred's birthday. A **donkey's** and **zebra's** too.
+It's a **baby horse**, donkey or zebra, up to a year old. A male is a **colt** and a female a **filly**. As a verb it means to **give birth** to one. It can stand within an hour or two of being born. All Thoroughbreds count **January 1** as their birthday.
 
 # colt
 id: colt-horse
 about: Young male horse
 related: filly; foal
 
-Under **four**. A **gun**, by **Samuel**. **Indianapolis**, once **Baltimore**. A **.45**, and malt liquor.
+It's a young **male horse**, under about four. A young female is a **filly**. **Samuel** of this name made the **revolver** famous. The football team of the name left **Baltimore** for **Indianapolis** in the middle of the night in 1984.
 
 # filly
 about: Young female horse
 related: colt; mare
 
-Under **four** or five. **Three** have won the **Kentucky Derby**: **Regret**, 1915, **Genuine Risk**, 1980, **Winning Colors**, 1988. **Ruffian** broke down in 1975. **Rags to Riches**, Belmont, 2007.
+It's a young **female horse**, under about four or five; a young male is a **colt**. Only three have won the **Kentucky Derby**: **Regret** in 1915, **Genuine Risk** in 1980 and **Winning Colors** in 1988. **Ruffian**, one of the greatest, broke down in a match race in 1975. **Rags to Riches** won the Belmont in 2007.
 
 # a mule
 about: Donkey father, horse mother
 related: A zebra; mare
 
-**63** chromosomes, so sterile. Stubborn. **George Washington** bred them, from a jack of the king of **Spain**. The reverse is a **hinny**. **Twenty** hauled **borax** from **Death Valley**. **Missouri's** animal; **Army's** mascot. The **Erie** Canal's **Sal**. **Francis** talked. A **drug** carrier; a backless **shoe**. The **Moscow** one is a drink.
+It's a **cross** between a male **donkey** and a female **horse**. The opposite cross, with a horse for a father, is a **hinny**. A horse has 64 chromosomes and a donkey 62, so it has **63**, and almost always can't have young. It's strong, patient and known for being **stubborn**. **George Washington** helped bring them to America, starting with a donkey from the king of **Spain**. Teams of **twenty** hauled **borax** out of **Death Valley**.
+
+It's the mascot of the **Army** football team and the state animal of **Missouri**. **Sal** pulled barges on the **Erie Canal** in the song, and **Francis** talked in the movies. The word also means a backless **shoe**, a person who smuggles **drugs**, and, with "**Moscow**", a vodka drink.
 
 # cygnet
 about: Baby swan
 related: foal
 
-Gray. The **Ugly Duckling**. A **cob** is the father, a **pen** the mother. The four little ones' dance in ***Swan Lake***. A **signet** ring sounds the same.
+It's a baby **swan**. Its father is a **cob** and its mother a **pen**. It's gray or brown at first, which is why **Hans Christian Andersen's** **Ugly Duckling** was laughed at. In ***Swan Lake*** four dancers link arms for the dance of the little ones. It sounds the same as **signet**, a ring with a seal.
 
 # vixen
 about: Female fox
 related: kit
 
-A **tod** or dog is the male. One of **Santa's** reindeer. **Russ Meyer's** film, 1968. **Vulpine**. A sharp woman. The cry sounds like a scream.
+It's a **female fox**. The male is a dog or **tod**, and the young are **kits** or cubs. It's also one of **Santa's reindeer**, and an old word for a bad-tempered or a sexy woman. The adjective for foxes is **vulpine**.
 
 # kit
 about: Baby fox or beaver
 related: vixen; a beaver
 namesake: yes
 
-Also a **skunk's** and ferret's. **Carson**, frontiersman. **Marlowe** was one. **Kat**: a candy with a break.
+It's a baby **fox**, **beaver** or **skunk**, among others. As a name it belongs to **Carson**, the frontier scout. It's also a set of tools or parts, and the first half of a **candy** bar that asks you to give it a break.
 
 # ram
 id: ram-sci
 about: Male sheep
 related: ewe
 
-**Aries**. The **Dodge** truck. **Los Angeles** football. **Bighorns** crash at 20 mph. A **battering** one knocks doors. **Random-access memory**. **Abraham** found one in a **thicket**. A castrated one is a **wether**.
+It's a male **sheep**. It's the sign of **Aries** in the zodiac and the logo of a line of **trucks** once sold as **Dodge**. **Bighorns** charge and crash their heads together. As a verb it means to **hit with great force**, and a battering one was used to break down doors. In computers the letters mean **random-access memory**. It's also the football team of **Los Angeles**. In the Bible, **Abraham** finds one caught in a thicket and offers it in place of his son **Isaac**.
 
 # ewe
 about: Female sheep
 related: ram
 
-Three letters, and none is **U**. A **lamb** is the young. **Dolly**, cloned 1996, **Roslin**, was named for **Parton**. **Roquefort** and **pecorino** are from her milk.
+It's a female **sheep**, and her young is a **lamb**. It sounds just like "**you**". **Dolly**, born in Scotland in **1996**, was the first mammal **cloned** from an adult cell, and was named for **Dolly Parton**. **Roquefort** and **pecorino** cheeses are made from sheep's milk.
 
 # boar
 about: Male pig, or a wild one
 related: sow
 
-A wild one's young have **stripes**. **Tusks**. **Adonis** was killed by one; the **Calydonian** hunt, **Atalanta**. **Richard III's** badge. The head at **Christmas**. **Robert Baratheon**. **Truffles**.
+It's a male **pig**, and also a **wild** pig of either sex. The wild kind has sharp **tusks**, and its young are striped. In Greek myth one killed **Adonis**, and heroes hunted a giant one at **Calydon**. **Hercules** had to catch one alive. **Richard III's** badge was a white one. Its head was an old **Christmas** dish in England.
 
 # sow
 about: Female pig
 related: boar
 
-**Farrows** a **litter** of ten or so, after **three months, three weeks and three days**. You can't make a silk **purse** from her ear. Also a female **bear**. To plant **seed** is spelled the same.
+It's a female **pig**. She gives birth, or **farrows**, after about three months, three weeks and three days, and has a **litter** of around ten. The proverb says you can't make a **silk purse** out of her ear. A female **bear** has the same name. The word that means to plant **seed** is spelled the same but rhymes with "go".
 
 # buck
 about: Male deer or rabbit
 related: doe; fawn
 
-A **stag**, hart or, for moose, bull. **Antlers** fall yearly. A **dollar**, from deerskins. It stopped at **Truman's** desk. **Rogers**. **Owens**. **London's** dog. **Milwaukee**. A horse's jump.
+It's a male **deer**, and also a male **rabbit**, whose mate is a **doe**. A stag is a male red deer. It grows new **antlers** every year. The word means a **dollar** because deerskins were once used in trade. **Harry Truman's** desk had a sign saying that it **stops here**, about passing blame. It's also the dog in ***The Call of the Wild***, and the basketball team of **Milwaukee**.
 
 # doe
 about: Female deer
 related: buck; fawn
 
-Also a **rabbit**, kangaroo and ferret. **John** or **Jane** is unknown. A song in ***The Sound of Music*** starts with one. **Hind** is a red deer.
+It's a female **deer**, as the song from ***The Sound of Music*** says. A female **rabbit** is one, too. The male is a **buck**, and the baby a **fawn**. With **John** or **Jane** it's the name given to an unknown person or one who wants to stay unnamed in court.
 
 # fawn
 about: Baby deer
 related: doe; buck
 
-**White spots**, and no scent. A light brown. To **flatter**. ***The Yearling***: **Flag**. **Hall**, Nixon's secretary, who shredded.
+It's a baby **deer**. Its white **spots** help hide it, and it has almost no scent. The word is also a light brown **color**, and as a verb it means to **flatter** someone. In ***The Yearling*** a boy raises one named **Flag**. **Bambi** is the most famous.
 
 # an elver
 about: Young eel
 related: An octopus
 
-Eels hatch in the **Sargasso Sea**, and drift as **leaf**-shaped larvae, then "**glass**" eels. **Maine** sells them for $2,000 a pound at times. **Freud** hunted for their testes.
+It's a young **eel**. Eels hatch in the **Sargasso Sea**, in the Atlantic, and drift toward land as clear, leaf-shaped larvae. They become "**glass**" eels and then these, and swim up rivers to grow for years before going back to sea to breed. Fishers in **Maine** can get over $1,000 a pound for them.
 
 # Chihuahua
 about: Smallest dog breed
 related: Mexico; Great Dane
 
-**Six** pounds or less. Largest **state** of **Mexico**, and its city. A soft spot on the skull, the **molera**. **Toltec** Techichi. **Gidget** said "Yo quiero **Taco Bell**", 1997–2000. **Bruiser**, ***Legally Blonde***. **Paris Hilton's** Tinkerbell. **Xavier Cugat** carried one. **Ren**, of ***Ren & Stimpy***. "**Apple** head". **Milly**, a clone, was tiniest.
+It's the **smallest** breed of dog, usually **six pounds** or less, and is named for the largest state of **Mexico**. It's thought to come from the **Techichi**, a dog kept by the **Toltecs** and later the Aztecs. It has an "**apple**" head and big ears, and its coat can be long or short and of any color. Many have a soft spot on the skull.
+
+**Gidget** played the one that said "**Yo quiero Taco Bell**" in ads of the late 1990s. **Bruiser** is Elle's dog in ***Legally Blonde***. **Paris Hilton** carried hers, **Tinkerbell**, in her purse. **Ren** is the one in ***The Ren & Stimpy Show***.
 
 # Mexico
 id: mexico-animals
@@ -155,13 +159,13 @@ related: Chihuahua; Monarch
 only: butterfl|Monarch|monarch|dog|Chihuahua|animal|flower|plant|cactus|dahlia|bat|reptile|snake|wolf|tree
 namesake: yes
 
-**Monarchs** winter in **Michoacán**, in **oyamel** firs. The hairless **Xolo**. The **axolotl**, of **Xochimilco**. The **vaquita**, a porpoise, nearly gone. **Dahlia**, its flower. **Vanilla**, **chocolate**, corn. The **eagle** on a cactus with a snake.
+**Monarch butterflies** fly here from Canada and the US to spend the winter in the fir forests of **Michoacán**. The **Chihuahua** dog and the hairless **Xolo** come from here. So does the **axolotl**, a salamander that never grows up, found in the canals of **Xochimilco**. The **vaquita**, a tiny porpoise of the Gulf of California, is nearly extinct. The **poinsettia** is native, and the **dahlia** is the national flower. Its flag shows an **eagle** on a **cactus** eating a snake.
 
 # Great Dane
 about: Giant German hound
 related: Germany; Chihuahua
 
-From **Germany**, for **boar** hunting: ***Deutsche Dogge***. Not from Denmark. **Marmaduke** and **Scooby-Doo**. **Zeus**, 44 inches at the shoulder, Michigan. **Harlequin**. "**Apollo** of dogs". Lives eight years or so. **Pennsylvania's** state dog, **Penn's**.
+Despite its name, this huge **breed** comes from **Germany**, not **Denmark**. It was bred to hunt wild **boar**. It's one of the **tallest** dogs; one named **Zeus** stood 44 inches at the shoulder. The **harlequin** kind is white with black patches. It's gentle but doesn't live long, often about eight years. **Scooby-Doo** is one, and so is **Marmaduke** in the comics. It's the state dog of **Pennsylvania**.
 
 # Germany
 id: germany-dogs
@@ -170,38 +174,38 @@ related: Great Dane; A dachshund
 only: dog|breed|Rottweiler|rottweiler|shepherd|Dane|animal|zoo|canine
 namesake: yes
 
-**Rottweil** had butchers' dogs. **Louis Dobermann** was a **tax** collector. **Boxer**, **schnauzer**, "**snout**", **poodle**, for ***Pudel***, splash, **Weimaraner**, **Pomeranian**. The **shepherd**, **Max von Stephanitz**, 1899; **Rin Tin Tin**. Called "Alsatian" in Britain.
+Many breeds of dog come from here, among them the **German shepherd**, **dachshund**, **boxer**, **schnauzer**, **Weimaraner**, **Rottweiler**, **poodle** and, in spite of its name, the **Great Dane**. The **Doberman** was bred in the 1800s by **Louis Dobermann**, a **tax collector** who wanted protection. The Rottweiler is named for the town of **Rottweil**, where it helped butchers. During the world wars the British called the shepherd an **Alsatian**, to avoid the German name.
 
 # A greyhound
 about: Fastest dog
 related: A basenji; Chihuahua
 
-**45** mph. In the Bible (**King James**). A **mechanical rabbit**, **Owen Smith**, 1919; **Florida** ended racing. **Whippet**, small; **Italian**. The **bus** line, **Hibbing**, **Minnesota**, 1914. Sleeps a lot. **Santa's Little Helper**. Vodka and **grapefruit**. **Mick the Miller**.
+It's the **fastest** breed of dog, at over **40 miles an hour**. It was used to chase game in ancient **Egypt**. On the track it chases a **mechanical rabbit**, but dog racing is now banned in most US states. The **whippet** is a smaller breed descended from it. In spite of its speed, it spends most of the day asleep. The **bus** company of the name began in **Hibbing**, **Minnesota**, in 1914. The cocktail is vodka or gin with **grapefruit juice**. **Santa's Little Helper**, on ***The Simpsons***, is one.
 
 # A basenji
 about: Dog that doesn't bark
 related: A greyhound; A dachshund
 
-**Congo**. It **yodels**. Curled tail, wrinkled brow. Washes like a **cat**. In **Egyptian** tombs. In heat once a year.
+It's a small hunting dog from **central Africa**, known as the dog that **doesn't bark**. It isn't silent, though: it makes a sound like a **yodel**. It has a tightly **curled tail** and a wrinkled forehead, and cleans itself like a **cat**. Dogs like it appear in ancient **Egyptian** art.
 
 # A dachshund
 about: Badger dog, or wiener
 related: Germany; A basenji
 
-German for "**badger dog**". **Standard** and mini; smooth, long and **wire** hair. In the First World War "**liberty hounds**". **Waldi**, 1972 **Munich**, the first Olympic mascot. **Picasso's** **Lump**; **Warhol's** Archie. **Hot dog**. **E.B. White's** Fred. Bad **backs**.
+The name is German for "**badger dog**". It was bred with **short legs** and a long body so that it could go down a badger's **burrow**. It comes in **standard** and **miniature** sizes, with a smooth, long-haired or **wire-haired** coat. Its shape gave it the nickname "**wiener dog**", and it's prone to bad **backs**. In the First World War some Americans called it a "**liberty hound**". **Waldi**, of the **1972 Munich** Games, was the first official Olympic mascot. **Picasso** drew one named **Lump**.
 
 # A chow chow
 about: Blue-tongued Chinese dog
 related: Chihuahua
 nolink: lion
 
-A lion's **ruff**. **Freud's** **Jofi** sat in. **Coolidge**, and **Martha Stewart**. "Chow" also is **food**. In China, "puffy-**lion**". The **shar-pei** shares the tongue.
+This Chinese breed has a **blue-black tongue** and a thick **ruff** of fur like a **lion's**. The wrinkled **shar-pei** has the same sort of tongue. **Sigmund Freud** kept one, **Jofi**, in the room with his patients, and **Calvin Coolidge** and **Martha Stewart** had them, too. Said once, the name is slang for **food**.
 
 # The Saint Bernard
 about: Alpine rescue dog
 related: Great Dane
 
-The **pass**, between **Switzerland** and **Italy**, with a hospice since about 1050, by **Bernard of Menthon**. **Barry** saved 40, and is in **Bern's** museum. **No brandy** kegs: that was **Landseer's** painting. ***Beethoven***, ***Cujo***; **Nana** in Disney's ***Peter Pan***. 180 pounds. The Swiss still raise them.
+This giant breed is named for a pass in the **Alps** between **Switzerland** and Italy. The **monks** of a hospice there kept the dogs and used them to find travelers lost in the **snow**. The most famous, **Barry**, saved about 40 people in the early 1800s. They never really carried little casks of **brandy**; that comes from a painting. It's one of the heaviest breeds. ***Beethoven*** is a gentle one in the movies, and **Stephen King's** ***Cujo*** a rabid one.
 
 # six
 id: six-legs
@@ -209,7 +213,7 @@ about: Legs on an insect
 related: eight; Beetles
 namesake: yes
 
-**Head**, **thorax** and **abdomen**; legs on the thorax. "**Hexapod**". Usually two pairs of **wings**. **Compound** eyes.
+It's the number of **legs** on an **insect**. They're all attached to the **thorax**, the middle of its three body parts; the others are the **head** and the **abdomen**. Most adult insects also have two pairs of **wings**. A spider, with eight legs, isn't an insect.
 
 # eight
 id: eight-legs
@@ -217,40 +221,42 @@ about: Legs on a spider
 related: six; The black widow
 namesake: yes
 
-**Arachnids**: spiders, **scorpions**, **ticks** and **mites**. Two body parts, and mostly eight **eyes**. **Spiderweb** silk is stronger than steel by weight. **Crabs** have ten.
+It's the number of **legs** on a **spider**, and on other **arachnids**: **scorpions**, **ticks** and **mites**. A spider has two main body parts, where an insect has three, and usually eight **eyes** as well. An **octopus** has this many arms. An insect has six legs, and a **crab** ten, counting the claws.
 
 # Beetles
 about: Largest order of animals
 related: Fireflies; six
 
-***Coleoptera***, "**sheath wing**". 400,000 kinds, a **quarter** of all animals: **Haldane** said God had an inordinate **fondness** for them. **Dung**: the **scarab** of Egypt, steering by the **Milky Way**. **Ladybug**. **Stag**. **Bark**, that kill pines. **Japanese**. **Bombardier**, with a hot spray. **Goliath**. **Boll weevil**: **Enterprise**, Alabama, has its statue. **Death-watch**. **VW**. **Bailey**. A sound like the **band**.
+Their **order**, ***Coleoptera***, is the largest in the animal kingdom, with about **400,000** known species, around a quarter of all kinds of animals. The name means "**sheath wing**", since the hard front wings cover the ones used to fly. The scientist **J.B.S. Haldane** joked that God must have an inordinate **fondness** for them.
+
+**Ladybugs** and **fireflies** belong to it. The ancient Egyptians thought the **scarab**, a **dung** roller, was holy. Male **stag** ones have huge jaws that look like antlers. **Bark** ones have killed whole forests and spread **Dutch elm disease**. The **boll weevil** ruined cotton crops, and **Enterprise**, Alabama, put up a statue to it for making farmers switch to peanuts. Clues often joke on the **band** ("yeah, yeah, yeah") or the **Volkswagen**.
 
 # Monarch
 about: Orange butterfly that migrates to Mexico
 related: Mexico; Beetles
 
-Lays on **milkweed**, which makes it **poison**; the **viceroy** looks like it. Up to 3,000 miles, to **Michoacán**, and **Pacific Grove**, California. The one that goes isn't the one that comes back: **four** generations. **Danaus plexippus**. **King Billy**, for **William of Orange**. Found out by **Fred Urquhart**, 1975. The state insect of many.
+This orange and black **butterfly** flies up to 3,000 miles from Canada and the US to spend the winter in the mountains of central **Mexico**. Those from the West go to the coast of **California**. No single one makes the round trip; it takes several **generations**. It lays its eggs on **milkweed**, which the caterpillars eat, and that makes it **poisonous** to birds. The **viceroy** looks like it, which helps keep it safe, too. Its scientific name is ***Danaus plexippus***. It's the state insect of **Illinois**, Texas and several others. The word also means a king or queen.
 
 # Cicadas
 about: Bugs that come out after 13 or 17 years
 related: Beetles
 
-**Primes**, maybe to dodge enemies. **Brood X**, 2021. Males sing with **tymbals**, 100 decibels. Not **locusts**. In **2024** two broods came together, first since **1803**. Nymphs suck **roots**. **Dylan's** "Day of the **Locusts**" is on them.
+These noisy **insects** are known for the kinds that live underground for **13 or 17 years**, sucking on roots, and then come out all at once. Both numbers are **primes**, which may help them avoid enemies. The **males** make the sound, which can be as loud as a lawn mower, with organs called **tymbals**. Each group is a **brood**; **Brood X** came out in 2021, and in 2024 two broods appeared together for the first time since **1803**. People often call them **locusts**, but those are a kind of grasshopper.
 
 # The black widow
 about: Spider with a red hourglass
 related: eight
 
-***Latrodectus mactans***. The **female**, sometimes, eats the male. Venom 15 times a **rattlesnake's**. Seldom kills. The hourglass is under her. **Brown recluse** has a **violin**. **Natasha Romanoff**, **Scarlett Johansson**. **Debra Winger**, 1987. **Outhouses**. **Jeanette Lee**, pool.
+This **spider** is shiny black with a red **hourglass** under her belly. The name comes from the idea that the **female** eats the male after they mate, which happens only sometimes. She has very strong **venom**, but her **bite** seldom kills a person. The male is small and harmless. The scientific name is ***Latrodectus mactans***. The other dangerous American spider is the **brown recluse**, with a mark like a **violin**. In the Marvel films **Scarlett Johansson** plays **Natasha Romanoff**, who uses the name.
 
 # Fireflies
 about: Beetles that flash
 related: Beetles; Cicadas
 
-**Lightning bugs**. **Luciferin** and **luciferase**: nearly all light, no **heat**. Males flash, females answer; some eat those who come. **Glowworms**. In step: the **Great Smokies**. **Owl City**. ***Grave of the Fireflies***. **Joss Whedon's** ***Serenity*** ship class. Pennsylvania's and Tennessee's.
+They're also called **lightning bugs**, but they're really **beetles**. They flash to find **mates**: the males signal as they fly and the females answer. The light comes from a chemical, **luciferin**, and gives off almost no **heat**. The glowing larvae and wingless females are called **glowworms**. In the **Great Smoky Mountains** one kind flashes in step. **Owl City** had a hit named for them in 2009, and **Joss Whedon** made a space western with the name.
 
 # entomology
 about: Study of insects
 related: Beetles; six
 
-Greek for "**cut in**", as is Latin *insect*. **Not** etymology, words. **E.O. Wilson**, ants. **Vladimir Nabokov**, blue butterflies. **Fabre**. **Forensic**: maggots tell time of death. **Gil Grissom**. **Lepidoptery** is moths.
+It's the study of **insects**. The name is from the Greek for "**cut into**", since an insect's body is in sections. Don't mix it up with **etymology**, the study of word origins. **E.O. Wilson** was the great expert on **ants**, and the novelist **Vladimir Nabokov** studied **butterflies**. In crime work, the insects on a body help show the time of death.
