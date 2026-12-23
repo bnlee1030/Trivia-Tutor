@@ -75,6 +75,7 @@ Many say that this **fighter**, **1921–89**, was the best ever, **pound for po
 id: jack-johnson-boxer
 about: First Black heavyweight champion
 related: Joe Louis
+nolink: Sydney
 
 This **boxer** from **Galveston**, **Texas**, **1878–1946**, was the first Black heavyweight **champ**. He won the title from **Tommy Burns** in **Sydney** in **1908**. White fans hoped that a "**Great White Hope**" would beat him, and **Jim Jeffries** came out of retirement to try. Johnson beat him in **Reno** on **July 4, 1910**, and **racial** riots followed. He lost to **Jess Willard** in **Havana** in 1915, and later claimed that he'd done it on purpose.
 
@@ -139,6 +140,7 @@ This horse won the **Triple Crown** in **1978**, just a year after Seattle Slew.
 # American Pharoah
 about: Triple Crown winner, 2015
 related: Affirmed
+nolink: Grand Slam
 
 In **2015** this **horse** became the first to win the **Triple Crown** in **37** years. The name is **misspelled**; it should be "pharaoh", and a fan's entry in a contest had it wrong. **Victor Espinoza** rode him, and **Bob Baffert** trained him. He won the **Breeders' Cup** Classic that fall as well, which made a "**Grand Slam**". **Justify** won the crown in 2018.
 

@@ -2,115 +2,123 @@
 about: Kennedy's volunteers abroad
 related: Habitat for Humanity; The United Nations
 
-**John F. Kennedy**, at the **University of Michigan**, 2 a.m., **October 14, 1960**; made **March 1, 1961**. **Sargent Shriver**, his brother-in-law, ran it. **Two** years and a few months. **Ghana** was first. Over 240,000 have gone. **Lillian Carter**, at **68**, to **India**. **Paul Theroux**, **Malawi**, thrown out; **Chris Dodd**; **Reed Hastings**; **Bob Vila**. "**Toughest job** you'll ever love". **VISTA** was its cousin at home. ***Volunteers***, **Tom Hanks**.
+This US **government** **agency** sends volunteers to live and work in **developing** **countries** for about two years. **John F. Kennedy** spoke of the idea to students at the **University of Michigan** at 2 a.m. in **October 1960**, though Senator **Hubert Humphrey** had proposed such a **program** before him. It was **established** on **March 1, 1961**. **Sargent Shriver**, Kennedy's brother-in-law, was its first **director**. **Ghana** was one of the first countries to get volunteers. Its slogan was "the **toughest job** you'll ever love".
+
+**Lillian Carter**, Jimmy's mother, went to **India** at **68**. **Paul Theroux** was thrown out of **Malawi**. **Chris Dodd** and **Reed Hastings**, of Netflix, served, too. **VISTA** did the same kind of work inside the US. In ***Volunteers***, **Tom Hanks** joins by accident.
 
 # The Salvation Army
 about: Booth's church army, with kettles
 related: The Red Cross; Alcoholics Anonymous
 
 ## Birth
-**William Booth**, a **Methodist** preacher, and wife **Catherine**; **London's** **East End**, **1865**, as the **Christian Mission**; the name in **1878**. He was **General**. Motto: **Blood and Fire**. Magazine, ***The War Cry***. "**Others**", a one-word telegram. **Brass bands**.
+**William Booth**, once a **Methodist** preacher, and his wife **Catherine** founded this **charitable** **organization** in **1865**, in the **East End** of **London**. It was first the **Christian Mission**, and got its present name in **1878**. It's set up like an army: its ministers are **officers**, and its head is the **General**. Its motto is "**Blood and Fire**", and its magazine is ***The War Cry***. **Brass bands** are part of its services.
 ## America
-**1880**. Daughter **Evangeline** led it, then the world. Red **kettles**, **San Francisco**, **1891**, **Joseph McFee**, a crab **pot**. **Doughnut** girls, **First World War**. **Thrift** shops. **Joan Kroc** left it $1.5 billion.
-## Stage
-**Shaw's** ***Major Barbara***. **Sarah Brown**, in ***Guys and Dolls***, is of a mission like it. "**Strawberry Field**", **Liverpool**, was its children's home.
+It came to the US in **1880**. Booth's daughter **Evangeline** led it here and then was the first woman to head it worldwide; **Eva Burrows** was the second. Its red **kettles**, for **donations** at Christmas, began in **San Francisco** in **1891**. Its women gave out **doughnuts** to soldiers in the First World War. It runs **thrift** shops. **Joan Kroc**, of the McDonald's family, left the **charity** $1.5 billion.
+## On stage
+**George Bernard Shaw's** ***Major Barbara*** is about an officer in it. Sarah, in ***Guys and Dolls***, works at a mission much like it. The **Beatles'** "**Strawberry Fields**" was named for one of its children's homes, in **Liverpool**.
 ## Clues to expect
-- Vachel Lindsay's poem: this man "Enters into Heaven" | General William Booth
-- Members don't drink this, or smoke | alcohol
+- Vachel Lindsay wrote a poem on his entering heaven | General William Booth
+- Members promise not to drink this | alcohol
 
 # The Girl Scouts
 about: Juliette Low's group, with cookies
 related: Juliette Gordon Low
 nolink: Cookies
 
-**March 12, 1912**, **Savannah**: **18** girls. "I've got something for the girls of Savannah, and all of America." **Daisies**, **Brownies**, **Juniors**, **Cadettes**, Seniors, Ambassadors. **Gold** Award. **Cookies** since **1917**, **Muskogee**, Oklahoma: **Thin Mints**, **Samoas**, **Tagalongs**, **Trefoils**, Do-si-dos. "**Be prepared**". **Lou Henry Hoover** led it; first ladies are honorary heads. In Britain "**Guides**". **Troop Beverly Hills**.
+**Juliette Gordon Low** started this **organization** in **Savannah**, Georgia, on **March 12, 1912**, with **18** girls. She'd met **Robert Baden-Powell**, who founded the Boy Scouts, and in Britain **members** are called Girl **Guides**. The youngest, in **kindergarten**, are **Daisies**, for the founder's nickname, and then come **Brownies**, **Juniors** and **Cadettes**. The highest honor is the **Gold** Award. The emblem is a **trefoil**, a three-leaf **clover**.
+
+**Cookies** have been sold since **1917**, when a troop in **Muskogee**, Oklahoma, baked some. **Thin Mints**, **Samoas** and **Tagalongs** are the favorites. The motto is "**Be prepared**". **Lou Henry Hoover** was its president. **Shelley Long** led a rich **young** bunch in ***Troop Beverly Hills***.
 
 # Juliette Gordon Low
 about: Founder of the Girl Scouts
 related: The Girl Scouts
 
-"**Daisy**", **1860–1927**, **Savannah**. A grain of **rice** thrown at her **wedding** left her deaf in an ear. Husband **William**, an English cotton heir, wished to leave her. Met **Robert Baden-Powell** in **1911**. Sold her **pearls** for the group. Buried in uniform. On a 2025 quarter. Her birthplace is a museum.
+This woman from **Savannah**, **Georgia**, **1860–1927**, founded the Girl Scouts. Her nickname was "**Daisy**". She lost the hearing in one ear when a grain of **rice** thrown at her **wedding** stuck in it. She lived in Britain with her rich husband, and met **Robert Baden-Powell** in **1911**. She **organized** a **troop** of Girl **Guides** in **Scotland** before **founding** the American group in **1912**. She sold her **pearls** to pay for it, and was buried in her uniform. Her birthplace is a museum that many troops visit to earn a **badge**.
 
 # Habitat for Humanity
 about: Volunteers who build houses
 related: The Peace Corps
 
-**Millard** and **Linda Fuller**, **Americus**, **Georgia**, **1976**. **Jimmy** and **Rosalynn Carter**, since **1984**, a week each year. Families put in "**sweat equity**" and get loans with no **interest**. **ReStores**. **Brad Pitt's** was another, in New Orleans.
+This Christian **organization** uses volunteers to **help** build **decent** **homes** for people with low **incomes**. **Millard** and **Linda Fuller** founded it in **Americus**, **Georgia**, in **1976**. **Jimmy Carter**, who lived nearby, and his wife **Rosalynn** **built** houses with it for a week each year from **1984**. The families put in hours of work, called "**sweat equity**", **helping** on their own and others' houses, and get loans with no **interest**. Its shops for used building goods are called **ReStores**.
 
 # The NAACP
 about: Oldest civil rights group
 related: The ACLU
 
-**National Association for the Advancement of Colored People**. **February 12, 1909**, **Lincoln's** 100th birthday, after riots in **Springfield**, Illinois. **W.E.B. Du Bois**, ***The Crisis***; **Ida B. Wells**; **Mary White Ovington**. **Thurgood Marshall**, ***Brown***, 1954. **Medgar Evers**, killed **1963**; wife **Myrlie** headed it. **Rosa Parks** was a secretary. **Roy Wilkins**; **Walter White**; **Benjamin Hooks**. **Image** Awards; **Spingarn** Medal. **Baltimore**.
+This civil rights **organization** is the oldest in the US. The letters stand for the **National Association for the Advancement of Colored People**. It was **formed** on **February 12, 1909**, Lincoln's 100th birthday, after a **race** riot in **Springfield**, Illinois. **W.E.B. Du Bois** and **Ida B. Wells** had a part in its **founding**, and Du Bois edited its magazine, ***The Crisis***. **Walter White**, **Roy Wilkins** and **Benjamin Hooks** led it.
+
+Its **lawyer** **Thurgood Marshall** won ***Brown v. Board of Education*** in 1954. **Medgar Evers**, its man in Mississippi, was killed in **1963**, and his **widow**, **Myrlie** Evers-**Williams**, became its chairwoman in 1995. **Rosa Parks** was secretary of her branch. It gives the **Image** Awards and the **Spingarn** Medal. Its main office is in **Baltimore**.
 
 # The March of Dimes
 about: Roosevelt's fight against polio
 related: The Red Cross
 
-**1938**, the National Foundation for **Infantile Paralysis**. **Eddie Cantor** made the name, from the newsreel "**March of Time**". **Franklin Roosevelt** had **polio**, so he's on the **dime**, 1946. **Basil O'Connor**. It paid for **Jonas Salk's** vaccine, **1955**. **Poster** children. Then **birth defects** and early births.
+This **charity** was **established** by **Franklin Roosevelt** in **1938**, and was **originally** meant to fight **polio**, which he had. The comedian **Eddie Cantor** made up the name, a play on the newsreel "**The March of Time**", and asked people to mail **coins** to the White House. That's why Roosevelt has been on the **dime** since 1946. The **organization** paid for **Jonas Salk's** vaccine, which was ready in **1955**. Now it **works** to **prevent** **birth defects** and early births. It was the first to use **poster** children.
 
 # Mensa
 about: Club for high IQs
 related: AARP
 
-Top **two** percent. **Oxford**, **1946**, **Roland Berrill** and **Lancelot Ware**. Latin for "**table**", a round one, and in Spanish a **stupid** woman. A **constellation**. **Geena Davis**, **Isaac Asimov**, who was a vice president. **Lisa Simpson**. IQ of about **130**.
+To **join** this **organization** you have to **score** in the top **two** percent on an **intelligence** **test**, which is an IQ of about **130**. **Roland Berrill** and **Lancelot Ware** founded it at **Oxford** in **1946**. The name is Latin for "**table**", because the **smarties** who **belong** all sit as equals at a round one. **Isaac Asimov** was a vice president, and **Geena Davis** has been a member. On ***The Simpsons*** **Lisa** joins. It's also a small southern **constellation**, named for Table Mountain.
 
 # AARP
 about: Group for those 50 and over
 related: Mensa
 
-**American Association of Retired Persons**, till **1999**, when letters alone would do. **Ethel Percy Andrus**, a retired **principal**, **1958**, for health **insurance**. **50**, and you needn't retire. Its magazine has the largest circulation in the US. 38 million.
+This **nonprofit** **organization** is for people **50** and **older**, and you're **eligible** to **join** even if you're still working. The letters stood for the **American Association of Retired Persons**, but since **1999** they've stood on their own. **Ethel Percy Andrus**, a retired school principal, founded it in **1958** to help teachers get health **insurance**. With about 38 million **members**, it's a strong voice in Washington on Social Security and Medicare. Its magazine, once ***Modern Maturity***, has the largest circulation in the US.
 
 # The Sierra Club
 about: Conservation group of John Muir
 related: John Muir; The Audubon Society
 
-**San Francisco**, **May 28, 1892**. Lost **Hetch Hetchy**, 1913. Stopped dams in the **Grand Canyon**, 1960s. **David Brower**. **Ansel Adams** was on its board, and shot for its books. **Oakland**.
+**John Muir** was a leader in the **founding** of this **environmental** **organization** in **San Francisco** in **1892**. It takes its name from **California's** great range of **mountains**, and still leads hikes there. It lost its fight to save the **Hetch Hetchy** valley, near Yosemite, from a dam in 1913. In the 1960s, under **David Brower**, it kept dams out of the **Grand Canyon**. The photographer **Ansel Adams** was on its board. It's now based in **Oakland**.
 
 # John Muir
 about: Naturalist of Yosemite
 related: The Sierra Club
 
-**Dunbar**, **Scotland**, **1838–1914**; **Wisconsin**. Nearly blinded by a **file**, 1867, he walked 1,000 miles to the **Gulf**. **Yosemite**; camped with **Theodore Roosevelt**, **1903**. **Sequoias**. **Glacier Bay**, Alaska, a glacier with his name. ***My First Summer in the Sierra***. Dog **Stickeen**. **Woods**, north of San Francisco. On the **California** quarter. The Trail, 211 miles, to **Mount Whitney**. His day is **April 21**.
+This **Scottish**-born naturalist, **1838–1914**, was the main **founder** of the **Sierra Club**, in **1892**. He came from **Dunbar** and grew up on a farm in **Wisconsin**. After nearly losing his sight in a factory accident, in 1867, he walked 1,000 miles to the **Gulf** of Mexico. He fought to protect **Yosemite**, and camped there with **Theodore Roosevelt** in **1903**. He was the first to say that glaciers had shaped the valley. He explored **Glacier Bay**, in Alaska.
+
+His books include ***My First Summer in the Sierra*** and ***Stickeen***, about a dog. Muir **Woods**, a **redwood** **forest** north of San Francisco, is named for him. So is a **wilderness** area, and the trail from Yosemite to **Mount Whitney**. He's on **California's** state quarter.
 
 # The Audubon Society
 about: Bird protection group
 related: The Sierra Club; The World Wildlife Fund
 
-**Massachusetts**, **1896**: **Harriet Hemenway**, against **feathers** on hats. National, **1905**. The **great egret** is its sign. **Christmas** Bird Count, **1900**, **Frank Chapman**. **Migratory Bird** Treaty Act, **1918**. **Corkscrew Swamp**, Florida.
+This **organization** protects birds, and is named for the **ornithologist** and painter **John James** Audubon. **Harriet Hemenway** began the **Massachusetts** one in **1896**, to stop women from wearing **feathers** and whole birds on their hats. It was **instrumental** in getting laws passed that protected **species** such as the **great egret**, its symbol. It **maintains** many wildlife **sanctuaries** and nature **centers**. Its **Christmas** Bird Count has been held since **1900**. It also puts its name on field guides.
 
 # The ACLU
 about: Defenders of the Bill of Rights
 related: The NAACP; Amnesty International
 
-**American Civil Liberties Union**, **1920**, **Roger Baldwin**; **Helen Keller**, **Jane Addams**, **Felix Frankfurter**. **Scopes**, 1925. **Nazis** at **Skokie**, 1977–78. **Ruth Bader Ginsburg** ran its Women's Rights Project. **Dukakis** was a "**card-carrying member**", said **Bush**, 1988; so was ***The American President***.
+The **American Civil Liberties Union** was founded in **1920** to defend the **constitutional** rights and **freedoms** of Americans. **Roger Baldwin** led it, and **Helen Keller**, **Jane Addams** and **Felix Frankfurter** helped to start it. The **organization** was **involved** in the **Scopes** **trial** of 1925. In 1977 it **championed** the right of American Nazis to march in **Skokie**, Illinois, a **case** that cost it many members. **Ruth Bader Ginsburg** ran its Women's Rights Project. In 1988 **George H.W. Bush** attacked **Michael Dukakis** as a "**card-carrying member**".
 
 # The American Kennel Club
 about: Registry of purebred dogs
 related: Mensa
 
-**1884**. Some 200 breeds, seven **groups**: sporting, **hound**, **working**, **terrier**, **toy**, non-sporting, **herding**. The **French bulldog** passed the **Labrador**, **2022**. Papers. ***Gazette***. The **Westminster** club is older.
+This **organization**, **abbreviated** AKC, **maintains** the main US record of **pedigreed** dogs. It was founded in **1884**. Millions of dogs have been **registered** in its **Stud** Book. It recognizes about 200 breeds, in seven groups: sporting, **hound**, **working**, **terrier**, **toy**, non-sporting and **herding**. In 2022 the **French bulldog** passed the **Labrador** as the most popular. The club that holds the show in New York is the **Westminster**.
 
 # The League of Women Voters
 about: Group born of the 19th Amendment
 related: The ACLU
 
-**Carrie Chapman Catt**, **Chicago**, **February 1920**. **Nonpartisan**. Ran the presidential **debates** of **1976**, **1980**, 1984; quit in **1988**, calling them a fraud. **Men** since 1973.
+This **nonpartisan** **organization** was an **outgrowth** of the woman **suffrage** **movement**. **Carrie Chapman Catt** founded it in **1920**, the year the **19th** Amendment was passed, out of the National American Woman Suffrage **Association**. Its aim is to teach voters about the issues, and it doesn't back any **political** party. It **sponsored** the presidential **debates** of **1976**, **1980** and 1984, and quit in **1988** because the campaigns wanted too much control. It's let men join since 1973.
 
 # Alcoholics Anonymous
 about: Twelve-step fellowship
 related: The Salvation Army
 
-**Bill Wilson**, a **stockbroker**, and Dr. **Bob Smith**, **Akron**, **Ohio**, **June 10, 1935**. ***The Big Book***, 1939. **Twelve** steps; a higher **power**. **Serenity** Prayer, **Reinhold Niebuhr**. **Chips**. Wives: **Al-Anon**, **Lois**. **James Woods** and **James Garner**, ***My Name Is Bill W.*** "One day at a time."
+This **organization** helps people to stop drinking. **Bill** Wilson, a stockbroker whose full name was **William**, and Dr. **Bob**, or **Robert**, Smith started it in **Akron**, **Ohio**, on **June 10, 1935**. Each **founder** was known only by a first name and an initial. **Membership** costs nothing. Its program has **twelve** steps, and its main text is called ***The Big Book***. Meetings often use the **Serenity** Prayer, by **Reinhold Niebuhr**, and members get **chips** to mark their time sober. A well-known saying is "one day at a time". **Al-Anon** is for families.
 
 # The Daughters of the American Revolution
 about: Women descended from patriots
 related: The League of Women Voters
 
-**Washington**, **October 11, 1890**. **Caroline Harrison**, first lady, was first president. **1939**: barred **Marian Anderson** from **Constitution Hall**; **Eleanor Roosevelt** quit; she sang at the **Lincoln Memorial**. **Grant Wood's** ***Daughters of Revolution***. **Emily Gilmore**.
+This patriotic **society**, the DAR for **short**, is for women descended from people who helped win independence. It was founded in **Washington** in **1890**, and **Caroline Harrison**, the first lady, was its first president general. In **1939** the **organization** refused to let **Marian Anderson**, a Black singer, perform in its **Constitution Hall**. **Eleanor Roosevelt** resigned, and Anderson sang at the **Lincoln Memorial** instead. **Grant Wood** made fun of members in ***Daughters of Revolution***. **Emily Gilmore** belongs to it on ***Gilmore Girls***.
 
 # Phi Beta Kappa
 about: Oldest Greek-letter society, for scholars
 related: Mensa
 
-**William & Mary**, **December 5, 1776**, **Raleigh Tavern**, **Williamsburg**. A gold **key**. "**Love of learning** is the guide of life". Women, **1875**, **Vermont**. **17** presidents. **Emerson's** "**The American Scholar**", Harvard, **1837**. ***Journal***. **Kris Kristofferson**, **Peyton Manning**.
+This **honor** society for top **college** **students** is the oldest Greek-letter group in America. **Five** students started it as a **fraternity** at **William & Mary**, in **Williamsburg**, on **December 5, 1776**. It later became purely **academic**. Its sign is a gold **key**. The letters stand for Greek words that mean "**Love of learning** is the guide of life", with "**philosophy**" for the first. Women could first **join** in **1875**, at the University of **Vermont**. Seventeen presidents have belonged. **Ralph Waldo Emerson** gave his speech "**The American Scholar**" to its chapter at Harvard in **1837**.

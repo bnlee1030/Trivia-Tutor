@@ -99,6 +99,7 @@ id: taurus-constellation
 about: The Bull
 related: The Pleiades; Orion
 not: Ford
+nolink: Europa
 
 This constellation and sign of the zodiac is the **Bull**. Its **brightest** star, the red **Aldebaran**, is the bull's **eye**. The **Hyades** **cluster** outlines the face, and the **Pleiades** are on the shoulder. The **Crab Nebula** is near the tip of one of its **horns**. In myth it **represents** **Zeus** in the form of the bull that carried off **Europa**. The sign covers **April 20 to May 20**, and people born then are said to be **stubborn**. **Ford** sold a car by this name. Clue writers like **bovine** and **bullish** puns.
 
@@ -240,6 +241,7 @@ This **Soviet** **pilot** was the **first man in space**. On **April 12, 1961**,
 # Alan Shepard
 about: First American in space, golfer on the Moon
 related: golf; John Glenn; Yuri Gagarin
+nolink: Mercury
 
 This **astronaut** was the **first American in space**. On **May 5, 1961**, he made a **suborbital** **flight** of 15 **minutes** in ***Freedom 7***, and came down in the **Atlantic**. That was just 23 days after **Gagarin**. He was one of the original seven **Mercury** astronauts, a **Naval Academy** graduate from **New Hampshire**. An **ear** disease kept him on the ground for years.
 
@@ -315,6 +317,7 @@ The Irish **revolutionary** with the name, **1890–1922**, was called "the **Bi
 # Skylab
 about: First American space station
 related: Mir; the International Space Station
+nolink: Saturn
 
 It was the first **American** space station, **launched** on **May 14, 1973**, two years after the Soviets' ***Salyut***. Three crews of **astronauts** lived on the **craft**, the last for 84 days, and one experiment had **spiders** spin webs there. It was made from part of a **Saturn** rocket. On **July 11, 1979**, it fell out of **orbit** and **broke** **apart**, scattering pieces over **Western Australia**. A town there fined NASA $400 for **littering**.
 

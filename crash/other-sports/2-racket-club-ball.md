@@ -176,6 +176,7 @@ He's designed hundreds of **courses**, among them **Muirfield Village**, in Ohio
 # Tiger Woods
 about: 15 majors
 related: Jack Nicklaus; The Masters; St. Andrews
+nolink: Los Angeles
 
 ## Life
 **Eldrick** Woods was born in **California** on **December 30, 1975**. His father, **Earl**, a Green Beret, nicknamed him for a Vietnamese friend from the war. His mother, **Tida**, is from **Thailand**. At **two** he putted with **Bob Hope** on television. He was the first to win three US **Amateurs** in a row, and he played **golf** for **Stanford**.
@@ -200,6 +201,7 @@ A drink that's half **iced tea** and half **lemonade** has his name. His logo is
 # Bobby Jones
 about: Amateur who won golf's Grand Slam, 1930
 related: The Masters; St. Andrews
+nolink: Grand Slam
 
 This Atlanta **golfer**, **1902–71**, never turned pro; he was a **lawyer**. In **1930** he won the US and British **Opens** and **Amateurs** in one year, golf's first **Grand Slam**. He then **retired** at only **28**, as the **winner** of **13** major **tournaments**. In 1925 he called a stroke on himself that no one else had seen, and it cost him the US Open. His putter was named "**Calamity Jane**". He founded the **Augusta National** **course** and the **Masters**. **St. Andrews** made him an honorary citizen, the first American since **Benjamin Franklin**.
 
@@ -214,6 +216,7 @@ It has Scotland's oldest **university**, where Prince **William** met **Kate**. 
 # a birdie
 about: One under par
 related: an eagle; a bogey
+nolink: Atlantic City
 
 In golf it's a score of **one under par** on a hole. The word was first used about **1903** in **Atlantic City**, from slang in which "**bird**" meant something great. In badminton it's the **shuttlecock**. A little one **told** me a secret.
 
@@ -272,6 +275,7 @@ His manager, **Alex Ferguson**, once kicked a boot that cut his eye. He wore num
 # Mia Hamm
 about: Two-time World Cup winner
 related: Brandi Chastain
+nolink: Alabama
 
 This American **soccer** **player** was once the **leading** **scorer** in **international** play, with **158** goals. She was born in **Selma**, **Alabama**, in 1972; her real first name is Mariel, and the nickname is for a **ballet** teacher of her mother's. She joined the national team at **15**, and won four college titles at **North Carolina**. She won the **Women's** World Cup in **1991** and **1999**, and Olympic golds in 1996 and 2004.
 

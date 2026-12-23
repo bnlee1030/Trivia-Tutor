@@ -28,6 +28,7 @@ The **1936** Summer Games were **held** in this German city, and **Hitler** open
 # Jesse Owens
 about: Four golds at Berlin, 1936
 related: Berlin; Carl Lewis; long jump
+nolink: Alabama
 
 ## Berlin
 This **track** and **field** star won four gold medals at the **1936** **Olympics**, before **Hitler**, in the **100** and **200** meters, the **long jump** and the relay. In the 200 he **outran** **Mack Robinson**, Jackie's older brother. The German jumper **Luz Long** made friends with him. President **Franklin Roosevelt** sent him no word of thanks.
