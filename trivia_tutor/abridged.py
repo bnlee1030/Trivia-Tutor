@@ -1,8 +1,8 @@
-"""Build the Abridged shelf: overviews of TV shows and movies, for answering trivia about things you'll never watch.
+"""Build the Abridged shelf: overviews of TV shows, movies and books, for trivia about things you'll never watch or read.
 
 Everything is written by hand in abridged/ (see abridged/README.md for the formats). In tv/, big shows have a file each and
 a ten-clue quiz in quizzes.json, and the rest are short entries in medium.md and brief/*.md. In film/, every movie is a
-short entry under its year. This turns them into docs/data/abridged/ for the app. Free: no API calls.
+short entry under its year, and in books/ under its shelf. This turns them into docs/data/abridged/ for the app. Free: no API calls.
 """
 
 from __future__ import annotations
@@ -16,7 +16,9 @@ from . import archive
 
 SRC = archive.ROOT / "abridged" / "tv"
 FILMS = archive.ROOT / "abridged" / "film"
+BOOKS = archive.ROOT / "abridged" / "books"
 OUT = archive.ROOT / "docs" / "data" / "abridged"
+OTHER_TITLES = {"In Search of Lost Time": "Remembrance of Things Past"}  # what the crash course calls it
 KINDS = ["Comedy", "Drama", "Cartoons & kids", "Reality & talk", "Miniseries & British"]
 
 
@@ -107,6 +109,50 @@ def film_key(title: str, year: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", re.sub(r"[\u0300-\u036f'’.*\\]", "", plain)).strip("-") + f"-{year}"
 
 
+def load_books() -> list[dict]:
+    """Every book, shelf by shelf, oldest first. A heading reads "# Title | Genre, Place | Author | Year"."""
+    books = []
+    for p in sorted(BOOKS.glob("*.md")):
+        shelf, _, text = p.read_text(encoding="utf-8").removeprefix("## ").partition("\n")
+        mine = []
+        for b in parse_short(text, p.name):
+            m = re.fullmatch(r"(.+?) \| (.+) \| ((?:about )?(\d+)( BC)?)", b["about"])
+            if not m or not b["text"]:
+                raise ValueError(f"{p.name}: {b['title']} needs a genre, an author, a year and some text")
+            genre, by, when, year, bc = m.groups()
+            about = film_about(genre, by).removesuffix(" by unknown")
+            mine.append(b | {"shelf": shelf, "by": "" if by == "unknown" else by, "when": when, "year": -int(year) if bc else int(year),
+                             "about": about, "key": film_key(b["title"], "").strip("-")})
+        books += sorted(mine, key=lambda b: b["year"])
+    return books
+
+
+def plain_title(title: str) -> str:
+    return re.sub("^(the|an|a)-", "", film_key(re.sub(r" \(.*\)$", "", title), "").strip("-"))
+
+
+def book_terms(books: list[dict]) -> dict[str, str]:
+    """Books with a crash course: key -> its page. The page has to name the author too, so a film's page can't match."""
+    p = OUT.parent / "crash" / "find.json"
+    pages = json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
+    out = {}
+    for b in books:
+        if not b["by"]:
+            continue
+        last, mine = last_name(b["by"]), plain_title(OTHER_TITLES.get(b["title"], b["title"]))
+        theirs = [(plain_title(title), id_) for id_, title, about, *_ in pages
+                  if curl(last) in about and not re.search(r"^(Film|Movie|Musical|TV)|\bfilms\b", about)]
+        near = [id_ for t, id_ in theirs if t == mine] or [id_ for t, id_ in theirs if len(t) > 7 and mine.endswith("-" + t)]
+        if near:
+            out[b["key"]] = near[0]
+    return out
+
+
+def last_name(by: str) -> str:
+    """"Ursula K. Le Guin" files under Le Guin."""
+    return re.search(r"(\b(?:[Ll]e|[Dd]u|Van|García) )?\S+$", re.sub(r",? (Jr\.|II|fils)$", "", by)).group(0)
+
+
 def film_terms() -> dict[str, str]:
     """Movies that also have a crash course: title -> its page."""
     p = OUT.parent / "crash" / "find.json"
@@ -141,6 +187,22 @@ def build_films() -> int:
     return len(films)
 
 
+def build_books() -> int:
+    books = load_books()
+    unique(books)
+    terms = book_terms(books)
+    crash = OUT.parent / "crash" / "find.json"
+    people = {row[1]: row[0] for row in json.loads(crash.read_text(encoding="utf-8"))} if crash.exists() else {}
+    written = Counter(b["by"] for b in books if b["by"] not in ("", "Anonymous"))
+    out = [{"title": curl(b["title"]), "when": b["when"], "about": curl(b["about"]), "by": curl(b["by"]), "shelf": curl(b["shelf"]), "key": b["key"]}
+           | lines(b) | ({"term": terms[b["key"]]} if b["key"] in terms else {}) for b in books]
+    authors = [{"name": curl(a), "key": film_key(a, "").strip("-"), "books": n} | ({"term": people[curl(a)]} if curl(a) in people else {})
+               for a, n in sorted(written.items(), key=lambda x: (film_key(last_name(x[0]), ""), x[0]))]
+    unique(authors)
+    (OUT / "books.json").write_text(dump({"shelves": list(dict.fromkeys(b["shelf"] for b in out)), "authors": authors, "books": out}), encoding="utf-8")
+    return len(books)
+
+
 def build() -> dict:
     big, short = load()
     quizzes = json.loads((SRC / "quizzes.json").read_text(encoding="utf-8"))
@@ -158,4 +220,4 @@ def build() -> dict:
     index.sort(key=lambda e: e["key"])
     unique(index)
     (OUT / "index.json").write_text(dump({"kinds": KINDS, "shows": index}), encoding="utf-8")
-    return {"shows": len(index), "in_depth": len(big), "films": build_films()}
+    return {"shows": len(index), "in_depth": len(big), "films": build_films(), "books": build_books()}

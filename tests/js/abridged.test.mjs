@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 globalThis.localStorage ??= { getItem: () => null, setItem() {}, removeItem() {} };
-const { findFilms } = await import("../../docs/js/abridged.js");
+const { findFilms, findBooks } = await import("../../docs/js/abridged.js");
 const { films } = JSON.parse(readFileSync(new URL("../../docs/data/abridged/films.json", import.meta.url)));
 const top = (q) => { const f = findFilms(films, q)[0]; return f && `${f.title} ${f.year}`; };
 
@@ -13,4 +13,12 @@ test("a movie can be found by title, person or line", () => {
   assert.equal(findFilms(films, "1994").every((f) => f.year === 1994), true);
   assert.deepEqual(findFilms(films, "zzyxqua"), []);
   assert.deepEqual(findFilms(films, "a"), []);
+});
+
+test("a book can be found by title, author or character", () => {
+  const { books } = JSON.parse(readFileSync(new URL("../../docs/data/abridged/books.json", import.meta.url)));
+  for (const [q, want] of [["miss havisham", "Great Expectations"], ["emma", "Emma"], ["les miserables", "Les Misérables"], ["call me ishmael", "Moby-Dick"],
+    ["atticus", "To Kill a Mockingbird"], ["uriah heep", "David Copperfield"], ["great gatsby", "The Great Gatsby"]]) assert.equal(findBooks(books, q)[0]?.title, want, q);
+  assert.ok(findBooks(books, "dickens").slice(0, 16).every((b) => b.by === "Charles Dickens"));
+  assert.deepEqual(findBooks(books, "zzyxqua"), []);
 });

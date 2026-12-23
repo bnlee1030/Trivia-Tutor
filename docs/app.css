@@ -219,8 +219,9 @@ form.row { margin-top: 10px; }
 .kinds [aria-pressed="true"] { color: var(--fg); text-decoration: underline; text-decoration-color: var(--gilt); }
 .years { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px 0; }
 .years a { padding: 8px 0; font-size: 19px; color: var(--fg); }
+.years.names { grid-template-columns: 1fr 1fr; gap: 0 12px; } .names a { font-size: 17px; }
 .films > .sub { margin-top: 2px; } .films .pairs { margin-top: 10px; } .films h2 { margin-top: 22px; }
-#film-years h1 { margin-top: 18px; } .btn.after { margin-top: 16px; }
+#film-years h1, #book-browse h1 { margin-top: 18px; } .btn.after { margin-top: 16px; }
 .steps { display: flex; gap: 12px; margin-top: 16px; } .steps .btn { flex: 1 1 0; }
 .letters { display: grid; grid-template-columns: repeat(9, 1fr); margin: 4px 0 12px; }
 .letters button { height: 40px; border-radius: 10px; font-size: 19px; }
