@@ -2,118 +2,128 @@
 about: Gin and dry vermouth
 related: vermouth; onion; a Gibson; a gimlet; Gin
 
-An **olive** or a **lemon** twist. With olive brine it's **dirty**. **James Bond**: "**shaken, not stirred**", with vodka; in ***Casino Royale*** he names one the **Vesper**, after a double agent. **Martinez**, California, claims it. The less vermouth, the **drier**. **Churchill** is said to have just glanced at the bottle. **Dorothy Parker** joked of ending under her host. **H.L. Mencken** called it the only American invention as perfect as the sonnet. Hawkeye of the 4077th had a still. The V-shaped **glass**. **Apple**, **espresso**, **French**.
+This **cocktail** is gin and a little dry **vermouth**, with an **olive** or a **lemon** twist. The less vermouth, the **drier** it is. With some olive brine it's **dirty**, and with an onion it's a **Gibson**. **James Bond** **asks** for his "**shaken, not stirred**", with vodka; some bartenders say that **shaking** spoils the **taste**. In ***Casino Royale*** he names one the **Vesper**, after a woman he loves.
+
+**Winston Churchill** is said to have only glanced at the vermouth bottle. **Dorothy Parker** joked about what happened to her after four. **Jimmy Carter** complained about tax breaks for the "three-martini **lunch**". The town of **Martinez**, California, claims to have invented it. The V-shaped **glass** has its name, and so do many other **drinks**, such as the **espresso** kind.
 
 # vermouth
 about: Wine flavored with herbs
 related: A martini; A Manhattan; A sommelier
 
-From German ***Wermut***, "**wormwood**". **Fortified**. **Sweet**, red, **Italian**; **dry**, white, **French**. **Turin**, **1786**, **Antonio Carpano**. **Martini & Rossi**; **Noilly Prat**; **Cinzano**. In a martini, Manhattan, Rob Roy, **Negroni** and **Americano**.
+This **aromatic** wine is **fortified** and flavored with herbs. The name comes from the German for "**wormwood**", once an **ingredient**. The two main **types** are **sweet**, red and **Italian**, and **dry**, white and **French**. **Antonio Carpano** first sold it in **Turin** in **1786**. **Martini & Rossi**, **Cinzano** and **Noilly Prat** are brands.
+
+The dry kind goes into a martini, which **contains** **less** of it the drier it is. The sweet kind is in the Manhattan, the Rob Roy, the **Negroni** and the **Americano**. In the **cocktail** called a gin and It, it's the "It".
 
 # onion
 id: onion-gibson
 about: What makes a martini a Gibson
 related: a Gibson
 
-A pickled **cocktail** one. **French** kind of soup has cheese on top. Slicing one frees a gas that makes you **cry**.
+A small **pearl** one makes a martini into a **Gibson**; the usual garnish is an **olive**. The **French** kind of soup is topped with bread and melted cheese. Cutting one lets out a gas that makes you **cry**. The satirical newspaper with the name began in Wisconsin.
 
 # a Gibson
 about: Martini with an onion
 related: A martini; onion
 
-Some say for the artist **Charles Dana**, of the **Girls**, at the **Players** club in New York. **Roger Thornhill**, Cary Grant, orders one on the train in ***North by Northwest***. Also a **guitar**, and **Mel**.
+This **cocktail** is a gin martini **garnished** with a small **onion** **instead** of an **olive**. It may be named for the artist **Charles Dana Gibson**, who drew the elegant **Gibson Girls**. **Cary Grant** orders one on the train in ***North by Northwest***. Clues play on other people and things with the name, such as the actor **Mel**, the tennis star **Althea** and the **guitar**.
 
 # lime
 id: lime-cocktail
 about: Citrus of the gimlet
 related: a gimlet; A daiquiri; A margarita
 
-**Rose's** sweetened juice, 1867, was made for British ships.
+A **gimlet** is gin and the sweetened juice of this fruit. **Rose's**, the usual brand, was first made in the 1860s so that British ships could carry it. Sailors drank it to prevent **scurvy**, so the British got the nickname **limeys**. It's also in the margarita, the daiquiri and the mojito.
 
 # a gimlet
 about: Gin and lime juice
 related: lime; Gin
 
-**Raymond Chandler's** Terry Lennox, in ***The Long Goodbye***: half gin, half **Rose's**. Also a small tool that bores **holes**, so "gimlet-**eyed**". Perhaps for a navy surgeon, **Gimlette**.
+All you **need** for this simple **cocktail** is gin and **sweetened** lime juice. In **Raymond Chandler's** ***The Long Goodbye*** a character says that a real one is half gin and half **Rose's**. It may be named for a British navy surgeon, **Thomas Gimlette**. It's also a small tool that bores **holes**, so a sharp look is "gimlet-**eyed**".
 
 # A Manhattan
 about: Whiskey, sweet vermouth and bitters
 related: bitters; a Rob Roy; vermouth; Whiskey
 
-**Rye** or bourbon, with a **cherry**. Legend puts it at the **Manhattan Club**, **1874**, at a party by **Jennie Jerome**, Churchill's mother, who was really in England having him. Two parts to one. The **chowder** is red with tomatoes. The island is the smallest **borough**; the **Project** built the bomb; **Peter Minuit** bought it for 60 guilders; **Woody Allen's** film, 1979. A **Bronx** and a **Brooklyn** are drinks too.
+This **cocktail** is **rye** or bourbon **whiskey**, sweet **vermouth** and bitters, with a **cherry**. A story says that it was **created** in **1874** at the **Manhattan Club**, at a party given by **Jennie Jerome**, but she was in England that year having **Winston Churchill**. With Scotch it's a **Rob Roy**. The **Bronx** and the **Brooklyn** are drinks, too.
+
+The **clam** chowder with the name is red, because it has **tomatoes**. The island is New York City's smallest **borough**, and **Peter Minuit** **paid** goods worth 60 guilders for it in 1626. **Woody Allen** made the film in 1979.
 
 # bitters
 about: Aromatic drops in cocktails
 related: A Manhattan; An old-fashioned
 
-**Angostura**, from a doctor in **Bolívar's** army, **Johann Siegert**, **1824**, in **Venezuela**, now made in **Trinidad**; the paper label is too **big**. **Gentian** root. **Peychaud's**, New Orleans, in the **Sazerac**. **Campari** and **Aperol** are Italian ones to drink. Once sold as medicine.
+A **dash** of this **ingredient**, alcohol **flavored** with herbs and roots, gives a cocktail more **taste**. **Angostura** was created by a doctor in **Simón Bolívar's** army, in **Venezuela**, in **1824**, and is now made in **Trinidad**. Its paper label is too **big** for the bottle. **Peychaud's**, from **New Orleans**, goes in a **Sazerac**. You need them for a Manhattan, an old-fashioned and a **champagne** cocktail. **Campari** and **Aperol** are Italian ones that you can drink on their own. They were once sold as medicine.
 
 # a Rob Roy
 about: A Manhattan with Scotch
 related: A Manhattan; Scotch
 
-Made at the **Waldorf-Astoria**, **1894**, for an operetta by **Reginald De Koven**. The man was **Robert MacGregor**, **1671–1734**, "**Red** Robert", a **Highland** cattleman turned **outlaw** against the Duke of **Montrose**; the "Scottish **Robin Hood**". **Sir Walter Scott's** novel, **1817**, with **Bailie Nicol Jarvie**; **Wordsworth** wrote a poem at his grave. **Liam Neeson** played him in **1995**, with **Jessica Lange** and **Tim Roth**. Buried at **Balquhidder**.
+This **cocktail** is a Manhattan made with **Scotch**: whisky, **sweet** **vermouth** and **bitters**. It was first mixed at New York's **Waldorf-Astoria** in **1894**, for an operetta of the same name.
+
+The real man, **Robert MacGregor**, **1671–1734**, belonged to a **Highland** **clan**. He was a cattle dealer who became an **outlaw** after he fell out with the Duke of **Montrose**, and is called the Scottish **Robin Hood**. He had red hair, and Roy means "red". He took the **Jacobite** side in 1715. **Sir Walter Scott** wrote a novel about him in **1817**, and **Liam Neeson** played him in the **1995** film.
 
 # An old-fashioned
 about: Whiskey, sugar and bitters
 related: bitters; Bourbon
 
-**Orange** and a cherry. Its short **glass** has the name. **Pendennis Club**, **Louisville**. **Don Draper's** drink on ***Mad Men***. **Wisconsin** makes it with brandy.
+This classic **cocktail** is whiskey with **sugar** and **bitters**, and a slice of **orange** or a cherry. The short, wide **glass** it's served in has the same name. The **Pendennis Club**, in **Louisville**, claims to have invented it. It's **Don Draper's** drink on ***Mad Men***. People in **Wisconsin** make it with brandy.
 
 # A screwdriver
 about: Vodka and orange juice
 related: orange juice; Vodka; a Harvey Wallbanger
 
-Oilmen in **Iran** are said to have stirred it with the **tool**. The tool comes as **Phillips** head or flat. **Doctor Who's** is **sonic**.
+This **drink** has only two **ingredients**, vodka and **orange juice**. The story is that American oilmen in the Middle East stirred it with the **tool**. Add **Galliano** and it's a **Harvey Wallbanger**. The tool may have a flat or a **Phillips** head, and **Doctor Who's** is **sonic**.
 
 # orange juice
 about: Mixer in a screwdriver and mimosa
 related: A screwdriver; A mimosa
 
-**Florida**; **Tropicana**. **Frozen** kind came in the 1940s. In ***Trading Places*** two villains try to corner its market.
+**Vodka** and this make a screwdriver, **champagne** and this a **mimosa**, and it's also in a **tequila** **sunrise**. **Florida** is known for it. In ***Trading Places*** two rich villains try to corner the market in the **frozen** kind. It gives you **vitamin C**. **Anita Bryant** did ads for it.
 
 # Galliano
 about: Yellow liqueur in a tall bottle
 related: a Harvey Wallbanger
 
-**Italy**, **1896**, **vanilla** and anise. Named for a hero of the first war in **Ethiopia**. **John** is a designer.
+This yellow Italian liqueur comes in a very **tall** bottle, and is **flavored** with **vanilla** and anise. It's been made since **1896**, and is named for an Italian hero of the war in **Ethiopia**. You use it in a **Harvey Wallbanger** and a **Golden Cadillac**. **John** Galliano is a fashion designer.
 
 # a Harvey Wallbanger
 about: Screwdriver with Galliano
 related: Galliano; A screwdriver
 
-Supposedly for a **surfer** who lost a contest, drank these and bumped into walls. A **1970s** ad campaign.
+This drink of the **1970s** is a **screwdriver**, **vodka** and orange juice, with **Galliano** on top. The story is that a California **surfer** drank several after losing a contest and kept bumping into the walls. It was really spread by an ad campaign.
 
 # A Bloody Mary
 id: bloody-mary-drinks
 about: Vodka and tomato juice
 related: tomato juice; Vodka
 
-**Worcestershire**, **Tabasco**, **celery** salt and a celery stalk. **Fernand Petiot**, **Harry's New York Bar**, **Paris**, 1920s, then the **King Cole** Bar, **St. Regis**, where it was the **Red Snapper**. A **brunch** and hangover drink. With clam juice, Canada's **Caesar**; without vodka, a **Virgin**. **Mary I** of England, **Henry VIII** and **Catherine of Aragon's** daughter, burned some 300 **Protestants** and wed **Philip II**. In ***South Pacific***, she sings of **Bali Ha'i**. Say her name in a **mirror** three times.
+This **cocktail** is vodka and **tomato juice** with **spices**, **Worcestershire** sauce and **Tabasco**, and a stalk of **celery**. People drink it at **brunch** and for a hangover. **Fernand Petiot** said that he made it at **Harry's New York Bar** in **Paris** in the 1920s, and he later worked at the **St. Regis** in New York. Without the vodka it's a **Virgin** one. Canada's **Caesar** adds clam juice.
+
+It was the **nickname** of **Mary I**, queen of England from 1553 to 1558 and a daughter of **Henry VIII** and **Catherine of Aragon**. She had about 300 **Protestants** burned, and clues call her "**sanguine**". In ***South Pacific*** the character with the name sings "**Bali Ha'i**". Children dare each other to say the name three times in a **mirror**.
 
 # tomato juice
 about: Mixer in a Bloody Mary
 related: A Bloody Mary
 
-**Ohio's** state drink. **V8** has eight vegetables. Popular on **planes**, where it tastes better. Folk cure for **skunk** spray.
+It's what you mix with vodka for a **Bloody Mary**. It's **Ohio's** state drink. **V8** mixes it with the juice of seven other vegetables. Many people order it on **planes**, since it tastes better up there. A bath in it is a folk cure for **skunk** spray, but it doesn't really work.
 
 # A Cosmopolitan
 about: Pink drink of Sex and the City
 related: cranberry juice; triple sec; Vodka
 
-**Vodka**, **triple sec**, **cranberry**, **lime**. **Carrie Bradshaw's** order. **Toby Cecchini**, New York, 1988. The word means "**worldly**". The magazine, 1886, was remade by **Helen Gurley Brown** in **1965**.
+This pink **cocktail** **consists** of **vodka**, an **orange**-**flavored** **liqueur**, **cranberry** juice and **lime**. It's **Carrie Bradshaw's** drink on ***Sex and the City***. The word means "**worldly**". The magazine with the name dates from 1886, and its **editor** **Helen Gurley Brown** remade it for single women in **1965**.
 
 # cranberry juice
 about: Mixer in a Cosmo and a Cape Codder
 related: A Cosmopolitan
 
-**Cape Codder**: vodka and it. Add **grapefruit** for a **Sea Breeze**, **pineapple** for a Bay Breeze. **Ocean Spray**, a **co-op**. **Massachusetts** and **Wisconsin**, in **bogs**. A home cure for **bladder** infections.
+This **refreshing** red **fruit** **drink** gives a Cosmopolitan its **color**. With vodka it's a **Cape Codder**, and with grapefruit as well a **Sea Breeze**. It's also in a **Scarlett** O'Hara. The berries grow in **bogs** in **Massachusetts** and **Wisconsin**. **Ocean Spray** is a **co-op** owned by the growers. Many drink it to prevent **bladder** infections.
 
 # A Moscow mule
 about: Vodka and ginger beer in copper
 related: copper; Vodka
 
-**1941**, the **Cock 'n' Bull**, **Los Angeles**: one man couldn't sell his **ginger beer**, another his **Smirnoff**. **Lime**. The "**kick**".
+This **alliterative** **cocktail** is vodka, **ginger beer** and lime **juice**, **traditionally** served in a **copper** mug. It **gets** its name from its "**kick**". It was **created** in **1941** at a **Los Angeles** bar, the **Cock 'n' Bull**, by a man who couldn't sell his ginger beer and one who couldn't sell his **Smirnoff**.
 
 # copper
 id: copper-mug
@@ -121,50 +131,50 @@ about: Metal of the mule's mug
 related: A Moscow mule
 namesake: yes
 
-Element **29**, **Cu**, from **Cyprus**. It keeps the drink cold. Whisky **stills** are made of it. With tin, **bronze**; with zinc, **brass**.
+A **Moscow mule** is served in a mug made of this metal, which keeps it cold. Whisky **stills** are made of it, too. Its symbol is **Cu**, for its Latin name, from the island of **Cyprus**. With tin it makes **bronze**, and with zinc **brass**.
 
 # A White Russian
 about: Vodka, Kahlúa and cream
 related: a Black Russian; Kahlúa
 
-**The Dude's** drink, his "**Caucasian**", in ***The Big Lebowski***, **1998**, **Jeff Bridges**. Also the **anti-Bolsheviks** of the civil war, 1917–22, under **Kolchak** and **Denikin**. **Belarus** means it.
+This **cocktail** is vodka, **Kahlúa**, or another **coffee** liqueur, and cream or **milk**. **The Dude**, played by **Jeff Bridges**, drinks it all through ***The Big Lebowski***, **1998**, and calls it a "**Caucasian**". Without the cream it's a **Black** Russian. The name was also used for those who fought the **Bolsheviks** in the civil war of 1917–22. The country of **Belarus** has a name that means nearly the same.
 
 # a Black Russian
 about: Vodka and Kahlúa
 related: A White Russian; Kahlúa
 
-**Hotel Metropole**, **Brussels**, **1949**, for US ambassador **Perle Mesta**, the "hostess with the mostes'". No **cream**.
+Pour vodka and **Kahlúa** over ice and **you'll** have this **colorful** **cocktail**. Add cream and you **change** it to a White one. A barman in **Brussels** made it in **1949** for the American hostess and ambassador **Perle Mesta**. It's black for the coffee, and Russian for the vodka.
 
 # A margarita
 about: Tequila, triple sec and lime
 related: salt; triple sec; Tequila
 
-**Salt** on the rim. Spanish for "**daisy**". **Frozen**: **Mariano Martinez**, **Dallas**, **1971**, made a machine from a **soft-serve** one, now in the **Smithsonian**. **Jimmy Buffett's** "-ville", 1977, where he looks for a lost shaker. **Cadillac**, with Grand Marnier. **February 22**. **Bulgakov's** novel has the **Master**. An Italian **pizza**, for a queen, ends in **-herita**.
+This **cocktail** is tequila, **triple sec** and **lime** **juice**, in a **glass** **rimmed** with **salt**. The name is Spanish for "**daisy**". With Grand Marnier it's a **Cadillac** one. In **1971** **Mariano Martinez**, of **Dallas**, made the first **frozen** kind by machine, and the machine is in the **Smithsonian**. **Jimmy Buffett's** "**Margaritaville**", of 1977, mentions a lost **shaker of salt**, and gave its name to his restaurants. **Bulgakov's** novel is ***The Master and Margarita***.
 
 # salt
 id: salt-margarita
 about: Rim of a margarita
 related: A margarita
 
-A **salty dog** is gin or vodka, **grapefruit** and it; without, a **greyhound**. **Kosher** kind is coarse.
+It goes on the **rim** of a margarita glass. Gin or vodka with **grapefruit** juice and a rim of this is a **salty dog**; without it the drink is a **greyhound**. The **kosher** kind has large, coarse grains. **Lot's** wife was turned into a pillar of it.
 
 # A Tequila Sunrise
 about: Tequila, orange juice and grenadine
 related: grenadine; Tequila
 
-The red **syrup** sinks to make the colors. The **Eagles'** song, **1973**, on ***Desperado***. The film, **1988**, **Mel Gibson**, **Michelle Pfeiffer**, **Kurt Russell**. The **Rolling Stones** drank it on their **1972** tour, from the **Trident**, **Sausalito**. First made at the **Arizona Biltmore** with cassis.
+This **cocktail** is tequila, made from **fermented** and distilled **agave**, with **orange juice** and **grenadine**. The red syrup sinks and makes it look like the sky at dawn. The **Eagles'** song of **1973** begins with the words "It's **another**". The **Rolling Stones** drank it on their **1972** tour of America. **Mel Gibson**, **Michelle Pfeiffer** and **Kurt Russell** starred in the film of **1988**.
 
 # grenadine
 about: Red pomegranate syrup
 related: A Tequila Sunrise
 
-French ***grenade***, "**pomegranate**". In a **Shirley Temple**, with ginger ale, and a **Roy Rogers**, with cola. The **Grenadines** are islands with **St. Vincent**.
+This **sweet** red syrup is traditionally made from **pomegranates**, and the name comes from the French for that fruit. It gives a **tequila sunrise** its colors, and puts the **pink** in a pink lady **cocktail**. It's in a **Shirley Temple**, with ginger ale, and in a **Roy Rogers**, with cola. The **Grenadines** are Caribbean islands south of **St. Vincent**.
 
 # A daiquiri
 about: Rum, lime and sugar from Cuba
 related: Cuba; lime; Rum
 
-A **beach** and iron mine near **Santiago**; an American engineer, **Jennings Cox**, **1898**. US troops landed there. **Hemingway** at **El Floridita**, Havana, a double with **grapefruit** and no sugar. **JFK's** favorite. **Frozen**, **strawberry**, **banana**.
+This **Cuban** **cocktail** is rum, **lime** **juice** and sugar, **shaken** with ice or **often** frozen. It's named for a **beach** and an iron mine near **Santiago**. **Jennings Cox**, an American engineer there, is said to have made the first, about **1898**. **Ernest Hemingway** drank doubles at **El Floridita**, in Havana, without sugar. It was a favorite **drink** of **John F. Kennedy's**. **Strawberry** and **banana** ones are popular.
 
 # Cuba
 id: cuba-daiquiri
@@ -172,39 +182,39 @@ about: Birthplace of the daiquiri and mojito
 related: A daiquiri; a mojito; Rum
 namesake: yes
 
-**Bacardi** left after **Castro** took over its plants in 1960. **Havana Club**. A **Cuba Libre** is rum and Coke.
+The **daiquiri** and the **mojito** were born on this island. The **Bacardi** family left after **Fidel Castro** took over its business in 1960, and now makes rum in Puerto Rico. **Havana Club** is the brand made there today. A **Cuba Libre**, or "free Cuba", is rum and Coke with lime.
 
 # a mojito
 about: Rum, lime and muddled mint
 related: mint; Cuba; Rum
 
-**Havana**, **La Bodeguita del Medio**; a line about it there is signed by **Hemingway**. **Muddle** means crush. **Soda** water. Perhaps from African ***mojo***, a little spell. **Pierce Brosnan's** Bond drinks one with **Halle Berry**.
+This **Cuban** **cocktail** is rum, lime, **sugar**, soda water and **mint** **leaves** that have been **muddled**, or gently crushed. **La Bodeguita del Medio**, a bar in **Havana**, is famous for it, and has a line on its wall said to be by **Hemingway**. The name may come from an African word for a little **spell**. **Pierce Brosnan's** Bond has one in ***Die Another Day***.
 
 # mint
 id: mint-drinks
 about: Leaves in a mojito and julep
 related: a mojito; A mint julep
 
-**Crème de menthe** makes a **grasshopper**, with cream and crème de cacao, and a stinger. **Peppermint** and **spearmint**. **Persephone** turned the nymph **Minthe** into it.
+The leaves of this herb go into a mojito and a **julep**. Green **crème de menthe** goes into a **grasshopper**, with cream, and into a stinger. **Peppermint** and **spearmint** are kinds of it. In Greek myth **Persephone** turned the nymph **Minthe** into the plant. It's also a place that makes **coins**.
 
 # A mai tai
 about: Tahitian-named rum drink
 related: Rum; Curaçao
 
-"**Good**" in Tahitian. **Trader Vic** Bergeron, **Oakland**, **1944**. His rival **Don the Beachcomber** claimed it too. **Orgeat**, almond syrup, and orange curaçao. **Tiki** bars.
+This **tropical** **cocktail** with the **rhyming** name is rum, lime, orange curaçao and an almond syrup called **orgeat**. **Trader Vic** Bergeron said that he made it up in **Oakland**, California, in **1944**, and that a friend from **Tahiti** cried that it was "out of this world", the best. **Don the Beachcomber** claimed it, too. You drink it in **tiki** bars.
 
 # A piña colada
 about: Rum, coconut and pineapple
 related: pineapple; Puerto Rico; Rum
 
-"**Strained pineapple**". **San Juan**, the **Caribe Hilton**, **1954**, **Ramón Marrero**. National drink since **1978**. **Coco López**. **Rupert Holmes's** "Escape", **1979**: he answers a personal ad and finds his own **lady**. Getting caught in the **rain**.
+This **cocktail** is rum, **coconut** cream and pineapple juice. The name is **Spanish** for "**strained pineapple**". **Ramón Marrero** is said to have created it in **San Juan** in **1954**, at the **Caribe Hilton**, and it's the national drink of **Puerto** **Rico**. In **Rupert Holmes's** hit "Escape", of **1979**, a man answers a personal ad from a woman who likes these and getting caught in the **rain**, and finds that she's his own **lady**.
 
 # pineapple
 id: pineapple-colada
 about: Fruit of the piña colada
 related: A piña colada
 
-French **ananas**. **Columbus** met it on **Guadeloupe**. A sign of **welcome**. **James Dole**, **Hawaii**. An enzyme, **bromelain**, eats at your tongue.
+This tropical fruit goes into a piña colada. In French it's **ananas**, so **crème d'ananas** is a liqueur made from it, not from **bananas**. **Columbus** met it on **Guadeloupe** in 1493. It's an old sign of **welcome**. **James Dole** made **Hawaii** famous for it. An enzyme in it is used to make meat tender.
 
 # Puerto Rico
 id: puerto-rico-rum
@@ -213,81 +223,87 @@ related: A piña colada; Rum
 namesake: yes
 
 ## Island
-A US **commonwealth** since **1952**. Spanish for "**rich port**"; at first the island was **San Juan** and the port had the rich name. **Columbus** landed in **1493**. **Ponce de León** was the first governor. US since the war of **1898**; citizens since **1917**, the **Jones** Act. No vote for president, and one **nonvoting** member of Congress, the **resident commissioner**.
+This **Caribbean** **territory** has been a US **commonwealth** since **1952**. The name is Spanish for "**rich port**"; at first the island was called San Juan, and the names got switched. **Columbus** landed in **1493**, and **Ponce de León** was the first governor. The US took it from Spain in **1898**. Its people have been citizens since **1917**, but they have no vote for president, and only a **nonvoting** member in Congress.
 ## Places
-**El Morro**, a fort; **El Yunque**, the only tropical **rain forest** in the US national forests; **Vieques**, once a navy range; **Arecibo**, a radio dish that fell in **2020**. The **coquí** frog. The **Taíno** name **Borinquen**.
+The capital is **San Juan**, with a fort called **El Morro**. **El Yunque** is a tropical **rain forest**. The great radio dish at **Arecibo** fell in **2020**. **Bacardi** has the world's largest rum distillery there. A tiny frog, the **coquí**, is its symbol. The **Taíno** name for the island was **Borinquen**.
 ## People and events
-**Roberto Clemente**; **Rita Moreno**; **Bad Bunny**; **Ricky Martin**; **Sonia Sotomayor's** parents; **Tito**. **Luis Muñoz Marín**, first elected governor. Nationalists fired at **Truman**, 1950, and in the House, 1954. Hurricane **Maria**, **2017**. **Bacardi** in **Cataño** is the largest rum distillery.
+**Roberto Clemente**, **Rita Moreno**, **Ricky Martin** and **Bad Bunny** were born there. **Luis Muñoz Marín** was the first elected governor. In 1950 two nationalists tried to kill **Truman**. Hurricane **Maria** hit it hard in **2017**.
 ## Clues to expect
-- Lin-Manuel Miranda took Hamilton there in 2019 | Puerto Rico
+- Its cocktail of coconut and pineapple | the piña colada
+- This justice's parents came from there | Sonia Sotomayor
+- Lin-Manuel Miranda took this show there in 2019 | *Hamilton*
 - Its strait to the Dominican Republic | the Mona Passage
 
 # A mint julep
 about: Bourbon, sugar and mint
 related: Kentucky Derby; mint; Bourbon
 
-**Crushed** ice in a **silver** or pewter cup. Drink of the **Derby** since **1938**; some 120,000 sold in a weekend. ***Goldfinger*** serves **Bond** one. Persian ***gulab***, "**rosewater**". **Henry Clay** brought it to the **Willard** in Washington. **Daisy** and Tom quarrel over them at the **Plaza** in ***The Great Gatsby***.
+This **Southern** drink is **bourbon** with sugar, **crushed** ice and mint, an **aromatic** **herb**, and is **traditionally** served in a **silver** cup. You'd sip one on the **veranda**. It's been the official drink of the **Kentucky Derby** since **1938**, and about 120,000 are sold there in a weekend. **Henry Clay** is said to have brought it to the **Willard** Hotel in Washington. **Goldfinger** serves **James Bond** one, and **Daisy** offers to make them in ***The Great Gatsby***. The name goes back to the Persian for "**rosewater**".
 
 # Kentucky Derby
 id: kentucky-derby-drinks
 about: Run for the Roses
 related: A mint julep; Kentucky
 
-**Louisville**, **Churchill Downs**, first Saturday in **May**, since **1875**; **Aristides** won. **1¼** miles, "the most exciting **two minutes** in sports". First of the **Triple Crown**. **Secretariat**, **1973**, 1:59.40, still the record. **Three**-year-olds. **Roses** for the winner; "**My Old Kentucky Home**", **Stephen Foster**. Fancy **hats**. Fillies: **Regret**, 1915, **Genuine Risk**, 1980, **Winning Colors**, 1988. **Mage**; **Rich Strike**, 80–1, 2022. **Eddie Arcaro** and **Bill Hartack** won five each. **Hunter S. Thompson** called it decadent and depraved, **1970**. Founder **Meriwether Lewis Clark Jr.** **Twin spires**.
+This **horse** **race** is run at **Churchill Downs**, in **Louisville**, on the first Saturday in **May**, and has been since **1875**. It's called the "**Run for the Roses**", and "the most exciting **two minutes** in sports". It's **1¼** miles, for **three**-year-olds, and is the first leg of the **Triple Crown**. **Secretariat** set the record in **1973**. The crowd wears fancy **hats**, drinks **mint juleps** and sings **Stephen Foster's** "**My Old Kentucky Home**".
+
+The **jockeys** **Eddie Arcaro** and **Bill Hartack** each won five. **Diane** **Crump** was the first woman to **ride** in it, in 1970. The fillies **Regret**, **Genuine Risk** and **Winning Colors** have won the **event**. **Rich Strike** won at 80–1 in 2022. **Hunter S. Thompson** wrote in **1970** that it was "decadent and depraved".
 
 # A Tom Collins
 about: Gin, lemon, sugar and soda
 related: Gin
 
-A tall **glass** has the name. In the **hoax** of **1874** people were told a man of that name was slandering them in the next bar. With whiskey, a **John**. **Phil**, **Joan**, **Judy** and **Michael** share the last name.
+This **cool** **drink** is gin, **lemon** **juice**, sugar and club soda, with an **orange** **slice** and a **cherry**. The tall **glass** it's served in is called a Collins. In the **hoax** of **1874** people were told that a man with the name was in the next bar saying bad things about them. If it's made with whiskey it's a **John** Collins. The singer **Phil** and the astronaut **Michael** share the last name.
 
 # A Singapore Sling
 about: Pink gin drink from Raffles
 related: Gin; Benedictine
 
-The **Long Bar**, **Raffles** Hotel; **Ngiam Tong Boon**, about **1915**. **Cherry** brandy, pineapple, Benedictine. Peanut shells go on the **floor**. **Hunter S. Thompson** had it with mescal on the side. The **tiger** under the billiard room, 1902.
+This **alliterative** pink **cocktail** is gin, **cherry** brandy, **lemon** or lime **juice** and Benedictine. **Ngiam Tong Boon** **created** it about **1915** at the **Long Bar** of the **Raffles** Hotel, in the city at the tip of the **Malay** Peninsula. Guests there still throw peanut shells on the **floor**. **Hunter S. Thompson** drinks them in ***Fear and Loathing in Las Vegas***.
 
 # A sidecar
 about: Cognac, orange liqueur and lemon
 related: Cognac; Cointreau
 
-**Paris**, the First World War, for an officer driven to the bar in a **motorcycle's**. **Sugar** rim. **Gromit** rides in one.
+This **cocktail** is cognac or other **brandy**, an orange liqueur such as **Cointreau** or **triple** sec, and **lemon** **juice**, often with **sugar** on the rim. It's named for the motorcycle **attachment**. The story is that an officer in **Paris** during the First World War was driven to his favorite bar in one. **Gromit** rides in one beside Wallace.
 
 # A mimosa
 about: Champagne and orange juice
 related: orange juice; champagne
 
-**Brunch**. Named for a yellow **flower**. **Ritz**, Paris, 1925. In London, a **Buck's Fizz**, 1921. The plant folds its leaves when **touched**.
+This **cocktail** is **champagne** and **orange juice**, a **drink** for **early** in the day, at **brunch**. It's named for a yellow **flower**. The **Ritz** in Paris is often given the credit, in 1925. London's **Buck's Fizz** is almost the same. Another plant with the name, the sensitive plant, folds its leaves when **touched**.
 
 # champagne
 about: Sparkling wine of northeast France
 related: Dom Pérignon; A mimosa; A Bellini
 
 ## Making
-Only from the region round **Reims** and **Épernay**, on **chalk**. **Chardonnay**, **Pinot Noir** and **Pinot Meunier**. A second fermentation in the **bottle** makes the **bubbles**; bottles are **riddled**, or turned, and the yeast is **disgorged**. ***Brut*** is dry; ***doux***, sweet. ***Blanc de blancs*** is all white grapes. Spain's is **cava**, Italy's **prosecco** and **Asti**, Germany's **Sekt**.
+This **bubbly** wine comes only from the region around **Reims** and **Épernay**, in northeast **France**, where the soil is **chalk**. The grapes are **Chardonnay**, **Pinot Noir** and **Pinot Meunier**. A second fermentation in the **bottle** makes the **bubbles**. The bottles are turned, or **riddled**, and the yeast is taken out. The **grades** run from ***brut***, dry, to ***doux***, sweet. ***Blanc de blancs*** is made only from white grapes. Spain has **cava**, Italy **prosecco** and **Asti**, and Germany **Sekt**.
 ## Bottles
-**Magnum**, two; **jeroboam**, four; **Methuselah**, eight; **Nebuchadnezzar**, 20. A **flute** or a **coupe**, falsely said to be shaped on **Marie Antoinette**. The **widow**, **Veuve Clicquot**; **Moët & Chandon**; **Bollinger**, Bond's; **Cristal**, for **Alexander II**; **Taittinger**; **Krug**.
+A **magnum** **equals** two bottles, a **jeroboam** four, a **Methuselah** eight and a **Nebuchadnezzar** 20. You drink it from a tall **flute** or a wide **coupe**, which legend says was shaped on **Marie Antoinette**. **Veuve Clicquot** is named for a **widow**. **Moët & Chandon** makes **Dom** **Pérignon**. **Bollinger** is James Bond's, and **Cristal** was made for **Tsar Alexander II**.
 ## Culture
-Breaks on a new **ship**. Winners **spray** it, since **Dan Gurney**, Le Mans, 1967. **Lawrence Welk's** music. **Oasis** had its supernova. **Attila** was stopped near there, 451, at **Châlons**.
+A bottle is broken on a new **ship**. Race drivers **spray** it, a custom **Dan Gurney** began at Le Mans in 1967. **Lawrence Welk** played "champagne music".
 ## Clues to expect
-- "Come quickly, I am tasting the stars!" is put in his mouth | Dom Pérignon
-- Cut off the top with a saber | sabrage
+- Monk said to have cried that he was tasting the stars | Dom Pérignon
+- Opening the bottle with a sword | sabrage
+- With orange juice, it's this | a mimosa
+- With peach, a similar Italian wine makes this | a Bellini
 
 # A Bellini
 about: Prosecco and white peach
 related: peach; champagne
 
-**Harry's Bar**, **Venice**, **1948**, **Giuseppe Cipriani**; for the painter **Giovanni**, whose pinks it recalled. He also made **carpaccio**. The composer **Vincenzo** wrote ***Norma***.
+This **cocktail** is white peach **puree** or **nectar** with prosecco, a **sparkling** **wine**. **Giuseppe Cipriani** created it at **Harry's Bar**, in **Venice**, in the 1940s. He named it for the Venetian painter **Giovanni Bellini**, because its color was like the pink in his pictures. He also named **carpaccio**, thin raw beef, for a painter. The composer **Vincenzo Bellini** wrote the opera ***Norma***.
 
 # peach
 id: peach-drinks
 about: Fruit of the Bellini and Fuzzy Navel
 related: A Bellini
 
-**Schnapps** and orange juice make a **Fuzzy Navel**, 1980s; add vodka, and it's hairy. **Sex on the Beach** has it as well. **Southern Comfort**.
+The puree of the white kind of this fruit goes into a **Bellini**. **Schnapps** with this **flavor** puts the "fuzz" in a **Fuzzy Navel**, with orange juice. It's also in **Sex on the Beach**. **Georgia** is the state nicknamed for it, though **South Carolina** and California grow more. **Roald Dahl** wrote about **James** and a giant one.
 
 # Irish coffee
 about: Whiskey, coffee, sugar and cream
 related: Whiskey; coffee
 
-**Joe Sheridan**, **Foynes**, County **Limerick**, a **flying boat** port, 1940s, for cold passengers. **Buena Vista** Cafe, **San Francisco**, **1952**. The **cream** floats.
+This **Gaelic** **drink** is hot coffee with Irish **whiskey**, such as **Jameson**, and sugar, **topped** with **cream**. **Joe Sheridan** made it in the 1940s at **Foynes**, in County **Limerick**, for cold passengers off the **flying boats**. The **Buena Vista** Cafe, in **San Francisco**, brought it to America in **1952**, and still sells about 2,000 a day.
