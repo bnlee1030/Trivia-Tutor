@@ -1,19 +1,24 @@
-"""Build the Abridged shelf: overviews of TV shows, for answering trivia about things you'll never watch.
+"""Build the Abridged shelf: overviews of TV shows, movies and books, for trivia about things you'll never watch or read.
 
-Everything is written by hand in abridged/tv/ (see abridged/README.md for the formats). Big shows have a file each and
-a ten-clue quiz in quizzes.json. The rest are short entries in medium.md and brief/*.md. This turns them into
-docs/data/abridged/ for the app. Free: no API calls.
+Everything is written by hand in abridged/ (see abridged/README.md for the formats). In tv/, big shows have a file each and
+a ten-clue quiz in quizzes.json, and the rest are short entries in medium.md and brief/*.md. In film/, every movie is a
+short entry under its year, and in books/ under its shelf. This turns them into docs/data/abridged/ for the app. Free: no API calls.
 """
 
 from __future__ import annotations
 
 import json
 import re
+import unicodedata
+from collections import Counter
 
 from . import archive
 
 SRC = archive.ROOT / "abridged" / "tv"
+FILMS = archive.ROOT / "abridged" / "film"
+BOOKS = archive.ROOT / "abridged" / "books"
 OUT = archive.ROOT / "docs" / "data" / "abridged"
+OTHER_TITLES = {"In Search of Lost Time": "Remembrance of Things Past"}  # what the crash course calls it
 KINDS = ["Comedy", "Drama", "Cartoons & kids", "Reality & talk", "Miniseries & British"]
 
 
@@ -78,16 +83,132 @@ def load() -> tuple[list[dict], list[dict]]:
     return big, short
 
 
+def load_films() -> list[dict]:
+    films = []
+    for p in sorted(FILMS.glob("*.md")):
+        for part in re.split(r"^## ", p.read_text(encoding="utf-8"), flags=re.M)[1:]:
+            year, _, text = part.partition("\n")
+            for f in parse_short(text, f"{p.name} {year}"):
+                genre, _, director = f["about"].partition(" | ")
+                if not director:
+                    raise ValueError(f"{p.name}: {f['title']} ({year}) needs a genre and a director")
+                films.append(f | {"year": int(year), "about": film_about(genre, director), "key": film_key(f["title"], year)})
+    return films
+
+
+def film_about(genre: str, director: str) -> str:
+    """"Drama, French" and "Jean Renoir" become "French drama by Jean Renoir"."""
+    kind_, _, place = genre.partition(", ")
+    if place:
+        kind_ = f"{place} {kind_ if kind_[:7] in ('Western', 'Christm') else kind_[0].lower() + kind_[1:]}"
+    return f"{kind_[0].upper()}{kind_[1:]} by {director}"
+
+
+def film_key(title: str, year: str) -> str:
+    plain = unicodedata.normalize("NFD", title.lower().replace("&", " and "))
+    return re.sub(r"[^a-z0-9]+", "-", re.sub(r"[\u0300-\u036f'’.*\\]", "", plain)).strip("-") + f"-{year}"
+
+
+def load_books() -> list[dict]:
+    """Every book, shelf by shelf, oldest first. A heading reads "# Title | Genre, Place | Author | Year"."""
+    books = []
+    for p in sorted(BOOKS.glob("*.md")):
+        shelf, _, text = p.read_text(encoding="utf-8").removeprefix("## ").partition("\n")
+        mine = []
+        for b in parse_short(text, p.name):
+            m = re.fullmatch(r"(.+?) \| (.+) \| ((?:about )?(\d+)( BC)?)", b["about"])
+            if not m or not b["text"]:
+                raise ValueError(f"{p.name}: {b['title']} needs a genre, an author, a year and some text")
+            genre, by, when, year, bc = m.groups()
+            about = film_about(genre, by).removesuffix(" by unknown")
+            mine.append(b | {"shelf": shelf, "by": "" if by == "unknown" else by, "when": when, "year": -int(year) if bc else int(year),
+                             "about": about, "key": film_key(b["title"], "").strip("-")})
+        books += sorted(mine, key=lambda b: b["year"])
+    return books
+
+
+def plain_title(title: str) -> str:
+    return re.sub("^(the|an|a)-", "", film_key(re.sub(r" \(.*\)$", "", title), "").strip("-"))
+
+
+def book_terms(books: list[dict]) -> dict[str, str]:
+    """Books with a crash course: key -> its page. The page has to name the author too, so a film's page can't match."""
+    p = OUT.parent / "crash" / "find.json"
+    pages = json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
+    out = {}
+    for b in books:
+        if not b["by"]:
+            continue
+        last, mine = last_name(b["by"]), plain_title(OTHER_TITLES.get(b["title"], b["title"]))
+        theirs = [(plain_title(title), id_) for id_, title, about, *_ in pages
+                  if curl(last) in about and not re.search(r"^(Film|Movie|Musical|TV)|\bfilms\b", about)]
+        near = [id_ for t, id_ in theirs if t == mine] or [id_ for t, id_ in theirs if len(t) > 7 and mine.endswith("-" + t)]
+        if near:
+            out[b["key"]] = near[0]
+    return out
+
+
+def last_name(by: str) -> str:
+    """"Ursula K. Le Guin" files under Le Guin."""
+    return re.search(r"(\b(?:[Ll]e|[Dd]u|Van|García) )?\S+$", re.sub(r",? (Jr\.|II|fils)$", "", by)).group(0)
+
+
+def film_terms() -> dict[str, str]:
+    """Movies that also have a crash course: title -> its page."""
+    p = OUT.parent / "crash" / "find.json"
+    pages = json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
+    return {sort_key(title): id_ for id_, title, about, *_ in pages if re.search(r"\b(film|movie)\b", about)}
+
+
+def lines(e: dict) -> dict:
+    return {
+        "text": [curl(p) for p in e["text"]],
+        "cast": [[curl(c[0]), curl(", ".join(c[1:]))] for c in e["cast"]],
+        "clues": [[curl(x) for x in c] for c in e["clues"]],
+    }
+
+
+def dump(x) -> str:
+    return json.dumps(x, ensure_ascii=False, separators=(",", ":")) + "\n"
+
+
+def unique(entries: list[dict]) -> None:
+    keys = Counter(e["key"] for e in entries)
+    if twice := [k for k, n in keys.items() if n > 1]:
+        raise ValueError(f"Written up twice: {', '.join(sorted(twice))}")
+
+
+def build_films() -> int:
+    terms = film_terms()
+    films = [{"title": curl(f["title"]), "year": f["year"], "about": curl(f["about"]), "key": f["key"]} | lines(f)
+             | ({"term": terms[sort_key(f["title"])]} if sort_key(f["title"]) in terms else {}) for f in load_films()]
+    unique(films)
+    (OUT / "films.json").write_text(dump({"films": films}), encoding="utf-8")
+    return len(films)
+
+
+def build_books() -> int:
+    books = load_books()
+    unique(books)
+    terms = book_terms(books)
+    crash = OUT.parent / "crash" / "find.json"
+    people = {row[1]: row[0] for row in json.loads(crash.read_text(encoding="utf-8"))} if crash.exists() else {}
+    written = Counter(b["by"] for b in books if b["by"] not in ("", "Anonymous"))
+    out = [{"title": curl(b["title"]), "when": b["when"], "about": curl(b["about"]), "by": curl(b["by"]), "shelf": curl(b["shelf"]), "key": b["key"]}
+           | lines(b) | ({"term": terms[b["key"]]} if b["key"] in terms else {}) for b in books]
+    authors = [{"name": curl(a), "key": film_key(a, "").strip("-"), "books": n} | ({"term": people[curl(a)]} if curl(a) in people else {})
+               for a, n in sorted(written.items(), key=lambda x: (film_key(last_name(x[0]), ""), x[0]))]
+    unique(authors)
+    (OUT / "books.json").write_text(dump({"shelves": list(dict.fromkeys(b["shelf"] for b in out)), "authors": authors, "books": out}), encoding="utf-8")
+    return len(books)
+
+
 def build() -> dict:
     big, short = load()
     quizzes = json.loads((SRC / "quizzes.json").read_text(encoding="utf-8"))
     index = [{
         "title": curl(e["title"]), "about": curl(e["about"]), "kind": kind(e["about"], e["file"]), "key": sort_key(e["title"]),
-        "text": [curl(p) for p in e["text"]],
-        "cast": [[curl(c[0]), curl(", ".join(c[1:]))] for c in e["cast"]],
-        "clues": [[curl(x) for x in c] for c in e["clues"]],
-    } for e in short]
-    dump = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":")) + "\n"
+    } | lines(e) for e in short]
     (OUT / "shows").mkdir(parents=True, exist_ok=True)
     for s in big:
         extra = quizzes[s["id"]]
@@ -97,8 +218,6 @@ def build() -> dict:
         page = {k: curl(s[k]) for k in ("title", "about", "quick", "deep")} | {"id": s["id"]} | extra
         (OUT / "shows" / f"{s['id']}.json").write_text(dump(page), encoding="utf-8")
     index.sort(key=lambda e: e["key"])
-    keys = [e["key"] for e in index]
-    if twice := {k for k in keys if keys.count(k) > 1}:
-        raise ValueError(f"Written up twice: {', '.join(sorted(twice))}")
+    unique(index)
     (OUT / "index.json").write_text(dump({"kinds": KINDS, "shows": index}), encoding="utf-8")
-    return {"shows": len(index), "in_depth": len(big)}
+    return {"shows": len(index), "in_depth": len(big), "films": build_films(), "books": build_books()}

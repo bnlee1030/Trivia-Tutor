@@ -15,6 +15,46 @@ def test_the_app_data_matches_the_text():
     assert not {s["id"] for s in big} & {s["key"] for s in index if "id" not in s}
 
 
+def test_the_movie_data_matches_the_text():
+    films = json.loads((abridged.OUT / "films.json").read_text(encoding="utf-8"))["films"]
+    assert [f["key"] for f in films] == [f["key"] for f in abridged.load_films()]
+    assert len({f["key"] for f in films}) == len(films)
+    per_year = abridged.Counter(f["year"] for f in films)
+    assert [y for y in range(1930, 2027) if not 20 <= per_year[y] <= 30] == []
+    assert all(f["text"] and " by " in f["about"] for f in films)
+
+
+def test_movie_headings():
+    assert abridged.film_about("Drama, French", "Jean Renoir") == "French drama by Jean Renoir"
+    assert abridged.film_about("Western, Italian", "Sergio Leone") == "Italian Western by Sergio Leone"
+    assert abridged.film_key("Amélie", "2001") == "amelie-2001"
+    assert abridged.film_key("Ocean's Eleven", "1960") == "oceans-eleven-1960"
+
+
+def test_the_book_data_matches_the_text():
+    data = json.loads((abridged.OUT / "books.json").read_text(encoding="utf-8"))
+    books = data["books"]
+    assert [b["key"] for b in books] == [b["key"] for b in abridged.load_books()]
+    assert {b["shelf"] for b in books} == set(data["shelves"])
+    assert all(b["text"] and (b["by"] in b["about"]) for b in books)
+    assert sum(a["books"] for a in data["authors"]) == sum(b["by"] not in ("", "Anonymous") for b in books)
+
+
+def test_books_link_to_the_right_crash_course():
+    terms = abridged.book_terms(abridged.load_books())
+    assert terms["great-expectations"] == "great-expectations"
+    assert terms["the-invisible-man"] != terms["invisible-man"]  # Wells and Ellison
+    pages = {r[0]: r[2] for r in json.loads((abridged.OUT.parent / "crash" / "find.json").read_text(encoding="utf-8"))}
+    assert not [k for k, id_ in terms.items() if re.match(r"(Film|Movie|Musical|TV)", pages[id_])]
+
+
+def test_book_headings():
+    assert abridged.last_name("Ursula K. Le Guin") == "Le Guin"
+    assert abridged.last_name("Émile Zola") == "Zola"
+    assert abridged.last_name("Horatio Alger Jr.") == "Alger"
+    assert abridged.last_name("Homer") == "Homer"
+
+
 def test_every_big_show_has_a_quiz_and_a_spine():
     look = (abridged.archive.ROOT / "docs/js/look.js").read_text(encoding="utf-8")
     for s in abridged.load()[0]:

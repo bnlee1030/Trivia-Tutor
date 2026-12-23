@@ -7,7 +7,6 @@ const ICONS = {
   "pop": "<path d=\"M12 7v11M12 10C10 5 6 4 3 5c0 4 2 7 9 7M12 10c2-5 6-6 9-5 0 4-2 7-9 7M12 12c-4 0-6 2-6 6 3 1 5-1 6-4M12 12c4 0 6 2 6 6-3 1-5-1-6-4M12 7l-2-3M12 7l2-3\"/>",
   "practice": "<path d=\"M4 9h13v11H4zM7 9V6h13v11h-3M7 13h7M7 16h5\"/>",
   "jeopardy": "<path d=\"M4 9l8-5 8 5zM6 9v8M10 9v8M14 9v8M18 9v8M4 20h16M5 17h14\"/>",
-  "listen": "<path d=\"M4 16v-3a8 8 0 0 1 16 0v3\"/><rect x=\"3\" y=\"14\" width=\"4.500\" height=\"6.500\" rx=\"1.500\"/><rect x=\"16.500\" y=\"14\" width=\"4.500\" height=\"6.500\" rx=\"1.500\"/>",
 };
 const line = (paths, size, width) => `<svg aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round">${paths}</svg>`;
 export const icon = (name, size = 24, width = 1.3) => line(ICONS[name] || "", size, width);

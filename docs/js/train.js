@@ -3,7 +3,6 @@ import { $, $$, esc, fmtDate, fmtNum, getJSON, md, pathToHash, toast } from "./u
 import * as srs from "./srs.js";
 import * as decks from "./decks.js";
 import * as trainer from "./trainer.js";
-import { loadEpisodes } from "./listen.js";
 import { openTagSheet } from "./learn.js";
 import { searchBox } from "./crash.js";
 import { BOOKS, areaColor, areaSpine, candle, icon, moth, quizAt, quizTop, sprig } from "./look.js";
@@ -34,7 +33,7 @@ const lessonRow = (l) => `
 // ------------------------------------------------------------------ Today
 
 export async function todayView() {
-  const [index, topics, eps] = await Promise.all([trainer.lessonIndex(), topicStats(), loadEpisodes().catch(() => [])]);
+  const [index, topics] = await Promise.all([trainer.lessonIndex(), topicStats()]);
   const due = decks.allDueCards().length;
   const day = srs.dayCounts();
   const ranked = trainer.rankLessons(index.lessons);
@@ -43,7 +42,6 @@ export async function todayView() {
   const read = index.lessons.filter((l) => srs.lessonState(l.id)).length;
   const streak = srs.streak();
   const acc = trainer.accuracy(topics.map((t) => t.id));
-  const ep = eps[0];
 
   const reviewed = day.review || 0;
   const tile = (cls, href, title, sub, art = "") => `<a class="tile ${cls}" href="${href}">${art}<span class="tile-text"><b>${title}</b><small>${sub}</small></span></a>`;
@@ -56,8 +54,7 @@ export async function todayView() {
     <div class="tiles today">
       ${tile("next ox", lessonHref(next.id), esc(next.title), day.lesson ? `Up next. You’ve read ${readToday.length === 1 ? "one" : readToday.length || "one"} today` : `Your next lesson, ${next.minutes} min`, sprig())}
       ${tile("mixed sg", quizHref("mixed"), "Mixed quiz", day.quiz ? "Done. Play again" : "10 real clues", `<img src="art/bust.webp" alt="">`)}
-      ${tile("bk", due ? "#/review/all" : "#/practice", "Review", due ? `${due} card${due === 1 ? "" : "s"} due` : reviewed ? "All caught up" : "Nothing due", icon("practice", 30, 1.1))}
-      ${tile("si", "#/listen", "Podcast", ep ? esc(ep.title) : "The daily drill", icon("listen", 30, 1.1))}
+      ${tile("tall bk", due ? "#/review/all" : "#/practice", "Review", due ? `${due} card${due === 1 ? "" : "s"} due` : reviewed ? "All caught up" : "Nothing due", icon("practice", 30, 1.1))}
       ${tile("night tp", "#/play/night", "Pop culture trivia night", day.pop ? "Done today. Play again" : "Five quick rounds of bar trivia", `<img src="art/moths.webp" alt="">`)}
     </div>
     <h2>Lessons to do next</h2>
@@ -106,7 +103,7 @@ export async function learnView(sort = "subjects") {
       <div class="list">
         <a class="item" href="#/learn/asked"><b>All ${lessons.length} lessons, most asked first</b><small>Together they teach the answers to ${pct(index.covered / index.clues)} of ${fmtNum(index.clues)} past clues</small></a>
         <a class="item" href="#/study"><b>What Jeopardy! asks</b><small>All ${topics.length} topics ranked, trigger words, category names and top answers</small></a>
-        <a class="item" href="#/explore"><b>Explore anything</b><small>Drill down into any topic, with notes and podcasts on request</small></a>
+        <a class="item" href="#/explore"><b>Explore anything</b><small>Drill down into any topic, with notes on request</small></a>
       </div>
     </div>`;
 }

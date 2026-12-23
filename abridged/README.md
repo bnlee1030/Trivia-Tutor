@@ -1,7 +1,9 @@
 # Abridged
 
 Overviews of shows, films, books and stage works, for answering trivia about things you'll never watch or read.
-One file per title, in a folder per category (`tv/` so far; `film/`, `books/` and `stage/` would follow the same format).
+There is a folder per category: `tv/`, `film/` and `books/` so far. `stage/` would follow the same formats.
+
+Big shows get a file each, in the format below. Other shows, all movies and all books use the compact format further down.
 
 ## Format
 
@@ -42,3 +44,44 @@ Recent shows (2025 and 2026) go stale quickly, so check their dates and awards a
 
 `tv/quizzes.json` holds each big show's ten quiz clues, the coverage note and how often the show has been the answer.
 After any edit, run `trivia-tutor abridged` to rebuild `docs/data/abridged/` for the app. A new big show also needs a spine: add it to `SHOWS` in `docs/js/look.js` and put `show-<id>.webp` in `docs/art/`.
+
+## Movies
+
+`film/` has a file per decade, with the 20 to 30 most important films of each year from 1930 and a few from the silent era. All are short.
+
+```
+## 1994
+# Title | Genre | Director
+One to three sentences: the plot, the hook, the famous line and any big Oscars, with **likely answers** in bold.
+@ Character = Actor; Another character = Another actor, who won an Oscar
+- clue | answer
+```
+
+- Put the most important films of a year first.
+- For films from outside the U.S., add the place to the genre: `Drama, French`.
+- Two films can share a title if the years differ.
+- The year is the first release, so an Oscar can belong to the next year. "The Hurt Locker" is under 2008, for example.
+
+The films were chosen by how often they come up in the clue archive, their Oscars, and how many people saw them.
+Directors and cast lists were checked against data from [TMDB](https://www.themoviedb.org/). This product uses the TMDB data but is not endorsed or certified by TMDB.
+The plots, quotes and award notes were written from memory for films up to 2025, so fix any that look wrong.
+
+## Books
+
+`books/` has a file per shelf. The first line, `## Shelf name`, is what the app shows, and the files' order is the shelves' order.
+
+```
+# Title | Genre, Place | Author | Year
+One to four short sentences: the plot with its ending, the setting, the famous line, with **likely answers** in bold.
+@ Character = who they are; Another character = who they are
+- clue | answer
+```
+
+- Books sort by year on their shelf, so the order within a file doesn't matter. The year can be `about 750 BC`.
+- The place is for books from outside the shelf's country. Leave it out where the shelf already says it.
+- Write `unknown` for the author of an anonymous old book.
+- A book links to its crash course when a page has the same title and names the author. If the course uses another title, add it to `OTHER_TITLES` in `trivia_tutor/abridged.py`.
+
+The books were chosen by how often they come up in the clue archive, plus well-known recent ones and prize winners.
+Most titles and authors were checked against a public Goodreads dataset, and years against the crash courses where there is one.
+The plots, characters and quotes were written from memory, so fix any that look wrong.
