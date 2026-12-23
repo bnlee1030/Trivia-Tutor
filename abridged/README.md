@@ -1,9 +1,9 @@
 # Abridged
 
 Overviews of shows, films, books and stage works, for answering trivia about things you'll never watch or read.
-There is a folder per category: `tv/`, `film/` and `books/` so far. `stage/` would follow the same formats.
+There is a folder per category: `tv/`, `film/`, `books/` and `stage/`.
 
-Big shows get a file each, in the format below. Other shows, all movies and all books use the compact format further down.
+Big shows get a file each, in the format below. Other shows, all movies, all books and all stage works use the compact format further down.
 
 ## Format
 
@@ -85,3 +85,21 @@ One to four short sentences: the plot with its ending, the setting, the famous l
 The books were chosen by how often they come up in the clue archive, plus well-known recent ones and prize winners.
 Most titles and authors were checked against a public Goodreads dataset, and years against the crash courses where there is one.
 The plots, characters and quotes were written from memory, so fix any that look wrong.
+
+## Stage
+
+`stage/` has plays, musicals, operas and ballets. It works just like `books/`, with a file per shelf and the same headings:
+
+```
+# Title | Genre, Place | Playwright, composer or team | Year
+```
+
+- The year is the first staging anywhere, so it can be earlier than Broadway's.
+- Two works can share a title if the years differ, such as the play, the opera and the ballet of "Romeo and Juliet".
+- Joint credits are split, so each person gets a page: `Jule Styne and Stephen Sondheim`. Pairs known as one name, such as Rodgers and Hammerstein, stay together. They're listed in `TEAMS` in `trivia_tutor/abridged.py`.
+- Write `various songwriters` for a show made of many people's hits.
+- Put the big songs in the text, in bold and quotes, and use `@` for characters or the actors who made the parts famous.
+- A work links to its crash course when a page has the same title and says it's a play, musical, opera or ballet. For other pages, add the title to `STAGE_PAGES`. People are matched by full name, with exceptions in `NAME_PAGES`.
+
+The works were chosen by how often they come up in the clue archive, plus Pulitzer and Tony winners and recent hits.
+The text was written from memory. Years and credits were compared with the archive's clues where a clue gives them, so fix any that look wrong.

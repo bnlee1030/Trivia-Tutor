@@ -22,3 +22,10 @@ test("a book can be found by title, author or character", () => {
   assert.ok(findBooks(books, "dickens").slice(0, 16).every((b) => b.by === "Charles Dickens"));
   assert.deepEqual(findBooks(books, "zzyxqua"), []);
 });
+
+test("a stage work can be found by title, song or character", () => {
+  const { books } = JSON.parse(readFileSync(new URL("../../docs/data/abridged/stage.json", import.meta.url)));
+  for (const [q, want] of [["hamlet", "Hamlet"], ["blanche dubois", "A Streetcar Named Desire"], ["defying gravity", "Wicked"], ["la boheme", "La Bohème"], ["nessun dorma", "Turandot"],
+    ["sugar plum", "The Nutcracker"], ["willy loman", "Death of a Salesman"]]) assert.equal(findBooks(books, q)[0]?.title, want, q);
+  assert.ok(findBooks(books, "sondheim").slice(0, 14).every((b) => b.by.includes("Stephen Sondheim")));
+});

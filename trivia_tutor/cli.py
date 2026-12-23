@@ -21,7 +21,7 @@ The archive and study guide:
     trivia-tutor archive search cassowary
     trivia-tutor pop                            # rebuild the Pop tab's questions after editing pop/*.md (free)
     trivia-tutor crash                          # rebuild the crash course pages after editing crash/ (free)
-    trivia-tutor abridged                       # rebuild the TV, movie and book overviews after editing abridged/ (free)
+    trivia-tutor abridged                       # rebuild the TV, movie, book and stage overviews after editing abridged/ (free)
     trivia-tutor feed                           # rebuild feed.xml from episodes.json
 """
 
@@ -260,7 +260,7 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("feed", help="rebuild feed.xml from docs/episodes.json")
 
     sub.add_parser("crash", help="rebuild the crash course pages from crash/")
-    sub.add_parser("abridged", help="rebuild the Abridged TV, movie and book overviews from abridged/")
+    sub.add_parser("abridged", help="rebuild the Abridged TV, movie, book and stage overviews from abridged/")
     sub.add_parser("pop", help="rebuild the Pop tab's questions from pop/*.md")
 
     args = p.parse_args(argv)

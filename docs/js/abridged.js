@@ -1,6 +1,6 @@
-// Abridged: overviews of TV shows, movies and books, for trivia about things you'll never watch or read. Lives inside the Learn tab.
+// Abridged: overviews of TV shows, movies, books and stage works, for trivia about things you'll never watch or read. Lives inside the Learn tab.
 // Nineteen shows have a full overview and a quiz; the rest are short entries, and so is every movie, listed by year,
-// and every book, listed by shelf and by author. Text comes from abridged/ in the repo.
+// and every book and stage work, listed by shelf and by author. Text comes from abridged/ in the repo.
 import { $, $$, esc, fmtNum, getJSON } from "./util.js";
 import * as srs from "./srs.js";
 import { SHOWS, candle, showIcon, showSpine } from "./look.js";
@@ -44,7 +44,7 @@ const minutes = (t) => Math.max(1, Math.round(t.replace(/[*#|]/g, " ").split(/\s
 // ------------------------------------------------------------------ the shelf
 
 export async function shelfView() {
-  const [{ shows }, { films }, { books }] = await Promise.all([index(), filmIndex(), bookIndex()]);
+  const [{ shows }, { films }, { books }, { books: works }] = await Promise.all([index(), filmIndex(), libIndex("books"), libIndex("stage")]);
   const byId = Object.fromEntries(shows.filter((s) => s.id).map((s) => [s.id, s]));
   const big = SHOWS.filter((s) => byId[s.id]);
   const pile = (name) => big.filter((s) => s.shelf === name).map((s) => showSpine(s, plain(byId[s.id].title), showHref(s))).join("");
@@ -53,6 +53,7 @@ export async function shelfView() {
     <a class="find" href="#/shows">Find any of ${fmtNum(shows.length)} TV shows</a>
     <a class="card big-link" href="#/films"><b>Movies, year by year</b><span>${fmtNum(films.length)} short entries: the 20 to 30 films that matter most from each year since 1930, and some silents. Search by title, actor or character.</span></a>
     <a class="card big-link" href="#/books"><b>Books, by era and author</b><span>${fmtNum(books.length)} short entries: the plot, the characters, the first line. Know a character but not the book? Search the name.</span></a>
+    <a class="card big-link" href="#/stage"><b>Plays, musicals, opera and ballet</b><span>${fmtNum(works.length)} short entries, from the Greeks to Broadway now: the plot, the characters, the famous songs and lines.</span></a>
     <h2>TV shows</h2>
     <p class="lede">For shows you’ll never watch. These ${big.length} come up so often that each gets a full overview and a quiz. The number on the spine is how often it’s been the answer.</p>
     <div class="bookcase piles">
@@ -200,14 +201,27 @@ export async function filmView(key) {
     <a class="btn wide after" href="#/films/${f.year}">More from ${f.year}</a>`;
 }
 
-// ------------------------------------------------------------------ books
+// ------------------------------------------------------------------ books, and stage works
 
-let booksP = null;
-const bookIndex = () => (booksP ??= getJSON("data/abridged/books.json").catch((e) => { booksP = null; throw e; }));
-const bookHref = (b) => `#/book/${enc(b.key)}`;
-const authorHref = (a) => `#/books/by/${enc(a.key)}`;
-const bookItems = (list) => list.map((b) => `<a class="item" href="${bookHref(b)}"><b>${esc(plain(b.title))}</b><small>${esc(b.about)}, ${esc(b.when)}</small></a>`).join("");
-let bookQ = ""; // kept while you look at a book and come back
+// Both are lists of entries on shelves, so they share these pages. `lib` is "books" or "stage", which is also the address.
+const LIBS = {
+  books: {
+    title: "Books", one: "book", many: "books", entry: "book", by: "By author", ask: "A book, an author or a character",
+    intro: "For books you’ll never read: the plot with the ending, who’s who, and what clues tend to ask.",
+  },
+  stage: {
+    title: "On stage", one: "work", many: "works", entry: "work", by: "By writer or composer", ask: "A title, a writer, a song or a character",
+    intro: "Plays, musicals, operas and ballets you’ll never see: the plot with the ending, who’s who, the famous songs, and what clues tend to ask.",
+  },
+};
+const libP = {};
+const libIndex = (lib) => (libP[lib] ??= getJSON(`data/abridged/${lib}.json`).catch((e) => { libP[lib] = null; throw e; }));
+const count = (lib, n) => `${fmtNum(n)} ${n === 1 ? LIBS[lib].one : LIBS[lib].many}`;
+const bookHref = (lib, b) => `#/${LIBS[lib].entry}/${enc(b.key)}`;
+const authorHref = (lib, a) => `#/${lib}/by/${enc(a.key)}`;
+const wrote = (a, b) => (b.who ? b.who.includes(a.name) : b.by === a.name);
+const bookItems = (lib, list) => list.map((b) => `<a class="item" href="${bookHref(lib, b)}"><b>${esc(plain(b.title))}</b><small>${esc(b.about)}, ${esc(b.when)}</small></a>`).join("");
+const bookQ = { books: "", stage: "" }; // kept while you look at an entry and come back
 
 /** Title matches first, then the author's books, then who's in it: a character's name, then any mention. */
 export function findBooks(books, q) {
@@ -222,78 +236,77 @@ export function findBooks(books, q) {
   return books.filter((b) => hay(b).includes(want)).map((b) => [rank(b), b]).sort((a, b) => a[0] - b[0]).map((x) => x[1]);
 }
 
-export async function booksView() {
-  const { books, shelves, authors } = await bookIndex();
-  const count = (s) => books.filter((b) => b.shelf === s).length;
+export async function libView(lib) {
+  const { books, shelves, authors } = await libIndex(lib);
+  const L = LIBS[lib];
   return `
     <div class="crumbs row between"><span><a href="#/abridged">Abridged</a></span><span id="book-count"></span></div>
-    <input id="book-q" type="search" class="filter" placeholder="A book, an author or a character" aria-label="Find a book" autocomplete="off" value="${esc(bookQ)}">
+    <input id="book-q" type="search" class="filter" placeholder="${L.ask}" aria-label="Find a ${L.one}" autocomplete="off" value="${esc(bookQ[lib])}">
     <div class="list" id="book-hits" hidden></div>
     <div id="book-browse">
-      <h1>Books</h1>
-      <p class="muted">For books you’ll never read: the plot with the ending, who’s who, and what clues tend to ask.</p>
+      <h1>${L.title}</h1>
+      <p class="muted">${L.intro}</p>
       <h2>By shelf</h2>
-      <div class="list">${shelves.map((s, i) => `<a class="item" href="#/books/${i + 1}"><b>${esc(s)}</b><small>${count(s)} books</small></a>`).join("")}</div>
-      <h2>By author</h2>
-      <p class="muted">Everyone with two or more books here. Search for the rest.</p>
-      <div class="years names">${authors.filter((a) => a.books > 1).map((a) => `<a href="${authorHref(a)}">${esc(a.name)}</a>`).join("")}</div>
+      <div class="list">${shelves.map((s, i) => `<a class="item" href="#/${lib}/${i + 1}"><b>${esc(s)}</b><small>${count(lib, books.filter((b) => b.shelf === s).length)}</small></a>`).join("")}</div>
+      <h2>${L.by}</h2>
+      <p class="muted">Everyone with two or more ${L.many} here. Search for the rest.</p>
+      <div class="years names">${authors.filter((a) => a.books > 1).map((a) => `<a href="${authorHref(lib, a)}">${esc(a.name)}</a>`).join("")}</div>
     </div>`;
 }
 
-export async function booksMount() {
-  const { books } = await bookIndex();
+export async function libMount(lib) {
+  const { books } = await libIndex(lib);
   const MOST = 100;
   const draw = () => {
-    const searching = bookQ.trim().length > 1;
-    const found = findBooks(books, bookQ);
+    const searching = bookQ[lib].trim().length > 1;
+    const found = findBooks(books, bookQ[lib]);
     $("#book-browse").hidden = searching;
     $("#book-hits").hidden = !searching;
-    $("#book-count").textContent = searching ? `${fmtNum(found.length)} book${found.length === 1 ? "" : "s"}` : "";
-    $("#book-hits").innerHTML = bookItems(found.slice(0, MOST))
+    $("#book-count").textContent = searching ? count(lib, found.length) : "";
+    $("#book-hits").innerHTML = bookItems(lib, found.slice(0, MOST))
       + (found.length > MOST ? `<p class="none">The first ${MOST} are shown. Type more to narrow it down.</p>` : "")
       || `<p class="none">No entry mentions that. Check the spelling, or try a last name.</p>`;
   };
-  $("#book-q").addEventListener("input", (e) => { bookQ = e.target.value; draw(); });
+  $("#book-q").addEventListener("input", (e) => { bookQ[lib] = e.target.value; draw(); });
   draw();
 }
 
-export async function bookShelfView(n) {
-  const { books, shelves } = await bookIndex();
+export async function libShelfView(lib, n) {
+  const { books, shelves } = await libIndex(lib);
   const mine = books.filter((b) => b.shelf === shelves[n - 1]);
   if (!mine.length) throw new Error("There's no such shelf.");
-  const step = (i, name) => (shelves[i - 1] ? `<a class="btn" href="#/books/${i}">${name}</a>` : "");
+  const step = (i, name) => (shelves[i - 1] ? `<a class="btn" href="#/${lib}/${i}">${name}</a>` : "");
   return `
-    <div class="crumbs row between"><span><a href="#/books">Books</a></span><span>${mine.length} books</span></div>
+    <div class="crumbs row between"><span><a href="#/${lib}">${LIBS[lib].title}</a></span><span>${count(lib, mine.length)}</span></div>
     <h1>${esc(shelves[n - 1])}</h1><p class="muted">Oldest first</p>
-    <div class="list">${bookItems(mine)}</div>
+    <div class="list">${bookItems(lib, mine)}</div>
     <div class="steps">${step(+n - 1, "Shelf before")}${step(+n + 1, "Next shelf")}</div>`;
 }
 
 const bookClues = (b) => `<div class="pairs even">${b.clues.map((c) => row(...c)).join("")}</div>`;
 
-export async function authorView(key) {
-  const { books, authors } = await bookIndex();
+export async function libAuthorView(lib, key) {
+  const { books, authors } = await libIndex(lib);
   const a = authors.find((x) => x.key === key);
-  if (!a) throw new Error("That author doesn't have a book here yet.");
-  const mine = books.filter((b) => b.by === a.name);
+  if (!a) throw new Error("That name isn't here yet.");
+  const mine = books.filter((b) => wrote(a, b));
   return `
-    <div class="crumbs row between"><span><a href="#/books">Books</a></span><span>${mine.length} book${mine.length === 1 ? "" : "s"}</span></div>
+    <div class="crumbs row between"><span><a href="#/${lib}">${LIBS[lib].title}</a></span><span>${count(lib, mine.length)}</span></div>
     <article class="paper"><div class="overview films">
       <h1>${esc(a.name)}</h1>
-      ${a.term ? `<p><a href="#/term/${enc(a.term)}">Crash course on the author</a></p>` : ""}
-      ${mine.map((b) => `<h2>${inline(b.title)}</h2><p class="sub">${esc(b.about.replace(` by ${b.by}`, ""))}, ${esc(b.when)}</p>${facts(b)}${b.clues.length ? bookClues(b) : ""}${course(b)}`).join("")}
+      ${a.term ? `<p><a href="#/term/${enc(a.term)}">Crash course on ${esc(a.name)}</a></p>` : ""}
+      ${mine.map((b) => `<h2>${inline(b.title)}</h2><p class="sub">${esc(b.who ? b.about : b.about.replace(` by ${b.by}`, ""))}, ${esc(b.when)}</p>${facts(b)}${b.clues.length ? bookClues(b) : ""}${course(b)}`).join("")}
     </div></article>`;
 }
 
-export async function bookView(key) {
-  const { books, shelves, authors } = await bookIndex();
+export async function libEntryView(lib, key) {
+  const { books, shelves, authors } = await libIndex(lib);
   const b = books.find((x) => x.key === key);
-  if (!b) throw new Error("That book doesn't have an entry yet.");
-  const a = authors.find((x) => x.name === b.by);
-  const next = !a ? "" : a.books > 1 ? `<a class="btn wide after" href="${authorHref(a)}">All ${a.books} by ${esc(a.name)}</a>`
-    : a.term ? `<a class="btn wide after" href="#/term/${enc(a.term)}">Crash course on ${esc(a.name)}</a>` : "";
+  if (!b) throw new Error("That one doesn't have an entry yet.");
+  const next = authors.filter((a) => wrote(a, b)).map((a) => (a.books > 1 ? `<a class="btn wide after" href="${authorHref(lib, a)}">All ${a.books} by ${esc(a.name)}</a>`
+    : a.term ? `<a class="btn wide after" href="#/term/${enc(a.term)}">Crash course on ${esc(a.name)}</a>` : "")).join("");
   return `
-    <div class="crumbs row between"><span><a href="#/books">Books</a></span><span><a href="#/books/${shelves.indexOf(b.shelf) + 1}">${esc(b.shelf)}</a></span></div>
+    <div class="crumbs row between"><span><a href="#/${lib}">${LIBS[lib].title}</a></span><span><a href="#/${lib}/${shelves.indexOf(b.shelf) + 1}">${esc(b.shelf)}</a></span></div>
     <article class="paper entry"><div class="overview">
       <h1>${inline(b.title)}</h1><p class="sub">${esc(b.about)}, ${esc(b.when)}</p>
       ${facts(b)}
