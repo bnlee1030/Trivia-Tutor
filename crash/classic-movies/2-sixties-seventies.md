@@ -2,111 +2,126 @@
 about: David Lean's desert epic
 related: Peter O'Toole
 
-**1962**, by **David Lean**, written in part by **Robert Bolt**. **T.E. Lawrence**, a British officer, leads the **Arab Revolt** against the **Turks**, 1916–18. He crosses the **Nefud** and takes **Aqaba** from the land side. **Alec Guinness** is Prince **Faisal**, **Omar Sharif** **Sherif Ali**, first seen as a dot in the shimmering heat, **Anthony Quinn** **Auda**. He blows out a **match**, and it cuts to sunrise. It opens with his death on a **motorcycle** in **1935**. No woman **speaks** in nearly four hours. **Seven Oscars**. **Maurice Jarre's** music. Shot in **Jordan**, **Spain** and Morocco.
-The real one, **1888–1935**, was born in **Wales**, wrote ***Seven Pillars of Wisdom***, lost a draft at **Reading** station, and joined the RAF as **Ross** and the tank corps as **Shaw**.
+**David Lean's** film of **1962** won **seven Oscars**, with Best Picture. **Peter O'Toole** had his first big **role** as **T.E. Lawrence**, the British **adventurer** who helped to lead the **Arab Revolt** against the **Ottoman** **Empire**, the Turks, in the First World War. He crosses a desert to take the port of **Aqaba** from the land side. **Alec Guinness** is Prince **Faisal**, and **Anthony Quinn** is **Auda**. **Omar Sharif** first appears as a dot in the shimmering heat.
+In a famous cut Lawrence blows out a **match** and the screen turns to a desert sunrise. It opens with his death on a **motorcycle** in **1935**. No woman **speaks** in its nearly four hours. **Maurice Jarre** wrote the music, and **Robert Bolt** part of the script. It was filmed in **Jordan**, **Spain** and Morocco.
+The real man, **1888–1935**, was born in **Wales**, and was an **archaeologist** before the war. He wrote ***Seven Pillars of Wisdom***, and lost a draft at a train station. Later he hid from fame by joining the air force and the tank corps under other names, **Ross** and **Shaw**.
 
 # Peter O'Toole
 about: Eight-time Oscar loser of Lawrence of Arabia
 related: Lawrence of Arabia
 
-**1932–2013**. **Eight** nominations and no win, a record he holds with Glenn Close; he had an honorary one in **2003**, after asking to wait. **Henry II** twice, in ***Becket*** and ***The Lion in Winter***. ***Goodbye, Mr. Chips***, ***The Ruling Class***, who thinks he's Jesus, ***The Stunt Man***, ***My Favorite Year***, ***The Last Emperor*** and ***Venus***. The voice of the critic **Anton Ego** in ***Ratatouille***. **Noël Coward** said that any prettier and it would have been "**Florence** of Arabia".
+This **actor**, **1932–2013**, became a star in the **movie** ***Lawrence of Arabia***. He had **eight** Oscar nominations for **acting** and no win. He **received** an honorary one in **2003**, though he'd asked them to wait, since he might still win one outright. He played **Henry II** twice, in ***Becket*** and ***The Lion in Winter***.
+***Goodbye, Mr. Chips***, ***The Ruling Class***, as a lord who thinks he's Jesus, ***The Stunt Man***, ***The Last Emperor*** and ***Venus*** are others. In ***My Favorite Year*** he's **Alan** **Swann**, a drunken star who has to go on live TV, and who **wails** that he's not an actor but a movie star. He was the voice of the critic **Anton Ego** in ***Ratatouille***. **Noël Coward** joked that if he'd been any prettier the film would have been "**Florence** of Arabia".
 
 # Breakfast at Tiffany's
 id: breakfast-at-tiffanys-film
 about: Holly Golightly's New York
 related: Audrey Hepburn; Holly Golightly
 
-**1961**, by **Blake Edwards**, from **Truman Capote's** novella of **1958**. **Holly** eats a **Danish** at the jeweler's window at dawn in a black **Givenchy** dress. **George Peppard** is the writer upstairs, kept by **Patricia Neal**. They have a **Cracker Jack** ring engraved. She calls her fears "the mean **reds**". Her no-name **cat**, put out in the rain, is found. "**Moon River**", by **Mancini** and **Mercer**, won the Oscar, and a studio man wanted it cut. **Mickey Rooney** as a Japanese neighbor is now an embarrassment. In the book she goes off to **South America**. **Deep Blue Something** had a hit with the name.
+**Truman Capote's** novella came out in **1958**. It tells of **Miss** **Holly Golightly**, who'd been a **tenant** in an old New York **brownstone**. **Blake Edwards's** **movie**, with **Audrey Hepburn**, is of **1961**. It opens with her eating a **Danish** at the jeweler's window at dawn, in a black **Givenchy** dress. **George Peppard** is the writer upstairs, and **Patricia Neal** the rich woman who pays his bills. **Buddy** **Ebsen** is the husband Holly had left in Texas.
+They get the store to engrave a ring from a box of **Cracker Jack**. She calls her bad moods "the mean **reds**". She puts her **cat**, which has no name, out in the rain, and then goes to find it. In the book she leaves for good. "**Moon River**", by **Henry Mancini** and **Johnny Mercer**, won the Oscar, though a studio man had wanted it cut. **Mickey Rooney** as a Japanese neighbor is now an embarrassment. A musical with **Mary Tyler** **Moore** closed before it opened. **Deep Blue Something** had a hit song with the title.
 
 # Audrey Hepburn
 about: Star of Roman Holiday and Breakfast at Tiffany's
 related: Breakfast at Tiffany's; Holly Golightly
 not: Katharine
 
-**1929–93**, born in **Brussels**; her mother was a Dutch **baroness**. She spent the war in **Arnhem**, half-starved, and trained as a **dancer**. **Colette** picked her for ***Gigi*** on Broadway.
-***Roman Holiday*** (**1953**), her Oscar, as a princess on a **Vespa** with **Gregory Peck**, ***Sabrina***, ***Funny Face***, with **Astaire**, ***The Nun's Story***, ***Charade***, ***My Fair Lady***, dubbed, ***Wait Until Dark***, as a blind woman, and ***Always***, as an angel. **Givenchy** dressed her. She was married to **Mel Ferrer**. She worked for **UNICEF** in **Ethiopia** and **Somalia**. She was an **EGOT**, partly after she died. A tulip is named for her.
+This **actress**, **1929–93**, was born in **Brussels**; her mother was a Dutch **baroness**. She spent the war in **Arnhem**, half starved, and trained as a **dancer**. **Colette** picked her to star in ***Gigi*** on Broadway.
+She won the Oscar for her first big part, as a princess in ***Roman Holiday***, **1953**, with **Gregory Peck** and a **Vespa**. The **chic** star's other **films** include ***Sabrina***, ***Funny Face***, with Fred Astaire, ***The Nun's Story***, ***Breakfast at Tiffany's*** and ***Charade***. In ***My Fair Lady*** another singer did the songs. In ***Wait Until Dark*** she's blind, and in ***Always*** she's an angel. **Givenchy** dressed her, and **created** a **perfume** for her, L'Interdit.
+**Mel Ferrer** was her first **husband**. Later she was a goodwill **ambassador** for **UNICEF**, and went to **Ethiopia** and **Somalia**. She has an **EGOT**, two parts of which came after she died.
 
 # Holly Golightly
 about: Heroine of Breakfast at Tiffany's
 related: Breakfast at Tiffany's; Audrey Hepburn
 
-Born **Lulamae Barnes**, in **Texas**, and married at 14 to **Doc**, a horse doctor. Her card says "**Traveling**". She's paid $100 a week to visit the gangster **Sally Tomato** at **Sing Sing**, and carries his "weather report". **Capote** wanted **Marilyn Monroe**. **Mary Tyler Moore** played her in a musical that closed in previews.
+She's the heroine of **Truman** **Capote's** ***Breakfast at Tiffany's***. When she feels low she goes to the jewelry store, because nothing bad could happen to you there. She was born **Lulamae Barnes** in **Texas**, and at 14 was married to **Doc**, a horse doctor. Her card says that she's "**Traveling**". She's paid $100 a week to visit a gangster, **Sally Tomato**, in **Sing Sing**, and carries out his "weather report", which is a code. Capote wanted **Marilyn Monroe** to play her, but **Audrey Hepburn** did.
 
 # To Kill a Mockingbird
 id: to-kill-a-mockingbird-film
 about: Gregory Peck as Atticus Finch
 related: Gregory Peck
 
-The film is of **1962**, by **Robert Mulligan**, from **Harper Lee's** novel of **1960**, which won the **Pulitzer**. In **Maycomb**, **Alabama**, in the 1930s, the lawyer **Atticus Finch** defends **Tom Robinson**, a Black man falsely accused of rape by **Mayella Ewell**. His children are **Scout**, who tells it, and **Jem**, with their friend **Dill**, based on **Truman Capote**. The recluse **Boo Radley**, **Robert Duvall's** first film part, leaves gifts in a **tree**, and saves the children from **Bob Ewell**. Scout wears a **ham** costume. Atticus shoots a mad **dog**.
-It's a sin to kill the bird, because it only makes music. **Peck** won the Oscar. **Mary Badham**, as Scout, was up at 10. **Horton Foote** wrote the script. The **AFI** named Atticus the greatest film hero. ***Go Set a Watchman*** (**2015**) shows him old and a segregationist. **Aaron Sorkin** put it on Broadway with **Jeff Daniels**.
+**Harper Lee's** **southern** novel came out in **1960** and won the **Pulitzer**. **Robert Mulligan's** film is of **1962**. The story is **narrated** by **Scout**, who starts by saying that when he was **nearly** **thirteen** her **brother** **Jem** got his arm **badly** broken at the **elbow**.
+It's set in **Maycomb**, **Alabama**, in the 1930s. Their father, the lawyer **Atticus Finch**, defends **Tom Robinson**, a Black man falsely accused of rape by **Mayella Ewell**. The children and their friend **Dill**, who's based on **Truman Capote**, are curious about a neighbor who never comes out, **Boo Radley**. He leaves gifts for them in a **tree**, and saves them when Mayella's father attacks. Scout is dressed as a **ham** at the time. The title comes from the idea that it's a sin to kill a bird that only makes music.
+**Gregory Peck** won the Oscar as Atticus, whom the **AFI** named the greatest film hero. **Mary Badham**, who was Scout, was nominated at 10. It was **Robert Duvall's** first film, as Boo. In ***Go Set a Watchman***, **2015**, Atticus is old and against integration. **Aaron Sorkin** made a Broadway play of it, with **Jeff Daniels**.
 
 # Gregory Peck
 about: Atticus Finch and Captain Ahab
 related: To Kill a Mockingbird
 
-**1916–2003**, of **La Jolla**, California. ***Spellbound***, ***The Yearling***, ***Gentleman's Agreement***, posing as a **Jew**, ***Twelve O'Clock High***, ***Roman Holiday***, ***The Man in the Gray Flannel Suit***, ***Moby Dick***, as **Ahab**, ***The Guns of Navarone***, ***Cape Fear***, ***MacArthur***, ***The Omen***, and ***The Boys from Brazil***, as **Mengele**. A bad back kept him out of the war. His first name was **Eldred**. He was president of the **Academy**.
+This tall **actor**, **1916–2003**, came from **La Jolla**, California. He won the **Oscar** as **Atticus Finch** in ***To Kill a Mockingbird***. He was Captain Ahab in ***Moby Dick***, a reporter who pretends to be a Jew in ***Gentleman's Agreement***, and a newspaperman with a princess in ***Roman Holiday***. ***Spellbound***, ***The Yearling***, ***Twelve O'Clock High***, ***The Guns of Navarone***, ***Cape Fear***, ***MacArthur*** and ***The Omen*** are others. In ***The Boys from Brazil*** he played a villain, the Nazi doctor **Mengele**, and on TV he was **Lincoln** in ***The Blue and the Gray***. His real first name was **Eldred**. A bad back kept him out of the war. He was president of the **Academy**.
 
 # Dr. Strangelove
 about: Kubrick's nuclear-war comedy
 related: Peter Sellers; 2001: A Space Odyssey
 
-**1964**, by **Stanley Kubrick**: ***or: How I Learned to Stop Worrying and Love the Bomb***. The mad General **Jack D. Ripper**, **Sterling Hayden**, who fears that **fluoride** is after our bodily **fluids**, sends **B-52s** at the Soviets. **Peter Sellers** plays President **Merkin Muffley**, Group Captain **Mandrake**, and the ex-Nazi in a wheelchair, whose arm salutes by itself. **George C. Scott** is General **Buck Turgidson**. In the **War Room** there's to be no fighting. Major **Kong**, **Slim Pickens**, rides the bomb down like a **bronco**. The Soviets have a **Doomsday Machine**. "**We'll Meet Again**" ends it. A **pie** fight was cut. From ***Red Alert***, a serious novel.
+**Stanley Kubrick's** comedy of **1964** has a long subtitle, ***How I Learned to Stop Worrying and Love the Bomb***. A mad general, **Jack D. Ripper**, **Sterling Hayden**, thinks that **fluoride** in the water is a Communist plot against our bodily **fluids**, and sends **B-52s** to bomb the Soviet Union. The Soviets have a **Doomsday Machine** that will go off if they're hit.
+**Peter Sellers** plays three parts: President **Merkin Muffley**, a British officer, **Mandrake**, and the title **scientist**, a former Nazi in a wheelchair, who calls the president "**mein** **Führer**" and whose arm salutes by itself. The president tells the **gentlemen** that they **can't** fight **here**, since it's the **War Room**. **George C. Scott** is General **Buck Turgidson**. Colonel Bat **Guano** worries about breaking into a Coke machine. **Slim Pickens**, as Major **Kong**, rides the bomb down like a **bronco**. The song "**We'll Meet Again**" ends it. It comes from a serious novel, ***Red Alert***.
 
 # Peter Sellers
 about: Inspector Clouseau and Dr. Strangelove
 related: Dr. Strangelove
 
-**1925–80**. On radio in ***The Goon Show***, with **Spike Milligan**. ***The Ladykillers***, ***Lolita***, as **Quilty**, ***Dr. Strangelove***, three parts, ***The Pink Panther*** films, as **Clouseau**, whose servant **Cato** attacks him, ***The Party***, ***Murder by Death***, and ***Being There***, as **Chance** the gardener. **Britt Ekland** was his wife. He said that he had no **self**. He had "**In the Mood**" played at his funeral, because he hated it. **Geoffrey Rush** played him.
+This **comic** **actor**, **1925–80**, began on the radio in ***The Goon Show***, with Spike Milligan. In the ***Pink Panther*** films he's the **bumbling** Inspector **Jacques** **Clouseau**, whose servant **Cato** attacks him to keep him alert. He's known for playing several **roles** in one film, such as three in ***Dr. Strangelove***. He was Quilty in ***Lolita***, and in ***The Ladykillers***, ***The Party*** and ***Murder by Death***. In ***Being There*** he's **Chance**, a simple gardener who's taken for a wise man.
+**Britt Ekland** was one of his wives. He said that he had no **self** of his own. The **late** actor had "**In the Mood**" played at his funeral, because he hated it. **Geoffrey Rush** played him in ***The Life and Death of Peter Sellers***.
 
 # The Graduate
 about: Benjamin Braddock and Mrs. Robinson
 related: Dustin Hoffman; Mrs. Robinson; Plastics
 
-**1967**, by **Mike Nichols**, who won the Oscar, its only one; from **Charles Webb's** novel. **Benjamin Braddock**, back from college, drifts in the **pool**, and is seduced by his parents' friend. He falls for her daughter, **Elaine**, **Katharine Ross**, bangs on the glass at her wedding, bars the church door with a **cross**, and they ride off on a **bus** in silence. The songs are **Simon and Garfunkel's**: "**The Sound of Silence**". He drives a red **Alfa Romeo**, the wrong way on the **Bay Bridge**. **Robert Redford** was thought too handsome. The leg in the poster was **Linda Gray's**.
+**Mike Nichols's** film of **1967** won him the Oscar for directing. **Dustin Hoffman** is **Benjamin Braddock**, back home from college with no idea what to do. He drifts in the family **pool**. A friend of his parents, **Mrs. Robinson**, **Anne** **Bancroft**, takes him to her room, and he tells her, "**you're** **trying** to **seduce** me." They begin an affair, though he'd like a few words first, and he doesn't **think** much of it.
+Then he falls for her daughter, **Elaine**, **Katharine Ross**, whom he does **want**. He bangs on the glass at her wedding, bars the church door with a **cross**, and they ride off on a **bus**, not saying much. **Simon and Garfunkel's** songs include "**The Sound of Silence**" and "Mrs. Robinson". He drives a red **Alfa Romeo**. **Robert Redford** was thought too handsome for the part. It comes from **Charles Webb's** novel. The leg on the poster isn't **Bancroft's** but **Linda Gray's**.
 
 # Dustin Hoffman
 about: Star of The Graduate, Tootsie and Rain Man
 related: The Graduate; Midnight Cowboy
 
-Born in **1937** in **Los Angeles**. He roomed with **Gene Hackman** and **Robert Duvall** in New York. ***The Graduate***, ***Midnight Cowboy***, as **Ratso Rizzo**, ***Little Big Man***, aged 121, ***Papillon***, ***Lenny***, ***All the President's Men***, as **Carl Bernstein**, ***Marathon Man***, ***Kramer vs. Kramer***, an Oscar, ***Tootsie***, as **Dorothy Michaels**, ***Rain Man***, an Oscar, as the autistic **Raymond Babbitt**, ***Hook***, ***Wag the Dog***, and ***Meet the Fockers***. The voice of **Shifu** in ***Kung Fu Panda***. After he'd stayed up for days for a part, **Laurence Olivier** suggested that he try **acting**.
+This **actor** was born in **1937** in **Los Angeles**, and shared rooms in New York with **Gene Hackman** and **Robert Duvall** when they were all unknown. His first big **role** was Benjamin **Braddock** in ***The Graduate***. He was the con man Ratso Rizzo in ***Midnight Cowboy***, a man aged 121 in ***Little Big Man***, the comedian Lenny Bruce in ***Lenny***, and Carl Bernstein in ***All the President's Men***.
+He won Oscars for **playing** a father in ***Kramer vs. Kramer*** and an autistic man in ***Rain Man***. In ***Tootsie***, with **Jessica** **Lange**, he's an actor who dresses as a woman, **Dorothy Michaels**, to get work. ***Papillon***, ***Marathon Man***, ***Hook***, ***Wag the Dog*** and ***Meet the Fockers*** are others, and he's the voice of Shifu in ***Kung Fu Panda***. The AFI gave him its Life **Achievement** award. The story goes that when he'd stayed awake for days to prepare, **Laurence Olivier** asked why he didn't just try **acting**.
 
 # Mrs. Robinson
 about: Seducer in The Graduate, and a song
 related: The Graduate; Dustin Hoffman
 not: Edward G|Jackie
 
-**Anne Bancroft**, who was only **six** years older than Hoffman. Her first name is never given. Her husband was her father's partner in law. **Doris Day** turned the part down. **Paul Simon** first had "Mrs. **Roosevelt**" in the song, which was No. 1 in **1968** and Record of the Year. It wonders where **Joe DiMaggio** has gone; he told Simon that he hadn't gone anywhere, he'd just done a **Mr. Coffee** ad. The **Lemonheads** redid it.
+In ***The Graduate*** this bored wife starts an affair with the young Benjamin. **Anne Bancroft** had the **role**, and was only **six** years older than **Dustin Hoffman**. We never learn her first name. **Doris Day** had turned it down. **Kathleen Turner** played her on the stage.
+**Simon and** **Garfunkel's** song about her was No. 1 in **1968**, and Record of the Year. It begins "**here's** to you", **tells** her that **Jesus** **loves** her more than she'll know, and asks where **Joe DiMaggio** has gone. DiMaggio said that he hadn't gone anywhere, and had just made an ad for **Mr. Coffee**. **Originally** Paul Simon had been singing "Mrs. **Roosevelt**". The **Lemonheads** recorded it, too.
 
 # Plastics
 about: One word of advice in The Graduate
 related: The Graduate
 
-**Mr. McGuire**, at Benjamin's graduation party, offers him just that **one word**. **Walter Brooke** said it. It came to stand for all that the young found fake.
+In ***The Graduate*** a friend of the family, **Mr. McGuire**, takes Benjamin aside at his party and tells him that he has just **one word** to say to him, and this is it. There's a great future in it, he adds. **Walter Brooke** played the part. The word came to stand for everything that young people then thought was fake about their parents' world.
 
 # Bonnie and Clyde
 about: 1930s bank robbers, and the 1967 film
 related: Warren Beatty; Faye Dunaway
 
-**Bonnie Parker** and **Clyde Barrow**, of **Dallas**, robbed more small **stores** and gas stations than banks, 1932–34, and killed about 13. **Frank Hamer**, a former Texas **Ranger**, ambushed them near **Gibsland**, **Louisiana**, on **May 23, 1934**, with some 130 shots into a **Ford V8**. She wrote **poems**, "**The Story of Suicide Sal**", and joked with a **cigar** for a photo. Clyde is said to have written to **Henry Ford** to praise his cars.
-The film, by **Arthur Penn**, has **Beatty** and **Dunaway**, with **Gene Hackman**, **Michael J. Pollard**, and **Estelle Parsons**, who won an Oscar. Its bloody slow-motion end changed Hollywood. **Bosley Crowther** hated it and **Pauline Kael** loved it. Dunaway's **beret** started a fashion. "**Foggy Mountain Breakdown**". ***The Highwaymen*** is about the lawmen. In **2017** the pair announced the wrong Best Picture.
+## The robbers
+**Bonnie Parker** and **Clyde Barrow** were a **young** **criminal** **couple** from **Dallas**. From 1932 to 1934 they robbed small **stores** and gas stations more often than banks, and killed about 13 people. She wrote **poems**, one of them "**The Story of Suicide Sal**", and posed for a photo with a **cigar**. Another **gangster**, **John Dillinger**, complained that **they're** giving bank robbing a bad name. A gang member, **Henry Methvin**, helped to betray the **outlaws**. **Frank Hamer**, once a Texas **Ranger**, ambushed them in **Louisiana** on **May 23, 1934**, and more than 100 **bullets** hit their **Ford V8**. Clyde is said to have written to **Henry Ford** to praise his cars.
+## The film
+**Arthur Penn's** film of **1967** stars **Warren Beatty** and **Faye Dunaway**, with **Gene Hackman**, **Michael J. Pollard**, and **Estelle Parsons**, who won an Oscar. Its bloody ending in slow motion shocked people. One critic, **Bosley Crowther**, hated it, and **Pauline Kael** loved it. Dunaway's **beret** started a fashion, and "**Foggy Mountain Breakdown**" is the music. ***The Highwaymen*** tells the story of the lawmen. In **2017** the two stars gave out the wrong Best Picture.
 
 # Warren Beatty
 about: Star of Bonnie and Clyde and director of Reds
 related: Bonnie and Clyde; Faye Dunaway
 
-Born in **1937** in **Richmond**, Virginia, brother of **Shirley MacLaine**. ***Splendor in the Grass***, ***Bonnie and Clyde***, which he produced, ***McCabe & Mrs. Miller***, ***Shampoo***, ***The Parallax View***, ***Heaven Can Wait***, ***Reds***, on **John Reed**, for which he won the directing Oscar, ***Ishtar***, a flop, ***Dick Tracy***, ***Bugsy*** and ***Bulworth***. A famous ladies' man, he married **Annette Bening** in **1992**. **Carly Simon** says that the second verse of "**You're So Vain**" is he. In **2017** he and Dunaway were handed the wrong envelope and she read ***La La Land*** for ***Moonlight***.
+This **actor** and director was born in **1937** in **Richmond**, Virginia, and is the brother of **Shirley MacLaine**. He first **starred** in ***Splendor in the Grass***. He produced ***Bonnie and Clyde*** and played Clyde. ***McCabe & Mrs. Miller***, ***Shampoo*** and ***The Parallax View*** followed.
+Twice he was **nominated** for producing, directing, **writing** and **acting** in the same film: for ***Heaven Can Wait***, 1978, and for ***Reds***, 1981, about the reporter John Reed, which won him the directing Oscar. ***Ishtar*** was a famous flop. ***Dick Tracy***, ***Bugsy*** and ***Bulworth***, about a senator who starts telling the truth, came later, and he thought of running for president himself.
+He was known as a ladies' man until he married **Annette Bening** in **1992**; when they had a **baby**, it was front-page news. **Carly Simon** has said that the second verse of "**You're So Vain**" is about him. In **2017** he and Faye Dunaway were given the wrong envelope, and she read out ***La La Land*** instead of ***Moonlight***.
 
 # Faye Dunaway
 about: Star of Network, Chinatown and Mommie Dearest
 related: Bonnie and Clyde; Chinatown
 
-Born in **1941** in **Bascom**, Florida. ***Bonnie and Clyde***, ***The Thomas Crown Affair***, with a sexy **chess** game, ***Chinatown***, ***Three Days of the Condor***, ***Network***, her Oscar, as **Diana Christensen**, and ***Mommie Dearest***, as **Joan Crawford**, shouting about **wire hangers**, which hurt her career.
+This **actress** was born in **1941** in **Bascom**, Florida. She became a star in 1967 as Bonnie **Parker** in ***Bonnie and Clyde***. In ***The Thomas Crown Affair*** she plays a sexy game of **chess** with **Steve McQueen**. ***Chinatown*** and ***Three Days of the Condor*** followed. She won the Oscar for ***Network***, as the ruthless TV boss Diana Christensen. In ***Mommie Dearest*** she was **Joan Crawford**, who screams at her daughter about **wire hangers**, and she's said that it hurt her career.
 
 # 2001: A Space Odyssey
 about: Kubrick's film of HAL and the monolith
 related: HAL; Dr. Strangelove
 
-**1968**, by **Stanley Kubrick** and **Arthur C. Clarke**, from his story "**The Sentinel**". Apes touch a black **monolith**, and one throws a **bone** into the air that becomes a spacecraft. **Dave Bowman**, **Keir Dullea**, and **Frank Poole** go to **Jupiter** on the ***Discovery***. The computer kills the crew, and Dave shuts it down. The star gate, a bedroom, and the **Star Child**. ***Also sprach Zarathustra***, by **Richard Strauss**, and "**The Blue Danube**". No talk for the first 25 minutes. Its one **Oscar**, for effects, was Kubrick's only one. ***2010*** followed.
+**Stanley Kubrick's** film of **1968** was written with **Arthur C. Clarke**, from his story "**The Sentinel**". It starts with apes, who find a black **monolith**. One throws a **bone** into the air, and it turns into a spacecraft. There's no talking for the first 25 minutes. In the year of the title **Dave Bowman**, **Keir Dullea**, and **Frank Poole** are on their way to **Jupiter** in the ***Discovery***. The computer, **HAL**, kills the crew. It tells Dave that it's **sorry**, but it's **afraid** it can't let him in, and he shuts it down. He passes through a tunnel of lights, grows old in a white bedroom, and becomes the **Star Child**.
+The music includes "**The Blue Danube**" and **Richard Strauss's** ***Thus Spoke Zarathustra***. Its **Academy** Award for **special** **visual** effects was the only Oscar that Kubrick himself ever won. ***2010*** is the sequel.
 
 # HAL
 id: hal-film
@@ -114,100 +129,121 @@ about: Computer of 2001
 related: 2001: A Space Odyssey
 not: Shallow
 
-**HAL 9000**, voice by **Douglas Rain**, a Canadian. A red **eye**. It's short for "**heuristically** programmed algorithmic"; each letter is one before **IBM**, by chance, said Clarke. It reads the crew's **lips**, and refuses to open the **pod bay doors**. As it's shut down it sings "**Daisy Bell**", the first song a computer sang. It became operational in **Urbana**, **Illinois**. ***Shallow*** Hal is **Jack Black**.
+This is the computer in ***2001: A Space Odyssey***. The **HAL 9000** has a glowing red **eye** and a calm voice, by the Canadian actor **Douglas Rain**. It reads the lips of two astronauts who **think** that they're talking in private. When they plan to turn it off it kills most of the crew, and it won't open the **pod bay doors** for **Dave**. As he shuts it down it sings "**Daisy Bell**", which was the first song that a real computer sang.
+The name is short for "**heuristically** programmed algorithmic" computer. Each letter comes just before one in **IBM**, but **Arthur C. Clarke** said that it was by chance. It was built in **Urbana**, **Illinois**. ***Shallow Hal*** is a comedy with **Jack Black**.
 
 # Planet of the Apes
 about: Heston among talking apes
 related: Charlton Heston
 
-**1968**, from **Pierre Boulle's** French novel; he also wrote ***The Bridge over the River Kwai***. The astronaut **George Taylor** lands where apes rule and people are dumb beasts. **Cornelius** and **Zira**, **Roddy McDowall** and **Kim Hunter**, are **chimpanzee** scientists. **Dr. Zaius** is an **orangutan**, and **gorillas** are the soldiers. Taylor tells one to take his stinking **paws** off him. At the end he finds the **Statue of Liberty** in the sand: it was Earth. **Rod Serling** had a hand in the script. **John Chambers** got a special makeup Oscar. Four sequels. **Tim Burton's** (2001) has **Mark Wahlberg**. Since ***Rise of*** (**2011**), **Andy Serkis** has been **Caesar**. ***The Simpsons*** made it a musical.
+**Pierre Boulle's** French novel of 1963 was called ***Monkey Planet*** in England. He'd also written ***The Bridge over the River Kwai***. In the **movie** of **1968** **Charlton Heston** is **Taylor**, an astronaut who lands where apes talk and rule, and people are dumb beasts. He tells one to take his stinking paws off him, and calls it **damn** **dirty**. **Roddy McDowall** and **Kim Hunter** are **Cornelius** and **Zira**, kind **chimpanzee** scientists. **Dr. Zaius** is an **orangutan**, and the **gorillas** are soldiers. On the beach at the end he finds the **Statue of Liberty**, and learns that he's been on Earth all along.
+**Rod Serling** had a hand in the script, and **John Chambers** got a special Oscar for the makeup. There were four sequels, whose titles begin ***Beneath***, ***Escape from***, ***Conquest of*** and ***Battle for***. **Tim Burton's** new version, in 2001, starred **Mark Wahlberg**. In the series that began with ***Rise of the Planet of the Apes***, **2011**, **Andy Serkis** is **Caesar**.
 
 # Easy Rider
 about: Hopper and Fonda's motorcycle film
 related: Jack Nicholson
 
-**1969**. **Wyatt**, "**Captain America**", **Peter Fonda**, and **Billy**, **Dennis Hopper**, who directed, sell **cocaine** in Los Angeles, hide the money in a flag-painted gas tank, and ride **choppers** to **Mardi Gras** in New Orleans. **Jack Nicholson**, up for his first Oscar, is the drunk lawyer **George Hanson**. Two men in a **pickup** shoot them. "**Born to Be Wild**", by **Steppenwolf**. It cost about $400,000 and made $60 million. **Terry Southern** helped write it. **Phil Spector** is the buyer.
+This **movie** of **1969** was directed by **Dennis Hopper**. He's **Billy**, and **Peter Fonda** is **Wyatt**, or "**Captain America**". They make money by selling **cocaine** in Los Angeles, hide it in a gas tank painted like the flag, and take a **trip** by motorcycle to **Mardi Gras** in New Orleans. On the **road** they pick up a drunken lawyer, **Jack Nicholson**, who got his first Oscar nomination. At the end the two **dudes** are shot by men in a **pickup**. The ads said that they went looking for America, and couldn't find it anywhere.
+**Steppenwolf's** "**Born to Be Wild**" is the best-known song in the **flick**. It cost about $400,000 and made some $60 million, and showed Hollywood that young people would pay to see **cool** films about themselves. **Terry Southern** helped to write it.
 
 # Butch Cassidy and the Sundance Kid
 about: Newman and Redford as outlaws
 related: Paul Newman; Robert Redford
 
-**1969**, by **George Roy Hill**, written by **William Goldman**. **Robert LeRoy Parker** and **Harry Longabaugh**, of the **Hole in the Wall** Gang and the **Wild Bunch**, rob the **Union Pacific**, blow up a money car, jump off a **cliff**, though Sundance can't **swim**, and flee to **Bolivia** with **Etta Place**, **Katharine Ross**. They run out shooting at soldiers and the frame **freezes**. "**Raindrops Keep Fallin' on My Head**", by **Bacharach**, sung by **B.J. Thomas**, goes with a **bicycle** ride. The real ones likely died at **San Vicente** in **1908**. Butch was a **Mormon** from Utah who'd worked for a butcher.
+**George Roy Hill's** **western** **movie** of **1969** was written by **William Goldman**. **Paul Newman** is Butch, and **Robert Redford** is Sundance, a **pair** of outlaws of the **Hole in the Wall** Gang. They rob the **Union Pacific**, and use so much dynamite that they blow up the money. A posse won't stop chasing them, so they jump off a **cliff** into a river, though Sundance can't **swim**. They go to **Bolivia** with **Etta Place**, **Katharine Ross**. Even at the end they're planning to go **someplace** else, Australia. They run out shooting, and the picture **freezes**.
+"**Raindrops Keep Fallin' on My Head**", sung by **B.J. Thomas**, goes with a ride on a **bicycle**. In the prequel, ***Butch and Sundance: The Early Days***, 1979, **Tom** **Berenger** and **William** **Katt** played them.
+Their real names were **Robert LeRoy Parker** and **Harry** **Longabaugh**, and their gang was also called the **Wild Bunch**. They probably died at **San Vicente**, Bolivia, in **1908**.
 
 # Paul Newman
 about: Blue-eyed star and salad dressing maker
 related: Butch Cassidy and the Sundance Kid; Robert Redford
 not: Randy
 
-**1925–2008**, of **Shaker Heights**, **Ohio**. He was kept from being a pilot because he was **color-blind**. ***Somebody Up There Likes Me***, as **Rocky Graziano**, ***Cat on a Hot Tin Roof***, ***The Hustler***, as **Fast Eddie Felson**, ***Hud***, ***Cool Hand Luke***, who eats **50 eggs**, ***Butch Cassidy***, ***The Sting***, ***The Towering Inferno***, ***Slap Shot***, ***Absence of Malice***, ***The Verdict***, ***The Color of Money***, his Oscar, as Felson again, ***Nobody's Fool***, ***Road to Perdition***, and the voice of **Doc Hudson** in ***Cars***.
-He was married to **Joanne Woodward** for 50 years, and directed her in ***Rachel, Rachel***: why go out for hamburger, he said, with **steak** at home? **Newman's Own**, begun in **1982** with salad **dressing**, gives all its profits away, over $600 million. The **Hole in the Wall Gang** Camp is for sick children. He raced **cars**, and was second at **Le Mans** in 1979. He was proud to be on **Nixon's** enemies list.
+This blue-eyed **actor**, **1925–2008**, came from **Shaker Heights**, **Ohio**. The Navy wouldn't let him be a pilot because he was **color-blind**.
+## Films
+He was the boxer **Rocky Graziano** in ***Somebody Up There Likes Me***. In ***The Hustler*** he was the pool player Fast Eddie Felson, and he won his Oscar for playing him again in ***The Color of Money***. ***Cat on a Hot Tin Roof***, ***Hud***, the detective film ***Harper***, ***Cool Hand Luke***, in which he eats 50 eggs, ***Butch Cassidy and the Sundance Kid***, ***The Sting***, ***The Towering Inferno***, ***Slap Shot***, ***Absence of Malice***, ***The Verdict***, ***Nobody's Fool*** and ***Road to Perdition*** are others. He was the voice of Doc Hudson in ***Cars***.
+## Life
+He was married to **Joanne Woodward** for 50 years, and directed her in ***Rachel, Rachel***. Asked if he was ever tempted to stray, he said that you don't go out for hamburger when you have **steak** at home. **Newman's Own**, begun in **1982** with the **actor's** salad **dressing**, gives all its profits to charity. He joked that the dressing was **outgrossing** his **films**. The **Hole in the Wall Gang** Camp is for sick children. Besides **acting** he loved **auto** racing, and was second at **Le Mans** in 1979. He was proud to be on **Nixon's** list of enemies.
 
 # Robert Redford
 about: Sundance Kid and founder of the Sundance festival
 related: Butch Cassidy and the Sundance Kid; Paul Newman
 
-**1936–2025**, of **Santa Monica**. He lost a **baseball** scholarship at **Colorado** for drinking. ***Barefoot in the Park***, ***Butch Cassidy***, ***The Candidate***, ***Jeremiah Johnson***, ***The Sting***, ***The Way We Were***, with **Streisand**, ***The Great Gatsby***, ***Three Days of the Condor***, ***All the President's Men***, as **Bob Woodward**, ***The Natural***, as **Roy Hobbs**, ***Out of Africa***, ***Indecent Proposal***, ***All Is Lost***, alone at sea, and ***Avengers: Endgame***.
-He won an **Oscar** for **directing** ***Ordinary People***, his first try. ***A River Runs Through It*** and ***Quiz Show*** too. He founded the **Sundance** Institute, in **Utah**, in 1981. He died in September **2025**, at 89.
+This **actor** and **director**, **1936–2025**, came from **Santa Monica**, California. He was the Sundance Kid to Paul Newman's Butch Cassidy, and the two made ***The Sting***, too. He starred in ***Barefoot in the Park***, ***The Candidate***, ***Jeremiah Johnson***, ***The Way We Were***, with Barbra Streisand, ***The Great Gatsby*** and ***Three Days of the Condor***. In ***All the President's Men*** he was **Bob Woodward**, and **Dustin** Hoffman was **Bernstein**. He was the ballplayer **Roy Hobbs** in ***The Natural***. ***Out of Africa***, ***Indecent Proposal*** and ***All Is Lost***, alone at sea, came later.
+He won his **Oscar** for **directing**, for his first film, ***Ordinary People***. He also directed ***A River Runs Through It***, ***Quiz Show*** and ***The Horse Whisperer***. In 1981 he founded the **Sundance** Institute, in **Utah**, which runs the film festival. The Hollywood **legend** died in September **2025**, at 89.
 
 # Midnight Cowboy
 about: Joe Buck and Ratso Rizzo
 related: Dustin Hoffman
 
-**1969**, by **John Schlesinger**, the only **X**-rated Best Picture. **Joe Buck**, **Jon Voight**, a Texas dishwasher in fringe, comes to **New York** to be a gigolo, and ends up in a condemned building with the lame con man **Enrico "Ratso" Rizzo**, **Dustin Hoffman**. Ratso hits a **taxi** and tells it that he's walking there. He wants to go to **Florida**, and dies on the **bus** as they reach Miami. "**Everybody's Talkin'**", by **Harry Nilsson**. From **James Leo Herlihy's** novel. **Sylvia Miles** was nominated for about five minutes.
+**John Schlesinger's** **movie** of **1969** is the only one rated **X** to win the **Oscar** for Best Picture. **Jon Voight** is **Joe Buck**, a dishwasher from Texas who dresses as a cowboy and comes to **New York**. He isn't a real cowboy, he says, but he's one heck of a **stud**, and he means to live off rich women. The first one, **Cass**, **Sylvia Miles**, gets money out of him instead. He ends up in a condemned building with a sick, limping con man, "**Ratso**" **Rizzo**, **Dustin Hoffman**.
+When a **taxi** nearly hits them, Ratso bangs on it and shouts that he's **walkin'** **here**. He dreams of **Florida**, and dies on the **bus** as they get to Miami. **Harry Nilsson** sang the **theme** song, "**Everybody's Talkin'**". It comes from **James Leo Herlihy's** novel.
 
 # The Godfather
 about: The Corleone family saga
 related: Marlon Brando; Robert De Niro; horse; Diane Keaton
 
-**1972**, by **Francis Ford Coppola**, from **Mario Puzo's** novel of **1969**. It starts at the wedding of **Connie**, **Talia Shire**, in **1945**. **Don Vito Corleone**, **Marlon Brando**, with stuffed cheeks and a stray **cat**, is shot buying **oranges**, for refusing the drug dealer **Sollozzo**. **Sonny**, **James Caan**, is machine-gunned at a **tollbooth**. **Michael**, **Al Pacino**, a war hero, shoots Sollozzo and a police captain in a restaurant, hides in **Sicily**, where his bride **Apollonia** is blown up, and becomes the don: at a **baptism** his men kill the heads of the other families. **Tom Hagen**, **Robert Duvall**, is the ***consigliere***. **Fredo** is **John Cazale**. **Luca Brasi** sleeps with the **fishes**. The body is dropped, and the **cannoli** taken along. **Al Martino** is **Johnny Fontane**, a lot like **Sinatra**.
-Three **Oscars**: Best Picture, Actor, which Brando refused, and script. **Nino Rota** wrote the music. The word "**Mafia**" was kept out at the mob's asking.
-***Part II*** (**1974**) was the first sequel to win Best Picture: **Robert De Niro** is the young Vito, and Michael has Fredo killed on **Lake Tahoe**. ***Part III*** (**1990**), about the Vatican, has **Sofia Coppola**, and Michael, trying to get out, is pulled back in.
+**Francis Ford Coppola's** **movie** of **1972** comes from **Mario Puzo's** novel of **1969** about a **Sicilian** American crime family.
+## The story
+It starts at a wedding in **1945**. **Vito Corleone**, **Marlon Brando**, says that he's **gonna** make a man an **offer** he **can't** **refuse**. He's shot while buying **oranges**, because he wouldn't go into the drug trade. His hot-headed son **Sonny**, **James Caan**, is killed at a **tollbooth**. **Michael**, **Al Pacino**, a war hero who'd wanted no part of the business, shoots two men in a restaurant, and hides in **Sicily**. In the end he becomes the new don. While he stands in church at a **baptism**, his men kill the heads of the other families.
+**Robert Duvall** is **Tom Hagen**, the family's lawyer, or ***consigliere***. **John Cazale** is the weak brother, **Fredo**, and **Talia Shire** is their sister, **Connie**. **Luca Brasi** sleeps with the **fishes**. After one killing a man is told to leave the gun and take the **cannoli**. The singer **Johnny Fontane** is a lot like **Sinatra**.
+## The films
+It won three **Oscars**, for Best Picture, for the script, and for Brando, who refused his. **Nino Rota** wrote the music. The word "**Mafia**" is never heard, because the mob asked for that. ***Part II***, **1974**, was the first sequel to win Best Picture. **Robert De Niro** is the young Vito, and Michael has Fredo killed on **Lake Tahoe**. In ***Part III***, **1990**, which has **Sofia Coppola**, Michael tries to get out and is pulled back in.
 
 # horse
 id: horse-head
 about: Head in a film producer's bed
 related: The Godfather
 
-In ***The Godfather*** the studio boss **Jack Woltz** won't cast **Johnny Fontane**. He wakes to find the bloody head of his prized racehorse, **Khartoum**, in his sheets. It was real, from a **dog food** plant. In the lesson it's only that; most clues with this answer are about the animal: measured in **hands**, a male is a **stallion** and a young one a **foal**.
+In ***The Godfather*** a studio boss, **Jack Woltz**, won't give **Johnny Fontane** a part. He wakes up to find the head of his prized racehorse, **Khartoum**, in his bed. It was a real one, from a **dog food** plant.
+Other clues with this answer are about the animal itself. Its height is measured in **hands**. A male is a **stallion**, a female a **mare**, and a young one a **foal**.
 
 # Chinatown
 about: Jake Gittes and Los Angeles water
 related: Jack Nicholson; Faye Dunaway
 not: neighborhood|San Francisco's|Canal Street|oldest
 
-**1974**, by **Roman Polanski**, script by **Robert Towne**, its one **Oscar**. In **1937** the private eye **J.J. "Jake" Gittes** is hired by a false Mrs. **Mulwray**. The water chief is drowned in **salt** water during a drought. The real one, **Evelyn**, is hiding a girl who's both her sister and her **daughter**, by her own father, **Noah Cross**, **John Huston**. Polanski plays the thug who slits Jake's **nose**. She's shot at the end, and he's told to **forget** it. It draws on **William Mulholland** and the **Owens Valley**. ***The Two Jakes*** is the sequel.
+**Roman Polanski's** film of **1974** won an **Oscar** for **Robert Towne's** script. In Los Angeles in **1937** a private eye, **Jake Gittes**, **Jack Nicholson**, is hired by a woman who says that she's Mrs. **Mulwray**, but isn't. The real one, **Evelyn**, **Faye Dunaway**, is the wife of the head of the city's **water** department, who's found drowned in **salt** water during a drought. A thug, played by Polanski himself, cuts Jake's **nose**.
+Evelyn is hiding a girl. When Jake **slaps** her she tells him that it's her sister and her **daughter**, since her own father, the rich **Noah Cross**, **John Huston**, had abused her. At the end the **cops** shoot at her car as she drives away, and one of the **bullets** kills her. Jake is told to **forget** it. It draws on the real story of **William Mulholland**, who took water from the **Owens Valley**. ***The Two Jakes*** is the sequel.
 
 # Jack Nicholson
 about: Star of Cuckoo's Nest, The Shining and Batman
 related: One Flew Over the Cuckoo's Nest; Chinatown; Easy Rider
 
-Born in **1937** in **Neptune**, **New Jersey**. He was 37 when he learned from ***Time*** that his "**sister**" was his mother. He began with **Roger Corman**. ***Easy Rider***, ***Five Easy Pieces***, with a **chicken salad** sandwich order, ***Carnal Knowledge***, ***The Last Detail***, ***Chinatown***, ***One Flew Over the Cuckoo's Nest***, an Oscar, ***The Shining***, breaking a door with an **ax**, ***Terms of Endearment***, an Oscar, as an **astronaut**, ***Prizzi's Honor***, ***The Witches of Eastwick***, ***Batman***, as the **Joker**, ***A Few Good Men***, on handling the **truth**, ***Hoffa***, ***As Good as It Gets***, his third Oscar, ***About Schmidt*** and ***The Departed***. **12** nominations, the most of any man. Sunglasses, and a seat by the court at **Lakers** games. **Anjelica Huston** was with him 17 years.
+This **actor** was born in **1937** in **Neptune**, **New Jersey**. When he was 37 a reporter found out that the woman he knew as his **sister** was really his mother.
+## Films
+He began in cheap films for **Roger Corman**, with a small part in ***The Little Shop of Horrors***. ***Easy Rider*** made his name. ***Five Easy Pieces*** has a famous order for toast and chicken salad. ***Carnal Knowledge***, ***The Last Detail*** and ***Chinatown*** followed. He won Oscars for ***One Flew Over the Cuckoo's Nest***, ***Terms of Endearment***, as an astronaut, and ***As Good as It Gets***.
+In ***The Shining*** he breaks down a door with an ax, in ***Batman*** he's the Joker, and in ***A Few Good Men*** he shouts that Tom Cruise can't handle the **truth**. He **starred** in ***Prizzi's Honor***, ***The Witches of Eastwick***, ***Hoffa***, ***Wolf***, ***About Schmidt*** and ***The Departed***. He directed ***Drive, He Said*** and ***The Two Jakes***. His **12** **acting** nominations are the most for a man.
+## Life
+He wears sunglasses, and has a seat by the court at **Lakers** games. **Anjelica Huston** was his partner for 17 years.
 
 # The Exorcist
 about: Possessed girl of Georgetown
 related: Linda Blair
 
-**1973**, by **William Friedkin**, from **William Peter Blatty's** novel, suggested by a case of **1949** in **Maryland** and St. Louis. **Regan MacNeil**, 12, plays with a **Ouija** board, spits green **pea soup**, and her head spins. Her mother, **Chris**, **Ellen Burstyn**, is an actress. Father **Merrin**, **Max von Sydow**, first seen digging in **Iraq**, dies, and Father **Karras**, **Jason Miller**, takes the demon, **Pazuzu**, into himself and goes out of the window and down the **steps**, which are in **Georgetown**, Washington. **Mercedes McCambridge** was the demon's voice. The first horror film up for Best Picture. "**Tubular Bells**", by **Mike Oldfield**. People fainted and threw up.
+**William Friedkin's** **thriller** of **1973** comes from a novel by **William Peter Blatty**, who'd read of a case in **Maryland** in **1949**. **Linda Blair** is **Regan**, 12, who plays with a **Ouija** board and falls under **demonic** control. She spits green **pea soup**, and her head turns all the way round. **Ellen Burstyn** is her mother, an actress. When doctors can't help, two priests **take** over: **Father Merrin**, **Max von Sydow**, who'd met the devil on a dig in **Iraq**, and **Father Karras**, **Jason Miller**, who gives his life to save her. The steep steps are in **Georgetown**, in Washington.
+**Mercedes McCambridge** was the **diabolical** voice. **Mike Oldfield's** "**Tubular Bells**" is the music. People fainted at the **scarefest**. It was the first horror film to be up for Best Picture. An **extended** version came out in 2000. Blatty wrote and directed the second **sequel** himself.
 
 # Linda Blair
 about: The girl in The Exorcist
 related: The Exorcist
 
-Born in **1959** in **St. Louis**. Nominated for an Oscar at 14, as **Regan**. A dummy did the turning **head**. ***Airport 1975***, as a girl waiting for a kidney, ***Born Innocent***, ***Roller Boogie***, and ***Repossessed***, a spoof. She rides **horses** and rescues dogs.
+This actress was born in **1959** in **St. Louis**. She was nominated for an Oscar at 14 as **Regan**, the possessed girl in ***The Exorcist***; a dummy was used for the turning head. In ***Airport 1975*** she's a girl on her way to get a kidney. ***Born Innocent*** and ***Roller Boogie*** came later, and ***Repossessed*** makes fun of her best-known part. She rides **horses** and runs a rescue group for dogs.
 
 # Jaws
 about: Spielberg's shark of Amity Island
 related: boat; Rocky
 not: Jaws of Life|James Bond|Kiel
 
-**June 20, 1975**, the first summer **blockbuster**, by **Steven Spielberg**, 27 or so when he made it. From **Peter Benchley's** novel. Police chief **Martin Brody**, **Roy Scheider**, of **Amity** Island, wants the beaches shut before the **Fourth of July**, and Mayor **Vaughn** doesn't. **Matt Hooper**, **Richard Dreyfuss**, is the shark expert, and **Quint**, **Robert Shaw**, the fisherman, whose boat is the ***Orca***. He tells of the ***Indianapolis***. He's eaten, and Brody shoots an air **tank** in its mouth. Shot on **Martha's Vineyard**, over time and budget. The mechanical shark, "**Bruce**", after his lawyer, kept breaking, so you seldom see it. **John Williams's** two **notes** won an Oscar. Benchley later worked to save sharks. A great **white**, 25 feet. **Chrissie**, swimming at night, is the first to die.
+**Steven Spielberg's** **movie** opened on **June 20, 1975**, and was the first summer **blockbuster**. It comes from **Peter Benchley's** novel. A great **white** shark, 25 feet long, starts to kill swimmers off **Amity** Island. **Roy Scheider** is the police chief, **Martin Brody**, who wants to close the beaches, and the mayor won't, since the **Fourth of July** is coming. **Richard Dreyfuss** is **Matt Hooper**, a shark expert, and **Robert Shaw** is **Quint**, a fisherman, who tells how the ***Indianapolis*** went down. When Brody first sees the shark up close, he tells Quint that **you're** **gonna** **need** a **bigger** boat. In the end he shoots an air **tank** in its mouth.
+It was filmed at **Martha's Vineyard**, and ran far over its time and budget. The mechanical shark, which the crew called "**Bruce**", kept breaking down, so we seldom see it. **John Williams's** two **notes** won him an Oscar. Benchley later worked to protect sharks.
 
 # boat
 id: bigger-boat
 about: What Brody says they'll need a bigger one of
 related: Jaws
 
-**Roy Scheider** made up the line in ***Jaws***, a crew joke about a too-small support barge. He says it backing in with a cigarette, after seeing the shark. Theirs is the ***Orca***, named for the shark's one enemy.
+In ***Jaws*** Brody, Roy Scheider, backs into the cabin after seeing the shark, and says that they're going to need a bigger one of these. Scheider made it up; it was already a joke among the film crew, who were working from one that was too small. The one in the film is the ***Orca***, named for the whale that hunts sharks.
 
 # Rocky
 id: rocky-film
@@ -215,115 +251,138 @@ about: Stallone's Philadelphia boxer
 related: Apollo Creed
 not: Rocky Mountain|Horror|Bullwinkle|Marciano|squirrel|Raccoon|Rambo
 
-**1976**, Best Picture over ***Taxi Driver***, ***Network*** and ***All the President's Men***. **Sylvester Stallone**, broke, wrote it in about **three days**, after seeing **Chuck Wepner** last with **Ali**, and wouldn't sell unless he starred. **Rocky Balboa**, "the **Italian Stallion**", collects for a loan shark, drinks raw **eggs**, punches **beef**, and runs up the steps of the **Philadelphia Museum of Art**. The champion, **Apollo Creed**, gives him a shot on **New Year's Day**, and wins on points. **Adrian**, **Talia Shire**, works in a pet shop; her brother is **Paulie**, **Burt Young**; **Burgess Meredith** is **Mickey**. Turtles **Cuff and Link**. "**Gonna Fly Now**", by **Bill Conti**.
-He wins the title in ***II***. ***III*** has **Mr. T** as **Clubber Lang**, **Hulk Hogan** and "**Eye of the Tiger**". ***IV*** has **Ivan Drago**, **Dolph Lundgren**, who kills Apollo. ***Creed*** (**2015**) has **Michael B. Jordan** as Apollo's son.
+This **movie** of **1976** won the **Oscar** for Best Picture, over ***Taxi Driver***, ***Network*** and ***All the President's Men***. The **tagline** was that his **whole** life was a million-to-one shot. **Sylvester Stallone**, who was broke, wrote it in about **three days**. He'd seen the **underdog** **Chuck Wepner** last nearly 15 rounds with **Ali**. He wouldn't sell it unless he could star.
+**Rocky Balboa**, "the **Italian Stallion**", is a small-time boxer in **Philadelphia** who collects debts for a loan shark. He drinks raw **eggs**, punches sides of **beef**, and runs up the steps of the **Museum of Art**. The champion, **Apollo Creed**, gives him a fight on **New Year's Day**, because it **looks** good for the show. Creed is the **winner**, but only on points. **Talia Shire** is **Adrian**, **Burt Young** her brother **Paulie**, and **Burgess Meredith** the trainer, **Mickey**. "**Gonna Fly Now**" is the music.
+In the second film he wins the title. The third has **Mr. T** as **Clubber Lang**, and "**Eye of the Tiger**", and the fourth has the Russian **Ivan Drago**, **Dolph Lundgren**. In ***Creed***, **2015**, he trains Apollo's son, **Michael B. Jordan**.
 
 # Apollo Creed
 about: Rocky's rival and friend
 related: Rocky
 
-**Carl Weathers**, a former **Oakland Raider**. "The **Master of Disaster**", "the Count of Monte Fisto". Modeled on **Ali**. Flag trunks. He trains Rocky in the third film, and is killed by **Drago** in the fourth. **Adonis**, his son, is **Michael B. Jordan**.
+This **boxer** is the champion in ***Rocky***, played by **Carl Weathers**, who'd been a linebacker for the **Oakland Raiders**. He calls himself the "**Master of Disaster**" and the "Count of Monte Fisto", and wears trunks made from the flag. The model was **Muhammad Ali**. He loses to Rocky **Balboa** in the second film, trains him in the third, and is killed in the ring by **Ivan Drago** in the fourth. The film ***Creed*** **isn't** about him but about his son, **Adonis**, played by **Michael B. Jordan**.
 
 # Star Wars
 id: star-wars-film
 about: George Lucas's 1977 space film
 related: 2001: A Space Odyssey
 
-**May 25, 1977**, by **George Lucas**; later ***Episode IV – A New Hope***. **Luke Skywalker**, **Mark Hamill**, a farm boy on **Tatooine**, buys the droids **R2-D2** and **C-3PO**, who carry a plea from Princess **Leia**, **Carrie Fisher**. **Obi-Wan Kenobi**, **Alec Guinness**, teaches him the **Force**. **Han Solo**, **Harrison Ford**, and **Chewbacca**, a **Wookiee**, fly the ***Millennium Falcon***. **Darth Vader**, **David Prowse** in the suit and **James Earl Jones's** voice, kills Obi-Wan. The **Death Star** destroys **Alderaan**, and Luke blows it up through an exhaust port.
-***The Empire Strikes Back*** (**1980**), with **Yoda**, **Hoth**, and the news that Vader is his **father**; ***Return of the Jedi*** (**1983**), with **Jabba**, and **Ewoks** on **Endor**. ***The Phantom Menace*** (1999), with **Jar Jar Binks**, ***Attack of the Clones*** and ***Revenge of the Sith***. **Disney** paid **$4 billion** in **2012**: ***The Force Awakens***, with **Rey**, ***The Last Jedi*** and ***The Rise of Skywalker***. ***Rogue One***, and ***The Mandalorian*** on TV, with **Grogu**.
-**John Williams** did the music. Lucas took from ***The Hidden Fortress***, by **Kurosawa**, and **Joseph Campbell**. He kept the **toy** rights. **Reagan's** missile defense got the name. **May the 4th** is the day.
+**George Lucas's** **blockbuster** **movie** opened on **May 25, 1977**, and tells of a **galaxy** far, far away. It was the top-earning film of the 1970s.
+## The first film
+**Mark Hamill** is **Luke Skywalker**, a farm boy on **Tatooine**. He gets two droids, **R2-D2** and **C-3PO**, who carry a plea for help from Princess **Leia**, **Carrie Fisher**, and secret plans. **Obi-Wan Kenobi**, **Alec Guinness**, teaches him about the **Force**. **Han Solo**, **Harrison Ford**, and **Chewbacca**, a **Wookiee**, fly the ***Millennium Falcon***. **Darth Vader**, who has the voice of **James Earl Jones**, kills Obi-Wan. The **Death Star** can blow up a planet, and Luke blows it up instead. It was later called ***Episode IV – A New Hope***.
+## The rest
+***The Empire Strikes Back***, **1980**, has **Yoda**, and the news that Vader is Luke's **father**. ***Return of the Jedi***, **1983**, has **Jabba** the Hutt and the **Ewoks**. A new set of three began with ***The Phantom Menace***, 1999, with **Jar Jar Binks**. In **2012** **Disney** bought the company for **$4 billion**, and made three more, starting with ***The Force Awakens***, about Rey. ***Rogue One*** is a separate story, and ***The Mandalorian***, on TV, has **Grogu**.
+**John Williams** wrote the music, and the **special** effects were new. Lucas got ideas from **Kurosawa's** ***The Hidden Fortress***, and kept the rights to the **toys**. **Reagan's** **plan** for a missile defense **system**, with **weapons** in space, was given the name by its critics. Fans keep **May the 4th** as its day.
 
 # Taxi Driver
 about: Travis Bickle's New York
 related: Robert De Niro
 
-**1976**, by **Martin Scorsese**, written by **Paul Schrader**. **Travis Bickle**, a **Vietnam** vet who can't sleep, drives at night. **Betsy**, **Cybill Shepherd**, works for the candidate **Palantine**. He cuts his hair in a **Mohawk**, talks to his **mirror**, a scene De Niro made up, and shoots the pimp **Sport**, **Harvey Keitel**, to save **Iris**, **Jodie Foster**, 12. It won the **Palme d'Or**. **Bernard Herrmann** died hours after finishing the score. **John Hinckley** shot **Reagan** in **1981** to impress Foster.
+**Martin Scorsese's** film of **1976**, written by **Paul Schrader**, won the **Palme d'Or** and had four **Oscar** **nominations**. **Starring** **Robert De Niro**, it's about **Travis Bickle**, a New York **cabbie** and **Vietnam** veteran who can't sleep. He hopes that a real rain will wash the **scum** off the streets. He likes **Betsy**, **Cybill Shepherd**, who works for a man running for president. He cuts his hair in a **Mohawk**, and stands at the **mirror** asking if someone is **talkin'** to him, which De Niro made up. In the end he shoots a pimp, **Harvey Keitel**, to save **Iris**, **Jodie Foster**, who was 12.
+**Bernard Herrmann** died just after he finished the music. **John Hinckley** shot **Reagan** in **1981** to impress Foster.
 
 # Robert De Niro
 about: Scorsese's star of Taxi Driver and Raging Bull
 related: Taxi Driver; The Godfather
 
-Born in **1943** in New York, a painter's son. ***Mean Streets***, ***The Godfather Part II***, an Oscar, in Sicilian, ***Taxi Driver***, for which he got a **cab** license, ***The Deer Hunter***, with **Russian roulette**, ***Raging Bull***, an Oscar, as **Jake LaMotta**, for which he gained **60 pounds**, ***The King of Comedy***, ***The Untouchables***, as **Capone**, ***Goodfellas***, ***Cape Fear***, ***Casino***, ***Heat***, ***Analyze This***, ***Meet the Parents***, with a lie detector, ***Silver Linings Playbook***, ***The Irishman***, made younger by computer, and ***Killers of the Flower Moon***. He directed ***A Bronx Tale***. He began the **Tribeca** festival in 2002, and is part of **Nobu**. He had his seventh child at **79**.
+This **actor** was born in **1943** in New York, a painter's son. He's best known for his work with **Martin Scorsese**, from ***Mean Streets*** to ***Killers of the Flower Moon***. In the movie ***Taxi Driver*** he asks his mirror if it's **talkin'** to him, and he got a real **cab** license to prepare. He has two Oscars: for ***The Godfather Part II***, in which he speaks Sicilian, and for ***Raging Bull***, as the **boxer** **Jake LaMotta**, for which he gained **60 pounds**.
+***The Deer Hunter***, with its Russian roulette, ***The King of Comedy***, ***The Untouchables***, as Al Capone, ***Goodfellas***, ***Cape Fear***, ***Casino***, ***Heat***, ***Analyze This***, ***Silver Linings Playbook*** and ***The Irishman***, where computers made him look younger, are others. In ***Meet the Parents*** he puts his daughter's fiancé on a lie detector. He directed ***A Bronx Tale***. He helped to start the **Tribeca** film festival in 2002. The **actor's** restaurants include the Tribeca **Grill** and **Nobu**. He had his seventh child at **79**.
 
 # One Flew Over the Cuckoo's Nest
 id: cuckoos-nest-film
 about: McMurphy against Nurse Ratched
 related: Nurse Ratched; Jack Nicholson
 
-**Ken Kesey's** novel of **1962**, and **Miloš Forman's** film of **1975**. **Randle P. McMurphy** fakes madness to get out of a prison work farm, and is sent to an **Oregon** mental hospital. **Chief Bromden**, who tells the book, pretends to be **deaf and dumb**. The stutterer **Billy Bibbit**, **Brad Dourif**, kills himself. McMurphy attacks the nurse, gets a **lobotomy**, and the Chief smothers him with a **pillow**, throws a sink through the window, and runs. A **World Series** they aren't allowed to watch; a stolen fishing boat.
-It won all **five** top Oscars, the first since ***It Happened One Night***: Picture, Director, Actor, Actress and script. ***The Silence of the Lambs*** did it next. **Michael Douglas** produced it; his father, **Kirk**, had done the play. **Will Sampson**, **Danny DeVito** and **Christopher Lloyd**. Shot at the **Oregon State Hospital**, in **Salem**. The title is from a nursery **rhyme**. Kesey had worked nights in one, took **LSD** in tests, and never saw the film.
+**Ken Kesey's** first novel came out in **1962**, and **Miloš Forman's** film in **1975**.
+## The story
+**Randle P. McMurphy**, a prisoner on a work farm, acts **crazy** so that he'll be sent to an easier place, a mental hospital in **Oregon**. In the psychiatric **ward** he stirs up the other **patients**, or **inmates**, against **Nurse Ratched**. She won't let them watch the **World Series**, and he takes them out on a stolen fishing boat. **Chief Bromden**, who tells the story in the book, pretends that he can't **hear** or speak. After the young **patient** **Billy Bibbit** dies, McMurphy attacks the nurse, and he's given a **lobotomy**. The Chief ends his life out of mercy, throws a sink through the window, and runs.
+The title is from a nursery **rhyme**, in which one goes **east** and one goes west. Kesey had worked nights in such a hospital, and he took **LSD** in tests there.
+## The film
+**Jack Nicholson** is McMurphy. It won all **five** top Oscars, the first to do so since ***It Happened One Night***. **Michael Douglas** was one of the producers; his father, **Kirk**, had starred in the play. **Will Sampson** is the Chief, and **Danny DeVito**, **Christopher Lloyd** and **Brad Dourif** are patients. It was shot at a real hospital in **Salem**, Oregon. Kesey never saw it.
 
 # Nurse Ratched
 about: Tyrant of the Cuckoo's Nest
 related: One Flew Over the Cuckoo's Nest
 
-**Mildred**, "**Big Nurse**" in the book. **Louise Fletcher** won the Oscar, and thanked her deaf parents in **sign language**. The name's near to "ratchet" and "wretched". She's fifth on the **AFI's** list of villains. **Sarah Paulson** played her young in the ***Ratched*** series.
+She rules the ward in ***One Flew Over the Cuckoo's Nest***, and is McMurphy's enemy. In the book he says, with a sneer, that she's a "tender **angel** of **mercy**". Her first name is **Mildred**, and the men call her "**Big Nurse**". Her name sounds like both "ratchet" and "wretched". **Louise Fletcher** won the Oscar for the part, and thanked her deaf parents in **sign language**. The **AFI** ranks her fifth among film villains. **Sarah Paulson** played her as a younger woman in the series ***Ratched***.
 
 # Annie Hall
 about: Woody Allen's nervous romance
 related: Diane Keaton
 
-**1977**, beating ***Star Wars*** for Best Picture. **Alvy Singer**, a comedian who grew up under the **Coney Island** roller coaster, recalls Annie, of **Chippewa Falls**, **Wisconsin**, who says "La-dee-da". **Lobsters** escape in the kitchen, he sneezes into the **cocaine**, and **Marshall McLuhan** steps in to correct a bore in a movie line. He won't join a club that would have him. **Los Angeles's** cultural advantage is a right turn on **red**. **Sigourney Weaver**, **Jeff Goldblum**, who forgot his **mantra**, and **Christopher Walken** have bits. The working title was ***Anhedonia***. Allen was playing **clarinet** at Michael's Pub the night it won.
+**Woody Allen's** **neurotic** romantic **comedy** of **1977** won the **Oscar** for Best Picture, over ***Star Wars***. He's **Alvy Singer**, a comedian who grew up under the roller coaster at **Coney Island**. He looks back on his love affair with Annie, **Diane Keaton**, of **Chippewa Falls**, **Wisconsin**, who says "La-dee-da" and wears men's clothes. She won, too.
+**Lobsters** get loose in the kitchen. He sneezes into a box of **cocaine**. **Marshall McLuhan** steps out from behind a sign to put down a bore in a movie line. **Christopher Walken** is her strange **brother**, **Duane**, and **Jeff Goldblum** is a party **guest** who's forgotten his **mantra**. **Sigourney Weaver** can be seen for a moment. Alvy says that the only good thing about **Los Angeles** is that you can turn right on a **red** light. The first title was ***Anhedonia***, which means the **inability** to feel pleasure. On Oscar night Allen was in New York, playing the **clarinet**.
 
 # Diane Keaton
 about: Annie Hall star in men's hats
 related: Annie Hall; The Godfather
 
-**1946–2025**, born **Diane Hall**, in **Los Angeles**, nicknamed Annie. **Kay Adams** in ***The Godfather***. With **Woody Allen**: ***Play It Again, Sam***, ***Sleeper***, ***Love and Death***, ***Annie Hall***, her Oscar, ***Manhattan***. ***Looking for Mr. Goodbar***, ***Reds***, ***Baby Boom***, ***Father of the Bride***, ***The First Wives Club***, ***Marvin's Room***, ***Something's Gotta Give***, with Nicholson, and ***Book Club***. Ties, vests, bowler hats, turtlenecks. She never married, and adopted two children. She directed ***Unstrung Heroes***. She restored old houses. She died in October **2025**.
+This **actress**, **1946–2025**, was born **Diane Hall** in **Los Angeles**, and ***Annie Hall*** was named for her. It won her the Oscar, and her hats, ties and vests in it started a fashion. She made other films with Woody Allen, such as ***Play It Again, Sam***, ***Sleeper*** and ***Manhattan***. In ***The Godfather*** she's **Kay**, the wife of **Michael** Corleone.
+***Looking for Mr. Goodbar***, ***Reds***, ***Mrs. Soffel***, with Mel Gibson, ***Baby Boom***, ***The Good Mother***, ***Father of the Bride***, ***The First Wives Club***, ***Marvin's Room***, with Meryl Streep, and ***Something's Gotta Give*** are others. She directed ***Heaven*** and ***Unstrung Heroes***. She never married, and adopted two children. She loved to restore old houses. She died in October **2025**.
 
 # Apocalypse Now
 about: Coppola's Vietnam River journey
 related: napalm; Marlon Brando
 
-**1979**, by **Francis Ford Coppola**, from **Conrad's** ***Heart of Darkness***, moved to **Vietnam** and **Cambodia**. Captain **Willard**, **Martin Sheen**, goes up the **Nung** River to kill, "with extreme prejudice", Colonel **Kurtz**, who dies speaking of the **horror**. Colonel **Kilgore**, **Robert Duvall**, attacks a village by helicopter to **Wagner's** "**Ride of the Valkyries**" so that his men can **surf**. **Dennis Hopper** is a photographer, and **Laurence Fishburne** was 14. Shot in the **Philippines**, with a **typhoon**, Sheen's **heart attack**, and Marcos's helicopters called away. **Brando** came fat and unread. It shared the **Palme d'Or**. ***Hearts of Darkness***, by **Eleanor** Coppola, tells it. "**The End**", by the **Doors**.
+**Francis Ford Coppola's** film of **1979** moves **Joseph Conrad's** ***Heart of Darkness*** to the **Vietnam** War. It opens in **Saigon**, where Captain **Willard**, **Martin Sheen**, is sent up a river into **Cambodia** to kill Colonel **Kurtz**, **Marlon Brando**, who's gone mad and rules like a god. Kurtz dies speaking of the **horror**.
+**Robert Duvall** is Colonel **Kilgore**, who attacks a village by helicopter to **Wagner's** "**Ride of the Valkyries**" so that his men can **surf** there. He says that he **loves** the **smell** of napalm in the **morning**. **Dennis Hopper** is a photographer, and **Laurence Fishburne** was only 14. "**The End**", by the **Doors**, opens it.
+It was filmed in the **Philippines**, and went wrong in every way: a **typhoon** wrecked the sets, Sheen had a **heart attack**, and Brando turned up very heavy and hadn't read the book. Coppola's wife, **Eleanor**, shot **footage** of it, which became the **documentary** ***Hearts of Darkness***, on the **making** of the film. It shared the **Palme d'Or**.
 
 # napalm
 about: Jellied gasoline that Kilgore loves to smell
 related: Apocalypse Now
 
-**Louis Fieser** made it at **Harvard** in **1942**; the name's from **naphthenic** and **palmitic** acids. It sticks and burns. Used on **Tokyo**, in Korea and Vietnam. **Dow** Chemical made it, and students protested. **Nick Ut's** photo of **1972** shows **Kim Phuc**, nine, running naked from it. To **Kilgore** it smelled like **victory**.
+This **substance** is a jelly made with gasoline that sticks to things as it burns. **Louis Fieser** made it at **Harvard** in **1942**. The name comes from two acids, **naphthenic** and **palmitic**. It was used in bombs on **Tokyo**, and in Korea and Vietnam. **Dow** Chemical made it, and students protested against the company. In **Nick Ut's** famous photo of **1972** a girl of 9, **Kim Phuc**, runs down a road after a bombing.
+In ***Apocalypse Now*** **Robert** **Duvall**, as Kilgore, loves the smell of it in the **morning**, because it smells like **victory**.
 
 # Blazing Saddles
 about: Mel Brooks's Western spoof
 related: Mel Brooks; Monty Python and the Holy Grail
 
-**1974**. The crooked **Hedley Lamarr**, **Harvey Korman**, who is not **Hedy**, wants **Rock Ridge** for his railroad, and has Governor **Le Petomane**, Brooks, send it a Black sheriff, **Bart**, **Cleavon Little**. **Gene Wilder** is the **Waco Kid**. **Madeline Kahn** is **Lili Von Shtupp**, like **Dietrich**. **Mongo**, **Alex Karras**, punches a **horse**, and says that he's only pawn in game of life. Cowboys around a fire eat **beans**. The fight bursts onto another film's set and out into Burbank. **Richard Pryor** helped write it, and was meant to star. **Count Basie** plays in the desert. **Frankie Laine** sang the theme, and wasn't told it was a joke.
+**Mel Brooks's** **comedy** of **1974** makes fun of Westerns. The crooked **Hedley Lamarr**, **Harvey Korman**, whom people keep calling **Hedy**, wants the land of **Rock Ridge** for a railroad. To drive the people out he has the silly governor, played by Brooks, send them a Black sheriff, **Bart**, **Cleavon Little**. **Gene Wilder** is the **Waco Kid**, a gunfighter who drinks. **Madeline Kahn** is **Lili Von Shtupp**, like **Marlene Dietrich**.
+**Alex Karras** is the giant **Mongo**, who knocks out a **horse** with a punch. The Kid warns Bart not to **shoot** him, since that will only make him mad. Cowboys eat **beans** around a campfire, with loud results. **Count Basie** and his band turn up in the desert. In the end the fight breaks through a wall onto another film's set. **Richard Pryor** helped to write it, and Brooks had wanted him to star. **Frankie Laine** sang the theme song and wasn't told that it was a joke.
 
 # Mel Brooks
 id: mel-brooks-film
 about: Director of Blazing Saddles and Young Frankenstein
 related: Blazing Saddles
 
-Born **Melvin Kaminsky** in **1926** in **Brooklyn**. He wrote for **Sid Caesar**. ***The Producers***, his Oscar, ***Blazing Saddles*** and ***Young Frankenstein***, both of **1974**, with **Gene Wilder** and **Marty Feldman** as **Igor**, ***Silent Movie***, ***High Anxiety***, ***History of the World, Part I***, in which it's good to be the **king**, ***Spaceballs***, ***Life Stinks***, ***Robin Hood: Men in Tights***, and ***Dracula: Dead and Loving It***. His **Brooksfilms** made ***The Elephant Man*** and ***The Fly***. **Anne Bancroft** was his wife. He's an EGOT. ***Get Smart*** and "**The 2000 Year Old Man**".
+This comedian was born **Melvin Kaminsky** in **1926** in **Brooklyn**. He wrote for **Sid Caesar** on TV, **created** ***Get Smart*** with **Buck Henry**, and was "**The 2000 Year Old Man**" on records with **Carl Reiner**.
+He wrote and **directed** ***The Producers***, which won him an Oscar for the script. When he made a Broadway musical of it, it won three **Tonys** for him and two **Grammys**, and he has an EGOT. ***Blazing Saddles*** and ***Young Frankenstein***, with **Gene Wilder**, and **Marty Feldman** as **Igor**, both came out in **1974**. ***Silent Movie***, ***High Anxiety***, ***History of the World, Part I***, in which it's good to be the king, ***Spaceballs*** and ***Robin Hood: Men in Tights*** followed.
+His company also made serious films, such as ***The Elephant Man***. **Anne Bancroft** was his wife for 40 years.
 
 # Animal House
 about: National Lampoon's Delta House comedy
 related: Blazing Saddles
 
-**1978**, by **John Landis**. At **Faber College** in **1962**, whose motto is that knowledge is good, Dean **Wormer** puts **Delta** House on "**double secret probation**". **Bluto Blutarsky**, **John Belushi**, with a 0.0 average, imitates a **zit**, starts a **food fight**, and thinks that the **Germans** bombed Pearl Harbor. **Otter**, **Boon**, **Pinto**, **Flounder** and **D-Day**. The **Omegas** have **Niedermeyer** and **Kevin Bacon**, in his first film. A **toga** party with **Otis Day and the Knights** and "**Shout**". **Donald Sutherland** is the professor, who took a flat fee over a share. They wreck the homecoming **parade**. Shot at the University of **Oregon**. Bluto becomes a **senator**. Written by **Harold Ramis**, **Doug Kenney** and **Chris Miller**, of **Dartmouth**.
+This **movie** from **National Lampoon**, **1978**, was directed by **John Landis**. At **Faber College** in **1962**, Dean **Wormer** wants to be rid of the worst **fraternity**, or **frat**, **Delta** House, and puts it on "**double secret probation**". **John Belushi** made his film **debut** as **Bluto**, who has an average of 0.0. He imitates a **zit** with his cheeks, starts a **food fight**, and thinks that the **Germans** bombed Pearl Harbor. The dean tells a **pledge**, **Flounder**, that fat, drunk and **stupid** is no way to go through life. **Eric Stratton** is **Otter**, the ladies' man.
+There's a **toga** party, with "**Shout**". The snobs of Omega house include **Kevin Bacon**, in his first film. **Donald Sutherland** is a professor. The Deltas get even by wrecking the homecoming **parade**, and we learn that Bluto becomes a **senator**. It was filmed at the University of **Oregon**. **Harold Ramis** was one of the writers, and **Chris Miller**, another, used his own days at **Dartmouth**.
 
 # Alien
 id: alien-film
 about: Ripley against the creature on the Nostromo
 related: Sigourney Weaver; Ripley
 
-**1979**, by **Ridley Scott**. In space, said the ad, no one can hear you **scream**. The space tug ***Nostromo***, named from **Conrad**, answers a signal. A "**facehugger**" leaps on **Kane**, **John Hurt**, and the thing bursts from his **chest** at dinner. **Ash**, **Ian Holm**, is an **android**. **Ripley** lives, with the cat **Jones**. It has **acid** for blood. **H.R. Giger**, of Switzerland, designed it, and shared an Oscar. **Dan O'Bannon** wrote it. **James Cameron's** ***Aliens*** (**1986**) has the girl **Newt**, marines and a **queen**. ***Alien 3***, ***Resurrection***, ***Prometheus***, ***Covenant*** and ***Romulus***.
+**Ridley Scott's** **horror** film of **1979** had the ad line that in space no one can hear you **scream**. The crew of a space tug, the ***Nostromo***, answer a signal on a strange planet, and end up **discovering** **something** that they shouldn't. A "**facehugger**" leaps on **Kane**, **John Hurt**. In the most famous **scene** a creature bursts out of his **chest** at dinner. It has **acid** for blood, and hunts the crew one by one. **Ian Holm** is **Ash**, who turns out to be an **android**. **Ripley**, **Sigourney Weaver**, is the last **survivor**, with the cat, **Jones**, and she ends with a message, "**signing** off".
+**H.R. Giger**, a Swiss artist, designed the creature, and shared an Oscar. In **James Cameron's** ***Aliens***, **1986**, she goes back with marines, saves a girl, **Newt**, and fights the **queen**. ***Prometheus*** and ***Alien: Romulus*** are later ones. ***My Stepmother Is an Alien*** is a comedy of 1988.
 
 # Sigourney Weaver
 about: Star of Alien, Ghostbusters and Avatar
 related: Alien; Ripley
 
-**Susan**, born in **1949** in New York, a daughter of **Pat Weaver**, the NBC head who thought up ***Today*** and ***The Tonight Show***. She took the name from ***The Great Gatsby***. **Yale** drama, with **Meryl Streep**. ***Alien***, ***The Year of Living Dangerously***, ***Ghostbusters***, as **Dana Barrett**, possessed by **Zuul**, ***Gorillas in the Mist***, as **Dian Fossey**, ***Working Girl***: both of those got nominations in the same year; ***Dave***, ***The Ice Storm***, ***Galaxy Quest***, ***Holes***, and ***Avatar***, as Dr. **Grace Augustine**, and then as a teenage Na'vi, **Kiri**. She's nearly six feet tall.
+This **actress** was born **Susan** Weaver in **1949** in New York. Her father, **Pat Weaver**, was the head of NBC who thought up ***Today*** and ***The Tonight Show***. She took her first name from a character in ***The Great Gatsby***, and studied at **Yale** with **Meryl Streep** and **Christopher** Durang. She's nearly six feet tall.
+Her **role** as **Ellen** **Ripley** in ***Alien*** made her famous, and she **starred** in three more of the **films**. In ***Ghostbusters*** she's **Dana**, who's taken over by the spirit **Zuul**. In one year she was nominated for two **movies**, ***Gorillas in the Mist***, as Dian Fossey, and ***Working Girl***. ***The Year of Living Dangerously***, ***Dave***, ***The Ice Storm***, ***Galaxy Quest*** and ***Holes*** are others. In ***Avatar*** she's Dr. **Grace Augustine**, and in the sequels a teenage Na'vi, **Kiri**.
 
 # Ripley
 id: ripley-alien
 about: Heroine of the Alien films, or a talented killer
 related: Alien; Sigourney Weaver
 
-**Ellen Ripley**, warrant officer of the ***Nostromo***. The script let the parts be either sex. She fights the queen in a power **loader**. The other, **Tom**, is **Patricia Highsmith's** murderer, who takes over **Dickie Greenleaf's** life: ***The Talented Mr. Ripley***, with **Matt Damon** and **Jude Law**, ***Purple Noon***, and **Andrew Scott** on **Netflix**. **Robert Ripley** drew ***Believe It or Not!***
+**Ellen Ripley**, played by **Sigourney Weaver**, is an officer on the ***Nostromo*** in ***Alien***, and the only one of the crew to live. The script had been written so that any of the parts could be a man or a woman. In ***Aliens*** she fights the queen from inside a power loader, and in ***Alien 3*** she's up **against** them with her head shaved.
+**Tom Ripley** is a charming murderer in novels by **Patricia Highsmith**. In ***The Talented Mr. Ripley*** he takes over the life of the rich **Dickie Greenleaf**. **Matt Damon** played him on film, and **Andrew Scott** on **Netflix**. **Robert Ripley** drew ***Believe It or Not!***
 
 # Monty Python and the Holy Grail
 about: Coconuts and a killer rabbit
 related: Blazing Saddles
 
-**1975**, by **Terry Gilliam** and **Terry Jones**. **Graham Chapman** is **King Arthur**, whose servant **Patsy** bangs **coconuts** for hooves, because horses cost too much. The **Black Knight** loses every limb, and calls it a draw. The Knights Who Say **Ni** want a **shrubbery**. **Sir Robin** runs away. A **Trojan Rabbit**. The killer rabbit of **Caerbannog** is dealt with by the Holy Hand **Grenade** of Antioch. The Bridge of Death asks three questions, one on the speed of an unladen **swallow**. **Tim** the Enchanter, **John Cleese**. The credits have Swedish subtitles about a **moose**. Modern police end it. **Led Zeppelin**, **Pink Floyd** and Elton John put up money. It was shot at **Doune** Castle, Scotland. ***Spamalot*** comes from it.
+This British **comedy** of **1975** was directed by **Terry Gilliam** and **Terry Jones**. **Graham Chapman** is **King Arthur**. Horses cost too much, so his servant bangs two **coconuts** together to make the sound of hooves. The **Black Knight** loses one limb after another and **can't** admit that he's beaten. A rude Frenchman on a castle wall says that Arthur's mother was a **hamster** and his father **smelt** of **elderberries**. A man claims that a witch had turned him into a **newt**, but he got better.
+The Knights Who Say **Ni** want a **shrubbery**. A fierce white **rabbit** guards a cave, and they blow it up with the Holy Hand **Grenade** of Antioch. The keeper of a bridge asks how fast an unladen **swallow** flies. **John Cleese** is **Tim** the Enchanter. The **object** is never found, since modern police turn up and end the film. **Led Zeppelin** and **Pink Floyd** put up some of the money. It was shot in Scotland, much of it at **Doune** Castle. ***Spamalot*** is the musical made from it.
