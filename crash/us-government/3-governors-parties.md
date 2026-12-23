@@ -2,7 +2,9 @@
 about: The Kingfish of Louisiana
 related: Louisiana; A filibuster
 
-**Winnfield**, **1893–1935**. Traveling **salesman**, lawyer. Governor **1928**, senator **1932**. "**Every Man a King**", and he co-wrote the song; "**Share Our Wealth**", $5,000 a home. Free **textbooks**, roads, bridges, **LSU**. Nickname from ***Amos 'n' Andy***. **Impeached**, 1929. The capitol at **Baton Rouge**, the tallest, where Dr. **Carl Weiss** shot him, **September 8, 1935**. ***All the King's Men***, **Robert Penn Warren**, **Willie Stark**; **Broderick Crawford's** Oscar. Wife **Rose** took his seat; son **Russell**, senator; brother **Earl**, governor, and stripper **Blaze Starr**. **Randy Newman** sang of him.
+"**The Kingfish**" was born at **Winnfield**, **Louisiana**, in **1893**, and had been a traveling **salesman** and a lawyer. As governor from **1928** he gave out free **textbooks**, paved roads, built bridges and favored **LSU**. He ran the state like a dictator, and an effort to **impeach** him in 1929 failed. He went to the Senate in 1932. His slogan was "**Every Man a King**", and his "**Share Our Wealth**" plan would have taxed the rich to give each family a home and an income.
+
+On **September 8, 1935**, he was shot in the state **capitol** he'd built at **Baton Rouge**, the tallest in the country, by a doctor, **Carl Weiss**. He's the model for **Willie Stark** in **Robert Penn Warren's** ***All the King's Men***, and **Broderick Crawford** won an Oscar in the film. His nickname came from the radio show ***Amos 'n' Andy***. His son **Russell** was a long-serving senator, and his brother **Earl** a governor who took up with the stripper **Blaze Starr**.
 
 # Louisiana
 id: louisiana-politics
@@ -10,122 +12,128 @@ about: State of the Longs, with parishes
 related: Huey Long
 only: [Gg]overnor|[Pp]arish|[Ll]aw|Long|[Ss]enat|[Pp]olitic|Edwards|Blanco|[Ee]lect|Purchase|code
 
-**Parishes**, not counties. Law from the **Napoleonic** Code. **Edwin Edwards**, governor four times, then prison; he beat **David Duke**, **1991**: "Vote for the **Crook**. It's Important". **Kathleen Blanco**, **Katrina**. **Bobby Jindal**, first Indian American governor. **Jungle** primary.
+It has **parishes** instead of counties, and its private law comes from French and Spanish codes rather than English common law. **Huey Long** and his family ran its politics for decades. **Edwin Edwards** was governor four times and later went to **prison**. In **1991** he beat the former Klansman **David Duke**, with bumper stickers that urged people to vote for the **crook**. **Kathleen Blanco** was governor during **Hurricane Katrina**. **Bobby Jindal** was the first **Indian American** governor.
 
 # George Wallace
 about: Alabama's segregationist governor, shot in 1972
 related: Shirley Chisholm
 
-**1919–98**. **1963**: "Segregation now, segregation tomorrow, segregation **forever**". Stood in the **schoolhouse door**, **Tuscaloosa**, **June 11, 1963**. **1968**, **American Independent** Party, with **Curtis LeMay**: five states, **46** electors. Wife **Lurleen** was governor in his place. **Arthur Bremer** shot him, **Laurel**, **Maryland**, **May 15, 1972**; a **wheelchair** after. Four terms. **Boxer**. Asked Black voters' forgiveness. **Gary Sinise**. In ***Forrest Gump***.
+At his swearing-in as governor of **Alabama** in **1963** he called for **segregation** now, tomorrow and **forever**. That June he stood in the **schoolhouse door** at the University of Alabama to block two Black students, a scene used in ***Forrest Gump***. In **1968** he ran for president for the **American Independent** Party, with General **Curtis LeMay**, and won five Southern states.
+
+While he was campaigning at **Laurel**, **Maryland**, in **May 1972**, **Arthur Bremer** shot him, and he used a **wheelchair** for the rest of his life. His wife **Lurleen** had been elected governor in his place when he couldn't run again. He later asked Black Alabamians to forgive him, and won a last term with many of their votes. **Gary Sinise** played him in a TV film.
 
 # Jesse Ventura
 about: The Body, Minnesota's governor
 related: Arnold Schwarzenegger; Reform
 
-Born **James Janos**, **Minneapolis**. Pro **wrestler**; feather boas. **Navy** underwater demolition. Mayor of **Brooklyn Park**. **Reform** Party, **1998**: "My governor can beat up your governor". One term, to **2003**. ***Predator***: "I ain't got time to **bleed**", also ***The Running Man***, both with **Schwarzenegger**. Organized religion a "**crutch**". Conspiracy show.
+Born **James Janos** in **Minneapolis**, he served in the **Navy** and became a pro **wrestler**, "**The Body**", in feather boas. He acted with **Arnold Schwarzenegger** in ***Predator***, where he says he has no time to **bleed**, and ***The Running Man***. After being mayor of **Brooklyn Park**, he was elected governor of **Minnesota** in **1998** for the **Reform** Party, a great surprise. He served one term, and caused a stir by calling organized **religion** a crutch.
 
 # Arnold Schwarzenegger
 about: The Governator of California
 related: Jesse Ventura; Ann Richards
 
-**Thal**, **Austria**, **1947**. **Mr. Universe** at 20; **Mr. Olympia** seven times; ***Pumping Iron***. ***Conan***; ***The Terminator***, **1984**, "I'll be **back**"; ***Twins***; ***Kindergarten Cop***; ***True Lies***. **2003**: recall of **Gray Davis**, 135 on the ballot, with **Gary Coleman**; announced on **Jay Leno**. Second foreign-born; first Republican since. **Maria Shriver**, a Kennedy; a son with the maid. "**Girlie men**". The first civilian **Hummer**. **Special Olympics**. Name means "black **plowman**", more or less. Son-in-law **Chris Pratt**.
+He was born near **Graz**, **Austria**, in **1947**, and won **Mr. Universe** at 20 and **Mr. Olympia** seven times; the film ***Pumping Iron*** shows him at it. ***Conan the Barbarian*** and ***The Terminator***, **1984**, in which he says he'll be **back**, made him a movie star. Others are ***Predator***, ***Twins***, ***Kindergarten Cop*** and ***True Lies***.
+
+In **2003** Californians **recalled** Governor **Gray Davis** and chose him out of 135 candidates, one of them **Gary Coleman**. He'd announced his run on **Jay Leno's** show. People called him "the **Governator**", and he mocked lawmakers as "**girlie men**". As he was born abroad, he can't be **president**. He was married to **Maria Shriver**, a niece of John Kennedy. **Chris Pratt** is his son-in-law.
 
 # Ann Richards
 about: Silver-haired governor of Texas
 related: Arnold Schwarzenegger
 
-**1991–95**. **1988** convention: Bush was born "with a **silver foot** in his mouth". State **treasurer**, first woman elected statewide in 50 years. Beat **Clayton Williams**; lost to **George W. Bush**. **Harley**. A recovering **alcoholic**. "The higher the **hair**, the closer to God". Daughter **Cecile**, of Planned Parenthood. **Holland Taylor**, ***Ann***.
+She was the governor of **Texas**, **1991–95**, a Democrat with tall **white hair** and a sharp tongue. At the **1988** convention she said George H.W. Bush couldn't help it, as he was born with a **silver foot** in his mouth. She'd been the state **treasurer**. She beat **Clayton Williams**, and then lost to **George W. Bush**. She was open about being a recovering **alcoholic**, and rode a **Harley** at 60. Her daughter **Cecile** ran **Planned Parenthood**. **Holland Taylor** wrote and starred in the play ***Ann***.
 
 # Nelson Rockefeller
 about: New York governor and Ford's vice president
 related: Michael Bloomberg
 
-Governor **1959–73**, four terms. Vice president **1974–77**, unelected, under **25th** Amendment. Grandson of **John D.**, born **Bar Harbor**. **Attica**, **1971**. Harsh **drug** laws. **Albany's** plaza. Divorce and **Happy** hurt him in **1964**; booed at the convention. **Liberal** Republicans bear his name. **Museum of Modern Art**; destroyed **Diego Rivera's** mural with **Lenin**. Son **Michael** lost in **New Guinea**, 1961. Gave a crowd the **finger**. Died with an aide, **Megan Marshack**, 1979. Lent the vice president's house a **Max Ernst** bed. Brother **Winthrop**, Arkansas governor.
+A grandson of **John D.** Rockefeller, he was governor of **New York** from **1959** to 1973. His term saw the bloody end of the **Attica** prison revolt, in **1971**, and harsh **drug** laws, and he built Albany's great plaza. He sought the Republican nomination three times; a divorce hurt him in 1964, and the convention **booed** him. Party **moderates** are still called Rockefeller Republicans.
+
+**Gerald Ford** made him **vice president** in **1974**, under the **25th Amendment**, so neither man had been elected to his post. Earlier he'd had **Diego Rivera's** mural at Rockefeller Center destroyed because it showed **Lenin**. His son **Michael** vanished in **New Guinea** in 1961. His brother **Winthrop** was governor of **Arkansas**.
 
 # Fiorello La Guardia
 about: New York's Little Flower
 related: Michael Bloomberg; Richard Daley
 
-Mayor **1934–45**, **5'2"**. Read the **comics** over radio in a 1945 strike. Smashed **slot machines**. Half **Jewish**, half **Italian**; spoke **Yiddish**. Worked at **Ellis Island**. An **airport**, since his ticket said New York, not Newark. ***Fiorello!***, **Pulitzer**, **1960**.
+His first name means "**Little Flower**", and he stood about 5'2". He was mayor of **New York** from **1934** to 1945, fought the machine of **Tammany Hall**, and smashed gangsters' **slot machines** with a sledgehammer. During a newspaper strike in **1945** he read the **comics** to children over the radio. He was half **Italian** and half **Jewish**, and had been an interpreter at **Ellis Island**. He demanded a **New York** airport after his plane landed in Newark, and one was named for him. The musical ***Fiorello!*** won the **Pulitzer** in 1960.
 
 # Richard Daley
 about: Boss of Chicago
 related: Fiorello La Guardia
 
-**Richard J.**, **1955–76**, died in office. The last of the big-city **bosses**; the **Cook County** machine, and **Kennedy**, 1960. The **1968** Democratic convention: police are "here to **preserve** disorder". "**Shoot to kill**" arsonists. **Bridgeport**. **O'Hare**; Sears Tower. ***Boss***, **Mike Royko**. **Dyed** the river green. Son **Richard M.**, **1989–2011**, longer yet; wrecked **Meigs Field** by night; **Rahm Emanuel** next. Son **Bill**, Obama's chief of staff.
+**Richard J.** Daley was mayor of **Chicago** from **1955** until he died in 1976. He was the last of the big-city **bosses**, and his machine helped **Kennedy** win Illinois in **1960**. After riots in **1968** he told police to shoot **arsonists**, and that summer they beat protesters at the Democratic **convention**. He said the police were there not to create disorder but to **preserve** it. **Mike Royko** wrote the book ***Boss*** about him. His son **Richard M.** was mayor even longer, **1989–2011**, and had the runway of the lakefront airport **Meigs Field** torn up in the night.
 
 # Harvey Milk
 about: San Francisco's slain gay supervisor
 related: Michael Bloomberg
 
-**Castro** Street **camera** shop. Elected **1977**. Killed with Mayor **George Moscone**, **November 27, 1978**, by **Dan White**: the "**Twinkie** defense". **Dianne Feinstein** found him. **Rainbow** flag. **Navy**; a ship. **Sean Penn's** Oscar, **2008**. May 22 is his day. "You gotta give 'em **hope**".
+He ran a **camera** shop on **Castro** Street in **San Francisco**, and in **1977** won a seat on the city's Board of Supervisors, one of the first openly **gay** people elected in the US. On **November 27, 1978**, **Dan White**, who had quit the board, shot him and Mayor **George Moscone** at City Hall. White was convicted only of manslaughter, after what the press called the "**Twinkie defense**". **Dianne Feinstein**, who found Milk's body, became mayor. He had urged people to give others **hope**. **Sean Penn** won an Oscar for ***Milk***, 2008. A **Navy** ship has his name.
 
 # Michael Bloomberg
 about: Billionaire mayor of New York
 related: Fiorello La Guardia; Nelson Rockefeller
 
-**2002–13**, three terms, for **$1** a year. Data **terminals**; the news firm; **Businessweek**. Fired from **Salomon** with $10 million. Banned **smoking** in bars, tried big **sodas**. Bikes. Ran for president, **2020**: $1 billion, won **American Samoa**. **Medford**, Massachusetts; **Johns Hopkins**, $1.8 billion and more. Republican, independent, Democrat.
+He was born in **Massachusetts** in 1942 and went to **Johns Hopkins**, to which he's given billions. When the bank **Salomon** let him go with $10 million, he used it to build a company that rents **data terminals** to Wall Street, and later added a news service. He was mayor of **New York** from **2002** to 2013, for **$1** a year. He banned **smoking** in bars and tried to ban large sugary **sodas**. He's been a Democrat, a Republican and an independent. In **2020** he spent about $1 billion running for president and won only **American Samoa**.
 
 # The elephant
 id: elephant-gov
 about: Republican symbol
 related: Thomas Nast; the donkey
 
-**Nast**, ***Harper's Weekly***, **November 7, 1874**: "The Third-Term **Panic**", scared by a **donkey** in a lion's skin. **Grant**. **GOP**, Grand Old Party. The party began at **Ripon**, **Wisconsin**, **1854**.
+**Thomas Nast** drew it for the Republicans in ***Harper's Weekly*** in **1874**. In the cartoon a **donkey** in a lion's skin frightens the other animals, among them an elephant labeled "The Republican Vote". The party, also called the **GOP**, for Grand Old Party, traces its start to **Ripon**, **Wisconsin**, in **1854**.
 
 # the donkey
 about: Democratic symbol
 related: Thomas Nast; The elephant
 
-**1828**: foes called **Andrew Jackson** a **jackass**, and he used it. **Nast**, **1870**. Never made official.
+In the election of **1828** his foes called **Andrew Jackson** a **jackass**, and he put the animal on his posters. **Thomas Nast's** cartoons in the 1870s made it stick to the **Democrats**. The party has never made it official.
 
 # Thomas Nast
 id: thomas-nast-gov
 about: Cartoonist of the elephant, Santa and Tammany
 related: The elephant; the donkey
 
-**Landau**, **Germany**, **1840–1902**. ***Harper's Weekly***. **Boss Tweed**: "Stop them damn **pictures**"; caught in **Spain** by one. **Santa Claus**, plump, in fur, at the **North Pole**. Uncle Sam. **Lincoln**: his "best **recruiting** sergeant". Died of **yellow fever** in **Ecuador**, as consul. **Morristown**.
+He was born in **Landau**, **Germany**, in **1840**, came to New York as a boy, and drew for ***Harper's Weekly***. His cartoons helped bring down **Boss Tweed** of **Tammany Hall**, who said his voters couldn't read but could see the **pictures**. Tweed fled to **Spain** and was caught there by someone who knew him from a drawing. Nast popularized the Republican **elephant** and the Democratic **donkey**, and gave us the plump, bearded **Santa Claus** of the **North Pole**. **Lincoln** called him the Union's best **recruiting** sergeant. He died of **yellow fever** in **Ecuador**, where he was consul, in 1902.
 
 # The Whigs
 about: Party against Andrew Jackson
 related: The Know-Nothings; William Seward
 
-**1834**; the British name for foes of the king. **Henry Clay**, **Daniel Webster**. Presidents **William Henry Harrison** and **Taylor**, both dead in office; then **Tyler** and **Fillmore**, the last. **Lincoln** was one. Broke on **slavery**, 1850s. "**Tippecanoe** and Tyler too". In Britain, foes of the **Tories**.
+The party formed in **1834** to oppose **Andrew Jackson**, whom they called "King Andrew", and took the name of the British party that resisted the crown. **Henry Clay** and **Daniel Webster** led it. **William Henry Harrison** won in **1840** with the slogan "**Tippecanoe** and Tyler Too", and **Zachary Taylor** in 1848; both died in office. **John Tyler** and **Millard Fillmore**, the last Whig president, took their places. **Lincoln** belonged to it in Congress. It broke up over **slavery** in the 1850s. In Britain they opposed the **Tories**.
 
 # The Bull Moose
 about: Teddy Roosevelt's Progressive Party of 1912
 related: The Whigs; Reform
 
-"I feel as fit as a" one. **Hiram Johnson**, running mate. **88** electors, six states, second place. Shot in **Milwaukee**, **October 14, 1912**, by **John Schrank**; the **speech** and glasses case slowed the bullet, and he spoke 80 minutes or so. "We stand at **Armageddon**". **Jane Addams**.
+**Theodore Roosevelt** said he felt as fit as one, and the name stuck to his **Progressive** Party. He'd lost the Republican nomination of **1912** to **Taft**, so he ran on his own, with **Hiram Johnson** of California. He finished second, ahead of Taft, with 88 electoral votes, and **Woodrow Wilson** won. In **Milwaukee** that October a man shot him in the chest, but his folded **speech** and glasses case slowed the bullet, and he spoke for over an hour before going to the hospital. He told supporters that they stood at **Armageddon**. **Jane Addams** backed him.
 
 # The Know-Nothings
 about: Anti-immigrant party of the 1850s
 related: The Whigs
 
-The **American** Party. Asked, they'd say "I know nothing". Against **Irish** and German **Catholics**. **Millard Fillmore**, **1856**, won **Maryland**. ***Gangs of New York***, **Bill the Butcher**. **Sergeant Schultz**.
+The proper name was the **American** Party. It grew from secret societies whose members, if asked, were to say they **knew nothing**. In the **1850s** it opposed **immigrants** and **Catholics**, above all the **Irish** and Germans. Former president **Millard Fillmore** ran for it in **1856** and won only **Maryland**. **Bill the Butcher**, in ***Gangs of New York***, is this kind of man.
 
 # Ross Perot
 about: Texas billionaire with charts
 related: Reform; Ralph Nader
 
-**Texarkana**, **1930–2019**. **IBM** salesman; **EDS**, **1962**, sold to **GM**. Rescued men from **Iran**, **1979**: ***On Wings of Eagles***, **Ken Follett**. **1992**: **19** percent, no electors. "**Giant sucking sound**", **NAFTA**. Quit and came back, over his daughter's **wedding**. **James Stockdale**: "Who am I? Why am I here?" "I'm all **ears**". Debated **Al Gore**. **Dana Carvey**. Bought a ***Magna Carta***.
+He was born in **Texarkana**, **Texas**, in **1930**, sold computers for **IBM**, and in **1962** founded **Electronic Data Systems**, which made him a billionaire. In **1979** he sent a team to get two of his men out of jail in **Iran**, a story told in **Ken Follett's** ***On Wings of Eagles***. In **1992** he ran for president as an independent, bought half hours on TV to show his **charts** on the debt, and won **19** percent of the vote but no states. He said the trade pact **NAFTA** would make a "giant **sucking** sound" as jobs went to Mexico. He joked that he was all **ears**. His running mate, Admiral **James Stockdale**, opened a debate by asking who he was and why he was there. He ran again in 1996 for the **Reform** Party.
 
 # Reform
 about: Perot's party
 related: Ross Perot; Jesse Ventura
 namesake: yes
 
-**1995**. **Ventura**. **2000**: **Pat Buchanan**; **Donald Trump** toyed with it. **8** percent, 1996. Also a branch of **Judaism**, and a school for bad boys.
+**Ross Perot** founded the party in **1995** and won about 8 percent for it in **1996**. **Jesse Ventura** was elected governor of **Minnesota** under its name in 1998. In **2000** **Donald Trump** thought about running for it, and **Pat Buchanan** became its candidate. The word also names a liberal branch of **Judaism**.
 
 # Ralph Nader
 id: ralph-nader-gov
 about: Consumer crusader, and spoiler of 2000
 related: the Green Party; Ross Perot
 
-**Winsted**, **Connecticut**, 1934, of **Lebanese** parents. ***Unsafe at Any Speed***, **1965**, on the **Corvair**; **GM** had him followed, and paid. **Seat belts**. "**Raiders**". **Public Citizen**. **1996**, **2000**, 2004, 2008: 97,488 votes in **Florida**. **Princeton**. Tort **museum**. Never married. On ***Saturday Night Live***, 1977, and ***Sesame Street***, "a **consumer** advocate".
+He was born in **Winsted**, **Connecticut**, in 1934, to **Lebanese** parents. His book ***Unsafe at Any Speed***, **1965**, attacked the car industry and the **Chevrolet Corvair**. **General Motors** hired detectives to follow him, and had to apologize and pay him. New laws on **seat belts** and car safety followed. The young people who worked for him were "**Nader's Raiders**", and he founded **Public Citizen**. He ran for president several times. In **2000**, for the **Green** Party, he won over 97,000 votes in **Florida**, and many Democrats blame him for **Al Gore's** loss there by 537.
 
 # the Green Party
 about: Environmental party of Nader
 related: Ralph Nader
 
-**Germany's**, **1980**, **Petra Kelly**; **Joschka Fischer**, foreign minister. US: **Winona LaDuke**, running mate; **Jill Stein**, 2012, 2016, 2024. **Peace**, ecology, justice. **Roseanne** sought its nod.
+The first big one was in **West Germany**, where **Petra Kelly** helped found it about **1980**; **Joschka Fischer** later became Germany's foreign minister. It stands for the **environment**, peace and social justice. The American party ran **Ralph Nader** in 1996 and **2000**, with **Winona LaDuke**, and **Jill Stein** in 2012, 2016 and 2024. **Roseanne Barr** once sought its nomination.
