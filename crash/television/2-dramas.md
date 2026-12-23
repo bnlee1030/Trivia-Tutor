@@ -3,94 +3,120 @@ id: dallas-tv
 about: The Ewings of Southfork
 related: J.R.
 
-CBS, **1978–91**. The oil family **Ewing**: **Jock** and **Miss Ellie**, **Barbara Bel Geddes**; **J.R.**, **Larry Hagman**, and his wife **Sue Ellen**, **Linda Gray**; good **Bobby**, **Patrick Duffy**, and **Pam**, **Victoria Principal**, of the rival **Barnes** family; **Lucy**; **Ray Krebbs**. **Southfork** Ranch is real, at **Parker**. "**Who Done It**", on **November 21, 1980**, had 83 million viewers. In **1986** Pam woke to find Bobby in the **shower**: a whole season, with his death, had been a **dream**. ***Knots Landing***, about **Gary**, was the spin-off. The city also has the **Cowboys** and **Dealey Plaza**.
+This CBS **drama**, **1978–91**, was the great **prime**-time **soap** opera. It's about the **Ewings**, a rich **oil** family who live on **Southfork** Ranch. **Larry Hagman** was the wicked **J.R.** and **Linda Gray** his wife, **Sue Ellen**. **Patrick Duffy** was his good brother **Bobby**, who marries **Pam**, played by **Victoria Principal**, of the rival **Barnes** family. **Barbara Bel Geddes** was their mother, **Miss Ellie**.
+
+In 1980 the whole world wondered who **shot** J.R. The answer came on **November 21**, before 83 million American viewers, a record until the end of ***M*A*S*H***. It was **Kristin**. In **1986** Pam woke to find Bobby, who'd died, in the **shower**: a whole season had been a **dream**. ***Knots Landing*** was the spin-off.
+
+The real city in **Texas** has the **Cowboys**, and **Dealey Plaza**, where President Kennedy was killed.
 
 # J.R.
 about: Larry Hagman's oilman in a Stetson
 related: Dallas
 
-**John Ross Ewing Jr.** The summer of **1980** was spent asking who **shot** him, on the **March 21** episode: it was **Kristin**, his wife's sister, **Mary Crosby**, Bing's daughter. **Hagman**, son of **Mary Martin**, had been the major on ***I Dream of Jeannie***. He died in 2012 as the new version ran. **Tolkien** has the same initials, and so does the **Smith** of basketball.
+He's the Texas oilman in a Stetson whom viewers loved to hate on ***Dallas***. **Larry Hagman** played him. The initials stand for **John Ross**. He was **shot** in the episode of **March 21, 1980**, and people spent the summer asking who did it. On **November** 21 they learned that it was **Kristin**, his wife's sister, played by **Mary Crosby**, daughter of Bing. Hagman, a son of **Mary Martin**, had earlier been the astronaut on ***I Dream of Jeannie***. **Tolkien** had the same first initials, and so does the basketball player **Smith**.
 
 # Hill Street Blues
 about: Steven Bochco's city precinct
 related: St. Elsewhere; Barney Miller
 
-NBC, **1981–87**. Many plots at once, a **handheld** camera, and a **roll call** at 7 a.m., where Sergeant **Esterhaus**, **Michael Conrad**, tells them to be **careful** out there. Captain **Frank Furillo**, **Daniel J. Travanti**; the lawyer **Joyce Davenport**, **Veronica Hamel**; **Belker**, who bites; **Hill** and **Renko**; **Howard Hunter**; and **Buntz**, **Dennis Franz**. **Mike Post's** piano theme. Low ratings, but **eight** Emmys its first year. The city isn't named; it looks like **Chicago**.
+**Steven Bochco's** NBC **police** **drama**, **1981–87**, changed TV with its many plots at once and its shaky, **handheld** look. Each show began with a **roll call**, which Sergeant **Esterhaus**, played by **Michael Conrad**, **ended** by telling the **officers**, "**Let's** be **careful** out there." **Daniel J. Travanti** was Captain **Frank Furillo**, and **Veronica Hamel** the lawyer **Joyce Davenport**. **Belker** is a detective who bites suspects.
+
+It had poor ratings at first, but won **eight** Emmys its first year, and in 1982 all five nominees for supporting **actor** were from it. **Mike Post** wrote the piano theme. **Dennis Franz** later had a spin-off, ***Beverly Hills Buntz***. The city is never named, though it looks like **Chicago**.
 
 # St. Elsewhere
 about: St. Eligius hospital in Boston
 related: ER; Hill Street Blues
 
-NBC, **1982–88**. A run-down teaching hospital, which others look down on. **Ed Flanders**, **Norman Lloyd**, **William Daniels** as **Mark Craig**, **Denzel Washington**, **Howie Mandel**, **Mark Harmon**, whose doctor got **AIDS**, a first, **David Morse** and **Ed Begley Jr.** In the last minute it's all in the mind of an **autistic** boy, **Tommy Westphall**, looking into a **snow globe**; fans link hundreds of shows to it. The **MTM** kitten dies.
+This NBC **medical** **drama**, **1982–88**, is set at **St. Eligius**, a run-down **Boston** hospital that others look down on. **Ed Flanders** was Dr. **Donald** Westphall, the chief of **staff**. **William Daniels** was the proud surgeon **Mark Craig**, and his real wife, **Bonnie** **Bartlett**, played his wife; both won Emmys in 1986. **Denzel Washington**, **Howie Mandel**, **Mark Harmon** and **Ed Begley Jr.** were young doctors. Harmon's got **AIDS**, a first for a major character.
+
+In the last scene it all seems to be in the mind of an **autistic** boy, **Tommy Westphall**, who's looking into a **snow globe**.
 
 # Miami Vice
 about: Crockett and Tubbs in pastels
 related: Crockett; Miami
 
-NBC, **1984–89**, by **Anthony Yerkovich** and **Michael Mann**. "**MTV cops**" was the memo. **Sonny Crockett**, **Don Johnson**, and **Ricardo Tubbs**, **Philip Michael Thomas**. Lieutenant **Castillo**, **Edward James Olmos**. White jackets over **T-shirts**, no socks, a **Ferrari**; no earth tones. **Jan Hammer's** theme went to No. 1, and **Phil Collins's** "**In the Air Tonight**" is in the first. **Colin Farrell** and **Jamie Foxx** (2006).
+**Don Johnson** and **Philip Michael Thomas** starred as the detectives **Sonny Crockett** and **Ricardo Tubbs** in this NBC **drama** of **1984–89**. **Anthony Yerkovich** created it and **Michael Mann** produced it, and it's said to have begun with a two-word memo, "**MTV cops**". The men wear pastel jackets over **T-shirts**, with no socks, and drive a **Ferrari**. **Edward James Olmos** was their boss, Lieutenant **Castillo**.
+
+**Jan Hammer's** theme went to No. 1. The first **episode** used **Phil Collins's** "**In the Air Tonight**". The singer **Sheena** **Easton** played a wife of Sonny's. In the last show the two men quit. **Colin Farrell** and **Jamie Foxx** starred in the 2006 film.
 
 # Crockett
 id: crockett-vice
 about: Don Johnson's detective, and a frontiersman
 related: Miami Vice
 
-**Sonny** lives on a sailboat, the ***St. Vitus' Dance***, with an **alligator**, **Elvis**. He was a football star at Florida. **Davy**, on Disney's show of **1954–55**, was **Fess Parker**; the ballad has him kill a **bear** at three, and he died at the **Alamo**.
+**Sonny** Crockett was **Don Johnson's** detective on ***Miami Vice***. He lives on a sailboat with a pet **alligator** named **Elvis**, and was once a football star at the University of Florida.
+
+The frontiersman **Davy** Crockett, of **Tennessee**, was a congressman who died at the **Alamo** in 1836. **Fess Parker** played him on Disney's show of **1954–55**, and every boy wanted a **coonskin** cap. The ballad says that he killed a **bear** when he was three.
 
 # Twin Peaks
 about: David Lynch's strange town
 related: Laura Palmer; The X-Files
 
-ABC, **1990–91**, by **David Lynch** and **Mark Frost**. FBI Agent **Dale Cooper**, **Kyle MacLachlan**, comes to a **Washington** State lumber town, loves its **coffee** and **cherry pie**, and talks into a recorder to **Diane**. The **Log Lady**; **Audrey Horne**; the Black Lodge, a red room with a man who talks **backward**; the owls aren't what they seem; **BOB**. Sheriff **Harry S. Truman**. **Angelo Badalamenti's** music. **Snoqualmie** Falls. ***Fire Walk with Me*** and a **2017** return.
+This **quirky** ABC mystery of **1990–91** was made by **David Lynch** and **Mark Frost**. **Kyle MacLachlan** was the FBI agent **Dale Cooper**, who comes to a lumber town in the Pacific **Northwest** to look into the **murder** of **Laura Palmer**. He loves the **coffee** and **cherry pie** at the Double R **Diner**, and talks into a recorder to **Diane**. The sheriff is **Harry S. Truman**. **Sherilyn Fenn** was **Audrey Horne**, and **Lara** **Flynn** **Boyle** Laura's best friend.
+
+The **Log Lady** carries a piece of wood that knows things. In a red room a small man talks **backward**. **Angelo Badalamenti** wrote the music. The film was ***Twin Peaks: Fire Walk with Me***, and the show came back in **2017**. The town is supposed to be in **Washington** State.
 
 # Laura Palmer
 about: Homecoming queen found wrapped in plastic
 related: Twin Peaks
 
-**Sheryl Lee**, who also played her cousin **Maddy**. The question of who **killed** her gripped 1990. It was her father, **Leland**, possessed by **BOB**. ***The Secret Diary of*** her, by **Jennifer Lynch**. Lynch hadn't wanted ever to say.
+She's the homecoming queen whose death starts ***Twin Peaks***. Her body is found wrapped in plastic. **Sheryl Lee** played her, and also her cousin **Maddy**. In 1990 people everywhere asked who had **killed** her. It was her father, **Leland**, possessed by an evil spirit called **BOB**. **David Lynch** hadn't ever wanted to say. His daughter **Jennifer** wrote ***The Secret Diary of Laura Palmer***.
 
 # ER
 about: County General in Chicago
 related: Grey's Anatomy; St. Elsewhere
 
-NBC, **1994–2009**, by **Michael Crichton**, from a script he wrote in 1974. **Doug Ross**, **George Clooney**, a pediatrician; **Mark Greene**, **Anthony Edwards**, who dies of a brain tumor; **Carter**, **Noah Wyle**; nurse **Carol Hathaway**, **Julianna Margulies**; **Susan Lewis**; **Peter Benton**, **Eriq La Salle**; **Kerry Weaver**. **Romano** loses an arm to a **helicopter**, and another falls on him. An episode in 1997 was done **live**, twice. **124** Emmy nominations. ***The Pitt*** has Wyle again.
+This NBC **medical** **drama**, **1994–2009**, takes place at County General **Hospital** in **Chicago**, in **Cook** County. **Michael Crichton**, a doctor himself, created it from a script he'd written in 1974. **Anthony Edwards** was **Mark Greene**, and **George Clooney** the pediatrician **Doug Ross**; ten years earlier Clooney had been in a sitcom with the same title. **Noah Wyle** was young **John Carter**, **Julianna Margulies** the nurse **Carol Hathaway**, and **Eriq La Salle** the surgeon **Peter Benton**. **Maura Tierney** was Abby **Lockhart**.
+
+The show was often No. 1. It opened one season with a **live** episode, done twice. The nasty Dr. **Romano** loses an arm to a **helicopter**, and later another one falls on him. It had **124** Emmy nominations. In ***The Pitt*** Wyle is a doctor again.
 
 # Grey's Anatomy
 about: Meredith Grey's Seattle hospital
 related: Seattle; ER
 
-ABC, since **2005**, by **Shonda Rhimes**: the longest prime-time **medical** drama. The name plays on **Henry Gray's** textbook of **1858**. **Meredith**, **Ellen Pompeo**; **Derek Shepherd**, "**McDreamy**", **Patrick Dempsey**, killed off in 2015; **Cristina Yang**, **Sandra Oh**, her "**person**"; **Izzie**, **Katherine Heigl**, who cuts an LVAD wire for **Denny**; **George**; **Alex**; **Bailey**, "the Nazi", **Chandra Wilson**; **Webber**; **Callie**. A **ferry**, a bomb, a shooter, a **plane** crash. Seattle Grace became **Grey Sloan**. ***Private Practice*** and ***Station 19***. Titles are **song** names.
+**Shonda Rhimes** created this ABC show, which began in **2005** and is the longest-running prime-time **medical** drama. The title plays on **Henry Gray's** famous textbook of **1858**. **Ellen Pompeo** is **Meredith** Grey, a **doctor** at a **Seattle** hospital that was first called Seattle Grace. **Patrick Dempsey** was **Derek Shepherd**, "**McDreamy**", who was killed off in 2015. **Sandra Oh** was **Cristina Yang**, Meredith's "**person**".
+
+**Katherine Heigl** was **Izzie**, **T.R. Knight** was **George** **O'Malley**, who's hit by a bus, and **Justin Chambers** was **Alex** **Karev**. **Chandra Wilson** is **Miranda** **Bailey**. They've been through a bomb, a **ferry** accident, a shooter and a **plane** crash. Episodes have the titles of **songs**. ***Private Practice*** and ***Station 19*** were spin-offs.
 
 # House
 id: house-tv
 about: Hugh Laurie's rude diagnostician
 related: Grey's Anatomy; ER
 
-Fox, **2004–12**. **Gregory House**, at **Princeton-Plainsboro**, New Jersey, with a **cane** and a **Vicodin** habit. **Everybody lies**; it's never **lupus**. Modeled on **Sherlock Holmes**: he lives at 221B, and **Wilson**, **Robert Sean Leonard**, is his Watson. **Cuddy**, **Lisa Edelstein**; **Chase**, **Cameron** and **Foreman**; "**Thirteen**", **Olivia Wilde**. **Hugh Laurie**, an **Englishman**, had been in ***Jeeves and Wooster***. "**Teardrop**", by **Massive Attack**. ***This Old*** one, on PBS since 1979, had **Bob Vila** and **Norm Abram**.
+**Hugh Laurie**, an **Englishman**, played the rude, brilliant **doctor** **Gregory** House on this Fox drama of **2004–12**. He walks with a **cane** and is addicted to **Vicodin**. He solves strange cases at a **college** hospital in **New Jersey**. His motto is that everybody **lies**, and it's never **lupus**. He's modeled on **Sherlock Holmes**: he lives at 221B, and his one friend is **Wilson**, played by **Robert Sean Leonard**. **Lisa Edelstein** was his boss, **Cuddy**, and **Olivia Wilde** was "**Thirteen**".
+
+***This Old House*** is a PBS **renovation** show that began in 1979, with **Bob Vila** and the carpenter **Norm Abram**. Its first project was in **Dorchester**, Massachusetts. ***Animal House***, of 1978, is a **comedy** film about **Faber** **College**, and in ***The Lake House***, of 2006, **Sandra Bullock** is a doctor.
 
 # Law & Order
 about: Police, then prosecutors, and a "dun-dun"
 related: Hill Street Blues
 
-NBC, **1990–2010** and since **2022**, by **Dick Wolf**. First half **police**, second half the **district attorneys**. "Ripped from the **headlines**". **Lennie Briscoe**, **Jerry Orbach**; **Jack McCoy**, **Sam Waterston**; **Van Buren**, **S. Epatha Merkerson**; **Fred Thompson**, a real senator, as the DA. ***Special Victims Unit*** (**1999**), with **Mariska Hargitay**, daughter of **Jayne Mansfield**, as **Olivia Benson**, is the longest-running live-action prime-time **drama**. ***Criminal Intent***, **Vincent D'Onofrio**. ***Organized Crime***. **Nixon** ran on the words.
+**Dick Wolf's** NBC show ran from **1990 to 2010** and came back in **2022**. In this **procedural**, the first half follows the **cops** and the second the **district attorneys**. Its cases are "ripped from the **headlines**", and scenes change with a "dun-dun" sound. **Jerry Orbach** was the **detective** **Lennie Briscoe**, and **Paul** **Sorvino** and **Chris** **Noth** were detectives, too. **Sam Waterston** was the prosecutor **Jack McCoy**, and **S. Epatha Merkerson** Lieutenant **Van Buren**. **Fred Thompson**, who'd been a real senator, played the DA.
+
+The **spin-off** ***Special Victims Unit*** began in **1999**. **Mariska Hargitay**, a daughter of **Jayne Mansfield**, is **Olivia Benson** in it, and it's now the longest-running live-action prime-time drama. ***Criminal Intent*** starred **Vincent D'Onofrio**. **Richard Nixon** made the phrase a campaign theme in 1968.
 
 # The X-Files
 about: Mulder and Scully and aliens
 related: Scully; Twin Peaks
 nolink: Samantha
 
-Fox, **1993–2002**, and 2016–18, by **Chris Carter**. FBI agents **Fox Mulder**, **David Duchovny**, who wants to **believe**, as his poster says, and whose sister **Samantha** was taken, and **Dana Scully**, **Gillian Anderson**, a doctor and doubter. The **truth** is out there. The **Cigarette Smoking Man**; **Skinner**; the **Lone Gunmen**, who had a spin-off. The basement office. Shot in **Vancouver**. "**Home**", with inbred brothers, was shown once with a warning. **Vince Gilligan** wrote for it. ***Fight the Future***.
+**Chris Carter** created this **eerie** Fox **drama**, **1993–2002**, which came back in 2016. **David Duchovny** is the FBI agent **Fox Mulder**, who thinks that aliens took his sister, **Samantha**. **Gillian Anderson** is his partner, **Dana Scully**, a doctor who doubts it all. His poster says "I Want to **Believe**", and the show tells you that the **truth** is out there. They work in the basement.
+
+Their boss is **Skinner**, and the villain is the **Cigarette Smoking Man**. The **Lone Gunmen**, three conspiracy fans, had a spin-off. The early years were filmed in **Vancouver**. **Vince Gilligan**, who later made *Breaking Bad*, wrote for it. One **episode**, "**Home**", was so grim that Fox showed it only once. Two films were made.
 
 # Scully
 about: Gillian Anderson's FBI doctor
 related: The X-Files
 
-**Dana**, a Catholic. "The **Scully effect**" is women who went into science for her. She's named for **Vin Scully**, voice of the **Dodgers** for **67** seasons, from Brooklyn on. **Anderson** was later **Margaret Thatcher** on ***The Crown***, for an Emmy. **Sully** is another.
+**Gillian Anderson** played **Dana** Scully, the FBI agent and doctor on ***The X-Files***. She's the skeptic, but also a Catholic. "The **Scully effect**" means the number of girls who went into science because of her. The character was named for **Vin Scully**, who was the voice of the **Dodgers** for **67** seasons. Anderson later won an Emmy as **Margaret Thatcher** on ***The Crown***.
 
 # The West Wing
 about: President Bartlet's White House
 related: Veep
 
-NBC, **1999–2006**, by **Aaron Sorkin**; **four** drama Emmys in a row. **Josiah "Jed" Bartlet**, **Martin Sheen**, of **New Hampshire**, a **Nobel** economist who hides his **multiple sclerosis**. **Leo McGarry**, **John Spencer**; **Josh Lyman**, **Bradley Whitford**; **C.J. Cregg**, **Allison Janney**, four Emmys, the press secretary; **Toby Ziegler**, **Richard Schiff**; **Sam Seaborn**, **Rob Lowe**; **Donna**, **Janel Moloney**; **Charlie**, **Dulé Hill**; the First Lady, **Abbey**, **Stockard Channing**. They walk and **talk**. He shouts at God in **Latin**. **Mrs. Landingham**. **Matt Santos**, **Jimmy Smits**, follows him; he beats **Arnold Vinick**, **Alan Alda**. The real one has the **Oval Office**.
+**Aaron Sorkin** created this NBC drama, **1999–2006**, which won the top drama Emmy **four** years in a row. **Martin Sheen** **plays** President **Josiah "Jed" Bartlet**, of **New Hampshire**, a **Nobel** economist who's hidden the fact that he has **multiple sclerosis**. **Allison Janney** won four Emmys as the press secretary, **C.J. Cregg**. **John Spencer** was **Leo McGarry**, **Bradley Whitford** was **Josh Lyman**, **Janel Moloney** was **Donna** **Moss**, **Richard Schiff** was **Toby Ziegler** and **Rob Lowe** was **Sam Seaborn**. **Stockard Channing** was the First Lady.
+
+It's known for scenes in which people **walk and talk**. In one **episode** the president shouts at God in **Latin**. In the last season **Matthew** **Santos**, played by **Jimmy Smits**, beats **Arnold Vinick**, played by **Alan Alda**, and takes over. The real part of the White House with the name contains the **Oval Office**.
 
 # 24
 id: twenty-four-tv
@@ -98,19 +124,32 @@ about: Jack Bauer's day in real time
 related: Jack Bauer
 only: Bauer|Sutherland|Palmer|TV|show|series|CTU|Fox|Jack|drama|Kiefer|clock
 
-Fox, **2001–10**. Each season is one day, each episode an **hour**, in real time, with a ticking **clock**. **CTU**, the Counter Terrorist Unit, Los Angeles. President **David Palmer**, **Dennis Haysbert**, now of **Allstate**. **Nina Myers**, the mole; **Chloe**, **Mary Lynn Rajskub**; **Tony Almeida**; his daughter **Kim**, **Elisha Cuthbert**, and a **cougar**. It was argued over for its **torture**. ***Live Another Day***, in London.
+**Kiefer Sutherland** starred in this Fox drama, **2001–10**, as **Jack Bauer**, who **stopped** terrorists with his bare **hands**. Each season covers one day, and each episode an **hour** of it, in real time, with a ticking **clock**. He works for **CTU**, the Counter Terrorist Unit, in Los Angeles. **Mary Lynn Rajskub** was **Chloe** **O'Brian**, the computer expert, and **Dennis Haysbert** President **David Palmer**. **Elisha Cuthbert** was Jack's **teenage** daughter, **Kim**, who runs into a **cougar**.
+
+People argued over the show's use of **torture**. ***24: Live Another Day***, in 2014, was set in London. The **reboot**, ***24: Legacy***, had **Corey Hawkins** as **Eric** **Carter**.
 
 # Jack Bauer
 about: Kiefer Sutherland's agent on 24
 related: 24
 
-**Kiefer Sutherland**, son of **Donald**, and an Emmy winner. He seldom eats or sleeps. "**Dammit**", he says. He died for a few minutes in one season, and was held in **China** for a while. Later ***Designated Survivor***. His grandfather **Tommy Douglas** gave **Canada** its health care.
+**Kiefer Sutherland** won an Emmy as this agent, who has 24 **hours** to save the country each season on ***24***. He almost never eats or sleeps, and he says "**Dammit**" a lot. He spent time in a prison in **China**. Sutherland is a son of the actor **Donald**, and his grandfather **Tommy Douglas** gave **Canada** its public health care. He later starred in ***Designated Survivor***.
 
 # The Sopranos
 about: A New Jersey mob boss sees a psychiatrist
 related: New Jersey; Mad Men; The Wire
 
-HBO, **1999–2007**, by **David Chase**; the first **cable** show to win the drama Emmy. **Tony**, **James Gandolfini**, has panic attacks after the **ducks** leave his pool, and sees Dr. **Melfi**, **Lorraine Bracco**. **Carmela**, **Edie Falco**; **Meadow** and **A.J.**; his mother, **Livia**, **Nancy Marchand**, who wants him killed; **Uncle Junior**; **Christopher**, **Michael Imperioli**; **Paulie Walnuts**; **Silvio**, **Steven Van Zandt**; **Big Pussy**, who talks to the FBI. **Pine Barrens**. The **Bada Bing!** strip club, **Satriale's** pork store, waste management. "**Woke Up This Morning**", as he drives home from the **Lincoln Tunnel**. The end cuts to **black** in **Holsten's**, during "**Don't Stop Believin'**". ***The Many Saints of Newark*** has Gandolfini's son.
+## The show
+**David Chase** created this HBO drama, **1999–2007**, the first **cable** show to win the top drama Emmy. **James Gandolfini** was **Tony**, a **New Jersey** mob boss who has panic attacks after some **ducks** leave his pool. He starts seeing a psychiatrist, Dr. **Melfi**, played by **Lorraine Bracco**.
+## The people
+**Edie Falco** was his wife, **Carmela**, and **Jamie-Lynn** **Sigler** was his daughter, **Meadow**. **A.J.** is his son. His mother, **Livia**, and his uncle, **Junior**, plot against him. **Michael Imperioli** was his cousin **Christopher** **Moltisanti**, whose girlfriend is **Adriana**. **Steven Van Zandt**, of Bruce Springsteen's band, was **Silvio**. Others in the mob are **Paulie Walnuts**, **Big Pussy**, who talks to the FBI, **Richie** **Aprile** and Ralph **Cifaretto**.
+## Places
+They meet at the **Bada Bing!** club and **Satriale's** pork store. "**Pine Barrens**", in which two of the men get lost in the snowy woods, is a favorite episode.
+## The end
+The last **episode**, "Made in America", cuts to **black** while the family eats at **Holsten's** and **Journey** sings "**Don't Stop Believin'**".
+## Clues to expect
+- The theme, by Alabama 3 | "Woke Up This Morning"
+- What Tony says his business is | waste management
+- The 2021 film with Gandolfini's son as young Tony | *The Many Saints of Newark*
 
 # New Jersey
 id: new-jersey-tv
@@ -118,158 +157,206 @@ about: The Garden State, home of the Sopranos
 related: The Sopranos
 only: Soprano|Real Housewives|Housewives|sitcom|series|show|TV
 
-***The Sopranos***, ***Boardwalk Empire***, in **Atlantic City** in the 1920s, with **Steve Buscemi** as **Nucky** Thompson, ***Jersey Shore***, at **Seaside Heights**, ***House***, ***Cake Boss***, in **Hoboken**, and ***The Real Housewives of*** it, where **Teresa Giudice** flipped a **table** and went to prison. ***Charles in Charge*** too. The state is the most **crowded**, and the **Garden State**; the capital's **Trenton**. **Edison** worked at **Menlo Park**. **Princeton**, **Newark**. **Bruce Springsteen**.
+## On TV
+It's the setting of ***The Sopranos*** and ***House***. ***Boardwalk Empire***, with **Steve Buscemi** as **Nucky** Thompson, is about **Atlantic City** in the 1920s. ***Jersey Shore*** was filmed at **Seaside Heights**, and ***Cake Boss*** in **Hoboken**. On ***The Real Housewives of New Jersey***, **Teresa Giudice** flipped a **table**, and later went to prison.
+## The state
+It's the **Garden State** and the most **crowded** one. The capital is **Trenton**, and other cities are **Newark** and **Princeton**. **Cape** **May** is at its southern tip. **Edison** worked at **Menlo Park**. **Benjamin Franklin's** son **William** was the last royal **governor** of the **colony**, and stayed loyal to the king.
+## Clues to expect
+- This rocker was "Born to Run" there | Bruce Springsteen
+- Washington won a battle here the day after Christmas 1776 | Trenton
+- Only state where every gas station must have someone pump for you | New Jersey
 
 # The Wire
 about: Baltimore's drug trade and police
 related: Baltimore; The Sopranos
 
-HBO, **2002–08**, by **David Simon**, a former ***Baltimore Sun*** reporter, and **Ed Burns**, an ex-cop. Each season has a side of the city: **drugs**, the **port**, city hall, **schools**, the **newspaper**. **McNulty**, **Dominic West**; **Stringer Bell**, **Idris Elba**, who takes economics; **Avon Barksdale**; **Omar Little**, **Michael K. Williams**, who robs dealers, whistles, and has a scar; **Bunk**; **Kima**; **Bubbles**; and young **Wallace**, **Michael B. Jordan**. **Obama's** favorite. "**Way Down in the Hole**", by **Tom Waits**. No Emmys.
+This **gritty** HBO **drama**, **2002–08**, is about crime in **Baltimore**. **David Simon**, once a reporter for the ***Baltimore Sun***, made it with **Ed Burns**, a former policeman. Each season looks at a different part of the city: the **drug** trade, the **port**, city hall, the **schools** and the **newspaper**. **Dominic West** was Detective **Jimmy McNulty**. **Idris Elba** was **Stringer Bell**, a drug boss who takes a class in economics, and **Wood Harris** was his partner, **Avon Barksdale**.
+
+**Michael K. Williams** was **Omar Little**, who robs drug dealers and whistles as he comes. **Michael B. Jordan** was young **Wallace**. **Barack Obama** called it his favorite show. **Tom Waits** wrote the theme, "**Way Down in the Hole**". It never won an Emmy, which people still complain about.
 
 # Baltimore
 id: baltimore-tv
 about: City of The Wire and Homicide
 related: The Wire
 
-***Homicide: Life on the Street*** (**1993–99**), with **Andre Braugher** as **Pembleton** and **Richard Belzer** as **John Munch**, who went on to ***SVU*** and turned up on ten shows. ***Hot L*** it (1975), whose sign had lost an **E**, was Norman Lear's. ***Roc***; ***Ace of Cakes***. **Maryland**, with **crab** and **Fort McHenry**.
+This **Maryland** city is the setting of ***The Wire*** and of ***Homicide: Life on the Street***, **1993–99**. In the second, **Andre Braugher** was Detective **Pembleton** and **Richard Belzer** was **John Munch**, who later joined ***Law & Order: SVU*** and turned up on ten shows in all. ***Hot L Baltimore***, of 1975, was about a hotel whose sign had lost an **E**. ***Roc*** and ***Ace of Cakes*** were set there, too. The city is known for **crab** and **Fort McHenry**.
 
 # Mad Men
 about: Advertising in 1960s New York
 related: Don Draper; The Sopranos
 
-**AMC**, **2007–15**, by **Matthew Weiner**; **four** drama Emmys in a row. **Sterling Cooper**, on **Madison Avenue**. **Don Draper**, **Jon Hamm**; **Peggy Olson**, **Elisabeth Moss**, secretary to copywriter; **Roger Sterling**, **John Slattery**; **Joan**, **Christina Hendricks**; **Pete Campbell**; **Betty**, **January Jones**; **Sally**. Smoking, drinking, a **lawn mower** over a foot. Pitches for **Lucky Strike**, "It's toasted", and **Kodak's** Carousel. It ends with the **Coca-Cola** ad on a hilltop, 1971. A falling man in the titles.
+**Matthew Weiner** created this **AMC** drama, **2007–15**, about a New York advertising **agency** in the 1960s, and it won the top drama Emmy **four** years running. The title is a nickname for people who worked on **Madison Avenue**. **Jon Hamm** was **Don Draper**, and **Elisabeth Moss** was **Peggy Olson**, a secretary who becomes a copywriter. **John Slattery** was **Roger Sterling**, **Christina Hendricks** was **Joan** **Holloway**, and **January Jones** was Don's wife, **Betty**.
+
+Everybody **smokes** and drinks. The firm's clients include **Lucky Strike**, and Don makes a famous pitch for **Kodak's** Carousel slide projector. In one episode a **lawn mower** runs over a man's foot. The **opening** shows a man falling past tall buildings. It ends with the **Coca-Cola** ad of 1971, with young people singing on a hill.
 
 # Don Draper
 about: Mad Men's adman with a stolen name
 related: Mad Men
 nolink: Korea
 
-**Jon Hamm**, a former teacher of **St. Louis**; one Emmy. He's really **Dick Whitman**, raised in a brothel, who took a dead officer's name in **Korea**. Old Fashioneds. **Megan** is his second wife, and she sings "**Zou Bisou Bisou**". He writes to say why he's quitting **tobacco**.
+**Jon Hamm** won an Emmy as this ad **man** on ***Mad Men***, the creation of **Matthew** **Weiner**. He says that what **you** **call** love was **invented** by guys like him, to **sell** **nylons**. His real name is **Dick Whitman**. In the war in **Korea** he took the name of a dead officer. He drinks **Old Fashioneds**. **Betty** is his first wife, and the second, **Megan**, sings "**Zou Bisou Bisou**" to him at a party. Hamm, from **St. Louis**, had been a teacher.
 
 # Breaking Bad
 about: Chemistry teacher turned meth cook
 related: Walter White; Albuquerque
 
-**AMC**, **2008–13**, by **Vince Gilligan**, who wanted to turn **Mr. Chips** into **Scarface**. **Walter White** and his ex-student **Jesse Pinkman**, **Aaron Paul**, cook in an **RV**. **Skyler**, **Anna Gunn**; **Hank Schrader**, **Dean Norris**, his brother-in-law, in the **DEA**, who finds out on the **toilet**, from **Whitman's** ***Leaves of Grass***; **Saul Goodman**, **Bob Odenkirk**, the lawyer; **Gus Fring**, **Giancarlo Esposito**, of **Los Pollos Hermanos**, whose half a face is blown off; **Mike**. The meth is **blue**. A **pizza** on the roof. ***Better Call Saul*** and ***El Camino***. In the titles, symbols of **bromine** and **barium**.
+**Vince Gilligan** created this **AMC** drama, **2008–13**, and said that he wanted to turn **Mr. Chips** into **Scarface**. **Bryan** **Cranston** is **Walter White**, a dying **chemistry** teacher in **Albuquerque**, New **Mexico**, who starts making the **drug** meth, and becomes a **kingpin**. **Aaron Paul** was his former student and partner, **Jesse Pinkman**, and they begin in an **RV**. **Anna Gunn** was his wife, **Skyler**. **Dean Norris** was his brother-in-law, **Hank**, a **DEA** agent, who works it out from a copy of **Walt Whitman's** ***Leaves of Grass***.
+
+**Bob Odenkirk** was the crooked lawyer **Saul Goodman**, and **Giancarlo Esposito** was **Gus Fring**, who hides his business behind a **chicken** restaurant, **Los Pollos Hermanos**. The meth is **blue**. The titles use the chemical symbols of **bromine** and **barium**, Br and Ba. ***Better Call Saul*** came from it, and ***El Camino*** is a film about Jesse.
 
 # Walter White
 about: Bryan Cranston's "Heisenberg"
 related: Breaking Bad; Albuquerque
 
-**Bryan Cranston**, earlier the father on ***Malcolm in the Middle***, won **four** Emmys. At 50 he learns he has **lung cancer**. His other name is for the **uncertainty** principle's **Werner Heisenberg**. A **porkpie** hat. He tells Skyler that he's the one who **knocks**. White was also a real **NAACP** head and a football player.
+**Bryan Cranston** won **four** Emmys as this high school **chemistry** **teacher** who becomes a **meth** maker on ***Breaking Bad***. At 50 he learns that he has **lung cancer**, and he says he's doing it for his family. In the drug world he calls himself **Heisenberg**, for the physicist, and wears a **porkpie** hat. He tells his wife that he isn't in danger; he's the one who **knocks**. Cranston had been the father on ***Malcolm in the Middle***. A real Walter White led the **NAACP** from 1931 to 1955.
 
 # Albuquerque
 id: albuquerque-tv
 about: Setting of Breaking Bad
 related: Breaking Bad; Walter White
 
-**New Mexico's** largest city, on the **Rio Grande**. It moved there for the **tax** breaks. A hot-air **balloon** festival each October. Statues of Walt and Jesse are in the convention center. **Bugs Bunny** should have turned left there.
+***Breaking Bad*** and ***Better Call Saul*** are set and filmed in this city, the largest in **New Mexico**. It's on the **Rio Grande**. It has a famous hot-air **balloon** festival each October. **Bugs Bunny** often says that he should have turned **left** there.
 
 # Six Feet Under
 about: The Fishers' funeral home
 related: funeral; Dexter
 
-HBO, **2001–05**, by **Alan Ball**, of ***American Beauty***. The father is killed by a **bus** in the first show, driving a new **hearse**. **Nate**, **Peter Krause**; **David**, **Michael C. Hall**, gay; **Claire**, **Lauren Ambrose**, in art school; **Ruth**, **Frances Conroy**; **Brenda**, **Rachel Griffiths**; **Rico**. **Los Angeles**. Each episode starts with a **death**. The last shows how everyone dies, to **Sia's** "**Breathe Me**".
+This HBO **drama**, **2001–05**, was made by **Alan Ball**, who wrote ***American Beauty***. It's about the **Fishers**, who run a **funeral** home in **Los Angeles**. The father is killed in the first show, when a **bus** hits his new **hearse**. **Peter Krause** was **Nate** and **Michael C. Hall** was **David**, his gay brother. **Frances Conroy** was their mother, **Ruth**, and **Lauren Ambrose** their sister, **Claire**. **Rico** **Diaz** becomes a partner.
+
+Each episode begins with a **death**. The last one shows how everyone in the family will die, while **Sia** sings "**Breathe Me**". The phrase is slang for **dead** and **buried**, from the traditional depth of a grave.
 
 # funeral
 id: funeral-tv
 about: The Fisher family business
 related: Six Feet Under
 
-**Embalming**, viewings and caskets. On ***The Mary Tyler Moore Show*** it was **Chuckles's**. ***Four Weddings and a*** one is a film of 1994.
+It's the business of the Fishers on ***Six Feet Under***. The most famous one on a sitcom is **Chuckles** the Clown's, on ***The Mary Tyler Moore Show***. ***Four Weddings and a Funeral*** is a film of 1994 with **Hugh Grant**. **Embalming** keeps a body for viewing.
 
 # Dexter
 about: Blood expert who kills killers
 related: Six Feet Under; Miami
 
-**Showtime**, **2006–13**, from **Jeff Lindsay's** novels. **Dexter Morgan**, **Michael C. Hall**, a blood-**spatter** analyst for **Miami** police, was taught a **code** by his adoptive father, **Harry**. Plastic wrap, a blood **slide** of each victim, and bodies dumped from his boat, the ***Slice of Life***. **Debra**, **Jennifer Carpenter**, his sister, whom Hall was married to. **John Lithgow** was the **Trinity** Killer. He ends up a **lumberjack**. ***New Blood*** and ***Resurrection***. A cartoon boy genius with a **laboratory** has the name.
+**Michael C. Hall** starred in this **Showtime** drama, **2006–13**, as **Dexter Morgan**, who studies blood **spatter** for the **Miami** police and is also a **serial** killer. He kills only other killers, by a **code** that his adoptive father, **Harry**, taught him. He keeps a **slide** of each one's blood. **Jennifer Carpenter** was his sister, **Debra**, and **John Lithgow** was the **Trinity** Killer. The show came from novels by **Jeff Lindsay**. It ended with him as a **lumberjack**, and later series brought him back.
+
+A cartoon about a boy genius, on Cartoon Network, is called ***Dexter's Laboratory***.
 
 # Lost
 about: Survivors of Oceanic 815
 related: Survivor
 
-ABC, **2004–10**, by **J.J. Abrams** and **Damon Lindelof**. A flight from **Sydney** to **Los Angeles** breaks up over an island. **Jack**, **Matthew Fox**, a surgeon; **Kate**, **Evangeline Lilly**, a fugitive; **Sawyer**; **Locke**, **Terry O'Quinn**, who can walk again; **Hurley**, **Jorge Garcia**, who won the lottery with **4, 8, 15, 16, 23, 42**; **Sayid**; **Sun** and **Jin**; **Charlie**, a rocker; the dog **Vincent**. A **polar bear**, a **smoke** monster, the **hatch**, where someone must push a button every **108** minutes, the **Others**, **Ben Linus**, and the **Dharma** Initiative. Shot on **Oahu**. Many hated the end, in a **church**.
+**J.J. Abrams** and **Damon Lindelof** made this **enigmatic** ABC **drama**, **2004–10**, which won the top Emmy in 2005. Oceanic Flight **815**, from **Sydney** to **Los Angeles**, breaks up in the air, and the survivors of the **plane** **crash** are **stranded** on a strange Pacific island. **Matthew Fox** was **Jack**, a surgeon, **Evangeline Lilly** was **Kate**, a fugitive, and **Josh Holloway** was **Sawyer**. **Terry O'Quinn** was **Locke**, who can suddenly walk again. **Jorge Garcia** was **Hurley**, who won the lottery with the numbers **4, 8, 15, 16, 23, 42**. **Sun** and **Jin** **Kwon** are a Korean couple.
+
+They find a **polar bear**, a monster made of **smoke**, and a **hatch**, where someone must push a button every **108** minutes. Their enemies are the **Others**, led by **Ben Linus**. It was filmed on **Oahu**. Many viewers disliked the **finale**.
 
 # Buffy the Vampire Slayer
 about: Chosen girl of Sunnydale
 related: Sunnydale; The Walking Dead
 
-The **WB**, then UPN, **1997–2003**, by **Joss Whedon**, from his film of 1992, with **Kristy Swanson**. **Buffy Summers**, **Sarah Michelle Gellar**; **Giles**, **Anthony Head**, librarian and **Watcher**; **Willow**, **Alyson Hannigan**, a witch; **Xander**; **Cordelia**; the vampires **Angel**, **David Boreanaz**, with a **soul** and a spin-off, and **Spike**; **Dawn**, a sudden sister; **Faith**. The "**Scooby Gang**". "**Hush**" has almost no talk, "**The Body**" no music, and "**Once More, with Feeling**" is a musical. A stake is **Mr. Pointy**. She dies twice.
+**Joss Whedon** created this show, **1997–2003**, from his own film of 1992. It was on the **WB** and then UPN. **Sarah Michelle Gellar** was **Buffy Summers**, a **high** school girl in **Sunnydale**, **California**, who's chosen to fight evil. The first episode is "**Welcome** to the **Hellmouth**". **Anthony Head** was **Giles**, the librarian and her **Watcher**, **Alyson Hannigan** was **Willow**, who becomes a witch, and **Nicholas Brendon** was **Xander**.
+
+**David Boreanaz** was **Angel**, a vampire with a **soul**, who got a spin-off. **James** **Marsters** was another vampire, **Spike**, whose girlfriend is **Drusilla**. Famous episodes are "**Hush**", in which nobody can speak, and "**Once More, with Feeling**", a musical. **Dawn** is a sister who appears out of nowhere.
 
 # Sunnydale
 about: Buffy's California town
 related: Buffy the Vampire Slayer
 
-It sits on a **Hellmouth**. The high school blows up on graduation day, and the whole town falls into a **crater** in the last show. **The Bronze** is the club. Its Spanish name was **Boca del Infierno**.
+It's the California town where ***Buffy the Vampire Slayer*** takes place. It sits on top of a **Hellmouth**, a gate that draws monsters. The students blow up the high school on graduation day, and in the last episode the whole town falls into a **crater**. **The Bronze** is the club where they meet.
 
 # The Walking Dead
 about: Rick Grimes among the zombies
 related: Georgia; Breaking Bad
 
-**AMC**, **2010–22**, from **Robert Kirkman's** comics. Sheriff's deputy **Rick Grimes**, **Andrew Lincoln**, an Englishman, wakes from a **coma**. **Atlanta**. The dead are "**walkers**", never zombies. **Daryl**, **Norman Reedus**, with a **crossbow**; **Michonne**, **Danai Gurira**, a **katana**; **Glenn**, **Steven Yeun**, killed by **Negan**, **Jeffrey Dean Morgan**, with **Lucille**, a barbed-wire **bat**; **Carl**; **Carol**; **Maggie**; **the Governor**. Cable's most-watched drama. ***Fear the***, ***Dead City*** and ***Talking Dead***.
+This **AMC** **zombie** drama, **2010–22**, came from the comics of **Robert Kirkman**, and was once the most watched drama on cable. **Andrew Lincoln**, an Englishman, was **Rick Grimes**, a sheriff's deputy who wakes from a **coma** to find that the **apocalypse** has come. It begins around **Atlanta**. The **infected** are called "**walkers**", never zombies. **Norman Reedus** was **Daryl** **Dixon**, who uses a **crossbow**, and **Danai Gurira** was **Michonne**, who carries a **katana**.
+
+**Jeffrey Dean Morgan** was the villain **Negan**, whose barbed-wire **bat** is named **Lucille**. He kills **Glenn**, played by **Steven Yeun**. ***Fear the Walking Dead*** was the first of several spin-offs.
 
 # Georgia
 id: georgia-tv
 about: State of The Walking Dead and Atlanta
 related: The Walking Dead
 
-***Designing Women***, at **Sugarbaker's**, ***Matlock***, ***Atlanta***, by **Donald Glover**, ***The Real Housewives***, and ***Here Comes Honey Boo Boo***, of **McIntyre**. ***The Dukes of Hazzard*** was in the made-up Hazzard County. ***Stranger Things*** is shot there. **Tyler Perry's** studio is at an old fort in Atlanta.
+This state is the setting of ***The Walking Dead***, ***Designing Women***, ***Matlock*** and **Donald Glover's** ***Atlanta***. ***Here Comes Honey Boo Boo*** was filmed there, too, and so is ***Stranger Things***. ***The Dukes of Hazzard*** takes place in a made-up county there. **Tyler Perry** has a huge studio in **Atlanta**. The state offers tax breaks to filmmakers.
 
 # Game of Thrones
 about: Westeros and the Iron Throne
 related: Downton Abbey
 
-HBO, **2011–19**, from **George R.R. Martin's** ***A Song of Ice and Fire***; ***A Game of Thrones*** is the first book. **59** Emmys, a record for a drama. **Ned Stark**, **Sean Bean**, of **Winterfell**, beheaded; winter is **coming**. **Jon Snow**, **Kit Harington**, who knows nothing; **Arya**, with the sword **Needle**; **Sansa**; **Bran**, who's king at last. **Daenerys Targaryen**, **Emilia Clarke**, mother of three **dragons**. **Tyrion Lannister**, **Peter Dinklage**, four Emmys; **Cersei** and **Jaime**, twins and lovers; **Joffrey**, poisoned at his wedding. The **Red Wedding**. The **Wall**, 700 feet of ice, the **Night's Watch**, and **White Walkers**. **Hodor** holds the door. **King's Landing** was **Dubrovnik**. A stray **coffee cup** was seen in the last season. The throne is made of **swords**. ***House of the Dragon*** comes 170 years before.
+This HBO drama, **2011–19**, came from **George R.R. Martin's** novels ***A Song of Ice and Fire***. Its **59** Emmys are a record for a drama. Great families fight for the Iron Throne, made of **swords**, in the land of **Westeros**. **Sean Bean** was **Ned Stark**, of **Winterfell**, whose family motto warns that **winter** is coming. His children include **Arya**, with a sword named **Needle**, **Sansa** and **Bran**. **Kit Harington** was **Jon Snow**, who's raised as his son and guards the great ice **Wall**.
+
+**Emilia Clarke** was **Daenerys Targaryen**, mother of three **dragons**. **Peter Dinklage** won four Emmys as clever **Tyrion Lannister**. **Cersei** and **Jaime** are his brother and sister, and lovers. King **Joffrey** is as **cruel** as he is cowardly, and is poisoned at his wedding. The **Red Wedding** shocked everyone. The ruler of the dead is the Night King, with his **White Walkers**.
+
+Parts were filmed in **Dubrovnik** and Northern Ireland. In the last season viewers spotted a modern **coffee cup** on a table. ***House of the Dragon*** is set about 170 years earlier.
 
 # Downton Abbey
 about: The Crawleys and their servants
 related: Crawleys; The Crown
 
-**ITV** and PBS's ***Masterpiece***, **2010–15**, by **Julian Fellowes**. It starts with the ***Titanic*** in **1912**. **Robert**, Earl of **Grantham**, **Hugh Bonneville**; **Cora**, an American heiress, **Elizabeth McGovern**; **Mary**, **Michelle Dockery**, in whose bed a **Turk** dies; **Edith**; **Sybil**, who weds the chauffeur, **Branson**; the Dowager Countess, **Violet**, **Maggie Smith**, who asks what a **weekend** is; **Matthew**, **Dan Stevens**, killed in a car on **Christmas**. Below stairs: **Carson** the butler, **Mrs. Hughes**, **Mrs. Patmore**, **Daisy**, **Bates** and **Anna**, and wicked **Thomas**. **Highclere Castle**, in Hampshire; **Yorkshire** in the show. The dog was **Isis**. Three films.
+**Julian Fellowes** created this British **period** **drama**, shown in the US on PBS's ***Masterpiece***, **2010–15**. It's about the **Crawleys**, a noble family in **Yorkshire**, and their servants. It opens in **1912**, when the heir goes down on the ***Titanic***. **Hugh Bonneville** was **Robert**, the Earl of **Grantham**, and **Elizabeth McGovern** was his American wife, **Cora**. Their daughters are **Mary**, played by **Michelle Dockery**, **Edith** and **Sybil**, who marries the chauffeur. **Maggie Smith** was the sharp-tongued Dowager Countess, **Violet**, who asks what a **weekend** is.
+
+**Dan Stevens** was Mary's husband, **Matthew**, who's killed in a car just after his son is born. Below stairs are **Carson**, the butler, **Mrs. Hughes**, the cook **Mrs. Patmore**, **Anna**, **Bates** and the schemer **Thomas**. The house is really **Highclere Castle**, home of the Earl of **Carnarvon**. Three films followed.
 
 # Crawleys
 about: Family of Downton Abbey
 related: Downton Abbey
 
-Earls of **Grantham**. Three daughters and no son, so an **entail** gives all to a lawyer cousin from **Manchester**. **Aleister Crowley** was an occultist; the **Crawleys** of ***Vanity Fair*** have **Rawdon**.
+They're the family of ***Downton Abbey***, headed by the Earl of **Grantham**. He has three daughters and no son, so by law everything goes to a cousin, **Matthew**, a lawyer from **Manchester**. The Crawleys of ***Vanity Fair***, whose **Rawdon** marries **Becky Sharp**, are another family.
 
 # The Crown
 about: Elizabeth II's reign on Netflix
 related: Downton Abbey
 
-**Netflix**, **2016–23**, by **Peter Morgan**. **Claire Foy**, **Olivia Colman** and then **Imelda Staunton** play the queen, two seasons each. **Prince Philip**: **Matt Smith**, **Tobias Menzies**, **Jonathan Pryce**. **Margaret**: **Vanessa Kirby**, **Helena Bonham Carter**, **Lesley Manville**. **John Lithgow** as **Churchill**, **Josh O'Connor** and **Dominic West** as **Charles**, **Emma Corrin** and **Elizabeth Debicki** as **Diana**, and **Gillian Anderson** as **Thatcher**. In **2021** it won all the main drama Emmys. The word is also a **tooth** cap.
+This **Netflix** drama by **Peter Morgan**, **2016–23**, tells the story of Queen **Elizabeth II**. **Claire Foy**, **Olivia Colman** and **Imelda Staunton** played her in turn. **Matt Smith** was the first Prince **Philip**, **Duke** of **Edinburgh**, and **Tobias Menzies** and **Jonathan Pryce** followed. **Vanessa Kirby**, **Helena Bonham Carter** and **Lesley Manville** played **Princess** **Margaret**.
+
+**John Lithgow** won an Emmy as **Churchill**, and **Gillian Anderson** one as **Margaret Thatcher**. **Josh O'Connor** and **Dominic West** were **Charles**, and **Emma Corrin** and **Elizabeth Debicki** were **Diana**. In **2021** it won every main drama Emmy. A dentist puts another kind on a **tooth**.
 
 # Succession
 about: The Roys fight over a media empire
 related: Downton Abbey
 
-HBO, **2018–23**, by **Jesse Armstrong**. **Logan Roy**, **Brian Cox**, a Scot from **Dundee**, rules **Waystar Royco**. **Kendall**, **Jeremy Strong**, raps; **Roman**, **Kieran Culkin**; **Shiv**, **Sarah Snook**; **Connor**, who runs for president. **Tom Wambsgans**, **Matthew Macfadyen**, Shiv's husband, wins; **Cousin Greg**, **Nicholas Braun**. Modeled on **Rupert Murdoch**. Three drama Emmys. Logan dies on a **plane** early in the last season. The amendment on presidential one is the **25th**.
+This HBO drama by **Jesse Armstrong**, **2018–23**, won three top drama Emmys. The Roy family fights for **control** of a media company, **Waystar Royco**. **Brian Cox**, a Scot from **Dundee**, was the father, **Logan**. **Jeremy Strong** was **Kendall**, **Kieran Culkin** was **Roman**, **Sarah Snook** was **Shiv**, and **Alan Ruck** was **Connor**, who runs for president. **Matthew Macfadyen** was Shiv's husband, **Tom**, who ends up on top, and **Nicholas Braun** was awkward **Cousin Greg**. The Roys are a lot like **Rupert Murdoch's** family. Logan dies on a **plane** early in the last **season**.
+
+In US law, the **25th** Amendment deals with who takes over from a president.
 
 # Stranger Things
 about: Hawkins, Indiana, and the Upside Down
 related: The X-Files
 
-**Netflix**, **2016–25**, by the **Duffer Brothers**. **1983**: **Will Byers**, 12, vanishes. His friends **Mike**, **Dustin** and **Lucas** play **Dungeons & Dragons**, and name the monsters from it: the **Demogorgon**, **Vecna**. **Eleven**, **Millie Bobby Brown**, with a shaved head and a nosebleed, moves things by mind and loves **Eggo** waffles. **Joyce**, **Winona Ryder**, talks to Will through **Christmas lights**; **Hopper**, **David Harbour**, the chief; **Steve**, **Nancy**, **Max**. **Kate Bush's** "**Running Up That Hill**" hit the charts again in **2022**. **Barb** was missed. A Broadway play, ***The First Shadow***.
+The **Duffer Brothers** made this **Netflix** hit, **2016–25**, set in the 1980s in the made-up town of **Hawkins**, **Indiana**. In **1983** a boy, **Will Byers**, vanishes into the **Upside Down**, a dark copy of our world. His friends **Mike**, **Dustin** and **Lucas** play **Dungeons & Dragons** and name the monsters from it, such as the **Demogorgon** and **Vecna**. **Millie Bobby Brown** was **Eleven**, a girl with a shaved head who moves things with her mind and loves **Eggo** waffles.
+
+**Winona Ryder** was Will's mother, **Joyce**, who talks to him through **Christmas lights**, and **David Harbour** was the police chief, **Hopper**. **Gaten Matarazzo**, who was Dustin, had already been on Broadway. In **2022** it made **Kate Bush's** "**Running Up That Hill**", of 1985, a hit again. ***The First Shadow*** is a play about how it all began.
 
 # Star Trek
 about: The voyages of the Enterprise
 related: Captain Kirk; Spock; the Enterprise; The Next Generation
 
-NBC, **1966–69**, 79 episodes, by **Gene Roddenberry**, who called it a "***Wagon Train*** to the stars". A **five-year** mission in the **23rd** century. **Kirk**, **William Shatner**; **Spock**, **Leonard Nimoy**; Dr. "Bones" **McCoy**, **DeForest Kelley**, who's a doctor and not a bricklayer; **Scotty**, **James Doohan**; **Uhura**, **Nichelle Nichols**, whom **Dr. King** asked to stay; **Sulu**, **George Takei**; **Chekov**, **Walter Koenig**.
-**Klingons** and **Romulans**; **warp** drive, **phasers**, the **transporter**, put in to save the cost of landings. A letter campaign by **Bjo Trimble** saved it once. "**The Trouble with Tribbles**", "**The City on the Edge of Forever**", with **Joan Collins**, and "**Plato's Stepchildren**", with Kirk and Uhura's **kiss**, 1968. Men in **red** shirts die.
-***The Next Generation***, ***Deep Space Nine***, on a station, ***Voyager***, **Janeway**, ***Enterprise***, ***Discovery***, ***Picard*** and ***Strange New Worlds***. Films from **1979**; ***The Wrath of Khan*** has **Ricardo Montalbán**. "**Trekkies**".
+## The first show
+**Gene Roddenberry** created it for NBC, **1966–69**, and sold it as a "***Wagon Train*** to the stars". The starship **Enterprise** is on a **five-year** mission in the **23rd** century. Letters from **fans** saved it for a third year, but it lasted only 79 **episodes**. Reruns made it famous, and its fans are called **Trekkies**.
+## The crew
+**William Shatner** was Captain **Kirk**, **Leonard Nimoy** was **Spock**, and **DeForest Kelley** was Dr. "Bones" **McCoy**. **James Doohan** was the engineer, **Scotty**, **George Takei** was **Sulu**, and **Walter Koenig** was **Chekov**. **Nichelle Nichols** was **Uhura**; **Martin Luther King** talked her out of quitting.
+## The world
+Their enemies are the **Klingons** and **Romulans**. They have **warp** drive, **phasers** and the **transporter**, which saved the cost of showing landings. Crewmen in **red** shirts tend to die.
+## Episodes
+"**The Trouble with Tribbles**" is about furry creatures that multiply. In "**The City on the Edge of Forever**" **Joan Collins** plays Edith Keeler, whom Kirk must let die. Kirk and Uhura's **kiss**, in 1968, is a TV landmark.
+## Later
+There have been ***The Next Generation***, ***Deep Space Nine***, ***Voyager***, with Captain **Janeway**, ***Enterprise***, ***Discovery***, ***Picard*** and ***Strange New Worlds***.
+## Clues to expect
+- He was the villain of the second film | Khan
+- Ricardo Montalbán played him | Khan
+- J.J. Abrams's 2009 film had him as Kirk | Chris Pine
 
 # Captain Kirk
 about: William Shatner's starship commander
 related: Star Trek; the Enterprise; Spock
 
-**James Tiberius Kirk**, of **Riverside**, **Iowa**, which already marks his birth, in **2233**. He beat the **Kobayashi Maru** test by cheating. He fights the **Gorn**. The pilot had **Jeffrey Hunter** as **Pike**. **Shatner**, a Canadian, went to space on **Blue Origin** in **2021**, at **90**. **Chris Pine** and **Paul Wesley** too.
+**William Shatner** played this commander of the *Enterprise* on ***Star Trek***. His full name is **James Tiberius Kirk**. He'll be born in **Riverside**, **Iowa**, in **2233**, and the town already marks the spot. As a student he beat the **Kobayashi Maru** test, which can't be won, by cheating. Shatner, a Canadian, went to space for real in **2021**, at **90**, on **Jeff Bezos's** rocket. **Chris Pine** and **Paul Wesley** have played him since.
 
 # Spock
 about: Leonard Nimoy's half-Vulcan officer
 related: Vulcan; Star Trek; Captain Kirk
 
-Son of the ambassador **Sarek** and a human, **Amanda**. Pointed **ears**, green blood, and all logic. He finds things **fascinating**. The nerve **pinch**, the **mind meld**, and the hand sign, from a **Jewish** priestly blessing, for living **long** and prospering. He dies in ***The Wrath of Khan***, and comes back in the next. **Nimoy** wrote ***I Am Not Spock***, then ***I Am***; he died in **2015**. **Zachary Quinto**. Dr. **Benjamin** wrote the **baby** book.
+**Leonard Nimoy** played this officer on ***Star Trek***. His father is **Sarek**, an ambassador from **Vulcan**, played by **Mark** **Lenard**, and his **mother**, **Amanda**, is human. He has pointed **ears** and green blood, and is ruled by logic. He can knock you out with a nerve **pinch** and read your thoughts in a **mind meld**. Nimoy took the hand sign that goes with "**Live long** and prosper" from a **Jewish** blessing.
+
+He dies in ***The Wrath of Khan*** and comes back in the next film. In the **episode** "Amok Time" he must go home to mate. Nimoy wrote both ***I Am Not Spock*** and ***I Am Spock***. **Zachary Quinto** plays him in the later films. Dr. **Benjamin** Spock wrote a famous book on **baby** care.
 
 # Vulcan
 id: vulcan-trek
@@ -277,48 +364,61 @@ about: Spock's planet and people
 related: Spock; Star Trek
 not: blacksmith|Roman god|Romans' god|Birmingham|god of
 
-A hot, red world in the system of **40 Eridani**. They hold in feeling, but every **seven** years go through ***pon farr***, and must mate or die. **T'Pol** and **Tuvok** are others. It was blown up in the 2009 film. In 1859 **Le Verrier** thought that a planet of the name lay inside **Mercury's** orbit. He's the Roman god of **fire**, with a giant iron statue over **Birmingham**, Alabama. An **Alberta** town of the name built a starship.
+It's the home planet of **Spock** and his father, the **ambassador** **Sarek**, on ***Star Trek***. The **race** of pointy-eared **aliens** who live there hold in their feelings and follow logic. Every **seven** years they go through ***pon farr***, and must mate or die. **Tim Russ** was **Tuvok** on ***Voyager***. The planet was destroyed in the 2009 film.
+
+In 1859 the astronomer **Le Verrier** thought that a planet by this name lay inside **Mercury's** orbit. It's also the Roman god of **fire** and the forge, and **Birmingham**, Alabama, has a giant iron statue of him.
 
 # the Enterprise
 id: enterprise-trek
 about: Starship NCC-1701
 related: Star Trek; Captain Kirk; Picard
 
-**NCC-1701**; Picard's is the **D**. **Matt Jefferies** designed it, and the model hangs in the **Smithsonian**. NASA's first space **shuttle** (**1976**), which never went to space, was named for it after 100,000 letters or so; it's at New York's ***Intrepid*** museum. The navy's first nuclear **carrier**, and a famous ship at **Midway**, have the name.
+It's the starship of ***Star Trek***, with the number **NCC-1701** on its hull. **Matt Jefferies** designed it, and the original model is in the **Smithsonian**. NASA's first space **shuttle**, of **1976**, was named for it after fans wrote in. That one was used only for tests and never went to space, and it's now at the ***Intrepid*** museum in New York. Two US Navy aircraft **carriers** had the name; one was the most honored ship of the Second World War, and the other the first with **nuclear** power.
 
 # The Next Generation
 about: Star Trek of 1987
 related: Star Trek; Picard
 
-**1987–94**. **Riker**, **Jonathan Frakes**; **Data**, **Brent Spiner**, an **android** with a cat, **Spot**; **Worf**, **Michael Dorn**, a **Klingon**; **Geordi La Forge**, **LeVar Burton**, with a **visor**; **Troi**; Dr. **Crusher** and **Wesley**, **Wil Wheaton**; **Guinan**, **Whoopi Goldberg**. The **holodeck**. **Q**. The **Borg**, for whom resistance is **futile**.
+This ***Star Trek*** series ran from **1987 to 1994**, with **Patrick Stewart** as Captain **Picard**. **Jonathan Frakes** was **Riker**. **Brent Spiner** was **Data**, an **android** who has a cat named **Spot**, and **Michael Dorn** was **Worf**, a **Klingon**. **LeVar Burton** was **Geordi La Forge**, who's blind and sees with a **visor**. **Whoopi Goldberg** tended bar as **Guinan**. The crew relax on the **holodeck**. Their worst enemy is the **Borg**, who tell you that resistance is **futile**.
 
 # Picard
 about: Patrick Stewart's bald captain
 related: The Next Generation; the Enterprise
 
-**Jean-Luc**, of **La Barre**, **France**, where his family makes **wine**. **Earl Grey** tea, hot. He tells them to make it **so**. The Borg made him **Locutus**. He has an artificial **heart**. **Stewart**, an English Shakespearean, is also **Professor X**. The series of his name ran **2020–23**; his dog there is **Number One**.
+**Patrick Stewart** played **Jean-Luc** Picard, the bald captain of the *Enterprise* on ***Star Trek: The Next Generation***. He comes from **France**, where his family makes **wine**, though he sounds English. He orders **Earl Grey** tea, hot, and tells his crew to **make it so**. The Borg once turned him into **Locutus**. The series ***Picard*** ran from **2020 to 2023**. Stewart was also **Professor X** in the *X-Men* films. The word means a person from **Picardy**, in northern France.
 
 # The Twilight Zone
 about: Rod Serling's tales with a twist
 related: Rod Serling
 
-CBS, **1959–64**, 156 episodes. "**Time Enough at Last**": **Burgess Meredith**, last man alive, with all the books, breaks his **glasses**. "**Nightmare at 20,000 Feet**": **William Shatner** sees a **gremlin** on the wing. "**Eye of the Beholder**": pig faces find a beauty ugly. "**To Serve Man**": it's a **cookbook**. "**The Monsters Are Due on Maple Street**". "**It's a Good Life**": a boy, **Billy Mumy**, sends people to the **cornfield**. "**Living Doll**": **Talky Tina**. "**The Invaders**", with **Agnes Moorehead** and no words. **Marius Constant's** four-note theme.
-In the film of **1983** a helicopter killed **Vic Morrow** and two children. **Jordan Peele** hosted in 2019. The words describe a fifth **dimension**. **Golden Earring** has a song.
+## The show
+**Rod Serling** created, introduced and mostly wrote this CBS **anthology**, **1959–64**, of 156 strange tales, usually with a twist. The **opening** **narration** speaks of a dimension **beyond** those known to man, and a **signpost** up **ahead**. The four-note theme is by **Marius Constant**.
+## Famous episodes
+In "**Time Enough at Last**" **Burgess Meredith** is the last man alive, with all the books he could want, and he breaks his **glasses**. In "**Nightmare at 20,000 Feet**" **William Shatner** sees a **gremlin** on the wing of his plane. In "**Eye of the Beholder**" people with pig faces think a beautiful woman is ugly. In "**To Serve Man**" the aliens' book turns out to be a **cookbook**. In "**It's a Good Life**" a boy sends people he doesn't like to the **cornfield**. In "**Living Doll**" **Telly Savalas** is killed by **Talky Tina**.
+## Later
+During work on the **1983** film a helicopter crash killed **Vic Morrow** and two children. **Dan Aykroyd** and **Albert Brooks** are in its opening. **Jordan Peele** was host of a new version in 2019.
+## Clues to expect
+- This Dutch band had a hit called "Twilight Zone" | Golden Earring
+- Neighbors turn on each other there in "The Monsters Are Due on" this | Maple Street
 
 # Rod Serling
 about: Creator and host of The Twilight Zone
 related: The Twilight Zone
 
-**1924–75**, of **Binghamton**, New York. A **paratrooper** in the **Philippines**, and a boxer. TV plays ***Patterns*** and ***Requiem for a Heavyweight***, with **Jack Palance**. Six **Emmys** for writing. Dark suit, clipped voice and **cigarette**. ***Night Gallery***; he cowrote ***Planet of the Apes***, and ***Seven Days in May***. He taught at **Ithaca** College. Angry at sponsors' cuts, he turned to fantasy. He died at 50, after heart surgery.
+This **writer**, **1924–75**, created and introduced ***The Twilight Zone***. He grew up in **Binghamton**, New York, and was a **paratrooper** in the **Philippines** in the Second World War. He made his name with **television** plays, such as ***Patterns*** and ***Requiem for a Heavyweight***, with **Jack Palance**. He won six **Emmys** for writing. Sponsors kept cutting his work on real issues, so he turned to fantasy. He's remembered for his dark suit, clipped voice and **cigarette**, and for **submitting** tales "for your **approval**".
+
+Later he was the host of ***Night Gallery***, and in 1969 of a game show, ***Liars Club***. He was one of the writers of the film ***Planet of the Apes***, and wrote ***Seven Days in May***. He died at 50, after heart surgery.
 
 # Doctor Who
 about: Time traveler in a police box
 related: the TARDIS; Star Trek
 
-BBC, since **November 23, 1963**, the day after **Kennedy** was shot: the longest-running science fiction show. The Doctor, a **Time Lord** of **Gallifrey**, with **two** hearts, "**regenerates**" into a new actor. **William Hartnell** was first; **Tom Baker**, the fourth, with a long **scarf**; **Christopher Eccleston**, **David Tennant**, **Matt Smith**, with a bow tie, **Peter Capaldi**, **Jodie Whittaker**, the first woman, and **Ncuti Gatwa**. A **sonic** screwdriver. **Daleks**, like pepper pots with plungers, who want to **exterminate**; **Cybermen**; **Weeping Angels**; **the Master**. Companions: **Rose Tyler**, **Sarah Jane**, the robot dog **K-9**. ***Torchwood*** is an anagram. It was off from 1989 to 2005.
+This BBC show began on **November 23, 1963**, the day after **Kennedy** was shot, and is the longest-running science fiction series. The Doctor is a **Time Lord** from **Gallifrey** with **two** hearts, who goes **traveling** through time and **space** in the **TARDIS**. When he's dying he "**regenerates**", so a new actor can take the **lead** **role**. **William Hartnell** was the first. **Tom Baker**, the fourth, wore a very long **scarf**. Since then have come **Peter** **Davison**, **Christopher Eccleston**, **David Tennant**, **Matt Smith**, **Peter Capaldi**, **Jodie Whittaker**, the first woman, and **Ncuti Gatwa**.
+
+The Doctor carries a **sonic** screwdriver. The worst enemies are the **Daleks**, who look like pepper pots and want to **exterminate** everyone. Others are the **Cybermen**, the **Weeping Angels** and **the Master**. Friends who come along are called companions, such as **Rose Tyler** and the robot dog **K-9**. It was off the air from 1989 to 2005, but for one TV film. The spin-off ***Torchwood*** is an anagram of the title.
 
 # the TARDIS
 about: Doctor Who's time machine
 related: Doctor Who
 
-**Time and Relative Dimension in Space**. A blue London **police box**, stuck in that shape by a broken "**chameleon** circuit", and bigger on the **inside**. Its wheeze is a **key** scraped down piano strings.
+It's the time machine of ***Doctor Who***, and looks like a blue British **police box**. The letters stand for **Time and Relative Dimension in Space**. It's much bigger on the **inside**. It's supposed to change shape to blend in, but it got stuck in the 1960s. The sound it makes was a **key** scraped along piano strings.
