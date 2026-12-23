@@ -185,6 +185,7 @@ related: Hershey
 # Madam C.J. Walker
 about: First self-made woman millionaire
 related: Mary Kay; Estée Lauder
+nolink: Delta
 
 **Sarah Breedlove**, **Delta**, **Louisiana**, **1867–1919**, child of slaves; **washerwoman**. **Hair** grower. **Denver**, **Indianapolis**. **Villa Lewaro**, **Irvington**. Daughter **A'Lelia**, of the **Harlem Renaissance**. **Octavia Spencer**, ***Self Made***.
 

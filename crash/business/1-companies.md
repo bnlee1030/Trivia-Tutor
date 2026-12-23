@@ -26,6 +26,7 @@ related: Costco; Target
 # Hallmark
 about: Kansas City greeting cards
 related: Kansas City
+nolink: Crown
 
 **Joyce Hall**, **Kansas City**, **1910**, with **postcards** in shoeboxes. "When you **care** enough to send the very best". **Crown** logo. **Crayola**. **Maxine**; **Shoebox**. **Hall of Fame** TV since **1951**, ***Amahl and the Night Visitors***. Channel of **Christmas** films. First meaning: a stamp of purity on **gold** and silver, from **Goldsmiths' Hall**, London.
 

@@ -24,7 +24,7 @@ about: Man on the nickel and the $2 bill
 related: The nickel; Monticello; Independence Hall
 namesake: yes
 
-Since **2006** he has faced **forward** on the coin. The **$2** bill has the signing of the **Declaration**, after **John Trumbull**, on the back. A 1770s spendthrift, he died owing over $100,000.
+Since **2006** he has faced **forward** on the coin. The **$2** bill has the signing of the **Declaration**, after **John Trumbull**, on the back. He spent too freely, and died owing over $100,000.
 
 # Monticello
 id: monticello-biz
