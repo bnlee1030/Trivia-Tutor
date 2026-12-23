@@ -31,6 +31,7 @@ This New York **baseball** **team** of the American **League** has won **27** Wo
 # Hank Aaron
 about: "Hammerin' Hank", 755 home runs
 related: Babe Ruth; Barry Bonds; Willie Mays
+nolink: Alabama; Atlanta
 
 "**Hammerin' Hank**", **1934–2021**, hit **755** home runs, the **record** for 33 years. This **outfielder** came from **Mobile**, **Alabama**, and played briefly in the **Negro Leagues** for the **Indianapolis Clowns**. He then spent most of his **career** as a **Brave**, first in **Milwaukee** and later in **Atlanta**. He was MVP in **1957**, when his team won the World Series.
 
@@ -69,6 +70,7 @@ He married **Marilyn Monroe** in **1954**. It lasted nine months, but he sent **
 # Jackie Robinson
 about: He broke baseball's color line, 1947
 related: Brooklyn Dodgers; Satchel Paige
+nolink: Montreal; Pasadena
 
 ## Life
 He was born in **Cairo**, **Georgia**, in **1919**, and grew up in **Pasadena**. At **UCLA** he starred in four sports, among them **football** and track. His brother **Mack** came second to **Jesse Owens** in Berlin. In 1944, in the army, he was put on trial for refusing to move to the back of a **bus**, and was cleared. He died in **1972**.
@@ -80,6 +82,7 @@ In **1997** all of baseball retired his number, **42**, and each April 15 every 
 # Brooklyn Dodgers
 about: Dem Bums, who left for Los Angeles
 related: Jackie Robinson; Sandy Koufax
+nolink: Los Angeles
 
 This **baseball** **team** was named for local people who had to **dodge trolleys**. It played at **Ebbets Field**, and its loving fans called it "**Dem Bums**". It lost to the Yankees again and again, and the fans said "Wait till next year". It finally **beat** them in **1955**, its only title there. **Bobby Thomson's** homer for the Giants had cost it the pennant in 1951. **Jackie Robinson**, **Roy Campanella**, **Duke Snider** and **Gil Hodges** starred, and **Roger Kahn** wrote about them in ***The Boys of Summer***.
 
@@ -96,6 +99,7 @@ He lost nearly five years of **baseball** to war. He was a **Marine** pilot, and
 # Willie Mays
 about: The Say Hey Kid
 related: Hank Aaron; Mickey Mantle; Barry Bonds
+nolink: Alabama
 
 "The **Say Hey Kid**", **1931–2024**, was one of the greatest **outfielders** ever. This **center** **fielder** from **Alabama** played for the **Giants**, first in New York and then in **San Francisco**, and ended his **career** with the **Mets**. He hit **660** home **runs**, and twice hit over 50 in a season. He played in 24 All-Star Games.
 
@@ -126,6 +130,7 @@ In **1993** the much younger **Robin Ventura** charged him, and Ryan got the bet
 # Satchel Paige
 about: Ageless Negro Leagues pitcher
 related: Jackie Robinson
+nolink: Alabama
 
 This great **pitcher** starred for years in the Negro **Leagues**, above all with the **Kansas City Monarchs**. **Leroy** Paige came from **Mobile**, **Alabama**, and got his nickname carrying bags at the railroad station. He was the oldest rookie **ever** in the majors, at **42**, with **Cleveland** in **1948**, and he pitched three innings at **59**, in 1965. He was the first from the Negro Leagues voted into the **Hall of Fame**. He was known for his "**hesitation** pitch", and for his rules for staying young. The best known is that you **don't** look **back**, because something might be gaining on you.
 

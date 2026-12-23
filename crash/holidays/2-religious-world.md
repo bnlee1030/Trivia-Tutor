@@ -25,6 +25,7 @@ id: tuesday-day
 about: Day of Mardi Gras and elections
 related: Mardi Gras
 namesake: yes
+nolink: Ruby
 
 This day of the **week** is named for **Tiw**, or **Tyr**, the Norse god of war, and the French **mardi** for **Mars**. Its name has seven letters. **Shrove** Tuesday, or Mardi Gras, which **translates** as "Fat Tuesday", comes before Ash **Wednesday**. US **elections** are held on it, and **Super** Tuesday has the most primaries. **Black** Tuesday, **October 29, 1929**, was the day of the great stock market crash.
 In the comic strip ***Popeye***, **Wimpy** says that he'll **gladly** pay you then for a **hamburger** today. In the rhyme its child is full of **grace**. The **Rolling Stones** sang of "**Ruby** Tuesday". In Spain the unlucky date is Tuesday the **13th**. The film ***If It's Tuesday, This Must Be Belgium*** makes fun of bus tours.

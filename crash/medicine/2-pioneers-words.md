@@ -67,6 +67,7 @@ This **New York** doctor, **1914–95**, **developed** the first **polio** vacci
 # polio
 about: Infantile paralysis
 related: Jonas Salk; Albert Sabin
+nolink: Afghanistan
 
 This viral **disease**, once called **infantile paralysis**, mostly struck **children**. The virus **affects** the nerves that move the muscles, and about one person in 200 is left paralyzed. **Franklin Roosevelt** caught it in **1921**, at **Campobello**. He bathed at **Warm Springs**, Georgia, and founded the **March of Dimes**. Patients who couldn't breathe lay in an **iron lung**. **Sister Kenny**, an Australian **nurse**, treated the **paralytic** form with hot packs and movement. **1952** was the worst year in the US.
 

@@ -1,6 +1,7 @@
 # Louis Armstrong
 about: Satchmo, New Orleans trumpeter
 related: New Orleans; Duke Ellington; Ella Fitzgerald
+nolink: Chicago
 
 This trumpeter, **1901–71**, from **New Orleans**, is thought to be the most influential jazz **musician** of all. **Bing Crosby** called him the beginning and end of **music** in America. He gave his birthday as **July 4, 1900**. His nicknames were "**Pops**" and "**Satchmo**", which is short for "satchel mouth". On a **New Year's Eve** when he was a boy he fired a gun in the street, and was sent to the **Colored Waif's Home**, where he played the **cornet** in the **band**. A Jewish family he worked for, the **Karnofskys**, had been kind to him, and he wore a **Star of David**.
 In **1922** he joined **King Oliver** in **Chicago**. The records he made with his **Hot Five** and **Hot Seven**, such as "**West End Blues**", put the soloist at the heart of jazz. "**Heebie Jeebies**" made **scat** singing popular. "**Hello, Dolly!**" knocked the **Beatles** off the top of the **charts** in **1964**, when he was 62. "**What a Wonderful World**", **1967**, became a US hit only after his death, when it was in ***Good Morning, Vietnam***. "**When the Saints Go Marching In**" and "**Mack the Knife**" are others.
@@ -80,6 +81,7 @@ This **pioneer** of bebop, **1917–93**, was born **John Birks Gillespie** in *
 # Benny Goodman
 about: The King of Swing, clarinetist
 related: clarinet; Count Basie; Glenn Miller
+nolink: Chicago
 
 This clarinet player and **bandleader**, **1909–86**, was the **King** of Swing. He was one of 12 children of poor Jewish immigrants in **Chicago**. His **autobiography** is ***The Kingdom of Swing***. A show at the **Palomar** in Los Angeles in **August 1935** set off the swing craze. On **January 16, 1938**, his **band** gave the first jazz concert at **Carnegie Hall**, and **Gene Krupa** played drums on "**Sing, Sing, Sing**". "**Let's Dance**" was his theme.
 His small groups, with **Teddy Wilson** and **Lionel Hampton**, were the first well-known ones in which Black and white musicians played together. **Fletcher Henderson** wrote arrangements for him. He **commissioned** pieces from **Bartók** and **Aaron** **Copland**. In a recording **session** in 1933 he played on **Billie Holiday's** first record. He toured the **Soviet Union** in 1962. **Steve Allen** played him in a film.
@@ -128,6 +130,7 @@ In **1947** she was sent to prison over **heroin**, and after that she couldn't 
 # Ella Fitzgerald
 about: The First Lady of Song
 related: Louis Armstrong; Billie Holiday; Duke Ellington
+nolink: Berlin
 
 This **jazz** **singer**, **1917–96**, was the First Lady of Song. She was born in **Newport News**, **Virginia**, on **April** 25. At **17** she went on stage at the **Apollo's** amateur night. She'd meant to **dance**, but ended up **singing**, and won. She **recorded** "**A-Tisket, A-Tasket**" with **Chick Webb's** band in **1938**.
 She was the queen of **scat**, as in "**How High the Moon**". In **Berlin** in 1960 she forgot the words of "**Mack the Knife**", and made up new ones. For the **Verve** label she made the "**Song Books**" of **Cole Porter**, the **Gershwins** and others. She won 13 **Grammys**, two of them at the first awards, for her **sweet** voice. In an ad for **Memorex** tape her voice broke a **glass**. **Marilyn Monroe** helped her to get work at a Hollywood club. She was married to the bass player **Ray Brown**. Late in life she lost both **legs** to diabetes.
@@ -169,6 +172,7 @@ It's also a hit by **Kenny Rogers**, of **1977**, about a woman who leaves her h
 # Muddy Waters
 about: Father of Chicago blues
 related: B.B. King; Robert Johnson; The Rolling Stones
+nolink: Chicago
 
 This **legendary** blues **musician**, who died in **1983**, was born **McKinley Morganfield** in **Mississippi**. He got his **nickname** as a **child**, because he played in a muddy **creek**. **Alan Lomax** recorded him on a plantation in **1941** for the Library of Congress. He moved to **Chicago**, took up the electric guitar, and became the father of the city's blues. The **Rolling Stones** are named for his song "**Rollin' Stone**". "**Hoochie Coochie Man**", "**Mannish Boy**" and "**Got My Mojo Working**" are others. He was on the **Chess** label, and **Jeffrey Wright** played him in ***Cadillac Records***.
 

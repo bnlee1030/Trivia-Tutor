@@ -162,6 +162,7 @@ Charlie drives him west in a **1949 Buick**, since Raymond won't fly on any airl
 # Field of Dreams
 about: Baseball in an Iowa cornfield
 related: Kevin Costner
+nolink: Moonlight
 
 **Phil Alden Robinson's** **movie** of **1989** comes from **W.P. Kinsella's** novel ***Shoeless Joe***. **Kevin Costner** is **Ray Kinsella**, an Iowa **farmer** who hears a **whispered** voice in his **corn**: if he builds it, a man will come. Later it tells him to **ease** a man's **pain**. He plows under part of the corn to make a ballpark, and the long-**dead** **Shoeless Joe Jackson** walks out, with the rest of the banned **1919 White Sox**. **Ray Liotta**, who played him, bats from the wrong side.
 **James Earl Jones** is the writer **Terence Mann**, who was **J.D. Salinger** in the book. **Burt Lancaster**, in his last film for theaters, is "**Moonlight**" **Graham**, a real man who played in one big-league game and never batted. At the end Ray has a game of **catch** with his father. The field, near **Dyersville**, **Iowa**, is a **tourist** stop, and major league teams first played beside it in **2021**.
@@ -312,6 +313,7 @@ Much of it is wrong. Princess **Isabella**, **Sophie Marceau**, was a small chil
 # Mel Gibson
 about: Mad Max, Lethal Weapon and Braveheart
 related: Braveheart
+nolink: Maverick
 
 This **actor** and **director** was born in **1956** in **Peekskill**, **New York**. His family moved to **Australia** when he was 12, partly on money that his father had won on ***Jeopardy!***, and he studied acting in **Sydney**.
 On **screen** he was ***Mad Max***, also in ***The Road Warrior***, and the policeman Martin Riggs in ***Lethal Weapon***. Other films were ***Gallipoli***, ***The Year of Living Dangerously***, ***Hamlet***, ***Maverick***, ***Ransom***, ***Conspiracy Theory***, ***What Women Want***, ***The Patriot*** and ***Signs***. He was the voice of John Smith in ***Pocahontas***. In 1985 he was ***People's*** first "**Sexiest Man Alive**".

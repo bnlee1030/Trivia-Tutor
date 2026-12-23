@@ -73,6 +73,7 @@ This composer, **1843–1907**, came from **Bergen**, **Norway**. The violinist 
 id: peer-gynt-art
 about: Ibsen's play with music by Grieg
 related: Edvard Grieg
+nolink: Egypt
 
 This verse play of **1867** by **Henrik Ibsen** is based on a **Norwegian** **folk** **hero**. Peer is a lying, boasting farm boy who runs off with another man's **bride**. He meets the **trolls**, whose king wants him to marry his daughter, and he **must** get away. He travels to **Morocco** and **Egypt**, and comes home old to **Solveig**, who's waited for him. A **Button Molder** wants to melt him down. He peels an **onion** and finds no middle, like himself.
 The **incidental** music was **written** by **Edvard Grieg** and first heard in **1876**; he made each **suite** of four pieces from it. "**Morning Mood**" is a sunrise in **Africa**, not Norway. "In the Hall of the **Mountain King**" gets faster and louder, and the killer whistles it in the film ***M***.

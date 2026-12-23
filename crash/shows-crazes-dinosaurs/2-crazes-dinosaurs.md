@@ -33,6 +33,7 @@ This dance music of the 1970s takes its name from the French "**discothèque**".
 # Cabbage Patch Kids
 about: Dolls with adoption papers, 1983
 related: Beanie Babies
+nolink: Georgia
 
 These soft dolls each have a name, a **birth certificate** and **adoption** papers, and no two are alike. **Xavier Roberts**, a young artist from **Georgia**, first sold them by hand at "**Babyland General** Hospital", in an old clinic, where they're said to **come** from a cabbage patch. **Coleco** began to make them in **1982**, and they were so **popular** that **parents** fought over the **toys** in stores at **Christmas 1983**. His **signature** is on the bottom. A Kentucky artist, **Martha Nelson Thomas**, sued, saying that they were her idea. The **Garbage Pail Kids** cards made fun of them.
 

@@ -124,6 +124,7 @@ This is the poor **rural** **community** where **Li'l Abner** and the Yokum fami
 # Al Capp
 about: Creator of Li'l Abner
 related: Li'l Abner
+nolink: Alfred; New Haven
 
 He was born **Alfred** **Gerald** **Caplin** in **New Haven** in **1909**, and shortened the name to sign his **comic** **strip**, ***Li'l Abner***. He lost a **leg** under a trolley at nine. The **artist** had worked for **Ham Fisher** on ***Joe Palooka***, and the two hated each other afterward. Later in life he turned conservative, and mocked **Joan Baez** as "**Joanie Phoanie**". He argued with **John Lennon** at his bed-in. He died in 1979. **Andy Capp** is a British strip character.
 

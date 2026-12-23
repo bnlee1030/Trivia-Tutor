@@ -73,6 +73,7 @@ She was in ***Poetic Justice*** with **Tupac Shakur**. At the **Super Bowl** in 
 # Rhythm Nation
 about: Janet Jackson's 1989 album
 related: Janet Jackson
+nolink: 1989
 
 This is **Janet Jackson's** album of **1989**, in full ***Rhythm Nation 1814***. "**The Star-Spangled Banner**" was written in 1814, and R and N are the **18th** and **14th** letters. It's the only album with **seven** top-five hits, among them "**Miss You Much**", "**Escapade**", "**Black Cat**" and "**Love Will Never Do**". In the black-and-white video dancers in military **uniform** move through a factory. The song could crash some old **laptops**, because their disks shook at the same pitch.
 
@@ -81,6 +82,7 @@ id: prince-singer
 about: Purple Rain star who became a symbol
 related: Purple Rain; Minneapolis
 not: Bel-Air|Diana
+nolink: Crazy
 
 **Prince Rogers Nelson**, **1958–2016**, was from **Minneapolis**, and was named for his father's jazz trio. He was 5'2", and played nearly every instrument on his first album.
 ## Music
@@ -141,6 +143,7 @@ The **actress** won an **Oscar** as a **Brooklyn** widow in ***Moonstruck***, 19
 about: Ziggy Stardust, the Thin White Duke
 related: Ziggy Stardust; Queen; Mick Jagger
 not: Jim|knife
+nolink: Berlin
 
 This British **rocker** and **singer**, **1947–2016**, was born **David Jones** in **Brixton**, London. He changed his name so that he wouldn't be taken for **Davy Jones** of the Monkees, and took the one of the knife that's named for the **Alamo** hero. A school fight over a **girl** left one **pupil** wide open, so that his eyes, both **blue**, looked different.
 ## Music

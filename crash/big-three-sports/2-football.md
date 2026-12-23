@@ -17,6 +17,7 @@ This **football** team from **Wisconsin** plays in the smallest city in the leag
 # Tom Brady
 about: Winner of seven Super Bowls
 related: the New England Patriots; Joe Montana; Peyton Manning
+nolink: Atlanta
 
 This **quarterback** has won **seven** Super Bowls, more than any other player: six with the **New England Patriots** and one with **Tampa Bay**. He was born in **California** in 1977, and played for **Michigan**. The Patriots took him only **199th** in the draft of **2000**. In 2001 he was second **string** until **Drew Bledsoe** was hurt. In 2007 he **threw** 50 touchdown **passes**, then a **season** **record**. In the Super Bowl of February 2017 his **team** came back from **28–3** down to beat **Atlanta**.
 
@@ -74,6 +75,7 @@ He used to shout "**Omaha!**" before the snap. He's done ads for **insurance** a
 # Brett Favre
 about: Packers gunslinger, 297 straight starts
 related: the Green Bay Packers
+nolink: Atlanta
 
 This **longtime** Green Bay Packers **quarterback** started **297** games in a row, the **NFL's** record at the position. He came from **Kiln**, **Mississippi**, and was first drafted by **Atlanta**. He won three MVP awards in a row, 1995–97, and **Super** **Bowl** XXXI. He threw the ball so freely that he also has the **career** record for **interceptions**, 336. His first completed **pass** was to himself. In 2003, the night after his father died, he threw four touchdowns at **Oakland**.
 

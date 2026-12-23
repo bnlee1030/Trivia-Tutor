@@ -56,6 +56,7 @@ This eight-minute **rock** classic by **Led Zeppelin** was **released** in **197
 # Pink Floyd
 about: The Dark Side of the Moon and The Wall
 related: The Dark Side of the Moon; Led Zeppelin
+nolink: Berlin
 
 **Syd Barrett**, the **band's** first leader, joined the names of two bluesmen, **Pink Anderson** and **Floyd Council**. **LSD** ruined his mind, and he left in **1968**. The others were **Roger Waters**, bass, **David Gilmour**, guitar, **Richard Wright**, keyboards, and **Nick Mason**, drums.
 The **group's** great **albums** are ***The Dark Side of the Moon***, 1973, ***Wish You Were Here***, **1975**, which is for Barrett, with "**Shine On You Crazy Diamond**", ***Animals***, with a **pig** flying over **Battersea** Power Station, and ***The Wall***, **1979**. That's an **album** about a rock star named **Pink**, and has "**Another Brick in the Wall, Part 2**", in which children say that they don't need **education**, and "**Comfortably Numb**". "Is There **Anybody** Out There?" is on it, too. **Bob Geldof** starred in the film, and Waters put it on in **Berlin** in **1990**.
@@ -161,6 +162,7 @@ This **Fleetwood Mac** album came out in **1977**, while everyone in the band wa
 # Stevie Nicks
 about: Fleetwood Mac singer in shawls
 related: Fleetwood Mac; Rumours
+nolink: Gypsy
 
 This **member** of **Fleetwood Mac** was born in **1948** in **Phoenix**. She met **Lindsey Buckingham** in high school in California, and they **sang** as a duo before they joined the band. She twirls on stage in black **chiffon**, shawls and **lace**, with a top hat. "**Rhiannon**", about a Welsh **witch**, "**Dreams**", "**Landslide**" and "**Gypsy**" are her songs.
 Her first **solo** album was ***Bella Donna***, 1981. It has "**Edge of Seventeen**", whose guitar **Destiny's Child** borrowed, "**Leather** and Lace", with **Don Henley**, and "**Stop Draggin' My Heart Around**", with **Tom Petty** and the **Heartbreakers**. She was the first **woman** to be **inducted** into the Rock Hall **twice**.
@@ -254,6 +256,7 @@ This guitarist of **Guns N' Roses** was born **Saul Hudson** in **1965** in **Lo
 # Aerosmith
 about: Boston's bad boys
 related: Steven Tyler; Run-DMC
+nolink: Crazy; Hamilton
 
 This band was formed in **Boston** in **1970**. The singer, **Steven Tyler**, and the guitarist, **Joe Perry**, were called the "**Toxic Twins**". Tom **Hamilton**, Joey Kramer and Brad Whitford are the others. "**Dream On**", "**Sweet Emotion**" and "**Walk This Way**" were their hits of the 1970s, and in **1986** **Run-DMC** redid the last with them. "**Dude (Looks Like a Lady)**", "**Love in an Elevator**" and "**Janie's Got a Gun**" followed. The video for "**Crazy**" has **Alicia Silverstone** and **Liv Tyler**. "**I Don't Want to Miss a Thing**", **1998**, from ***Armageddon***, was their only No. 1. **Disney** gave them a **roller coaster**. They say that the name has nothing to do with ***Arrowsmith***. They stopped touring in **2024**, because of Tyler's voice.
 
@@ -281,6 +284,7 @@ This Canadian **rock** trio was **formed** in **Toronto** in 1968. **Geddy Lee**
 # the Ramones
 about: First American punk band
 related: the Sex Pistols; the Clash
+nolink: Tommy
 
 This punk band was formed in **Forest Hills**, **Queens**, in **1974**. The **members**, **Joey**, **Johnny**, **Dee Dee** and **Tommy**, weren't brothers. They all took the last name, which came from **Paul Ramon**, an alias that **Paul McCartney** once used. They wore leather jackets, bowl haircuts and ripped jeans, and played very fast songs of about two minutes, counted off from one to four. They got their start at the New York club **CBGB**.
 Their **self**-**titled** **debut** **album**, 1976, begins with "**Blitzkrieg Bop**", which shouts **hey** and **ho**. "**I Wanna Be Sedated**", "**Sheena Is a Punk Rocker**" and "**Rock 'n' Roll High School**", which was a film, too, are others. Their logo is like the **presidential seal**, with a baseball bat. All four are dead now. Joey has a street sign in New York that's often stolen.

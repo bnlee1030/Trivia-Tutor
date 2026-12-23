@@ -155,6 +155,7 @@ This is **Beethoven's** Third Symphony, of **1804**, and the name means "**Heroi
 id: napoleon-music
 about: Emperor whose name Beethoven scratched out
 related: Eroica; the 1812 Overture; Beethoven
+nolink: David
 
 **Beethoven** first named the ***Eroica*** for this emperor, and scratched him out. **Tchaikovsky's** ***1812 Overture*** celebrates his defeat in **Russia**. **Antonio** **Canova** carved a **nude** statue of him as **Mars**, 11 feet high. He didn't like it, and it's now in **Wellington's** house in London. **Jacques**-**Louis** **David** painted him crossing the **Alps** and standing in his **study** with a hand in his vest, and **Ingres** painted him on his throne. The **Empire** style is named for his time, and he **popularized** many things French. "Able was I ere I saw **Elba**" is a palindrome about him.
 

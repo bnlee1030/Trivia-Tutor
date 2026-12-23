@@ -128,6 +128,7 @@ In **48 B.C.** she had herself carried in to **Julius Caesar** rolled up in a **
 id: pocahontas-life
 about: Powhatan's daughter, who married John Rolfe
 related: Sir Walter Raleigh
+nolink: Smith
 
 ## Life
 This **Native** American was born about **1596** in what's now Virginia. Her father was **Powhatan**, the **chief** of some 30 tribes, so the English called her a **princess**. The name was a nickname, "**playful one**"; her real name was **Matoaka**, or **Amonute**.

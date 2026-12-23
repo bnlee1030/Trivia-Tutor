@@ -110,12 +110,14 @@ In this **Kenny Rogers** hit of **1978**, by **Don Schlitz**, a card player on a
 # Garth Brooks
 about: Oklahoma star of "Friends in Low Places"
 related: Reba McEntire
+nolink: Oklahoma
 
 This country **superstar** and **singer** was born in **1962** in **Tulsa**, **Oklahoma**, and threw the **javelin** at **Oklahoma State**. "**Friends in Low Places**", "**The Dance**" and "**The Thunder Rolls**", which won a video award, are the **superstar's** best-known songs. ***Ropin' the Wind*** was the first country album to start at No. 1 on the pop chart, and ***The Chase*** did it, too. Nine of his albums, including ***No Fences***, have sold over 10 million each, more than anyone else has. He has two **Grammys**. In **1999** he pretended to be a rock star, **Chris Gaines**, which puzzled his fans. His **marriage** to the singer **Trisha Yearwood** is his second. He sang when **Biden** was sworn in.
 
 # Reba McEntire
 about: Red-haired country star with a sitcom
 related: Garth Brooks
+nolink: Oklahoma
 
 This country **singer** and **redhead** was born in **1955** in **Oklahoma**. Her father was a champion **steer** roper, and she rode in rodeos. She was discovered when she sang the anthem at the **National Finals Rodeo** in 1974. "**Fancy**", "**Is There Life Out There**" and "**Does He Love You**" are among her songs. She was the **CMA's** **female** **vocalist** of the year four times in a row, from 1984. In 1991 seven members of the **superstar's** band were killed in a **plane** crash near San Diego.
 Her comedy ***Reba*** was on TV from 2001 to 2007. She fights monsters in the film ***Tremors***, and was on Broadway in ***Annie Get Your Gun***. She's been a coach on ***The Voice***, and sang the anthem at the **2024** Super Bowl.
@@ -142,6 +144,7 @@ Her producer, "**Mutt**" **Lange**, was her husband. He left her for her best fr
 # Carrie Underwood
 about: American Idol winner of 2005
 related: Shania Twain; Reba McEntire
+nolink: Oklahoma
 
 This **vocalist** won ***American Idol*** in 2005. She was born in **1983**, and grew up on a farm in **Checotah**, **Oklahoma**. ***Some Hearts***, her **debut** **album**, was the best-selling **female** country album three years in a row. "**Jesus, Take the Wheel**", "**Before He Cheats**" and "Cowboy Casanova" were hits on the **charts**. At the country **awards** she thanked God, her fans and the show. You can hear her **sing** the opening of ***Sunday Night Football***. In 2013 she was Maria in a live ***Sound of Music*** on TV. Her husband is the hockey player Mike Fisher. She came back to ***Idol*** as a judge in 2025, and sang when **Trump** was sworn in that year.
 
@@ -174,6 +177,7 @@ This **colorful** **style** of country music is played on **banjo**, **fiddle**,
 # Woody Guthrie
 about: Dust Bowl balladeer
 related: This Land Is Your Land; Pete Seeger; Bob Dylan
+nolink: Oklahoma
 
 This **folk** **singer**, **1912–67**, came from **Okemah**, **Oklahoma**, and was named for **Woodrow Wilson**, who was elected that year. In the Dust Bowl days he went to California with the **Okies**. His guitar had a sign on it that said it **killed fascists**. He wrote "**This Land Is Your Land**", whose **original** words **included** hungry people waiting for relief. "**So Long, It's Been Good to Know Yuh**" is about a dust storm. He was paid to write songs about the dams of the **Columbia River**, such as "**Roll On, Columbia**".
 ***Bound for Glory*** is his autobiography, and **David Carradine** played him in the film. He died of **Huntington's** disease, after years in the hospital, where **Bob Dylan** visited him. **Arlo**, who sang "**Alice's Restaurant**", is his son.

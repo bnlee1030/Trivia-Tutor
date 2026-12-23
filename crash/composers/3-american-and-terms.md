@@ -17,6 +17,7 @@ related: George Gershwin
 # Aaron Copland
 about: Dean of American composers
 related: Appalachian Spring; Leonard Bernstein
+nolink: Billy the Kid
 
 This composer, **1900–90**, came from **Brooklyn**, and studied in Paris with **Nadia Boulanger**. His open, wide sound came to stand for the American **West**. He **composed** the ballets ***Billy the Kid***, **1938**, ***Rodeo***, **1942**, whose "**Hoe-Down**" was used in ads for **beef**, and ***Appalachian Spring***, **1944**, which won the **Pulitzer** **Prize**.
 ***Fanfare for the Common Man***, 1942, is for brass and drums, and he put it in his **Third** **Symphony**. ***Lincoln Portrait*** has a speaker. ***El Salón México*** is about a Mexican dance hall. ***The Second Hurricane*** is an opera for schools. He won an **Oscar** for the **score** of ***The Heiress***. **Joe McCarthy** questioned him in **1953**, and his *Lincoln Portrait* was dropped from **Eisenhower's** inauguration.

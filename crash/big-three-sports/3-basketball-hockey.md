@@ -136,6 +136,7 @@ related: the Chicago Bulls; Michael Jordan
 # Charles Barkley
 about: Sir Charles, the Round Mound of Rebound
 related: Karl Malone
+nolink: Alabama
 
 "The **Round Mound of Rebound**" came from **Leeds**, **Alabama**, and **Auburn**. He was a great rebounder at about 6'5" for **Philadelphia**, **Phoenix** and Houston, and was MVP in **1993**, but never won a title. He won Olympic gold with the **Dream Team**. In a **Nike** ad he said he was not a **role model**. He once said he was misquoted in his own **autobiography**. He's now a blunt voice on ***Inside the NBA***, where things are "**turrible**".
 
@@ -228,6 +229,7 @@ This **city's** teams are the **Red Sox** in **baseball**, the **Celtics** in ba
 # The Stanley Cup
 about: Hockey's trophy, from 1893
 related: The Montreal Canadiens; Wayne Gretzky
+nolink: Montreal
 
 This **trophy** goes to the **team** that wins the NHL playoffs. It was **donated** by **Lord Stanley**, the governor general of **Canada**, and first given in **1893**. The names of the players on the **winning** team are cut into it, some of them misspelled. Each player gets to keep it for a **day**, and it's been in a swimming pool and has held cereal. A keeper with white **gloves** goes along. **Montreal** has won it most, and was also the last Canadian winner, in **1993**; an early power was **Ottawa**.
 

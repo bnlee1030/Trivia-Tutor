@@ -99,7 +99,7 @@ Her second husband, **David**, a preacher, divorced her. The **temperance** work
 id: clara-barton-life
 about: Founder of the American Red Cross
 related: The Red Cross; Florence Nightingale
-nolink: Oxford
+nolink: Oxford; New Jersey
 
 ## Life
 She was born **Clarissa** Barton on **Christmas** Day, **1821**, in **Oxford**, **Massachusetts**. Though she was shy, she became a teacher, and opened a free school in **Bordentown**, **New Jersey**. She quit when a man was put over her. She was a clerk in the **Patent Office** in Washington, one of the first women with a government job at equal pay.

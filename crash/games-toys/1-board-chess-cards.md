@@ -134,6 +134,7 @@ On ***Seinfeld*** **Kramer** and **Newman** play it on the **subway**, and a Ukr
 # Trivial Pursuit
 about: Canadian quiz game with wedges
 related: Scrabble
+nolink: Montreal
 
 Two Canadian newsmen, **Chris Haney** and **Scott Abbott**, **created** this question-and-**answer** **board** game in **Montreal** in **1979**, when pieces were missing from their **Scrabble**. Players **collect** a colored **wedge** for each of six **categories**: **blue** for geography, **pink** for entertainment, **yellow** for history, **brown** or purple for arts, **green** for science and **orange** for sports. The first edition was called the **Genus** edition, and 20 million sets sold in **1984**.
 
@@ -185,6 +186,7 @@ id: red-twister
 about: Twister's color, and snooker's balls
 related: Twister; Snooker
 namesake: yes
+nolink: Monopoly
 
 It's one of the four colors in **Twister**, and of the fifteen balls worth one point each in **snooker**. In **Monopoly** it's the color of the **hotels**. Half of the numbers on a **roulette** wheel are this, and so are half the pieces in **checkers**. In **Clue** it's Miss Scarlet.
 
