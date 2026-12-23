@@ -2,256 +2,292 @@
 about: First Indiana Jones film
 related: Indiana Jones; snakes; Steven Spielberg
 
-**1981**, by **Steven Spielberg**, from a story by **George Lucas** and **Philip Kaufman**. In **1936** the archaeologist **Indiana Jones** races the **Nazis** for the **Ark of the Covenant**, buried at **Tanis**, Egypt, in the **Well of Souls**. The rolling **boulder**, the golden idol swapped for a bag of sand, the headpiece of the **Staff of Ra**, and **Marion Ravenwood**, **Karen Allen**, who outdrinks a man in **Nepal**. **Belloq** is the French rival, and **Toht** burns his hand. When the Ark's opened, faces **melt**. It ends crated in a huge **warehouse**. **Harrison Ford**, sick with **dysentery**, simply shot the swordsman. **Alfred Molina** has his first film part. Four Oscars, and a fifth special.
+This **1981** **movie** was the first that **Steven Spielberg** and **George Lucas** made together, and it **introduced** **Indiana Jones**. In **1936** the archaeologist goes on a **quest** from **Nepal** to **Cairo** for the **Ark of the Covenant**, a holy **object** that the **Nazis** want, too. It's buried at **Tanis**, Egypt, in the **Well of Souls**.
+**Indy** swaps a golden idol for a bag of sand and runs from a rolling **boulder**. The headpiece of the **Staff of Ra** shows him where to dig. **Karen Allen** plays **Marion Ravenwood**, who can outdrink any man. **Belloq** is his French rival. When the Ark is opened, those who **look** at the angels see their faces **melt**. It ends up crated in a huge **warehouse**. **Harrison Ford** was sick with **dysentery**, so he simply shot the swordsman instead of fighting him. **Alfred Molina** had his first film part here. The film won four Oscars and a special one.
 
 # Indiana Jones
 about: Fedora-wearing archaeologist
 related: Raiders of the Lost Ark; snakes
 
-**Harrison Ford**, after **Tom Selleck** was held to ***Magnum, P.I.*** Fedora, **bullwhip**, leather jacket. He's **Henry Jones Jr.**, a professor at **Marshall College**; "Indiana" was the **dog's** name, and **George Lucas's** real one. He hates **snakes**.
-***Raiders of the Lost Ark***, ***The Temple of Doom*** (1984), in India, with **Short Round**, **Ke Huy Quan**, and **Kate Capshaw**, ***The Last Crusade*** (1989), with **Sean Connery** as his father, on the **Holy Grail**, and **River Phoenix** as young Indy, ***The Kingdom of the Crystal Skull*** (2008), with **Shia LaBeouf**, and ***The Dial of Destiny*** (2023), with **Phoebe Waller-Bridge**. **Willie Scott**, **Marcus Brody**, **Sallah**.
+**Harrison Ford** plays this **movie** **hero**, a professor of archaeology with a **brown** fedora, a **bullwhip** and a leather jacket. **Tom Selleck** was chosen first, but he was held to ***Magnum, P.I.*** The **character's** real name is **Henry Jones Jr.** "Indiana" was the family **dog**, and in life it was **George Lucas's** dog. He hates **snakes**. The explorer **Roy Chapman Andrews** may have inspired him.
+The first **adventure** was ***Raiders of the Lost Ark***. ***The Temple of Doom***, 1984, is set in India, with **Ke Huy Quan** as **Short Round** and **Kate Capshaw** as **Willie Scott**. In ***The Last Crusade***, 1989, on the **Holy Grail**, **Sean Connery** is his father and **River Phoenix** plays young Indy. ***The Kingdom of the Crystal Skull***, 2008, has Shia LaBeouf, and ***The Dial of Destiny***, 2023, has **Phoebe Waller-Bridge**. **Sallah** and **Marcus Brody** are his friends. **Disneyland** has a **ride** about him, set in the Temple of the **Forbidden** Eye.
 
 # snakes
 id: snakes-indy
 about: What Indiana Jones hates
 related: Indiana Jones; Raiders of the Lost Ark
 
-In the **Well of Souls** he faces thousands, with **asps** and a **cobra** behind glass. He got the fear when he fell in a circus car of them as a boy, in ***The Last Crusade***. Many on the set were legless **lizards**. **Samuel L. Jackson** met them on a **plane** (2006).
+**Indiana Jones** hates these. In the **Well of Souls** he has to face thousands, with **asps** and a **cobra**, which was kept behind glass. Many of the ones on the set were really legless **lizards**. ***The Last Crusade*** shows how he got the fear, when he fell into a circus car full of them as a boy. **Samuel L. Jackson** met them on a **plane** in a film of 2006.
 
 # E.T.
 about: Spielberg's lost alien
 related: Reese's Pieces; Steven Spielberg
 
-**1982**, ***The Extra-Terrestrial***, the biggest hit until ***Jurassic Park***. **Elliott**, **Henry Thomas**, 10, finds a small, wrinkled alien left behind in a **California** suburb. **Drew Barrymore**, 6 or so, is **Gertie**, who dresses him up. He learns English from a **Speak & Spell** and ***Sesame Street***, and wants to **phone home**. A glowing **finger** heals. He's a botanist: flowers revive. The bikes **fly** past the **moon**, now the sign of **Amblin**. **Dee Wallace** is the mother, and **Peter Coyote** is "Keys". The face was part **Einstein**, **Carl Sandburg** and a pug. **Melissa Mathison** wrote it. It lost Best Picture to ***Gandhi***. **Atari's** game was so bad that cartridges were buried in **New Mexico**. Spielberg changed the police **guns** to walkie-talkies in 2002, and was sorry.
+**Steven Spielberg's** **science**-**fiction** **movie** ***The Extra-Terrestrial***, 1982, was the biggest hit ever until ***Jurassic Park***. A small, wrinkled alien is left behind in a **California** suburb, and **befriends** a boy, **Elliott**, played by **Henry Thomas**. **Drew Barrymore**, then about 6, is his sister **Gertie**, **Dee Wallace** the mother, and **Peter Coyote** the government man called "Keys".
+The alien learns English from ***Sesame Street*** and a **Speak & Spell**, and wants to **phone home**. His glowing **finger** heals, and he can make dead flowers bloom. He makes the boys' bikes **fly** past the **moon**, now the sign of Spielberg's company, **Amblin**. His face was based partly on **Einstein** and **Carl Sandburg**. The **script**, by **Melissa Mathison**, had named M&M's, Spielberg's favorite **candy**, but **Reese's Pieces** got the part.
+It lost Best Picture to ***Gandhi***. **Atari's** game of it was so bad that unsold cartridges were buried in **New Mexico**. In the 2002 version Spielberg changed the police **guns** to walkie-talkies, and later he was sorry.
 
 # Reese's Pieces
 about: Candy that E.T. follows
 related: E.T.
 
-**Peanut butter** in a shell, from **Hershey**, **1978**: orange, yellow and brown. **Mars** wouldn't let the film use **M&M's**. Sales leaped by 65 percent. **Harry Reese**, once a dairyman for Milton Hershey, made the peanut butter **cups** in the 1920s. The first name was "PB".
+These **candies** from **Hershey** have a **rhyming** name. They came out in **1978**, with **peanut butter** in a hard shell, and about half are **orange**, with the rest yellow and brown. **E.T.** follows a trail of them. **Mars** wouldn't let the film use **M&M's**, and the sales of these leaped by 65 percent. **Harry Reese**, who once worked on Milton Hershey's dairy farms, made the peanut butter **cups** in the 1920s.
 
 # Raging Bull
 about: Scorsese's life of Jake LaMotta
 related: Jake LaMotta; Robert De Niro; Martin Scorsese
 
-**1980**, in **black and white**. **Robert De Niro** trained as a boxer, then gained **60 pounds** to play him old and fat, and won the Oscar, as did editor **Thelma Schoonmaker**. **Joe Pesci** is his brother **Joey**, and **Cathy Moriarty** his wife **Vickie**. He tells **Sugar Ray Robinson** that he never got him **down**. He recites from ***On the Waterfront***. "**Cavalleria Rusticana**" plays over the ropes. The **AFI** ranked it No. 4, and best sports film. It lost to ***Ordinary People***.
+**Martin Scorsese's** **boxing** film of **1980**, in **black and white**, is the story of the **middleweight** champion **Jake LaMotta**, based on his own book. **Robert De Niro** trained as a boxer to **ring** true, and then gained **60 pounds** to play him old and fat. He won the Oscar, and so did the editor, **Thelma Schoonmaker**. **Joe Pesci** is his brother **Joey**, and **Cathy Moriarty**, in her first film, his wife **Vikki** **La Motta**. He **battles** **Sugar Ray Robinson**, and boasts that he was never knocked **down**. At the end he recites a speech from ***On the Waterfront***. Music from ***Cavalleria rusticana*** plays over the titles. The AFI ranked it the fourth-best American film and the best about sports. It lost Best Picture to ***Ordinary People***.
 
 # Jake LaMotta
 about: The Bronx Bull
 related: Raging Bull
 
-**1922–2017**, middleweight champion **1949–51**. He beat **Sugar Ray Robinson** once, in 1943, and lost to him five times, the last in the "**St. Valentine's Day Massacre**" of 1951. He took the title from **Marcel Cerdan**, who died in a plane crash on the way to a rematch. He threw a fight to **Billy Fox** in 1947, for the mob, and told the **Senate** so in 1960. He had a famous chin. He married seven times, and told jokes in clubs.
+This **boxer**, **1922–2017**, "the **Bronx Bull**", **held** the **middleweight** title from **1949 to 1951**, and was the **subject** of ***Raging Bull***. He took it from **Marcel Cerdan**, who died in a plane crash on his way to a rematch. He beat **Sugar Ray Robinson** once, in 1943, and lost to him five times. The last loss, in 1951, is **boxing's** "**St. Valentine's Day Massacre**". In 1947 he threw a fight to **Billy Fox** for the mob, and he told the **Senate** so in 1960. He was known for his strong chin. He married seven times, told jokes in clubs, and played a **bartender** in ***The Hustler***.
 
 # Blade Runner
 about: Harrison Ford hunting replicants
 related: Philip K. Dick; Ridley Scott
 
-**1982**, by **Ridley Scott**, from **Philip K. Dick's** ***Do Androids Dream of Electric Sheep?*** **Los Angeles**, **November 2019**, dark, wet and neon. **Rick Deckard**, **Harrison Ford**, "retires" **replicants**, found out by the **Voight-Kampff** eye test. **Roy Batty**, **Rutger Hauer**, dies speaking of **tears in rain**, words he wrote. **Rachael**, **Sean Young**, **Pris**, **Daryl Hannah**, and **Gaff**, **Edward James Olmos**, who folds **origami**. **Vangelis** wrote the music. Is Deckard one? The studio added a voice-over and a happy ending, later cut. The title is from **William Burroughs**. ***2049*** (2017) has **Ryan Gosling**, and won **Roger Deakins** his first Oscar.
+**Ridley Scott's** **futuristic** **movie** of **1982** was **inspired** by **Philip K. Dick's** ***Do Androids Dream of Electric Sheep?*** The **future** is **Los Angeles** in **November 2019**, where it's dark and always raining. **Harrison Ford** is **Rick Deckard**, a bounty **hunter** who "retires" **replicants**, humanlike robots made by the **Tyrell** Corporation. The **Voight-Kampff** test finds them out by their eyes.
+**Rutger Hauer** is the replicant **Roy Batty**, and wrote part of his own dying speech, about **tears in rain**. **Sean Young** is **Rachael**, **Daryl Hannah** is **Pris**, and **Edward James Olmos** is **Gaff**, who folds **origami**. **Vangelis** wrote the music. The studio added a voice-over and a happy ending, which the "**Final** Cut" leaves out. Fans still argue over whether Deckard is a replicant. The title was borrowed from **William Burroughs**. ***Blade Runner 2049***, 2017, stars **Ryan Gosling**, and won **Roger Deakins** his first Oscar.
 
 # Philip K. Dick
 about: Science fiction writer behind Blade Runner
 related: Blade Runner
 
-**1928–82**, born in **Chicago** with a twin, **Jane**, who died at six weeks; he's buried beside her. **Berkeley**. ***The Man in the High Castle***, where the Axis won, a **Hugo** winner, ***Ubik***, ***A Scanner Darkly*** and ***VALIS***. Films: ***Blade Runner***, ***Total Recall***, from "We Can Remember It for You Wholesale", ***Minority Report***, ***Paycheck*** and ***The Adjustment Bureau***. He took **speed**, and believed that a pink beam had spoken to him in 1974. He died months before *Blade Runner* opened.
+This American science fiction writer, **1928–82**, whose **middle** name was **Kindred**, was born in **Chicago** with a twin sister, **Jane**, who died at six weeks. He's buried beside her. He spent most of his life in **California**.
+His **works** include ***The Man in the High Castle***, in which the Axis won the war and which won a Hugo, ***Ubik***, ***A Scanner Darkly***, ***VALIS*** and ***The Three Stigmata of Palmer Eldritch***. ***Blade Runner***, ***Total Recall***, ***Minority Report***, ***Paycheck*** and ***The Adjustment Bureau*** were filmed from his stories. ***Total Recall*** came from "We Can Remember It for You Wholesale". He took **speed**, and believed that a pink beam had spoken to him in 1974. He died a few months before *Blade Runner* opened.
 
 # Ghostbusters
 about: 1984 comedy of New York ghost catchers
 related: Bridesmaids; Sigourney Weaver
 
-**Ivan Reitman**, **1984**, written by **Dan Aykroyd** and **Harold Ramis**. Three parapsychologists thrown out of **Columbia**: **Peter Venkman**, **Bill Murray**, **Ray Stantz**, Aykroyd, and **Egon Spengler**, Ramis, who collects **spores, molds and fungus**; then **Winston Zeddemore**, **Ernie Hudson**. The secretary is **Janine**, **Annie Potts**. A **firehouse**, and **Ecto-1**, a **Cadillac** hearse-ambulance. Don't cross the **streams**. **Slimer**. **Dana**, **Sigourney Weaver**, becomes **Zuul**, the Gatekeeper, and **Louis**, **Rick Moranis**, **Vinz Clortho**, the Keymaster. The god **Gozer** comes as the **Stay Puft Marshmallow Man**.
-**Ray Parker Jr.'s** song was No. 1, and **Huey Lewis** sued. Meant for **John Belushi**. In **2016** women did it: **Melissa McCarthy**, **Kristen Wiig**, **Kate McKinnon** and **Leslie Jones**. ***Afterlife*** (2021) is by Reitman's son, **Jason**.
+**Ivan Reitman's** **movie** of **1984** was written by **Dan Aykroyd** and **Harold Ramis**. **Bill Murray** is **Peter Venkman**, Aykroyd is **Ray Stantz**, and Ramis is **Egon Spengler**, who collects **spores, molds and fungus**. When **Columbia** University throws them out, they go into business in a New York **firehouse**. **Ernie Hudson** joins as the fourth member, **Winston Zeddemore**, and **Annie Potts** is their secretary, **Janine**.
+They wear **unlicensed** nuclear **accelerator** packs, and must never cross the **streams**. They drive **Ecto-1**, an old **Cadillac** ambulance. The green ghost **Slimer** **slimed** Venkman. **Sigourney Weaver** plays **Dana**, who becomes **Zuul**, the Gatekeeper, and **Rick Moranis** is **Louis**, who becomes **Vinz Clortho**, the Keymaster. The god **Gozer** appears as the giant **Stay Puft Marshmallow Man**.
+**Ray Parker Jr.'s** theme song, which asks who you're **gonna** **call**, went to No. 1, and **Huey Lewis** sued over it. Murray's part had been meant for **John Belushi**. In **2016** four women took over: **Melissa McCarthy**, **Kristen Wiig**, **Kate McKinnon** and **Leslie Jones**. ***Afterlife***, 2021, was directed by Reitman's son, **Jason**.
 
 # The Terminator
 about: Schwarzenegger's killer cyborg
 related: James Cameron; The Matrix
 
-**1984**, by **James Cameron**, who dreamed of a metal skeleton in a fire. A **cyborg**, a **T-800**, is sent from **2029** by the machines of **Skynet** to kill **Sarah Connor**, **Linda Hamilton**, a waitress, before she can have **John**, who'll lead the humans. **Kyle Reese**, **Michael Biehn**, comes to save her, and is the father. **Arnold Schwarzenegger** has 17 lines or so, one a promise at a police desk to be **back**. **O.J. Simpson** was thought too nice for it.
-***Judgment Day*** (**1991**): a good Terminator against the liquid-metal **T-1000**, **Robert Patrick**, with **Edward Furlong**, who teaches it "hasta la vista, **baby**". Four Oscars. Then ***Rise of the Machines***, ***Salvation***, ***Genisys*** and ***Dark Fate***. As governor he was "**the Governator**".
+**James Cameron's** **movie** of **1984** began with his dream of a metal skeleton in a fire. The machines of **Skynet** send a **cyborg** back from the **future**, the year **2029**, to kill **Sarah Connor**, a waitress played by **Linda Hamilton**. Her son **John** will lead the humans against them. **Michael Biehn** is **Kyle Reese**, a soldier who comes to save her and turns out to be John's father. He warns her that it feels no pity or **remorse**, and won't **ever** **stop** until she's **dead**.
+**Arnold Schwarzenegger** says only about 17 lines, and the famous one is his promise at a police desk that he'll be **back**. **O.J. Simpson** was thought too nice for the part. In ***Judgment Day***, **1991**, he's the good one, protecting John, **Edward Furlong**, from the liquid-metal **T-1000**, **Robert Patrick**. The boy teaches him to say "hasta la vista, **baby**". It won four Oscars. ***Rise of the Machines***, ***Salvation***, ***Genisys*** and ***Dark Fate*** came later. As governor of California he was called "**the Governator**".
 
 # Back to the Future
 about: Marty McFly in 1955
 related: Marty McFly; a DeLorean
 
-**1985**, by **Robert Zemeckis** and **Bob Gale**. **Marty**, of **Hill Valley**, goes back to **November 5, 1955**, in Doc **Emmett Brown's** car, and his own mother, **Lorraine**, **Lea Thompson**, falls for him. He must get his father, **George**, **Crispin Glover**, to kiss her at the "**Enchantment Under the Sea**" dance, or fade from a **photo**. It takes **1.21 gigawatts**, from **plutonium** or a bolt of **lightning** at the clock tower, at **88** miles an hour, through the **flux capacitor**. He plays "**Johnny B. Goode**". **Biff Tannen**, **Thomas F. Wilson**, ends in **manure**. **Christopher Lloyd** is Doc; the dog is **Einstein**. **Huey Lewis's** "**The Power of Love**".
-***Part II*** goes to **October 21, 2015**, with **hoverboards**, and the **Cubs** winning. ***Part III*** is in the West of **1885**. **Eric Stoltz** was fired five weeks in. The musical opened in **2020**.
+This **comedy** of **1985**, a **time**-**traveling** **movie** by **Robert Zemeckis** and **Bob Gale**, stars **Michael** **J. Fox** as **Marty McFly**, of **Hill Valley**. **Christopher Lloyd** is Doc **Emmett Brown**, who made a time machine from a **DeLorean** and has a dog named **Einstein**. The car needs **1.21 gigawatts** of power for its **flux capacitor**, from **plutonium** or a bolt of **lightning**, and must reach **88** miles an hour.
+Marty lands in **November 1955**, where his own mother, **Lorraine**, played by **Lea Thompson**, falls for him. He has to get her to kiss his father, **George**, **Crispin Glover**, at the "**Enchantment Under the Sea**" dance, or he'll fade from his **photo**. He plays "**Johnny B. Goode**" there. The bully **Biff Tannen**, **Thomas F. Wilson**, ends up in **manure**. **Huey Lewis's** "**The Power of Love**" was a No. 1 hit. Doc says at the end that where they're going they don't need **roads**.
+***Part II*** goes to **October 21, 2015**, with **hoverboards** and the **Cubs** as champions, and ***Part III*** is set in the West of **1885**. The two were filmed together. **Eric Stoltz** was Marty at first, and was replaced after five weeks. A musical opened in **2020**.
 
 # a DeLorean
 about: Time machine car
 related: Back to the Future; Marty McFly
 
-The **DMC-12**: **stainless steel** and **gull-wing** doors, made at **Dunmurry**, near **Belfast**, 1981–82, about 9,000. **John DeLorean**, who'd made the **Pontiac GTO**, was caught in an FBI **cocaine** sting in **1982** and cleared as entrapped. The plate reads **OUTATIME**. An early script had a **refrigerator**.
+This is the car that Doc Brown turns into a time machine in ***Back to the Future***. The **DMC-12** had a **stainless steel** body and **gull-wing** doors. About 9,000 were made near **Belfast** in 1981 and 1982. **John DeLorean**, who'd created the **Pontiac GTO**, was caught in an FBI **cocaine** sting in **1982**, but a jury found that he'd been entrapped. The license plate in the film reads **OUTATIME**. In an early script the time machine was a **refrigerator**.
 
 # Marty McFly
 about: Michael J. Fox's time traveler
 related: Back to the Future; a DeLorean
 
-**Michael J. Fox** shot ***Family Ties*** by day and this by night. A down vest that a man of 1955 takes for a **life preserver**. He can't stand being called **chicken**. A guitar, a **skateboard**, and his girlfriend **Jennifer**. His mother thinks he's named **Calvin Klein**, from his underwear. Fox told of his **Parkinson's** in **1998**.
+**Michael J. Fox** played this teenager in the three ***Back to the Future*** films. He made the first one at night, while shooting ***Family Ties*** by day. Marty plays the guitar, rides a **skateboard**, has a girlfriend named **Jennifer**, and can't stand being called **chicken**. In 1955 his down vest is taken for a **life preserver**, and his mother thinks that he's named **Calvin Klein**, because it's on his underwear. In **1998** Fox announced that he had **Parkinson's** disease.
 
 # Top Gun
 about: Tom Cruise as a navy flier
 related: Maverick
 
-**1986**, by **Tony Scott**. **Pete Mitchell**, "**Maverick**", at the fighter weapons school at **Miramar**, San Diego, in **F-14 Tomcats**. **Goose**, **Anthony Edwards**, dies. **Iceman**, **Val Kilmer**, is the rival, and **Charlie**, **Kelly McGillis**, the teacher. The need for **speed**. **Volleyball**. "**Danger Zone**", by **Kenny Loggins**, and "**Take My Breath Away**", by **Berlin**, an Oscar. He sings "**You've Lost That Lovin' Feelin'**" in a bar. **Ray-Ban** and navy recruiting did well.
+**Tony Scott's** **movie** of **1986** is about the **naval** flight school, or fighter weapons **program**, at **Miramar**, near San Diego. A magazine article of **1983** gave the idea. **Tom Cruise** is **Pete Mitchell**, called "**Maverick**", who flies **F-14 Tomcats** and says that he **feels** the need for **speed**. **Anthony Edwards** is his friend **Goose**, who dies, **Val Kilmer** is his rival **Iceman**, and **Kelly McGillis** is the teacher, **Charlie**.
+There's a famous game of beach **volleyball**, and he sings "**You've Lost That Lovin' Feelin'**" to Charlie in a bar. **Kenny Loggins** sang "**Danger Zone**", and **Berlin's** "**Take My Breath Away**" won an Oscar. It was good for sales of **Ray-Ban** sunglasses and for **Navy** recruiting.
 
 # Maverick
 id: maverick-topgun
 about: Pete Mitchell's call sign, and a TV gambler
 related: Top Gun
 
-***Top Gun: Maverick*** (**2022**): he teaches young pilots, one of them **Rooster**, **Miles Teller**, Goose's son. **Jennifer Connelly**. **$1.5 billion**. Kilmer, who'd lost his voice, came back.
-**James Garner** was **Bret Maverick** on TV from **1957**, a poker player who'd rather not fight, with **Jack Kelly** as **Bart**; **Mel Gibson** and **Jodie Foster** made the film. The word is from **Samuel Maverick**, a Texan who left his **cattle** unbranded.
+This is the call sign of **Tom Cruise's** pilot in ***Top Gun***. In ***Top Gun: Maverick***, **2022**, he teaches young pilots, and one of them, **Rooster**, played by **Miles Teller**, is Goose's son. **Jennifer Connelly** is in it, and **Val Kilmer**, who'd lost his voice to cancer, came back for a scene. It made about **$1.5 billion**.
+It's also a **western** TV series that began in **1957**. **James Garner** was the gambler **Bret Maverick**, who'd rather not fight, and **Jack Kelly** was his brother **Bart**. **Mel Gibson** and **Jodie Foster** starred in the film of 1994, with Garner as a lawman. The word comes from **Samuel Maverick**, a Texan who left his **cattle** unbranded.
 
 # Ferris Bueller's Day Off
 about: Skipping school in Chicago
 related: Ferrari
 
-**1986**, by **John Hughes**. **Matthew Broderick** plays hooky and talks to the camera. **Cameron**, **Alan Ruck**, whose father's **Ferrari** goes out the window, and **Sloane**, **Mia Sara**. Principal **Rooney**, **Jeffrey Jones**, hunts him; his sister **Jeanie**, **Jennifer Grey**, meets **Charlie Sheen** at the police station. **Ben Stein** drones his name in class. The **Art Institute**, **Wrigley Field**, the **Sears Tower**, lunch as **Abe Froman**, sausage king, and "**Twist and Shout**" on a parade float. Life moves pretty **fast**, he says.
+In **John Hughes's** comedy of **1986** **Matthew Broderick** plays hooky in **Chicago** and tells the camera all about it. His motto is that life moves so **fast** that if you **don't** **stop** and **look** around, you could **miss** it. He brings his girlfriend, **Sloane**, **Mia Sara**, and his gloomy friend **Cameron**, **Alan Ruck**, whose father's **Ferrari** ends up going out a window.
+They visit the **Art Institute**, **Wrigley Field** and the **Sears Tower**, and get into a fancy restaurant by saying he's **Abe Froman**, the sausage king. He sings "**Twist and Shout**" on a parade float. **Jeffrey Jones** is Principal **Rooney**, who's out to catch him, and **Jennifer Grey** is his jealous sister, who meets **Charlie Sheen** at a police station. **Ben Stein** is the teacher who drones out his name.
 
 # Ferrari
 id: ferrari-bueller
 about: Italian sports car with a prancing horse
 related: Ferris Bueller's Day Off
 
-**Enzo Ferrari**, **1898–1988**, first ran **Alfa Romeo's** race team. The factory is at **Maranello**, near **Modena**. The black **horse** came from the fighter ace **Francesco Baracca**; red is Italy's racing color. Bueller's friend's is a **250 GT California** Spyder of 1961, in the film a copy. ***Ford v*** it (**2019**) is on **Le Mans 1966**, with **Matt Damon** and **Christian Bale**. **Adam Driver** played Enzo.
+**Enzo Ferrari**, **1898–1988**, ran **Alfa Romeo's** racing team before he made his own Italian sports cars. The factory is at **Maranello**, near **Modena**. The black prancing **horse** came from a First World War ace, **Francesco Baracca**, and red is Italy's racing color. The one in ***Ferris Bueller's Day Off*** is a 250 GT California of 1961, though a copy was used. ***Ford v Ferrari***, **2019**, with **Matt Damon** and **Christian Bale**, is about the race at **Le Mans** in **1966**. **Adam Driver** played Enzo on film.
 
 # The Princess Bride
 about: Westley, Buttercup and Inigo Montoya
 related: Inconceivable!; Rob Reiner
 
-**1987**, by **Rob Reiner**, from **William Goldman's** novel of **1973**. A grandfather, **Peter Falk**, reads to a sick boy, **Fred Savage**. The farm boy **Westley**, **Cary Elwes**, is thought dead at the hands of the **Dread Pirate Roberts**. **Buttercup**, **Robin Wright**, must marry Prince **Humperdinck**, **Chris Sarandon**, of **Florin**. **Vizzini**, **Wallace Shawn**, the giant **Fezzik**, **André the Giant**, and the Spaniard **Inigo Montoya**, **Mandy Patinkin**, who hunts the **six-fingered** man, Count **Rugen**, **Christopher Guest**, who killed his father. The **Cliffs of Insanity**, the **Fire Swamp**, with **Rodents of Unusual Size**, and poison, **iocane**. **Miracle Max** is **Billy Crystal**: Westley is only **mostly** dead. "As you wish" means I love you. **Mark Knopfler's** music.
+**Rob Reiner's** film of **1987** comes from **William Goldman's** novel of **1973**. A grandfather, **Peter Falk**, reads the **tale** to a sick boy, **Fred Savage**. **Robin Wright** is **Buttercup**, and **Cary Elwes** is **Westley**, the farm boy who loves her **true** and tells her so with "As you wish". She thinks that he was killed by the **Dread Pirate Roberts**, and must marry the evil Prince **Humperdinck**, **Chris Sarandon**, of **Florin**.
+She's kidnapped by the clever **Vizzini**, **Wallace Shawn**, the giant **Fezzik**, **André the Giant**, and the Spanish swordsman **Inigo Montoya**, **Mandy Patinkin**. Inigo is looking for a man with **six fingers** who killed his father, and he's ready with a **hello**, his name, and a warning to **prepare** to die. The man is Count **Rugen**, **Christopher Guest**.
+They pass the **Cliffs of Insanity** and the **Fire Swamp**, with its **Rodents of Unusual Size**. The poison is **iocane** powder. **Billy Crystal** is **Miracle Max**, who says that Westley is only **mostly** dead. Westley's insults to the prince include "**warthog**-**faced** **buffoon**". **Mark Knopfler** wrote the music.
 
 # Inconceivable!
 about: Vizzini's favorite word
 related: The Princess Bride
 
-**Wallace Shawn** says it over and over as the man in black keeps coming, till **Inigo** doubts that it means what he thinks. He loses a battle of wits over which **goblet** has **iocane**: both do. Shawn, son of ***New Yorker*** editor **William Shawn**, also did **Rex** in ***Toy Story***, ***My Dinner with Andre*** and ***Clueless***.
+**Wallace Shawn**, as **Vizzini**, says this over and over in ***The Princess Bride*** as the man in black keeps on coming. **Inigo** finally doubts that the word means what he thinks it does. Vizzini dies after a battle of wits over which **goblet** has the poison, **iocane**: both have it. Shawn's father, **William**, was the editor of ***The New Yorker***. He's also the voice of Rex in ***Toy Story***, and is in ***My Dinner with Andre*** and ***Clueless***.
 
 # Die Hard
 about: John McClane at Nakatomi Plaza
 related: Bruce Willis
 
-**1988**, by **John McTiernan**. A New York cop in bare feet and an undershirt fights thieves posing as terrorists in a **Los Angeles** tower on **Christmas Eve**: is it a Christmas film? **Hans Gruber**, **Alan Rickman**, in his first film, wants **$640 million** in bearer bonds. **Holly**, **Bonnie Bedelia**, is the wife, and **Al Powell**, **Reginald VelJohnson**, the cop on the radio, who buys **Twinkies**. The building is **Fox Plaza**. From **Roderick Thorp's** ***Nothing Lasts Forever***; **Frank Sinatra** had to be offered it first. Sequels: ***Die Harder***, at an airport, ***With a Vengeance***, with **Samuel L. Jackson**, ***Live Free or Die Hard*** and ***A Good Day to***.
+**John McTiernan's** **action** film of **1988** made **Bruce** **Willis** a movie star. He's **John McClane**, a New York cop who comes to his wife's **office** Christmas **party** in a Los Angeles high-**rise**, **Nakatomi Plaza**. When thieves pretending to be terrorists take it over, he fights them in bare feet and an undershirt. People argue every year about whether it's **really** a **Christmas** film. His battle cry is "**Yippee-ki-yay**".
+**Alan Rickman**, in his first film, is **Hans Gruber**, who wants **$640 million** in bonds. **Bonnie Bedelia** is the wife, **Holly**, and **Reginald VelJohnson** is **Al Powell**, the cop on the radio who buys **Twinkies**. The building is **Fox Plaza**. It came from **Roderick Thorp's** novel ***Nothing Lasts Forever***, and because of an old contract the part had to be offered first to Frank Sinatra. ***Die Harder*** is set at an airport, and ***Die Hard with a Vengeance*** has Samuel L. Jackson. ***Live Free or Die Hard*** and ***A Good Day to Die Hard*** followed.
 
 # Bruce Willis
 about: Die Hard star from Moonlighting
 related: Die Hard; The Sixth Sense; Pulp Fiction
 
-Born in **1955** in **West Germany**, raised in New Jersey; he was a **bartender**. ***Moonlighting***, as **David Addison**, with **Cybill Shepherd**, for an **Emmy**. ***Die Hard***, ***Look Who's Talking***, the baby's voice, ***Hudson Hawk***, a flop, ***Death Becomes Her***, ***Pulp Fiction***, as **Butch**, ***12 Monkeys***, ***The Fifth Element***, ***Armageddon***, ***The Sixth Sense***, ***Unbreakable***, ***Sin City*** and ***Looper***. A second Emmy for ***Friends***. He was married to **Demi Moore**, and then **Emma Heming**. He sang as "**Bruno**". He stopped acting in **2022**, with **aphasia**, and then **dementia**.
+This **actor** was born in **1955** in **West Germany**, where his father was a soldier, and raised in **New Jersey**. He worked as a **bartender** in New York. He won an **Emmy** in 1987 as **David Addison** on ***Moonlighting***, with Cybill Shepherd. ***Die Hard*** made him a star.
+He was the baby's voice in ***Look Who's Talking***, and Butch, the boxer, in ***Pulp Fiction***. His other films include ***Blind Date***, ***12 Monkeys***, ***The Fifth Element***, ***Armageddon***, ***The Sixth Sense***, ***Unbreakable***, ***The Whole Nine Yards***, ***Sin City*** and ***Looper***. ***Hudson Hawk*** was a flop. A part on ***Friends*** brought him a second Emmy. He sang as "**Bruno**", and had a hit with "**Respect Yourself**".
+He was married to **Demi Moore**, and later to **Emma Heming**. He stopped acting in **2022** because of **aphasia**, which was later found to be a form of **dementia**.
 
 # Rain Man
 about: Dustin Hoffman as an autistic brother
 related: Dustin Hoffman
 
-**1988**, by **Barry Levinson**; Best Picture, Director, Actor and script. The car dealer **Charlie Babbitt**, **Tom Cruise**, finds that his father left **$3 million** to a brother he never knew, **Raymond**, a savant at **Wallbrook** in Ohio, and drives him west in a **1949 Buick**, since Ray won't fly except by **Qantas**. He must see ***Jeopardy!***, or **Judge Wapner**, on time, buys underwear at **Kmart**, counts 246 **toothpicks**, and wins at **blackjack** at Caesars Palace. Based partly on **Kim Peek**. The name is how little Charlie said "**Raymond**".
+**Barry Levinson's** film of **1988** won Best Picture, Director, Actor and Screenplay. **Tom Cruise** is **Charlie Babbitt**, a car dealer who learns that his father left **$3 million** to an **older** brother he never knew about. **Dustin Hoffman** is that brother, **Raymond**, an **autistic** savant who lives at a home in **Ohio**. "Rain Man" is how Charlie, as a small child, said his name.
+Charlie drives him west in a **1949 Buick**, since Raymond won't fly on any airline but **Qantas**, which had never had a crash. He says "**definitely**" a lot. He **watches** **Judge Wapner** and ***Jeopardy!*** at the same times every day, and must have underwear from **Kmart**, though he tells the **secret** that the **mart** **sucks**. He counts **246** spilled **toothpicks** at a glance, and in **Las** **Vegas** he counts cards and wins at **blackjack**. **Kim Peek**, who knew thousands of books by heart, was one of the models.
 
 # Field of Dreams
 about: Baseball in an Iowa cornfield
 related: Kevin Costner
 
-**1989**, by **Phil Alden Robinson**, from **W.P. Kinsella's** ***Shoeless Joe***. **Ray Kinsella**, **Kevin Costner**, hears a voice in his **corn** telling him that if he builds it, a man will come. He plows some under for a ballpark, and **Shoeless Joe Jackson**, **Ray Liotta**, who bats right and shouldn't, comes with the banned **1919 White Sox**. The writer **Terence Mann**, **James Earl Jones**, was **J.D. Salinger** in the book. "**Moonlight" Graham**, **Burt Lancaster's** last film part, was a real man who played one game and never batted. He has a **catch** with his father. **Dyersville**, **Iowa**, isn't heaven, he's told. The majors played there in **2021**.
+**Phil Alden Robinson's** **movie** of **1989** comes from **W.P. Kinsella's** novel ***Shoeless Joe***. **Kevin Costner** is **Ray Kinsella**, an Iowa **farmer** who hears a **whispered** voice in his **corn**: if he builds it, a man will come. Later it tells him to **ease** a man's **pain**. He plows under part of the corn to make a ballpark, and the long-**dead** **Shoeless Joe Jackson** walks out, with the rest of the banned **1919 White Sox**. **Ray Liotta**, who played him, bats from the wrong side.
+**James Earl Jones** is the writer **Terence Mann**, who was **J.D. Salinger** in the book. **Burt Lancaster**, in his last film for theaters, is "**Moonlight**" **Graham**, a real man who played in one big-league game and never batted. At the end Ray has a game of **catch** with his father. The field, near **Dyersville**, **Iowa**, is a **tourist** stop, and major league teams first played beside it in **2021**.
 
 # When Harry Met Sally...
 about: Can men and women be friends?
 related: Rob Reiner
 
-**1989**, by **Rob Reiner**, written by **Nora Ephron**. **Harry Burns**, **Billy Crystal**, and **Sally Albright**, **Meg Ryan**, share a drive from **Chicago** to New York, and meet again over 12 years. At **Katz's** Delicatessen she fakes an **orgasm**, and the woman who'll have what she's having is **Estelle Reiner**, the director's mother. Sally orders everything **on the side**. **Carrie Fisher** and **Bruno Kirby**. It ends on **New Year's Eve**. Old couples tell how they met. **Harry Connick Jr.** did the music.
+This **romantic** **comedy** of **1989** was directed by **Rob Reiner** and written by **Nora Ephron**. **Billy Crystal** is **Harry Burns** and **Meg Ryan** is **Sally Albright**. They share a drive from **Chicago** to New York, and keep meeting over 12 years, while they argue about whether a man and a woman can just be friends. **Carrie Fisher** and **Bruno Kirby** are their friends.
+In the best-known **scene**, at **Katz's** **Deli**, she loudly pretends to be in ecstasy. A woman at another table tells the waiter that **she'll** have what Sally's having, and that's **Estelle Reiner**, the director's mother. Sally likes to order things "**on the side**". Old couples tell how they met between the scenes of the **movie**. It ends on **New Year's Eve**. **Harry Connick Jr.** did the music.
 
 # The Shining
 id: shining-film
 about: Jack Torrance at the Overlook Hotel
 related: Johnny; Stephen King; Stanley Kubrick; Jack Nicholson
 
-**1980**, by **Stanley Kubrick**, from **Stephen King's** novel of 1977, which came to him at the **Stanley** Hotel in **Estes Park**, Colorado. The writer **Jack Torrance** is the winter caretaker of the **Overlook**, and goes mad. **Wendy**, **Shelley Duvall**, finds that he's typed that all **work** and no play makes Jack a dull boy, page after page. **Danny** has "the shining", and a finger called **Tony**; he rides a **Big Wheel**, sees **twins** and writes **REDRUM**. **Scatman Crothers** is Hallorann. Room **237**, a bartender named **Lloyd**, blood from an **elevator**. A hedge **maze**, where Jack freezes; in the book they're animals, and the boiler blows. King disliked it. ***Doctor Sleep*** follows it. The hotel's outside is **Timberline Lodge**, in Oregon.
+**Stanley Kubrick's** **movie** of **1980** comes from **Stephen King's** novel of 1977. King got the idea at the **Stanley** Hotel in **Estes Park**, Colorado. **Jack Nicholson** is **Jack Torrance**, a writer who takes a job as winter caretaker of the empty **Overlook** Hotel and goes mad. He yells "**Heeeeere's** Johnny!" as he breaks down a door. **Shelley Duvall** is his wife, **Wendy**, who finds that he's typed one proverb, about all **work** and no play, page after page.
+Their son, **Danny**, has "the shining", and can see things. He rides his **Big Wheel** down a long **hallway** and meets the **creepy** twin **sisters**. He writes **REDRUM**, and has an invisible friend, **Tony**, who lives in his mouth. **Scatman Crothers** is the cook, **Hallorann**. **Room 237**, **Lloyd** the bartender, and an **elevator** full of blood are other famous things in it. Jack freezes in the hedge **maze**. King disliked the film. ***Doctor Sleep*** is about Danny grown up. The outside of the hotel is **Timberline Lodge**, in **Oregon**.
 
 # Johnny
 id: heres-johnny
 about: What Jack shouts through the bathroom door
 related: The Shining
 
-**Jack Nicholson** made it up, from **Ed McMahon's** nightly introduction of **Johnny Carson** on ***The Tonight Show***. **Kubrick**, who lived in England, didn't get it. He went through about 60 **doors**, with an **ax**; Nicholson had been a volunteer **fireman**. **Frankie and** he were lovers in an old song: he did her wrong, and she shot him.
+**Jack Nicholson** shouts this name through the broken bathroom door in ***The Shining***. He made the line up on the set, from **Ed McMahon's** nightly introduction of **Johnny Carson** on ***The Tonight Show***. **Kubrick**, who lived in England, didn't know it. They went through dozens of **doors**, since Nicholson had been a volunteer **fireman** and was too good with an **ax**. In the old song **Frankie** and Johnny were lovers, and she shot him because he did her wrong.
 
 # Goodfellas
 about: Henry Hill's life in the mob
 related: Martin Scorsese; Robert De Niro
 
-**1990**, by **Martin Scorsese**, from **Nicholas Pileggi's** ***Wiseguy***. **Henry Hill**, **Ray Liotta**, half Irish, always wanted to be a gangster. **Jimmy Conway**, **De Niro**, is behind the **Lufthansa** heist of **1978**. **Tommy DeVito**, **Joe Pesci**, won the Oscar with one of the shortest speeches; his scene asking just how he's **funny** came from his own life. **Karen**, **Lorraine Bracco**. The long shot goes in the back way at the **Copacabana**. **Paulie**, **Paul Sorvino**, slices **garlic** with a razor in prison. Scorsese's mother, **Catherine**, cooks for them. "**Layla**". He ends in **witness protection**. It lost Best Picture to ***Dances with Wolves***.
+**Martin Scorsese's** **mafia** film of **1990** comes from **Nicholas Pileggi's** book ***Wiseguy***. **Ray Liotta** is **Henry Hill**, a real **mobster**, who'd wanted to be a gangster since he was a boy. **Robert De Niro** is **Jimmy Conway**, the man behind the **Lufthansa** robbery of **1978**. **Joe Pesci** won the **Supporting** Actor Oscar as **Tommy DeVito**, and gave one of the shortest speeches ever. In his famous scene he asks Henry just how he's **funny**: does he **mean** like a **clown**, there to **amuse** him and make him **laugh**? It came from something that Pesci had seen as a young waiter.
+**Lorraine Bracco** is Henry's wife, **Karen**. One long shot follows them in through the kitchen of the **Copacabana**. In prison **Paulie**, **Paul Sorvino**, slices **garlic** with a razor blade. Scorsese's mother, **Catherine**, plays Tommy's. The end of "**Layla**" plays as bodies are found. Henry goes into **witness protection**. It lost Best Picture to ***Dances with Wolves***.
 
 # The Silence of the Lambs
 id: silence-of-the-lambs-film
 about: Clarice Starling and Hannibal Lecter
 related: Hannibal Lecter; Clarice Starling
 
-**1991**, by **Jonathan Demme**, from **Thomas Harris**. All **five** top Oscars. The FBI trainee **Clarice Starling**, **Jodie Foster**, asks the jailed Dr. **Lecter**, **Anthony Hopkins**, for help in catching **Buffalo Bill**, **Ted Levine**, who skins women and keeps one in a **well**, telling her about **lotion**. **Death's-head hawk moths**: one's on the poster, with a skull of nude women after **Dalí**. **Quantico**. The title: she heard lambs screaming at slaughter on her cousin's **Montana** ranch. **Scott Glenn** is Jack Crawford. It opened on **Valentine's Day**. ***Manhunter***, ***Hannibal*** and ***Red Dragon*** are the others.
+**Jonathan Demme's** **thriller** of **1991**, from **Thomas Harris's** novel, is one of three films to win all **five** top Oscars. **Jodie Foster** is **Clarice Starling**, an FBI trainee at **Quantico**. She has a **chat** with a jailed **killer**, Dr. **Hannibal Lecter**, played by **Anthony Hopkins**, to get his help in catching another **serial** killer, "**Buffalo Bill**", **Ted Levine**. Lecter boasts of having eaten a man's liver with **fava** **beans** and a **Chianti**.
+As a girl she heard lambs being slaughtered on a ranch in **Montana**, and that's the title. Bill keeps a senator's daughter in a **well**, and raises **death's-head hawk moths**; one is on the poster. **Scott Glenn** is her boss, **Jack Crawford**. It opened on **Valentine's Day**. ***Manhunter***, ***Hannibal*** and ***Red Dragon*** are also about Lecter.
 
 # Hannibal Lecter
 about: Cannibal psychiatrist
 related: The Silence of the Lambs; Clarice Starling
 
-Made by **Thomas Harris** in ***Red Dragon*** (1981). He ate a census taker's **liver** with **fava beans** and wine: in the book an **Amarone**, in the film a **Chianti**. A muzzle and a hand truck. **Anthony Hopkins** won Best Actor for about **16 minutes** on screen. **Brian Cox** was first, in ***Manhunter***, and **Mads Mikkelsen** on TV. No. 1 on the **AFI's** list of villains. Born in **Lithuania**, where his sister **Mischa** was eaten. In the book he has six **fingers**. He loves **Bach**.
+This **movie** villain is an **insane** psychiatrist and **serial** **killer** with a **taste** for people. **Thomas Harris** first put him in ***Red Dragon***, 1981. He says that he ate a census taker's **liver** with **fava beans** and a **nice** **Chianti**; in the book the wine is an **Amarone**. He's wheeled about in a **muzzle**, strapped to a hand truck. He loves **Bach**.
+**Anthony Hopkins** won Best Actor for only about **16 minutes** on screen. **Brian Cox** played him first, in ***Manhunter***. **Mads Mikkelsen** was in the TV series, made by **Bryan Fuller** in 2013. He's No. 1 on the **AFI's** list of villains. The **prequel**, ***Hannibal Rising***, tells of his boyhood in **Lithuania**, where soldiers killed and ate his sister **Mischa**.
 
 # Clarice Starling
 about: FBI trainee of The Silence of the Lambs
 related: The Silence of the Lambs; Hannibal Lecter
 
-**Jodie Foster's** second Oscar; **Michelle Pfeiffer** had said no. From **West Virginia**, daughter of a slain town marshal. Lecter judges her by her good bag and cheap **shoes**. **Julianne Moore** took over in ***Hannibal***, where in the book she goes off with him. AFI's No. 6 hero, the top woman.
+**Jodie Foster** won her second Oscar as this FBI trainee in ***The Silence of the Lambs***, after **Michelle Pfeiffer** had turned the part down. She's from **West Virginia**, the daughter of a town marshal who was killed. Lecter sizes her up by her good bag and cheap **shoes**. **Julianne Moore** played her in ***Hannibal***; in that book, though not in the film, she goes off with him. She's No. 6 on the **AFI's** list of heroes, the highest woman.
 
 # Dances with Wolves
 about: Costner's Civil War soldier among the Lakota
 related: Kevin Costner
 
-**1990**. Seven **Oscars**, with Best Picture and Director. Lieutenant **John Dunbar** asks to be sent to the frontier, alone at Fort **Sedgewick**, and is befriended by the **Sioux** and a wolf, **Two Socks**. **Kicking Bird**, **Graham Greene**, **Wind in His Hair**, and **Stands with a Fist**, **Mary McDonnell**, a white woman they'd raised. Much of it is in **Lakota**, with subtitles. A **buffalo** hunt in **South Dakota**, with one of **Neil Young's** tame ones. From **Michael Blake**. People joked in advance about "**Kevin's Gate**". It beat ***Goodfellas***.
+**Kevin Costner's** film was the Best Picture **winner** for **1990**, with **seven** **Oscars**. He directed it and played Lieutenant **John Dunbar**, a Civil War soldier who asks to be sent to the frontier. Alone at Fort **Sedgewick**, he makes friends with a wolf, **Two Socks**, and with the **Sioux**. **Graham Greene** is **Kicking Bird**, and **Wind in His Hair** is a warrior. **Mary McDonnell** is **Stands with a Fist**, a white woman whom they'd raised. Much of the talk is in **Lakota**, with subtitles.
+There's a great **buffalo** hunt and **stampede**, filmed in **South Dakota**; one of the tame buffalo belonged to **Neil Young**. **Michael Blake** wrote it, from his novel. Before it opened, people expected a flop and called it "**Kevin's Gate**", after ***Heaven's Gate***. It beat ***Goodfellas***.
 
 # Kevin Costner
 about: Star of Dances with Wolves, Bull Durham and Yellowstone
 related: Dances with Wolves; Field of Dreams
 
-Born in **1955** in California. He was cut out of ***The Big Chill***, where he was the **corpse**. ***Silverado***, ***The Untouchables***, as **Eliot Ness**, ***No Way Out***, ***Bull Durham***, as **Crash Davis**, ***Field of Dreams***, ***Robin Hood***, ***JFK***, as **Jim Garrison**, ***The Bodyguard***, ***Wyatt Earp***, ***Waterworld***, the costliest film then, ***Tin Cup***, ***The Postman***, ***Hidden Figures***, ***Hatfields & McCoys***, an Emmy, and ***Yellowstone***, as the rancher **John Dutton**, which he left. ***Horizon*** he paid for in part himself. He has a country band.
+This **actor** was born in **1955** in California. He made ***Sizzle Beach, U.S.A.*** before he was known. He was the corpse in ***The Big Chill***, but his scenes were cut out. ***Silverado*** and ***The Untouchables***, as **Eliot Ness**, made his name.
+He was the catcher **Crash Davis** in ***Bull Durham***, the farmer in ***Field of Dreams***, ***Robin Hood: Prince of Thieves***, Jim Garrison in ***JFK***, ***Wyatt Earp***, with Dennis **Quaid's** Doc **Holliday**, a bodyguard to **Whitney Houston**, and a golfer who takes a 12 on the last hole in ***Tin Cup***. ***Dances with Wolves***, his **directorial** **debut**, won him the Oscar for directing. ***Waterworld*** cost more than any film before it, and ***The Postman*** flopped.
+On TV he won an Emmy for ***Hatfields & McCoys***, and was the rancher John Dutton on ***Yellowstone***. He paid for much of his western ***Horizon*** himself, and he has a country band.
 
 # Thelma & Louise
 about: Two women on the run
 related: Ridley Scott
 
-**1991**, by **Ridley Scott**. The waitress **Louise**, **Susan Sarandon**, and the housewife **Thelma**, **Geena Davis**, of **Arkansas**, go off for a weekend. Louise shoots a man who tries to rape Thelma. They head for **Mexico**, but around **Texas**. **Brad Pitt**, as **J.D.**, steals their money. **Harvey Keitel** is the kind detective. They blow up a tanker **truck**, lock a policeman in his trunk, and drive a **1966 Thunderbird** off a **cliff**, meant to be the **Grand Canyon**, but in Utah. **Callie Khouri** won the script Oscar. Both women were nominated.
+**Ridley Scott's** film of **1991** stars **Geena Davis** as the housewife **Thelma** and **Susan Sarandon** as the waitress **Louise**, a **pair** of friends from **Arkansas** who go off for a weekend. Louise shoots a man who attacks Thelma, and they run for **Mexico**, but Louise won't go through **Texas**. **Brad Pitt**, in an early part, steals their money, and **Harvey Keitel** is a kind detective. They blow up a **truck** and lock a policeman in his trunk. In the end they drive their **1966 Thunderbird** off the edge of the **Grand Canyon**; it was filmed in **Utah**.
+Both women were nominated for Best Actress. The **screenwriter**, **Callie Khouri**, won the Oscar. An ad line went, "**Somebody** said get a life… so they did."
 
 # Jurassic Park
 about: Cloned dinosaurs run loose
 related: Steven Spielberg
 
-**Michael Crichton's** novel of **1990**, and **Spielberg's** film of **1993**. **John Hammond**, **Richard Attenborough**, spared no expense on **Isla Nublar**, off **Costa Rica**. DNA from **mosquitoes** in **amber**, with **frog** DNA to fill gaps, so that the females change sex. **Alan Grant**, **Sam Neill**, **Ellie Sattler**, **Laura Dern**, and **Ian Malcolm**, **Jeff Goldblum**, on **chaos**, who says that life finds a way. **Dennis Nedry**, **Wayne Knight**, steals embryos in a **shaving cream** can and is killed by a **Dilophosaurus**. Ripples in a **water** glass. A lawyer is eaten on a **toilet**. **Samuel L. Jackson**. Only about **15 minutes** of dinosaurs. ***T. rex*** and raptors, which should have had **feathers** and be turkey-sized. Three Oscars. ***The Lost World***, ***III***, ***Jurassic World***, with **Chris Pratt**, and ***Rebirth*** (2025), with **Scarlett Johansson**. Most of its animals are from the **Cretaceous**.
+**Michael Crichton's** **bestseller** came out in **1990**, with a **prologue** called "The **Bite** of the Raptor", and **Spielberg's** **blockbuster** **movie** in **1993**. **Richard Attenborough** is **John Hammond**, who's spared no expense on a park of cloned dinosaurs on **Isla Nublar**, off **Costa Rica**. The DNA is from **mosquitoes** in **amber**, and **frog** DNA fills the gaps, so some of the all-female animals change sex and breed.
+**Sam Neill** is **Alan Grant**, **Laura Dern** is **Ellie Sattler**, and **Jeff Goldblum** is **Ian Malcolm**, an expert on **chaos**, who warns that life finds a way. **Wayne Knight**, as **Dennis Nedry**, hides stolen embryos in a **shaving cream** can and is killed by a **Dilophosaurus**. Ripples in a glass of **water** show that the ***T. rex*** is near, and it eats a lawyer off a **toilet**. **Samuel L. Jackson** is in it, too.
+There are only about **15 minutes** of dinosaurs. Real *Velociraptors* had **feathers** and were the size of turkeys, and most of the animals are from the **Cretaceous**. It won three Oscars. ***The Lost World*** is the **sequel**. Later **adventures** are ***Jurassic World***, with Chris Pratt, and ***Rebirth***, 2025, with **Scarlett Johansson**.
 
 # Schindler's List
 about: Spielberg's Holocaust film
 related: Steven Spielberg
 
-**1993**, from **Thomas Keneally's** ***Schindler's Ark***, which won the **Booker**. **Oskar Schindler**, **Liam Neeson**, a Nazi and playboy, saves about **1,100** Jews by having them work in his **enamelware** factory in **Kraków**. **Ben Kingsley** is **Itzhak Stern**, the accountant, and **Ralph Fiennes** **Amon Göth**, who shoots people from his balcony at **Płaszów**. **Black and white**, but for a girl in a **red coat** and candles. At the end the survivors put **stones** on his grave in **Jerusalem**. The ring has a line of the **Talmud**: whoever saves one life saves the world entire. **Seven** Oscars, Best Picture and Spielberg's first for directing. **Itzhak Perlman** plays **John Williams's** music. **Poldek Pfefferberg** sold **Keneally** the story, in his luggage shop. Spielberg took no pay, and began the **Shoah Foundation**.
+**Steven Spielberg's** **WWII** film of **1993** comes from the **true** story in **Thomas Keneally's** novel ***Schindler's Ark***, which won the **Booker**. **Liam Neeson**, who was **nominated** for an Oscar, is **Oskar Schindler**, a Nazi party member who saves about **1,100** Jews by having them work in his **enamelware** factory in **Kraków**. The title is the paper with their **names**. **Ben Kingsley** is his accountant, **Itzhak Stern**. **Ralph Fiennes** is **Amon Göth**, the cruel head of the camp at **Płaszów**.
+It's in **black and white**, but for candles and a little girl in a **red coat**. At the end real survivors put **stones** on his grave in **Jerusalem**. They'd given him a ring with a line from the **Talmud**, that whoever saves one life saves the world.
+It won **seven** Oscars, **including** Best Picture, the first for Spielberg as **director**, and one for **Steven Zaillian's** script. **Itzhak Perlman** plays the violin in **John Williams's** music. Keneally heard the **story** in the luggage shop of a survivor, **Poldek Pfefferberg**. Spielberg took no pay, and set up the **Shoah Foundation** to record survivors' **stories**.
 
 # Forrest Gump
 about: Simple Alabaman who lives through history
 related: The Shawshank Redemption; Apollo 13
 
-**1994**, by **Robert Zemeckis**, from **Winston Groom's** novel. Six Oscars. **Forrest**, **Tom Hanks**, of **Greenbow**, **Alabama**, IQ **75**, sits at a **bus stop** in **Savannah** with a box of **chocolates**. Leg **braces**; he shows **Elvis** to dance; plays football for **Bear Bryant**; in **Vietnam** he meets **Bubba**, **Mykelti Williamson**, who knows all about **shrimp**, and saves **Lieutenant Dan**, **Gary Sinise**, who loses his legs. **Ping-Pong** in China, **Watergate**, shares in **Apple**, a run back and forth across America for three years. **Jenny**, **Robin Wright**, dies, and leaves him a son, **Haley Joel Osment**. His mother is **Sally Field**. Hanks won his second Best Actor in a row, after ***Philadelphia***. He meets **Kennedy**, **Johnson**, **Nixon** and **John Lennon** by computer. A **feather** floats. **Bubba Gump** is a restaurant chain.
+**Robert Zemeckis's** **movie** of **1994**, from **Winston Groom's** novel, won six Oscars. **Tom Hanks** is a simple man from **Greenbow**, **Alabama**, with an IQ of **75**, who tells his life story at a **bus stop** in **Savannah**. His mother, **Sally Field**, taught him that **stupid** is as stupid **does**, and that life is like a box of **chocolates**, since you never know what you're **gonna** get.
+As a boy he wears leg **braces**, and shows **Elvis** how to dance. He plays football for **Bear Bryant**. In **Vietnam** his friend is **Bubba** **Blue**, **Mykelti Williamson**, who knows everything about **shrimp**. He saves Lieutenant **Dan**, **Gary Sinise**, who's lost his legs, and they run a shrimp **boat**. He plays **Ping-Pong** in China, reports the **Watergate** break-in, gets rich on **Apple** shares, and runs back and forth across America for three years. Computers put him beside **Kennedy**, **Johnson**, **Nixon** and **John Lennon**.
+His love is **Jenny** **Curran**, **Robin Wright**, who dies and leaves him a son, **Haley Joel Osment**. A **feather** floats at the start and the end. Hanks won his second Best Actor in a row, after ***Philadelphia***. **Bubba Gump** is a restaurant chain.
 
 # Pulp Fiction
 about: Tarantino's tangle of Los Angeles crooks
 related: Quentin Tarantino; Bruce Willis
 
-**1994**; the **Palme d'Or**, and the script Oscar. Out of order. The hit men **Vincent Vega**, **John Travolta**, and **Jules Winnfield**, **Samuel L. Jackson**, who recites a mostly made-up **Ezekiel 25:17**. In **Paris**, says Vincent, they call a Quarter Pounder a **Royale** with Cheese. A **briefcase** glows, and its lock is **666**. He takes **Mia Wallace**, **Uma Thurman**, to **Jack Rabbit Slim's**, where they dance the **twist**, and he stabs her with **adrenaline** after she sniffs heroin. The boxer **Butch**, **Bruce Willis**, goes back for his father's **watch**: **Christopher Walken** tells where it was hidden. **Honey Bunny** and **Pumpkin** rob a diner. **Harvey Keitel** is **Winston Wolf**. "**Misirlou**", by **Dick Dale**.
+**Quentin Tarantino's** **crime** film of **1994** won the **Palme d'Or**, and he and **Roger Avary** won the Oscar for the script. Its stories are told out of order. **John Travolta** is the **hitman** **Vincent Vega**, and **Samuel L. Jackson** is his partner, **Jules Winnfield**, who recites a mostly made-up **Ezekiel 25:17** like a **preacher**. Vincent says that in **Paris** a Quarter Pounder is a **Royale** with Cheese. They're sent for a glowing **briefcase** that opens at **666**.
+**Vincent** takes **Mia**, **Uma Thurman**, the wife of their boss, **Marsellus** Wallace, to **Jack Rabbit Slim's**, where **Steve Buscemi** is a **waiter** dressed as **Buddy** Holly. They dance the **twist**. When she overdoses he saves her with a shot of **adrenaline** to the heart. **Bruce Willis** is the boxer **Butch**, who goes back for his father's gold **watch**; **Christopher Walken** tells how it was hidden. **Honey Bunny** and **Pumpkin** rob a diner. **Harvey Keitel** is the fixer, **Winston Wolf**. **Dick Dale's** "**Misirlou**" opens it.
 
 # The Shawshank Redemption
 about: Andy Dufresne's escape
 related: Stephen King
 
-**1994**, by **Frank Darabont**, from **Stephen King's** "**Rita Hayworth and Shawshank Redemption**", in ***Different Seasons***. The banker **Andy Dufresne**, **Tim Robbins**, gets two life terms in **Maine** for killing his wife. **Red**, **Morgan Freeman**, who can get things, tells it. A rock **hammer**, hidden in a **Bible**; posters of **Rita Hayworth**, **Marilyn Monroe** and **Raquel Welch**; he plays **Mozart** over the loudspeakers, and crawls through a **sewer** pipe. They meet at **Zihuatanejo**, Mexico. **Brooks**, let out, hangs himself. Warden **Norton**. Shot at the **Mansfield**, **Ohio**, reformatory. It flopped, went 0 for **7** at the Oscars, and is now No. 1 on **IMDb**. Get busy **living** or get busy dying.
+**Frank Darabont's** **prison** **movie** of **1994** comes from a story by **Stephen King** in ***Different Seasons***, "**Rita Hayworth and Shawshank Redemption**". **Tim Robbins** is **Andy Dufresne**, a banker sent to prison in **Maine** for killing his wife, which he didn't do. **Morgan Freeman** is **Ellis** "**Red**" **Redding**, the **inmate** who can get things, and he tells the story.
+Andy digs his way out over 19 years with a small rock **hammer** that he hides in a **Bible**. A poster covers the hole: first **Rita Hayworth**, whom the men have watched in ***Gilda***, then **Marilyn Monroe**, then **Raquel Welch**. He plays **Mozart** over the loudspeakers, and gets out through a **sewer** pipe, leaving the crooked warden, **Norton**, to face the law. Old **Brooks** can't live outside. Red breaks parole in the **hope** of seeing his friend and **shaking** his hand, and they meet by the blue Pacific at **Zihuatanejo**, Mexico.
+It was filmed at an old prison in **Mansfield**, **Ohio**. It sold few tickets, and won none of its **seven** nominations, but it's now No. 1 on **IMDb**.
 
 # Stephen King
 id: stephen-king-film
 about: Horror writer behind The Shining and Shawshank
 related: The Shining; The Shawshank Redemption
 
+This writer of horror is one of the best-selling authors in the world.
 ## Life
-Born in **1947** in **Portland**, **Maine**. His father went out for cigarettes and never came back. He taught school, and lived in a trailer; his wife, **Tabitha**, took ***Carrie*** out of the **trash**. A big red house in **Bangor**, with bats on the gate. In **1999** a **van** hit him as he walked, and he bought it to smash. He drank and took cocaine till the late 1980s, and hardly recalls writing ***Cujo***. He wrote as **Richard Bachman**: ***The Running Man*** and ***Thinner***. A **Red Sox** fan. He plays in the **Rock Bottom Remainders**. The National Medal of Arts in 2014.
+He was born in **1947** in **Portland**, **Maine**. His father went out for cigarettes and never came back. He was a schoolteacher living in a trailer when his wife, **Tabitha**, took the pages of ***Carrie*** out of the **trash** and told him to go on. He has a big red house in **Bangor**, with bats on the gate. In **1999** he was hit by a **van** while walking, and he bought it so that it could be destroyed. He drank and took cocaine until the late 1980s, and says that he hardly remembers writing ***Cujo***.
+As **Richard Bachman** he wrote ***The Running Man*** and ***Thinner***. He's a **Red Sox** fan, and played in a band of writers, the **Rock Bottom Remainders**. He got the National Medal of Arts in 2014.
 ## Books
-***Carrie*** (**1974**), the prom and **pig's** blood, ***Salem's Lot***, ***The Shining***, ***The Stand***, a flu, ***The Dead Zone***, ***Firestarter***, ***Cujo***, a St. Bernard, ***Christine***, a **1958 Plymouth Fury**, ***Pet Sematary***, ***It***, **Pennywise** of **Derry**, ***Misery***, ***The Green Mile***, first in six parts, ***The Dark Tower***, ***Under the Dome***, ***11/22/63*** and ***Mr. Mercedes***. ***On Writing*** is his memoir. **Castle Rock** is his town.
+***Carrie***, **1974**, the **author's** first, is about a girl with strange powers and a bucket of **pig's** blood at the prom. ***'Salem's Lot*** has vampires, ***The Stand*** a deadly flu, ***Cujo*** a mad St. Bernard, and ***Christine*** a 1958 Plymouth Fury. In ***It***, **Pennywise** the clown haunts **Derry**, Maine. ***The Shining***, ***The Dead Zone***, ***Firestarter***, ***Pet Sematary***, ***Misery***, ***The Dark Tower***, ***Under the Dome***, ***11/22/63*** and ***Mr. Mercedes*** are others. ***The Green Mile*** first came out in six parts. ***On Writing*** is his memoir. Many of his stories are set in a made-up town, **Castle Rock**.
 ## Clues to expect
 - "The Body" became this Rob Reiner film | *Stand by Me*
 - Annie Wilkes, his number-one fan, was played by her | Kathy Bates
@@ -264,26 +300,30 @@ id: speed-film
 about: The bus that can't go below 50
 related: The Matrix
 
-**1994**, by **Jan de Bont**. A bomb on a **Los Angeles** city bus is armed at **50** miles an hour, and goes off below it. **Jack Traven**, **Keanu Reeves**, of the SWAT team, and **Annie**, **Sandra Bullock**, who has lost her license for speeding, at the wheel. **Howard Payne**, **Dennis Hopper**, is an ex-cop missing a thumb. It jumps a gap in an unfinished **freeway**. It starts in an **elevator** and ends on the **subway**. ***Speed 2: Cruise Control***, on a ship, had no Reeves. The word can mean **amphetamine**.
+In **Jan de Bont's** **movie** of **1994** a bomb on a **Los Angeles** city bus is armed once it's **passed** **50** miles an hour, and will **explode** if it drops below that. **Keanu Reeves** is **Jack Traven**, of the SWAT team. **Sandra Bullock** is **Annie**, a passenger who has to drive, and who's lost her license for speeding. **Dennis Hopper** is the bomber, a former policeman with a missing thumb. The bus jumps a gap in an unfinished **freeway**. The **flick** starts in an **elevator** and ends on the **subway**, and people called it "***Die Hard*** on a bus". Reeves didn't come back for ***Speed 2: Cruise Control***, set on a ship. The word is also slang for **amphetamine**.
 
 # Braveheart
 about: Mel Gibson as William Wallace
 related: Mel Gibson
 
-**1995**; five Oscars, Best Picture and Director. **William Wallace** leads the **Scots** against **Edward I**, "**Longshanks**", **Patrick McGoohan**, about 1300. **Stirling** (with no **bridge** in the film), **Falkirk**. **Robert the Bruce**, **Angus Macfadyen**. **Sophie Marceau** is Princess **Isabella**, who was a child then. Blue **woad** paint and **kilts**, both wrong for the time. He tells them that they'll never take their **freedom**, and cries it as he's **hanged, drawn and quartered**. Shot largely in **Ireland**, with its army reserve. **Randall Wallace** wrote it.
+**Mel Gibson's** **epic** of **1995** won five Oscars, with Best Picture and one for **directing**. He plays **William Wallace**, the **Scottish** hero who fights the **tyranny** of **Edward I** of England, "**Longshanks**", **Patrick McGoohan**, about 1300. He tells his men that the enemy may take their **lives**, but never their **freedom**. Wallace wins at **Stirling**, though the film leaves out the **bridge**, and loses at **Falkirk**. **Angus Macfadyen** is **Robert the Bruce**.
+Much of it is wrong. Princess **Isabella**, **Sophie Marceau**, was a small child at the time, and the **kilts** and blue **woad** paint are from other ages. The battle **scenes** were mostly filmed in **Ireland**, with its army reserve. **Randall Wallace** wrote it. The real Wallace was executed in London in **1305**.
 
 # Mel Gibson
 about: Mad Max, Lethal Weapon and Braveheart
 related: Braveheart
 
-Born in **1956** in **Peekskill**, **New York**; the family moved to **Australia** when he was 12, after his father won on ***Jeopardy!*** ***Mad Max***, ***Gallipoli***, ***The Year of Living Dangerously***, ***Lethal Weapon***, as **Martin Riggs**, ***Hamlet***, ***Maverick***, ***Ransom***, ***What Women Want***, ***The Patriot***, ***Signs***, and the voice of **John Smith**. He was the first "**Sexiest Man Alive**" of ***People***, 1985. He directed ***The Man Without a Face***, ***Braveheart***, ***The Passion of the Christ*** (**2004**), in **Aramaic**, **Hebrew** and Latin, ***Apocalypto***, in **Maya**, and ***Hacksaw Ridge***. In **2006** he ranted against Jews when stopped for drunk driving in **Malibu**. He has nine children.
+This **actor** and **director** was born in **1956** in **Peekskill**, **New York**. His family moved to **Australia** when he was 12, partly on money that his father had won on ***Jeopardy!***, and he studied acting in **Sydney**.
+On **screen** he was ***Mad Max***, also in ***The Road Warrior***, and the policeman Martin Riggs in ***Lethal Weapon***. Other films were ***Gallipoli***, ***The Year of Living Dangerously***, ***Hamlet***, ***Maverick***, ***Ransom***, ***Conspiracy Theory***, ***What Women Want***, ***The Patriot*** and ***Signs***. He was the voice of John Smith in ***Pocahontas***. In 1985 he was ***People's*** first "**Sexiest Man Alive**".
+He directed ***The Man Without a Face***, ***Braveheart***, which won him an Oscar, ***The Passion of the Christ***, **2004**, in **Aramaic**, **Hebrew** and Latin, ***Apocalypto***, in Maya, and ***Hacksaw Ridge***. In **2006**, when he was stopped for drunk driving in **Malibu**, he ranted against Jews, and it hurt his career. He has nine children.
 
 # Apollo 13
 about: Moon mission that didn't land
 related: Ron Howard; Forrest Gump
 
-**April 11–17, 1970**. **Jim Lovell**, **Jack Swigert**, who'd replaced **Ken Mattingly**, exposed to **measles**, and **Fred Haise**. Two days out an **oxygen tank** blew. They told **Houston** that they'd had a **problem**. The Moon module ***Aquarius*** was a lifeboat; the command module was ***Odyssey***. Men on the ground built an **air filter** from plastic bags, cardboard and tape. They swung around the **Moon**, farther from Earth than anyone until 2026, and came down in the **Pacific**. A "successful **failure**".
-**Ron Howard's** film (**1995**): **Tom Hanks**, **Kevin Bacon**, **Bill Paxton**, **Gary Sinise**, and **Ed Harris** as **Gene Kranz**, for whom **failure** is not an option. The real Lovell shakes Hanks's hand. Weightless scenes were filmed in the "**Vomit Comet**".
+This ill-**fated** Moon **flight** took off on **April 11, 1970**, with the **astronauts** **Jim Lovell**, **Fred Haise** and **Jack Swigert**, who'd replaced **Ken Mattingly** because he'd been exposed to **measles**. On April 13, two days out, an **oxygen tank** had an **explosion**, and they told **Houston** that they'd had a **problem**.
+They **lost** their chance to land. The Moon lander, ***Aquarius***, became a lifeboat, since the command ship, ***Odyssey***, had almost no power. Men on the ground worked out how to make an **air filter** from plastic bags, cardboard and tape. They swung around the **Moon**, 248,655 miles up, farther into **space** than any **humans** until 2026, and came down safely in the **Pacific** on April 17. NASA called it a "successful **failure**".
+**Ron Howard's** film of **1995** has **Tom Hanks** as Lovell, with **Kevin Bacon**, **Bill Paxton**, **Gary Sinise**, and **Ed Harris** as **Gene Kranz**, for whom **failure** was not an option. The real Lovell plays the ship's captain who shakes Hanks's hand. The weightless scenes were filmed in the "**Vomit Comet**", a diving plane.
 
 # Babe
 id: babe-film
@@ -291,69 +331,77 @@ about: Sheepherding pig
 related: pig
 only: film|movie|pig|sheep|Hoggett|Cromwell|farmer
 
-**1995**, made in **Australia** by **Chris Noonan** and **George Miller**, of ***Mad Max***. From **Dick King-Smith's** ***The Sheep-Pig***. Farmer **Arthur Hoggett**, **James Cromwell**, wins him at a fair by guessing his weight. He learns to herd from the collie **Fly**, by asking the sheep **politely**, and wins the sheepdog trials: that'll **do**, he's told. **Ferdinand** the duck wants to be a rooster. About **48** real piglets played him, and **Christine Cavanaugh** was the voice. Up for Best Picture, it won for effects. ***Pig in the City*** is darker. Others: **Ruth**, **Didrikson Zaharias**, and **Paul Bunyan's** blue **ox**.
+This family movie of **1995** was made in **Australia** by **Chris Noonan** and **George Miller**, of ***Mad Max***, from Dick King-Smith's book ***The Sheep-Pig***. Farmer **Arthur Hoggett**, **James Cromwell**, wins the little pig at a fair by guessing his weight. The dog **Fly** brings him up, and he learns to herd sheep by asking them **politely**. He wins the sheepdog trials, and the farmer tells him that that'll **do**. **Ferdinand** the duck wants to be a rooster.
+The title **porker** was played by 48 real Yorkshire **pigs** and an **animatronic** **double**, with the voice of **Christine Cavanaugh**. It was up for Best Picture and won for its effects. The sequel, ***Pig in the City***, is darker. The name also goes with the ballplayer **Ruth**, the athlete **Didrikson Zaharias**, and **Paul Bunyan's** blue **ox**.
 
 # pig
 id: pig-film
 about: Animal star of Babe
 related: Babe
 
-Clues go to **Nicolas Cage's** ***Pig*** (**2021**), in which he hunts for his stolen **truffle** animal in **Portland**, Oregon. A female is a **sow**, a male a **boar**, and a young one a **piglet**, **shoat** or, if female, a **gilt**. **Wilbur**, **Porky**, **Napoleon** and **Miss Piggy** are others.
+***Babe*** is about one that herds sheep. Clues also ask for ***Pig***, **2021**, the film with the three-**letter** title in which **Nicolas Cage** is a truffle **hunter** looking for his stolen animal in **Portland**, Oregon. A female is a **sow**, a male a **boar**, and a baby a **piglet** or **shoat**, and a young female is a **gilt**. Famous ones are **Wilbur**, **Porky**, **Napoleon** and **Miss Piggy**.
 
 # Fargo
 about: Coen brothers' snowy crime
 related: Frances McDormand; The Big Lebowski
 
-**1996**, by **Joel and Ethan Coen**, of **Minnesota**. **Jerry Lundegaard**, **William H. Macy**, a car salesman in **Minneapolis**, hires two men to kidnap his wife. The police chief of **Brainerd**, **Marge Gunderson**, very **pregnant**, **Frances McDormand**, solves it. **Steve Buscemi** ends up in a **wood chipper**, fed by **Peter Stormare**. It says it's a **true** story and isn't. Accents: "You betcha". Marge's husband, **Norm**, paints ducks for **stamps**. Two Oscars. The TV series, since **2014**, began with **Billy Bob Thornton**. The city is **North Dakota's** largest, on the **Red River** of the North, named for **William Fargo** of **Wells Fargo**.
+This **movie** of **1996** is by the brothers **Joel and Ethan Coen**, who come from **Minnesota**, and was sold as "a homespun **murder** story". **William H. Macy** is **Jerry Lundegaard**, a car salesman in **Minneapolis** who hires two men to kidnap his wife. **Frances McDormand** won an Oscar as **Marge Gunderson**, the very **pregnant** police chief of **Brainerd**, who solves the case. **Peter Stormare** is caught putting his **accomplice**, **Steve Buscemi**, into a **wood chipper**, and she says that she **guesses** that's who it was.
+It claims to be a **true** **tale**, but isn't. The people say "You betcha". Marge's husband, **Norm**, paints ducks for **stamps**. The TV series began in **2014** with **Billy Bob Thornton**. The city, the largest in **North Dakota**, is on the **Red River** of the North, and was named for **William Fargo** of **Wells Fargo**.
 
 # Frances McDormand
 about: Winner for Fargo, Three Billboards and Nomadland
 related: Fargo; Nomadland
 
-Born in **1957**, and adopted by a preacher's family. **Yale** drama, where she roomed with **Holly Hunter**. Married to **Joel Coen**: ***Blood Simple***, ***Raising Arizona***, ***Fargo***, ***The Man Who Wasn't There***, ***Burn After Reading***. ***Mississippi Burning***, ***Almost Famous***, ***North Country***. **Three** Best Actress Oscars: ***Fargo***, ***Three Billboards Outside Ebbing, Missouri*** and ***Nomadland***, and one as its producer. In 2018 she asked every woman nominee to stand, and spoke of an **inclusion rider**. She has a Tony, and an Emmy for ***Olive Kitteridge***.
+This actress was born in **1957** and adopted by a preacher and his wife. She studied drama at **Yale**, and roomed with **Holly Hunter**. Her **husband** is **Joel Coen**, who **directed** her first film, ***Blood Simple***, and later ***Raising Arizona***, ***The Man Who Wasn't There*** and ***Burn After Reading***.
+She's won Best Actress **three** times: for **playing** **Marge** **Gunderson**, the **pregnant** **police** chief in ***Fargo***, for ***Three Billboards Outside Ebbing, Missouri***, and for ***Nomadland***, which also won her an Oscar as a producer. She was up for ***Mississippi Burning***, ***Almost Famous*** and ***North Country***. In 2018 she asked all the women nominated to stand, and ended with two words, "**inclusion rider**". She also has a Tony, and an Emmy for ***Olive Kitteridge***.
 
 # Titanic
 id: titanic-film
 about: James Cameron's 1997 love story on the doomed ship
 related: Jack; Rose; James Cameron
 
-**1997**, by **James Cameron**: **11** Oscars of 14 nominations, and the first film to make **$1 billion**, top until ***Avatar***. **Jack Dawson**, **Leonardo DiCaprio**, wins his third-class ticket at **poker**. **Rose DeWitt Bukater**, **Kate Winslet**, is to marry the rich **Cal Hockley**, **Billy Zane**. He draws her nude in a blue **diamond**, the "**Heart of the Ocean**"; Cameron's own hand did it. Old Rose, **Gloria Stuart**, 86, throws it into the sea. **Kathy Bates** is **Molly Brown**. "**My Heart Will Go On**", by **Céline Dion**. Shot at **Rosarito**, Mexico, with a ship nearly full size.
-The real one, of the **White Star** Line, built in **Belfast**, hit an **iceberg** at **11:40 p.m.** on **April 14, 1912**, on her first voyage, **Southampton** to New York, and sank in two hours 40 minutes: about **1,500** died. Captain **Edward Smith**. The ***Carpathia*** picked up survivors. **John Jacob Astor** and **Isidor Straus** died. **Robert Ballard** found her in **1985**. The ***Titan*** sub was lost visiting in **2023**.
+**James Cameron's** **blockbuster** of **1997** won **11** Oscars, and was the first film to make **$1 billion**. It was the top earner until his ***Avatar***. **Leonardo DiCaprio** is **Jack Dawson**, a poor artist who wins his ticket at **poker**. **Kate Winslet** is **Rose DeWitt Bukater**, who's to marry the rich **Cal Hockley**, **Billy Zane**. The ad line was "**Collide** with **destiny**".
+He draws her wearing only a blue **diamond**, the "**Heart of the Ocean**", and the hand that you see is Cameron's. **Gloria Stuart**, 86, is Rose as an old woman, no longer **young**, who drops it into the sea. **Kathy Bates** is **Molly Brown**. **Céline Dion** sang "**My Heart Will Go On**". It was filmed at **Rosarito**, Mexico, with a ship that was nearly full size.
+The real ship, of the **White Star** Line, was built in **Belfast**. She was **going** from **Southampton** to New York on her first voyage, under Captain **Edward Smith**, when she hit an **iceberg** late on **April 14, 1912**. She sank in under three hours, and about **1,500** people died, among them **John Jacob Astor** and **Isidor Straus**. The ***Carpathia*** picked up the survivors. **Robert Ballard** found the wreck in **1985**. The sub ***Titan*** was lost on a visit to it in **2023**.
 
 # Jack
 id: jack-titanic
 about: Leonardo DiCaprio's artist on the Titanic
 related: Titanic; Rose
 
-**Jack Dawson**, 20, of **Chippewa Falls**, **Wisconsin**. He shouts from the bow that he's **king** of the world. He freezes in the water so that Rose can have the floating **door**; whether it would have held two is still argued, and Cameron had it tested in 2023. DiCaprio wasn't nominated.
+**Jack Dawson** is the poor artist whom **Leonardo DiCaprio** plays in ***Titanic***. He's 20, and comes from **Chippewa Falls**, **Wisconsin**. He shouts from the bow that he's the **king** of the world. He freezes in the water so that Rose can stay on a floating **door**. Fans still argue over whether it could have held them both, and Cameron had it tested in 2023. DiCaprio wasn't nominated for the part.
 
 # Rose
 id: rose-titanic
 about: Kate Winslet's first-class passenger
 related: Titanic; Jack
 
-**Rose DeWitt Bukater**, 17. She's stopped from jumping off the stern. She gives her name as Rose **Dawson** to the ***Carpathia***. **Kate Winslet** and **Gloria Stuart** were both nominated for the same role. As a flower she's the national one of the **US**, since 1986; **Bette Midler** has a film and song of the name.
+**Kate Winslet** plays this first-class passenger, **Rose DeWitt Bukater**, 17, in ***Titanic***. Jack stops her from jumping off the stern. When she's rescued she gives her name as Rose **Dawson**. Winslet and **Gloria Stuart** were both nominated for playing her. The flower has been the national one of the **US** since 1986. **Bette Midler** made a film called ***The Rose*** and sang its title song.
 
 # The Big Lebowski
 about: The Dude and his rug
 related: Fargo
 
-**1998**, by the **Coen brothers**. **Jeffrey Lebowski**, "**the Dude**", **Jeff Bridges**, a bathrobed Los Angeles bowler who drinks **White Russians**, has his **rug** soiled by thugs who take him for a millionaire of the same name; it had tied the room together. **Walter**, **John Goodman**, a Vietnam vet who won't bowl on the **Sabbath**, and **Donny**, **Steve Buscemi**, whose ashes blow back from a **coffee can**. **Julianne Moore** is **Maude**. **Jesus**, **John Turturro**, licks his ball. German **nihilists** with a ferret, or marmot. **Sam Elliott** tells it. The Dude **abides**. **Lebowski Fest** began in **Louisville**. It owes a lot to ***The Big Sleep***. The model was **Jeff Dowd**.
+In this film of **1998** by the **Coen brothers** **Jeff Bridges** is **Jeffrey Lebowski**, a Los Angeles **slacker** who calls himself "**the Dude**". He bowls, wears a bathrobe, and drinks **White Russians**. Thugs who take him for a millionaire of the same name ruin his **rug**, which had tied the room together. **John Goodman** is **Walter**, a Vietnam veteran who won't bowl on the **Sabbath**, and **Steve Buscemi** is **Donny**, whose ashes blow back from a **coffee can**.
+**Julianne Moore** is **Maude**, and **John Turturro** a rival bowler named **Jesus**. **Sam Elliott** tells the story, and says that the Dude **abides**. The plot owes a lot to ***The Big Sleep***, and the model for the Dude was **Jeff Dowd**. The film flopped, but now there's a **Lebowski Fest**, and it **inspired** a joke religion, the **Church** of the **Latter**-Day Dude.
 
 # The Matrix
 about: Neo and the red pill
 related: The Terminator; Speed
 
-**1999**, by the **Wachowskis**. The hacker **Thomas Anderson**, **Neo**, **Keanu Reeves**, learns that the world is a computer dream, fed to people grown as batteries by machines. **Morpheus**, **Laurence Fishburne**, offers a **red** pill, the truth, or **blue**. **Trinity**, **Carrie-Anne Moss**; **Agent Smith**, **Hugo Weaving**; **Cypher**, the traitor, likes steak. The **Oracle** bakes cookies. There is no **spoon**. "**Bullet time**" had 120 cameras in a ring. **Neo** is an anagram of **one**. Green falling code was from a **sushi** cookbook. Four Oscars. ***Reloaded***, ***Revolutions*** and ***Resurrections***. **Will Smith** turned it down for ***Wild Wild West***.
+This **movie** of **1999** is by the **Wachowskis**. **Keanu Reeves** is **Thomas Anderson**, a hacker known as **Neo**. He learns that the world is a computer dream, fed to people whom machines use as batteries. **Laurence Fishburne** is **Morpheus**, who offers him a **red** pill if he **wants** the truth, or a **blue** one to forget. **Carrie-Anne Moss** is **Trinity**, and **Hugo Weaving** is **Agent Smith**. **Cypher** betrays them for a steak dinner. The **Oracle** bakes cookies, and a boy says that there is no **spoon**. They slip in and out of the Matrix by **phone** lines.
+The **flick** made "**bullet time**" famous, filmed by a ring of about 120 cameras. **Neo** is an anagram of **one**. The falling green code was made from a Japanese cookbook. It won four Oscars. ***Reloaded***, ***Revolutions*** and ***Resurrections*** followed. Will Smith turned it down and made ***Wild Wild West***.
 
 # The Sixth Sense
 about: The boy who sees dead people
 related: Bruce Willis
 
-**1999**, by **M. Night Shyamalan**, in **Philadelphia**. **Cole Sear**, **Haley Joel Osment**, 11, tells the child psychologist **Malcolm Crowe**, **Bruce Willis**, that he sees **dead people**. Crowe, shot at the start, is one of them. The clues are the color **red**, cold breath, and a wife who never answers. **Toni Collette** is the mother. **Mischa Barton** is the poisoned girl. Six nominations, no wins. Shyamalan went on to ***Unbreakable***, ***Signs*** and ***The Village***. It means **intuition** or **ESP**, after the usual five.
+**M. Night Shyamalan's** film of **1999** is set in **Philadelphia**. **Haley Joel Osment**, 11, is **Cole Sear**, who tells the child psychologist **Malcolm Crowe**, **Bruce Willis**, that he sees **dead people**. Crowe thinks that he's **alive** and **happily** married, but he was shot at the start and is one of them. The clues are the color **red**, cold breath, and a wife who never answers him. **Toni Collette** is the boy's mother, and **Mischa Barton** a girl who was poisoned. It had six nominations and no wins. Shyamalan went on to ***Unbreakable***, ***Signs*** and ***The Village***.
+The term means a **power** of **perception** beyond **sight**, **hearing**, touch, taste and smell. It's also called **ESP** or **intuition**.
 
 # Fight Club
 about: Tyler Durden's bare-knuckle therapy
 related: The Matrix
 
-**1999**, by **David Fincher**, from **Chuck Palahniuk's** novel. The nameless narrator, **Edward Norton**, who can't sleep, goes to support groups for diseases he hasn't got, and meets **Marla**, **Helena Bonham Carter**, and **Tyler Durden**, **Brad Pitt**, who sells **soap** made from human **fat**. The first two **rules** forbid talking about it. **Project Mayhem** blows up credit card buildings. Tyler is himself. **Meat Loaf** is Bob. "**Where Is My Mind?**", by the **Pixies**. **IKEA** furniture. It lost money, and sold well on DVD. A Chinese version changed the ending.
+**David Fincher's** **movie** of **1999** comes from **Chuck Palahniuk's** first novel. **Edward Norton** is a man with no name who can't sleep. He goes to support groups for diseases that he hasn't got, and there he meets **Marla**, **Helena Bonham Carter**. On a plane he meets **Tyler Durden**, **Brad Pitt**, a **soap** **salesman**, whose soap is made from human **fat**. They start a club where men **get** into bare-knuckle fights with no **shirts** or shoes. The first **rule**, and the second, is that you don't talk about it.
+The ad line was "**Mischief**. Mayhem. Soap." **Project Mayhem** blows up the buildings of credit card companies. In the end it turns out that Tyler is the narrator himself. **Meat Loaf** plays Bob. The **Pixies'** "**Where Is My Mind?**" ends it. It lost money at first, but sold well on DVD.
