@@ -3,13 +3,14 @@ about: Largest internal organ, maker of bile
 related: bile; The gallbladder
 
 ## What it does
-It weighs about **three** pounds, sits in the upper **right** of the belly, under the **diaphragm**, and is reddish brown, with two main **lobes**. It has some 500 jobs. It makes **bile**, stores **sugar** as **glycogen**, stores iron and vitamins **A**, **D** and **B12**, makes **cholesterol** and clotting proteins, and cleans **alcohol** and drugs from the blood. The **portal** vein brings it blood from the gut.
+This is the **body's** largest internal **organ** and its largest **gland**. In a **human** it weighs about **three** pounds, and sits in the upper **right** of the belly, under the **diaphragm**. It's reddish brown, and has two main **lobes**. The hepatic **artery** brings it oxygen, and the **portal** vein brings it blood from the gut.
+It has some 500 jobs. It makes **bile**, and most of the **cholesterol** in the **body** is **produced** by its **cells**. It stores **sugar** as **glycogen**, and also iron and vitamins **A**, **D** and **B12**. It makes the proteins that let blood clot, and cleans **alcohol** and drugs out of the blood.
 ## Regrowth
-It's the one organ that can **regrow**: a quarter can become a whole, so a living person can give part of theirs. **Prometheus's** was eaten each day by an **eagle**, and grew back each night.
+It's the one organ that can **regrow**. A quarter of it can become a whole one, so a living person can give part of theirs. In myth an **eagle** ate the one that belonged to **Prometheus** every day, and it grew back every night.
 ## Trouble
-**Hepatitis** is its inflammation, types A to E. **Cirrhosis** is scarring, often from drink. **Jaundice** shows that it isn't well. "**Hepatic**" is its adjective.
+**Hepatitis**, types A to E, is an inflammation of it. **Cirrhosis** is scarring, often from drink. **Jaundice**, when the skin turns yellow, is a sign that it isn't well. The adjective for it is "**hepatic**".
 ## As food
-With **onions**. **Foie gras** is a fattened goose's, **pâté** often has it, and **cod's** oil is full of vitamin D. **Polar bear's** has so much vitamin A that it can kill you. **Liverwurst**. **Hannibal Lecter** had one with fava beans.
+People eat it with **onions**. **Foie gras** is that of a fattened goose or duck, and **pâté** and **liverwurst** are made with it. The oil from a **cod's** is full of vitamin D. A **polar bear's** has so much vitamin A that it can kill you. **Hannibal Lecter** says that he had one with fava beans.
 ## Clues to expect
 - The ancients thought it, not the heart, was the seat of courage; a coward's is this white flower | a lily (lily-livered)
 - First transplanted by Thomas Starzl, 1963 | the liver
@@ -19,162 +20,171 @@ With **onions**. **Foie gras** is a fattened goose's, **pâté** often has it, a
 about: Yellow-green digester of fat
 related: The liver; The gallbladder
 
-Made by the liver, about a **quart** a day, and stored in the **gallbladder**. It breaks **fat** into droplets in the **duodenum**. Its color is from **bilirubin**, made of old red cells. In the old theory of **four humors**, **yellow** was anger, choler, and **black** was **melancholy**, from the Greek for it.
+This yellow or **greenish** **fluid** is a **secretion** of the liver, which makes about a **quart** a day. It's stored in the **gallbladder**, and goes through a **duct** into the small **intestine**. There the **liquid** helps in **digestion** by breaking **fat** into tiny drops. Its color comes from **bilirubin**, which is made from old red blood cells. In the old theory of **four humors** the **yellow** kind, or choler, made you angry, and the **black** kind made you sad. The Greek for "black" and the word for this give us "**melancholy**".
 
 # The gallbladder
 about: Pear-shaped sac that stores bile
 related: bile; The liver
 
-Under the liver, about **three** inches long, green, holding an ounce or two. It squeezes bile into the small intestine when you eat **fat**. **Gallstones** are mostly **cholesterol**. You can live without it: it's taken out, often by keyhole surgery, a **cholecystectomy**. **Lyndon Johnson** showed reporters his scar. **Horses**, deer and rats have none. "Gall" is also nerve.
+This small, pear-shaped **pouch** sits under the liver, on the **right** side. The **muscular** **organ** is about **three** inches long, and can **store** one or two **ounces** of bile. When you eat **fat** it squeezes the **fluid** into the small intestine. **Gallstones** are mostly **cholesterol**. You can live without it, and having it taken out is a **cholecystectomy**. **Lyndon Johnson** pulled up his shirt to show reporters the scar from his operation. **Horses**, deer and rats don't have one. "Gall" also means nerve.
 
 # The skin
 about: Largest organ of the body
 related: the epidermis; melanin
 
-About **20** square feet and eight pounds or so. Three layers: **epidermis**, **dermis**, with hair roots, sweat glands and nerves, and fat below. Thinnest on the **eyelids**, thickest on the **soles**. It makes **vitamin D** in the sun. **Dermatology**. **Eczema**, **psoriasis**, **acne**. You shed it all about each month, and much house **dust** is it. A **graft** moves it. ***The*** one ***of Our Teeth*** is a **Thornton Wilder** play. Leather is it, tanned.
+This is the largest organ of the **human** body. In an **average** **adult** it **covers** about 18 to **20** square feet and **weighs** about eight pounds. It has three layers: the **epidermis**, the **dermis**, which has hair roots, sweat glands and nerves, and fat below. It's thinnest on the **eyelids** and thickest on the **soles** of the feet. It's **waterproof**, keeps germs out, and makes **vitamin D** in sunlight.
+The top is replaced about every month, and some of the **dust** in a house is **considered** to be old bits of it. **Dermatology** is the study of it, and **eczema**, **psoriasis** and **acne** are common troubles. A **graft** moves it from one place to another. **Leather** is an animal's, tanned. **Thornton Wilder** wrote the play ***The Skin of Our Teeth***.
 
 # the epidermis
 about: Outermost layer of the skin
 related: The skin; melanin
 
-Greek for "**upon the skin**". It has no **blood vessels**. As thin as **paper**. Its top cells are dead, and full of **keratin**, the protein of **nails** and **hair**. The **dermis** lies below. **Fingerprints** are its ridges. A first-degree **burn** hurts it only. Plants have one too, with **stomata**.
+This is the **outer** layer of the skin, and its name is Greek for "**upon the skin**". It's about as **thick** as a sheet of **paper**, but several times **thicker** on the **palms** and **soles**. It has no **blood vessels**. Its very top, the stratum **corneum**, is made of dead cells full of **keratin**, the protein of **nails** and **hair**, and that makes it **waterproof**. The **dermis** lies below it. **Fingerprints** are its ridges. A first-degree **burn** hurts only this layer. Plants have one, too, with little openings called **stomata**.
 
 # melanin
 about: Dark pigment of skin, hair and eyes
 related: the epidermis; the iris
 
-Made by **melanocytes**. Greek ***melas***, **black**. It guards against **ultraviolet** light: a **tan** is more of it, and **freckles** are clumps. **Albinos** lack it. **Melanoma** is cancer of its cells. Blue eyes have little. Gray **hair** has lost it. Everyone has about the same number of the cells.
+This is the dark pigment that gives **color** to skin, hair and eyes. The name is from the Greek for "**black**". Cells called **melanocytes** make it. Skin color is **largely** or **mainly** **determined** by the **amount** of it, since everyone has about the same number of the cells. It guards against **ultraviolet** light, and a **tan** is more of it. A **concentration** of it makes a **freckle** or a **mole**. **Albinos** don't have it, and gray **hair** has lost it. Blue eyes have only a little. **Melanoma** is a cancer of the cells that make it.
 
 # The pancreas
 about: Gland that makes insulin and digestive juice
 related: insulin; The small intestine
 
-About **six** inches long, behind the **stomach**, shaped like a tadpole. The **islets of Langerhans**, named for **Paul Langerhans**, make **insulin**, which lowers blood **sugar**, and **glucagon**, which raises it. It also sends enzymes to the **duodenum**. Greek for "**all flesh**". As food, a calf's is **sweetbread**, as is the thymus. Trouble with it is **diabetes**. **Whipple** is the operation. Cancer of it is hard to find early, and killed **Alex Trebek**, **Patrick Swayze** and, in a rare form, **Steve Jobs**.
+This **organ** is about **six** inches long, lies behind the **stomach**, and has the **duodenum** wrapped around its head. The name is Greek for "**all flesh**".
+**Cells** in little groups, the **islets of Langerhans**, **regulate** the sugar in the blood. The gland **produces** **insulin**, which lowers it, and **glucagon**, which raises it. They were named for **Paul Langerhans**, a German doctor. It also **secretes** juices with enzymes that digest food in the small intestine. An artificial one **loops** a glucose sensor to an insulin pump.
+When it has trouble **producing** insulin you have **diabetes**. The **Whipple** is an operation on it. Its cancer is hard to find early, and killed **Alex Trebek**, **Patrick Swayze** and, in a rare form, **Steve Jobs**. As food, a calf's is a **sweetbread**.
 
 # insulin
 about: Hormone that lowers blood sugar
 related: The pancreas; diabetes
 
-It lets cells take in **glucose**. Found in **Toronto** in **1921–22**, by **Frederick Banting** and **Charles Best**, with **J.J.R. Macleod** and **James Collip**; the first patient was **Leonard Thompson**, 14. They sold the patent for **$1**. The **Nobel** went to Banting and Macleod, 1923. Latin ***insula***, "**island**". It used to come from **pigs** and cattle; since **1982** **bacteria** make it, by **Eli Lilly**, the first gene-spliced drug. **Frederick Sanger** worked out its structure, the first of any protein, and **Dorothy Hodgkin** its shape. Too much causes **shock**.
+This hormone is **secreted** by beta cells in the **islets** of **Langerhans**, in the pancreas. It lowers the **levels** of sugar in the blood by letting cells take in **glucose**. The organ also **secretes** **glucagon**, which does the opposite. Too little means **diabetes**, and too much can cause **shock**.
+**Frederick Banting** and **Charles Best** found it in **Toronto** in **1921**, with **J.J.R. Macleod** and **James Collip**. The first patient was a boy of 14, **Leonard Thompson**. They sold the patent for **$1**. Banting and Macleod won the **Nobel** Prize. The name is from the Latin for "**island**". It used to come from **pigs** and cattle. Since **1982** it's been **produced** by **bacteria** with a human gene, the first drug made that way. **Frederick Sanger** worked out its makeup, the first of any protein, and **Dorothy Hodgkin** its shape.
 
 # The spleen
 about: Blood filter on the left side
 related: The appendix; platelets
 
-**Fist**-sized and purple, in the upper **left**, behind the ribs. It clears out old **red cells**, stores blood, and is the largest organ of the **lymphatic** system. You can live without it. It can **rupture** in a car crash or with **mono**. Once thought the source of bad temper: to **vent** it is to let out anger. **Baudelaire** wrote ***Paris*** it.
+This **soft**, **purplish** organ, about as big as a **fist**, is **located** in the upper **left** of the belly, under the **diaphragm** and behind the **stomach**. It's **ductless**, and is the largest organ of the **lymphatic** system. It filters the blood, clears out **worn**-out **red cells**, and helps to fight germs. It can **rupture** in a car crash, or when you have **mono**, but you can live without it. People once thought that it was where bad temper came from, so to **vent** it is to let out your anger. **Baudelaire** wrote a book of prose poems called ***Paris Spleen***.
 
 # The appendix
 about: Worm-like tube off the large intestine
 related: The small intestine; The spleen
 
-**Vermiform**, "worm-shaped", about **three** or four inches, on the lower **right**, hanging from the **cecum**. It may shelter good **bacteria**. **Appendicitis** hurts at **McBurney's** point. **Harry Houdini** died of a burst one, on **Halloween 1926**. **Edward VII** put off his coronation for his, in 1902. A Soviet doctor in **Antarctica**, **Rogozov**, took out his own in 1961. It's also the back of a **book**.
+This **organ** is a tube of about **three** or four inches, on the lower **right**. It's **attached** to the **cecum**, the first **section** of the large intestine. It's called **vermiform**, which means "worm-shaped". In **humans** it **seems** to have no clear **function**, though it may shelter good **bacteria**. When it's **inflamed** you have **appendicitis**, and it hurts at a spot called **McBurney's** point.
+**Harry Houdini** died of a burst one on **Halloween 1926**. **Edward VII** had to put off his coronation because of his, in 1902. In 1961 a Soviet doctor in **Antarctica**, Leonid **Rogozov**, took out his own. It's also the part at the back of a **book**.
 
 # The kidneys
 about: Bean-shaped blood filters
 related: nephrons; adrenaline
 
-A pair, each the size of a **fist**, near the back below the ribs; the **right** one is a bit lower. They filter some **45** gallons or so of blood plasma a day, making a quart or two of **urine**, which goes down the **ureters** to the **bladder**. "**Renal**" is the adjective, and nephrology the study. About a million **nephrons** each. **Stones** are often **calcium** oxalate. **Dialysis** does their work, first by **Willem Kolff**, in Holland, 1943. The first successful **transplant** of an organ, in **Boston**, **1954**, was between twins, **Ronald and Richard Herrick**, by **Joseph Murray**. You can live with **one**. **Steak and** it is a British pie. A **bean** and a swimming pool have the shape. **Bright's** disease.
+These two **internal** organs filter the blood in the **human** **body**. Each is shaped like a **bean** and is about as big as a **fist**. They're near the back, below the ribs, and the **right** one is a bit lower. The adrenal **glands** sit on top of them. The adjective is "**renal**".
+They take out **waste** and extra water, and make a quart or two of **urine** a day, which goes down the **ureters** to the **bladder**. The **tissue** of each has about a million tiny filters, called **nephrons**. **Stones** are often made of **calcium**.
+A **healthy** person can live with only **one**. The first successful **transplant** of any organ was of one of these, in **Boston** in **1954**. **Joseph Murray** moved it between twins, **Ronald and Richard Herrick**. **Dialysis** machines do their work, and **Willem Kolff** built the first in Holland in the Second World War. **Bright's** disease is an old name for trouble with them. Steak and this is a British **pie**. Beans and swimming pools are named for the shape.
 
 # nephrons
 about: The kidney's tiny filters
 related: The kidneys
 
-About a **million** in each kidney. Blood is filtered in a knot of capillaries, the **glomerulus**, in **Bowman's** capsule; then the **loop of Henle** takes back water. Greek ***nephros***, kidney.
+These are the tiny filters of the kidney, and each has about a **million** of them. The name is from the Greek for "kidney". Blood is filtered in a knot of capillaries, the **glomerulus**, inside **Bowman's** capsule. Then the **loop of Henle** takes back most of the water, and what's left is urine.
 
 # The stomach
 about: J-shaped bag of acid
 related: hydrochloric acid; the esophagus; The small intestine
 
-Upper left, holding about a **quart** or more. It churns food into **chyme**. "**Gastric**" is the adjective. The **cardiac** end's at the top; the **pylorus** is the gate at the bottom. Its lining is renewed every few days, or it would digest itself. **Ulcers** are mostly from the bacterium ***H. pylori***: **Barry Marshall**, an Australian, drank some to prove it, and won a Nobel. **William Beaumont** watched one work through a hole in **Alexis St. Martin**, shot in 1822. A **growl** is **borborygmus**. **Cows** have one with **four** parts: **rumen**, **reticulum**, **omasum** and **abomasum**. **Tripe** is a cow's. An army marches on it, said **Napoleon**.
+This J-shaped **organ**, in the upper left of the belly, holds about a **quart** or more. Its **juices** and its muscles turn food into a soup called **chyme**. It makes acid, enzymes, and a **hormone**, **gastrin**. The **pyloric** valve at the bottom lets food out into the small intestine. "**Gastric**" is the adjective. Its lining is renewed every few days, or it would digest itself. The growling sound is called **borborygmus**.
+Most **ulcers** come from bacteria called ***H. pylori***. **Barry Marshall**, an Australian, drank some to prove it, and won a Nobel. In the 1820s Dr. **William Beaumont** watched digestion through a hole in **Alexis St. Martin**, who'd been shot. **Cattle** have one with **four** parts, the **rumen**, **reticulum**, **omasum** and **abomasum**, and **tripe** is a cow's. **Napoleon** is said to have remarked that an army marches on it.
 
 # hydrochloric acid
 about: Stomach acid
 related: The stomach; an acid
 
-**HCl**. A pH of 1 to 3. Once "**muriatic** acid", used to clean brick and pickle steel. **Pepsin** needs it to break down protein. When it climbs, you have **heartburn**. **Antacids**, such as **Tums** and baking soda, neutralize it.
+This is the acid that glands in your stomach **secrete**. Its formula is **HCl**, and the pH of stomach juice is from 1 to 3. The enzyme **pepsin** needs it to break down protein. When it comes up into the esophagus you have **heartburn**, and **antacids**, such as **Tums**, neutralize it. An old name for it is "**muriatic** acid", and it's used to clean brick and steel.
 
 # The small intestine
 about: Twenty feet of coiled digestion
 related: duodenum; The stomach; The pancreas
 
-About **20** feet or more long, but only an **inch** or so wide, hence "small"; the large one is **five** feet. **Duodenum**, **jejunum** and **ileum**, in that order. Most nutrients go into the blood there, through finger-like **villi**. **Peristalsis** pushes food along. **Celiac** disease, from **gluten**, harms it. **Sausage casings** and **chitterlings** are a pig's; **catgut** is a sheep's.
+This **organ** of the digestive **tract** is about **20** feet long. **Oddly**, it's much longer than the large one, which is **five** feet. It's called small because it's only about an **inch** wide. Its **main** parts, in order, are the **duodenum**, the **jejunum** and the **ileum**, and the ileum is the longest **section**. Most of the food that the **body** uses goes into the blood here, through tiny **projections**, like fingers, called **villi**. Waves of muscle, called **peristalsis**, push the food along. In **celiac** disease **gluten** harms the lining. A pig's is used for **sausage** casings and **chitterlings**, and a sheep's for **catgut**.
 
 # duodenum
 about: First part of the small intestine
 related: The small intestine; bile
 
-About **ten** inches: Latin for "**twelve**", for 12 fingers' width. **Bile** and pancreatic juice come in there. **Ulcers** are common in it. Then the jejunum, "fasting", since it was found empty.
+This is the first **section** of the small intestine, joined to the **stomach**. It's about **ten** inches long, and its name is from the Latin for "**twelve**", because it's as long as 12 fingers are wide. **Bile** and **digestive** **juices** from the pancreas come into it through ducts. It's a common place for **ulcers**. The jejunum is next.
 
 # The diaphragm
 about: Breathing muscle under the lungs
 related: The liver; the trachea
 
-A **dome** of muscle between the **chest** and the belly. It flattens as you breathe **in**. When it jerks, you **hiccup**: **Charles Osborne**, of Iowa, did so for **68** years. A hole in it can let the stomach through, a **hiatal hernia**. A **stitch** may be its cramp. **Singers** support from it. The **phrenic** nerve runs it. Only **mammals** have a full one. It's also in a **camera**, a telephone, and birth control.
+This muscular **sheet**, **shaped** like a **dome**, is the **partition** between the chest **cavity** and the belly. It's the main muscle of **respiration**. When you breathe in it **contracts** and flattens, and that makes room in the **chest**. A sudden **contraction** of it is a **hiccup**, and **Charles Osborne**, of Iowa, had them for **68** years. In a **hiatal hernia** part of the stomach pushes up through the opening in it. **Singers** learn to support their breath from it. The **phrenic** nerve runs it. Only **mammals** have a full one. The word is also used for a part of a **camera** that lets in light, a part of a telephone, and a form of birth control.
 
 # atria
 about: The heart's two upper chambers
 related: ventricles; The aorta
 
-One is an **atrium**, as is a Roman house's open hall, and a **hotel** lobby. They take blood in: the **right** from the body, the **left** from the lungs. **Fibrillation** of them is a common flutter. The **pacemaker** is in the right. They were once "**auricles**".
+These are the two upper chambers of the heart. The **right** one takes in blood from the body, and the **left** one blood from the lungs. They push it down into the ventricles. In atrial **fibrillation** they flutter, and that can cause a stroke. The heart's natural **pacemaker** is in the right one. One of them is an **atrium**, which is also the open hall of a Roman house, or the tall lobby of a **hotel**. An old name was "**auricles**".
 
 # ventricles
 about: The heart's two lower chambers
 related: atria; The aorta
 
-The **left** has the thickest wall, since it pumps to the whole body, through the **aorta**; the **right** pumps to the **lungs**. The **mitral** valve, like a bishop's hat, is between the left two, and the **tricuspid** the right. "Lub-dub" is valves shutting. The **brain** has **four**, filled with fluid. Latin for "little **belly**".
+These are the two lower chambers of the heart, which pump **blood** into the arteries. The **left** one has the thickest wall, because it pumps to the whole body, through the **aorta**. The **right** one pumps to the **lungs**. Blood comes from the **upper** chambers through valves: the **mitral**, named for a bishop's hat, on the left, and the **tricuspid** on the right. The sound of a heartbeat is the valves shutting. The **brain** has **four** spaces with the same name, filled with fluid. The word is Latin for "little **belly**".
 
 # The aorta
 about: Largest artery
 related: ventricles; the carotid
 
-As wide as a **garden hose**, about an inch, it leaves the **left ventricle**, arches, and runs down to the belly. Its first branches are the **coronary** arteries. A bulge is an **aneurysm**, which killed **Lucille Ball**, **John Ritter**, and **Einstein**. The largest vein is the **vena cava**. A **blue whale's** is wide enough, it's said, for a child to crawl through.
+This is the **body's** largest artery, and the **main** **vessel** that carries **oxygenated** **blood** from the **heart** to the rest of the **body**. It's about an inch wide, like a **garden hose**. It leaves the **left ventricle**, arches over like the handle of a **cane**, and runs down to the belly. Its first branches are the **coronary** arteries, which feed the heart. A bulge in it is an **aneurysm**, and one that burst killed **Albert Einstein**; a tear in it killed **Lucille Ball** and **John Ritter**. The largest vein is the **vena cava**. The one in a **blue whale** is so wide, it's said, that a child could crawl through it.
 
 # veins
 about: Vessels that return blood to the heart
 related: capillaries; The jugular
 
-They have **valves** to stop backflow. **Varicose** ones are swollen. They look **blue**, but the blood is dark red. The **pulmonary** ones alone carry blood rich in **oxygen**. Inflammation is **phlebitis**, which **Nixon** had. In rock they hold **ore**.
+These vessels bring blood back to the heart. They have **valves** that keep it from flowing backward. The jugular, the basilic and the cephalic are **types** of them. They look **blue** through the skin, but the blood in them is dark red. The **pulmonary** ones, from the lungs, are the only ones that carry blood rich in **oxygen**. **Varicose** ones are swollen, and **phlebitis**, which **Nixon** had, is an inflammation of one. In rock they hold **ore**.
 
 # capillaries
 about: Smallest blood vessels
 related: veins; The aorta
 
-One **red cell** wide. They link arteries to veins, and pass **oxygen** out and waste in. **Marcello Malpighi** saw them in a **frog's** lung in **1661**, finishing **Harvey's** circle. Latin for "**hairlike**". **Bruises** are broken ones, and a **blush** is wide ones. Laid end to end, all vessels are said to run **60,000** miles.
+These **tiny** vessels are the **tiniest** in the body, so **fine** that **red cells** go through one at a time. They **connect** the arteries and veins, or more exactly the **small** **arterioles** and **venules**. Through their walls **oxygen** goes out to the tissues and waste comes in. The name is Latin for "**hairlike**". **Marcello Malpighi** saw them in a **frog's** lung in **1661**, and that finished **Harvey's** picture of how blood goes round. A **bruise** is made by broken ones, and a **blush** by ones that widen. All the vessels in the body, laid end to end, are said to run **60,000** miles.
 
 # hemoglobin
 about: Iron protein that carries oxygen
 related: platelets; anemia
 
-It makes red cells **red**. Each has **four** atoms of **iron**. **Carbon monoxide** binds to it over 200 times as well, and so kills. **Sickle cell** is a fault in it. **Max Perutz** found its shape. **Lobsters** and horseshoe crabs use **copper** instead, and are blue. **Myoglobin** is the muscles'.
+This **pigment**, or **substance**, **gives** red **blood** cells, or **erythrocytes**, their **color**. It **transports** oxygen from the lungs, and each molecule has **four** atoms of **iron**. **Carbon monoxide** sticks to it over 200 times as well as oxygen does, and that's why it kills. **Sickle cell** disease comes from a fault in it, and too little of it is **anemia**. **Max Perutz** worked out its shape. **Lobsters** and horseshoe crabs use **copper** instead, so their blood is blue. **Myoglobin** does a like job in muscles.
 
 # platelets
 about: Cell pieces that clot blood
 related: hemoglobin; Hemophilia
 
-**Thrombocytes**, made in bone **marrow**; they live about **ten** days. They stick to a cut and each other, and set off **fibrin**. The smallest of the three blood cells. **Aspirin** makes them less sticky. "Little **plates**". They can be **donated** alone. **Plasma** is the liquid, about 55 percent.
+These **disk**-**shaped** or **disklike** bits in the blood are named for their **shape**, since the word means "little **plates**". They're also called **thrombocytes**. They're **fragments** of big cells in the bone **marrow**, **megakaryocytes**, and live about **ten** days. Their job is **clotting**. They stick to a cut and to each other, and set off the making of **fibrin**. **Aspirin** makes them less sticky. People can **donate** them alone. The liquid part of blood is **plasma**.
 
 # O
 id: type-o-blood
 about: Commonest blood type and universal donor
 related: AB
 
-About **45** percent of Americans. O **negative** has no A, B or Rh marks, so anyone can take it. **Karl Landsteiner**, in Vienna, found the groups in **1901**, and won a Nobel; he first called it C. The **Rh** factor is for the **rhesus** monkey. It's also **Oprah's** magazine.
+This **letter** stands for the most **common** blood type; about **45** percent of Americans have it. The **negative** kind has none of the markers A, B or Rh, so almost anyone can take it, and a person with it is a "universal donor". **Karl Landsteiner**, in Vienna, found the blood groups in **1901**, and won a Nobel. The **Rh** factor is named for the **rhesus** monkey.
+In other clues it's the **symbol** for **oxygen**, an **interjection**, or the magazine that **Oprah** started.
 
 # AB
 id: type-ab-blood
 about: Rarest blood type and universal recipient
 related: O
 
-About **four** percent of people, less for **negative**. With both markers, it has no antibodies to them, and AB **positive** can take any type. Its **plasma** can go to anyone. In sport it's an **at-bat**, and in a sailor's rank "**able-bodied**".
+This is the rarest of the four main blood **types**, **discovered** in 1902; about **four** percent of Americans have it. A person with it has both markers, so the blood doesn't fight either one. Someone who's this and **positive** can take any type, and is called a "universal recipient"; type O is the universal **donor**. The **negative** kind is the rarest, says the Red **Cross**. Its **plasma** can be given to anyone. In baseball the letters mean an **at-bat**, and in a sailor's rank "**able-bodied**".
 
 # The jugular
 about: Big vein of the neck
 related: the carotid; veins
 
-It drains the **head**; there are four, two on each side. To "go for" it is to attack where it kills. Latin ***jugulum***, collarbone or throat. **Vampires** like it.
+This **large** vein in the neck drains **blood** from the head and **brain**. There are four, two on each side. The name **comes** from the Latin for "**collarbone**" or "throat". To "go for" it is to attack someone where it will hurt the most. **Vampires** are drawn to it.
 
 # the carotid
 about: Artery that feeds the brain
 related: The jugular; The aorta
 
-Where you feel your **pulse** in the neck. Greek for "**stupor**", as pressing on both knocks you out. A **stroke** may come from its clogging. A sleeper **hold** squeezes it.
+This large artery in the neck brings **blood** to the **head**. You can feel your **pulse** in it. The name is from the Greek for "**stupor**", because pressing on both of them can knock you out, and that's how a wrestler's sleeper **hold** works. When it's clogged it can lead to a **stroke**.
