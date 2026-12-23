@@ -2,27 +2,28 @@
 about: Canadian who invented basketball
 related: Springfield; the Boston Celtics
 
-**Almonte**, **Ontario**, **1861–1939**. At the **YMCA** school in **Springfield**, **Massachusetts**, **December 1891**, he was told to find an indoor game for a rowdy class. **Peach** baskets, a **soccer** ball, **13** rules. Later he coached at **Kansas**, and is its only coach with a losing record. He saw it played at the **1936** Olympics. The Hall of Fame is named for him. He once played **rugby** and lacrosse, and may have made the first football helmet.
+This Canadian, **1861–1939**, was the **inventor** of **basketball**. In **December 1891** he was teaching at the **YMCA** school in **Springfield**, **Massachusetts**, and was asked for an indoor **sport** to keep a rowdy class busy in winter. He used **peach** baskets and a **soccer** ball, and wrote **13** rules. He later taught and coached at **Kansas**, where he's the only coach with a losing record. He saw his game played at the **1936** Olympics. The Hall of Fame has his name, and so does an award for the best **college** **player**. He's also **credited** with an early football helmet.
 
 # Springfield
 id: springfield-basketball
 about: Birthplace of basketball
 related: James Naismith
 
-**Massachusetts**. The **Hall of Fame**. **Dr. Seuss** was born there. **Volleyball** came from nearby **Holyoke**, 1895.
+**James Naismith** **invented** basketball in this **Massachusetts** city in 1891, and the **Hall of Fame** is there. **Volleyball** was invented nearby, in **Holyoke**, in 1895. **Dr. Seuss** was born in the city. Its armory made rifles for the army. ***The Simpsons*** live in a town with the name, in no particular state, and **Lincoln** lived in the one in Illinois.
 
 # Michael Jordan
 about: Six titles with the Bulls
 related: the Chicago Bulls; Phil Jackson; LeBron James; Dennis Rodman
 
 ## Life
-**Brooklyn**, **1963**, raised in **Wilmington**, **North Carolina**, where he missed the varsity at 15. **UNC**: his shot won the **1982** title. Drafted **third**, 1984, after **Olajuwon** and **Sam Bowie**.
+He was born in **Brooklyn** in **1963** and raised in **Wilmington**, **North Carolina**, where at 15 he didn't make the varsity. As a freshman at **UNC** he hit the shot that won the **1982** title. The Bulls picked him **third** in 1984, after **Hakeem Olajuwon** and **Sam Bowie**.
 ## Basketball
-**Ten** scoring titles; **30.1** a game, the best. **Six** Finals MVPs, 1991–93 and 1996–98. **63** in a playoff game at Boston, 1986. The "**Flu Game**", 1997. The last shot at **Utah**, 1998, over **Bryon Russell**. Olympic golds in **1984** and with the **Dream Team**, 1992. Later the **Washington Wizards**. He owned the **Charlotte** team, 2010–23. Number **23**, and **45** for a while.
+This **player** won **six** titles with the **Chicago Bulls**, 1991–93 and 1996–98, and was MVP of the Finals each time. He led the league in scoring **ten** times, and has the best average ever, **30.1** **points**. He scored **63** in a playoff game in Boston. He was sick for the "**Flu Game**" of 1997. His last shot as a Bull won the 1998 title at **Utah**. He won Olympic gold in **1984** and with the **Dream Team** in 1992. Number **23** was retired in 1994, and he came back in **45** for a while.
 ## Off the court
-His father, **James**, was killed in 1993, and he left to play **baseball** for the **Birmingham Barons**, **.202**. He came back with two words: "I'm **back**." ***Space Jam***, **1996**, with **Bugs Bunny**. **Nike's** **Air** shoes, **Spike Lee** as **Mars Blackmon**. **Gatorade**, **Hanes**. ***The Last Dance***, 2020. "His **Airness**". Part owner of a **NASCAR** team, 23XI.
+After his father was killed in 1993, he **retired** and played minor-league **baseball** for the **Birmingham Barons**. In 1995 he returned, with the words "I'm **back**". He retired again, then played for the **Washington Wizards**. He owned the **Charlotte** team until 2023. He starred with **Bugs Bunny** in ***Space Jam***, **1996**. **Nike** made the **Air** Jordan shoe for him, and **Spike Lee** was in the ads. ***The Last Dance***, 2020, tells of his last season in Chicago.
 ## Clues to expect
-- Actor with a B in the middle, star of Creed | Michael B. Jordan
+- He stars in *Creed* and has a B in his name | Michael B. Jordan
+- "His ___", a nickname that plays on his shoes and his leaps | Airness
 
 # the Chicago Bulls
 about: Champions of the 1990s
@@ -34,25 +35,31 @@ They won **six** titles in the 1990s, in two "**three-peats**", under **Phil Jac
 about: The Stilt, 100 points in a game
 related: Bill Russell; the Lakers
 
-**Philadelphia**, **1936–99**, **7'1"**. **March 2, 1962**, for the **Warriors** against the **Knicks** at **Hershey**, **Pennsylvania**, before 4,124 people. He averaged **50.4** that year and played nearly every minute. **55** rebounds in a game, 1960. He never **fouled out**. **Kansas**, then a year with the **Globetrotters**. Titles with the **76ers**, 1967, and **Lakers**, 1972. A bad **free-throw** shooter, though he made 28 of 32 that night. "The Big **Dipper**". He wrote that he'd slept with **20,000** women. ***Conan the Destroyer***. He played pro **volleyball** and talked of fighting **Ali**. Number **13**.
+"**The Stilt**", **1936–99**, who stood **7 feet 1**, is the only **basketball** **player** to **score** **100** points in an NBA game. It was on **March 2, 1962**, at **Hershey**, **Pennsylvania**, for the Philadelphia **Warriors** against the Knicks. That **season** he averaged **50.4** points, also a **record**. He once took **55** rebounds in a game, and he never **fouled out**. He was a bad **free-throw** shooter, though he made 28 of 32 that famous night.
+
+He went to **Kansas**, then spent a year with the **Harlem Globetrotters**. He won titles with the **76ers** and the **Lakers**. **Bill Russell** was his great rival. He also liked the nickname "the Big **Dipper**". In a book he claimed to have slept with **20,000** women. He's in ***Conan the Destroyer***.
 
 # Bill Russell
 about: Celtics center with 11 rings
 related: the Boston Celtics; Wilt Chamberlain
 
-**Louisiana**, then **Oakland**; **1934–2022**. **San Francisco** won two college titles with him. **Olympic** gold, 1956. **Eleven** titles in 13 years, 1957–69, the last two as player and **coach**, the first **Black** coach in the league. **Five** MVPs. He made **shot-blocking** an art. He'd throw up before games. The league retired his number, **6**, everywhere. Finals MVP trophy.
+This Boston **Celtics** center, **1934–2022**, won **eleven** **championships** in 13 years, more than any other player in **basketball**. He was born in Louisiana and raised in **Oakland**. He won two college titles with **San Francisco** and an Olympic gold in 1956. He was a master of defense, **rebounds** and **blocking** shots, and his duels with **Wilt Chamberlain** are legend. For the last two titles he was also the **coach**, the first **Black** one in the league. He was MVP five times. A proud man, he wouldn't go to his **Hall** of Fame ceremony. In 2022 the whole league retired his number, **6**. The trophy for the MVP of the Finals has his name.
 
 # the Boston Celtics
 about: Green team with 18 titles
 related: Bill Russell; Larry Bird; the Lakers
 
-**Eight** in a row, **1959–66**. **Red Auerbach** lit a **cigar** when he'd won. **Bob Cousy**; **John Havlicek**, who "**stole the ball!**"; **Kevin McHale**, **Robert Parish**. Drafted the first **Black** player, **Chuck Cooper**, 1950. The **parquet** floor. A **leprechaun**. **Paul Pierce**, **Kevin Garnett**, 2008; **Jayson Tatum**, 2024. **Len Bias** died two days after they picked him.
+This green-clad team has **18** titles, the **NBA's** most. **Red Auerbach** **coached** it to nine of them, and lit a **cigar** when he knew he'd won. It took **eight** **championships** in a row, **1959–66**, with **Bill Russell**, **Bob Cousy** and **Sam** and **K.C.** **Jones**. A radio call of 1965 cried that **John Havlicek** "**stole the ball**". In the 1980s it had **Larry Bird**, **Kevin McHale** and **Robert Parish**. It won with **Paul Pierce** and **Kevin Garnett** in 2008, and **Jayson Tatum** in 2024.
+
+In 1950 it drafted the first Black player, **Chuck Cooper**, and in 1966 it made Russell the first Black **coach**. Its home floor was the famous **parquet**, and its sign is a **leprechaun**. In 1986 **Len Bias** died two days after it had picked him.
 
 # Kareem Abdul-Jabbar
 about: Skyhook scorer of 38,387 points
 related: LeBron James; John Wooden; UCLA; Magic Johnson
 
-Born **Lew Alcindor**, **New York**, **1947**, 7'2". At **UCLA** he won three straight titles, and the **dunk** was banned while he was there. He became a **Muslim**, and changed his name in **1971**; it means "noble servant of the **powerful**". **Milwaukee Bucks**, title 1971; then the **Lakers**, five. **Six** MVPs, the most. The scoring record stood from **1984** to **2023**. **Goggles**. Number **33**. ***Airplane!***, as co-pilot **Roger Murdock**. He fought **Bruce Lee** in ***Game of Death***. He writes, on **Mycroft Holmes** too. He won ***Celebrity Jeopardy!*** Medal of Freedom, 2016.
+This 7-foot-2 **center** was the **NBA's** top scorer from **1984** to **2023**, with **38,387** points, until **LeBron James** passed him. He was born **Ferdinand** **Lewis** **Alcindor** in **New York** in 1947. At **UCLA** he won three titles, and college **basketball** banned the **dunk** while he was there. He became a **Muslim** and changed his name in **1971**. He won a title with the **Milwaukee Bucks** and five with the Los **Angeles** **Lakers**, and he has **six** MVP awards, the most. His great shot was the **skyhook**. He wore **goggles** and number **33**.
+
+He played the co-pilot in ***Airplane!***, and fought **Bruce Lee** in ***Game of Death***. He writes books, some about Sherlock's brother **Mycroft Holmes**, and he won an episode of ***Celebrity Jeopardy!***
 
 # LeBron James
 about: All-time top scorer
@@ -64,7 +71,9 @@ Born in **Akron**, **Ohio**, in **1984**, he was on magazine covers in high scho
 about: Lakers point guard, 6 foot 9
 related: Larry Bird; the Lakers; Kareem Abdul-Jabbar
 
-**Earvin**, **Lansing**, **1959**. **Michigan State** beat **Bird's** Indiana State in the **1979** final, the most watched ever. As a **rookie** he played center in the last game of the 1980 Finals and scored 42. "**Showtime**", coach **Pat Riley**. **Five** titles, three MVPs. On **November 7, 1991**, he said he had **HIV**, and he became the face of it. MVP of the 1992 All-Star Game; the **Dream Team**. **Theaters**, Starbucks shops; part owner of the **Dodgers** and Commanders. A late-night talk show flopped in weeks. Number **32**.
+This 6-foot-9 point guard led the Los Angeles **Lakers** to **five** titles in the 1980s, with a fast style called "**Showtime**". **Earvin** Johnson was born in **Lansing** in 1959. In the **1979** **NCAA** final his **Michigan State** beat **Larry Bird's** Indiana State. As a **rookie** he played center in the last game of the Finals, in Kareem's place, and scored 42. He was a wizard at **assists**.
+
+On **November 7, 1991**, he said that he had **HIV** and **retired** from **basketball**. He was still MVP of the 1992 All-Star Game, and played on the **Dream Team**. He won a Grammy for a recording about avoiding **AIDS**. He's since grown rich from **movie theaters** and other businesses, and owns part of the **Dodgers**. His late-night talk show lasted only weeks.
 
 # the Lakers
 about: Los Angeles team named in Minnesota
@@ -76,13 +85,17 @@ The name makes sense in **Minneapolis**, a land of **lakes**, where they began w
 about: The Hick from French Lick
 related: the Boston Celtics; Magic Johnson
 
-**Indiana**, 1956. He left **Bobby Knight's** Indiana and picked up **garbage** for the town before **Indiana State**. **Three** straight MVPs, 1984–86; three titles. He won the first three **three-point** contests, and asked the others who'd be second. Stole **Isiah Thomas's** pass, 1987. Bad **back**. Coach of the **Pacers**, then their president: the only man to be MVP, Coach and Executive of the Year. The **McDonald's** game of H-O-R-S-E with Jordan. **Twitter's** old logo was named for him. Number **33**.
+"The **Hick from French Lick**", born in **Indiana** in 1956, was a **legendary** **forward** for the Boston **Celtics**. He won three titles and three straight MVP awards, 1984–86. In college he took **Indiana State** to the 1979 **finals**, and lost to **Magic Johnson's** team. The **player** was known for his passing, his trash talk and his **three-point** shooting. He won the first three contests in it, and once asked the others who'd come second. A bad **back** ended his career in 1992.
+
+He later coached and ran the Indiana **Pacers**, and is the only man to be the **NBA's** MVP, Coach and Executive of the Year. He's in the **Hall** of Fame. In a **McDonald's** ad he and Michael Jordan trade impossible shots. **Twitter's** bird was named for him.
 
 # Kobe Bryant
 about: Black Mamba of the Lakers
 related: the Lakers; Shaquille O'Neal
 
-**Philadelphia**, **1978–2020**. Named for the **beef**. He grew up partly in **Italy**, where his father, "**Jellybean**", played. Straight from high school, 1996. **Five** titles. **81** points against **Toronto**, **January 22, 2006**. **60** in his last game, 2016. **Numbers 8 and 24**, both retired. He took **Brandy** to the prom. ***Dear Basketball*** won the **Oscar** for a cartoon, 2018. Killed in a **helicopter** crash at **Calabasas**, **January 26, 2020**, with daughter **Gianna**. A charge in **Colorado**, 2003, was dropped.
+This **Laker** **guard**, **1978–2020**, won **five** titles, and called himself the **Black Mamba**; his fierce way of working is the "Mamba **mentality**". He was born in **Philadelphia**, named for Japanese **beef**, and spent part of his childhood in **Italy**, where his father, "**Jellybean**", **played**. A teenage **phenom**, he came straight from high school in 1996 and was the **youngest** All-Star ever at 19. In **January 2006** he **scored** **81** points against **Toronto**. In his last game he had **60**. The team retired both his numbers, **8** and **24**.
+
+He won an Oscar, an unusual **award** for an athlete, for the cartoon ***Dear Basketball***. He and his daughter **Gianna** were killed in a **helicopter** crash near Los Angeles on **January 26, 2020**.
 
 # Shaquille O'Neal
 about: Shaq, 7'1", 325 pounds
@@ -94,7 +107,7 @@ Born in **Newark** in 1972, he grew up partly on army bases and went to **LSU**.
 about: The Big Fundamental of San Antonio
 related: Shaquille O'Neal
 
-**St. Croix**, **Virgin Islands**, a **swimmer** until Hurricane **Hugo** wrecked the pool. **Wake Forest**, four years. **Five** titles with the **Spurs**, coach **Gregg Popovich**; **David Robinson**, **Tony Parker**, **Manu Ginóbili**. The **bank** shot.
+"The **Big Fundamental**" won **five** titles with the **San Antonio** Spurs under the coach **Gregg Popovich**, and was MVP of the **Finals** three times. The 7-**foot** star came from **St. Croix**, in the **Virgin Islands**. He was a **swimmer** until Hurricane **Hugo** wrecked the pool, and took up basketball only in ninth grade. He stayed four years at **Wake Forest**. He played with **David Robinson**, another big **center**, and then **Tony Parker** and **Manu Ginóbili**. He was quiet, and known for his **bank** shot.
 
 # Stephen Curry
 about: Warriors' three-point king
@@ -106,13 +119,13 @@ He's the greatest **three-point** shooter, with more than 4,000, and made **402*
 about: The Dream, from Nigeria
 related: Yao Ming
 
-**Lagos**; he began with **soccer** and handball, which gave him his feet. **Houston**: college, in "**Phi Slama Jama**", and the **Rockets**, titles **1994** and **1995**. Picked first in **1984**, ahead of Jordan. The "**Dream Shake**". Most **blocks**, 3,830. He added the **H** to Akeem in 1991. Fasted for **Ramadan** in season. US gold, 1996.
+"**The Dream**" is a **Nigerian**-born **center** who led the Houston **Rockets** to titles in **1994** and **1995**, and was MVP of the season and the **Finals**. He grew up in **Lagos** playing **soccer** and handball, which gave him quick feet. His college team, also **Houston**, was called "**Phi Slama Jama**" for its dunks. He was picked first in **1984**, ahead of Michael Jordan. His fakes were the "**Dream Shake**". The **player** holds the **NBA's** **career** record for blocked **shots**. He's a Muslim, and fasted during **Ramadan** in midseason. He became a US citizen in 1993 and won gold in 1996.
 
 # Yao Ming
 about: Rockets center from Shanghai
 related: Hakeem Olajuwon
 
-**7'6"**. First pick, **2002**. His parents played for China. Bore the **flag** in **Beijing**, 2008, beside a small boy who'd survived the **Sichuan** quake. Foot trouble ended it in 2011. He fought against **shark fin** soup. A **Napa** winery.
+This **Chinese** center, **7 feet 6**, played for the **Houston** **Rockets**, who made him the first pick in the **draft** of **2002**. Before that he was a star of the **Shanghai** Sharks. Both of his parents had played for China. **Tracy McGrady** was his best-known **teammate**. In **2008** he carried China's **flag** into the Beijing stadium beside a small boy who'd survived the **Sichuan** earthquake. Injuries to his feet ended his career in 2011. He's worked to stop people from eating **shark fin** soup.
 
 # Dennis Rodman
 about: The Worm, rebounder with dyed hair
@@ -130,13 +143,13 @@ related: Karl Malone
 about: The Mailman of Utah
 related: Charles Barkley
 
-**Louisiana Tech**. He always **delivers**. **John Stockton** fed him. **36,928** points, third now. Two MVPs; lost two Finals to Jordan's Bulls. The **Jazz** came from **New Orleans**. Joined the Lakers, 2003, for a ring, and missed.
+"The **Mailman**" got his nickname because he always **delivers**. He was a power **forward** for the **Utah** Jazz, and was the **NBA's** MVP in 1997 and 1999. **John Stockton** passed him the ball for 18 years. The **player** scored **36,928** points, third most of all time, and made more free throws than anyone, passing **Moses** Malone. He lost two Finals to Michael Jordan's Bulls, and joined the **Lakers** in 2003 for a last try. He came from Louisiana, and went to **Louisiana Tech**. The Jazz got its odd name in **New Orleans**.
 
 # Julius Erving
 about: Dr. J
 related: Michael Jordan
 
-**Roosevelt**, **Long Island**. He played for the **Virginia Squires** and **New York Nets** of the **ABA**, with a red, white and blue ball; then the **76ers**, title 1983. An **Afro**. He dunked from the **foul** line, 1976. The baseline scoop, 1980. ***The Fish That Saved Pittsburgh***. Tennis player **Alexandra Stevenson** is his daughter.
+"**Dr. J**" made the **dunk** an art. He was a star of the **ABA**, the league with the red, white and blue ball, with the **Virginia Squires** and the New York **Nets**. He then joined the **Philadelphia** 76ers, and won a title in 1983. He came from **Long Island**, and was known for his big **Afro**. In a 1976 contest he took off from the **foul** line. He starred in the odd film ***The Fish That Saved Pittsburgh***.
 
 # The Harlem Globetrotters
 about: Clowning basketball team from Chicago
@@ -150,43 +163,45 @@ about: Home of the Bulls, Bears, Cubs, White Sox and Blackhawks
 related: the Chicago Bulls; the Chicago Bears; The Cubs
 namesake: yes
 
-The **White Sox** won in **1906** and **2005**; "**Disco Demolition** Night", **1979**, ended in a forfeit. The **Blackhawks** are one of hockey's **Original Six**. The first **All-Star** Game, 1933.
+This **city's** teams are the **Bulls** in basketball, the **Bears** in football, the **Blackhawks** in hockey, and two in baseball, the **Cubs** and the **White Sox**. Soldier **Field**, where the Bears play, is the **oldest** NFL stadium. The Blackhawks are one of hockey's **Original Six**. The White Sox won the World Series in **1906** and **2005**. In **1979** their "**Disco Demolition** Night" ended in a riot. The first baseball **All-Star** Game was played there in 1933.
 
 # John Wooden
 about: Wizard of Westwood
 related: UCLA; Kareem Abdul-Jabbar
 
-**Indiana**, **1910–2010**; star at **Purdue**. **Ten** national titles in **12** years, **1964–75**, seven in a row. **88** straight wins, ended by **Notre Dame**, 1974. The **Pyramid of Success**. First practice: how to put on **socks**. No swearing: "Goodness gracious sakes alive". **Bill Walton**. First in the Hall as player and coach. An award for the best player.
+"The **Wizard of Westwood**", **1910–2010**, coached **men's** **basketball** at **UCLA** and won **ten** **NCAA** titles in **12** years, **1964–75**, seven of them in a row. His teams also set the **college** **record** of **88** straight wins. **Kareem Abdul-Jabbar** and **Bill Walton** played for him. He came from **Indiana** and was a star at **Purdue**, and was the first man in the Hall of **Fame** as both player and coach. He was a gentle teacher, who began by showing players how to put on their **socks**. His ideas are in the "**Pyramid of Success**". An award for the best player has his name.
 
 # UCLA
 about: Bruins of Westwood
 related: John Wooden; Kareem Abdul-Jabbar; Jackie Robinson
 
-The most men's titles, **11**, and the most in **softball**. **Pauley** Pavilion. Rival **USC**. **Arthur Ashe**, **Jackie Joyner-Kersee**, **Reggie Miller**, **Russell Westbrook**. **Jim Morrison** and **Francis Coppola** did film. The first message on what became the **Internet** left there, **1969**. Its hospital is **Ronald Reagan's**. Its football home is the **Rose Bowl**.
+This college in the **Westwood** part of Los Angeles has won **11** men's **NCAA** **basketball** **championships**, the most, ten of them when **John Wooden** **coached** the **team**. **Kareem Abdul-Jabbar** and **Bill** **Walton** starred there. Its teams are the **Bruins**, and the rival is **USC**. **Jackie Robinson**, **Arthur Ashe** and **Jackie Joyner-Kersee** went there, and so did the film students **Jim Morrison** and **Francis Coppola**. It plays basketball at **Pauley** Pavilion and football at the **Rose Bowl**. In **1969** the first message on what became the **Internet** was sent from it.
 
 # Phil Jackson
 about: Zen Master with 11 titles as coach
 related: the Chicago Bulls; the Lakers; Michael Jordan
 
-**Montana**, son of **Pentecostal** preachers. He played for the **Knicks**, two rings. **Six** with Chicago, **five** with Los Angeles. **Triangle** offense from **Tex Winter**. Gave players **books**. ***Sacred Hoops***. Dated owner **Jeanie Buss**. He burned **sage**.
+"The **Zen Master**" has the most titles of any NBA **coach**, **11**: **six** with Michael Jordan's Chicago Bulls and **five** with the Lakers. For years he had the best **career** **winning** percentage in **history**. He came from **Montana**, where his parents were **Pentecostal** preachers. As a player he won two rings with the New York **Knicks**. His teams used the **triangle** offense of his assistant **Tex Winter**. He gave his players **books** to read, burned **sage**, and had them meditate. He wrote ***Sacred Hoops***. In **June** 1999 the Lakers named him **head** coach.
 
 # Caitlin Clark
 about: Iowa's record scorer
 related: Stephen Curry
 
-**3,951** points, most in major college, men or women, passing **Pete Maravich**, 2024. **Des Moines**. **Logo** threes. **Indiana Fever**, first pick, Rookie of the Year. **Angel Reese**. **State Farm**.
+At **Iowa** she became the top scorer in major college basketball, for men or women, with **3,951** points, passing **Pete Maravich** in 2024. She's from **Des Moines**, and is known for **three-point** shots from near the center of the court. The **Indiana Fever** picked her first in 2024, and she was Rookie of the Year. **Angel Reese** is her rival. She's drawn big new crowds to the **WNBA**.
 
 # Wayne Gretzky
 about: The Great One
 related: Gordie Howe; The Stanley Cup; The Montreal Canadiens
 
-**Brantford**, **Ontario**, **1961**. He learned on a backyard **rink**. **894** goals, passed by **Alex Ovechkin** in **April 2025**; **2,857** points, still so far ahead that his **assists** alone would lead. **92** goals in **1981–82**. **Nine** MVPs, the **Hart** Trophy. **Four** Stanley Cups with the **Edmonton Oilers**. Traded to the **Los Angeles Kings**, **August 9, 1988**, which made Canada weep; then **St. Louis** and the **Rangers**. The whole league retired **99**. He worked from behind the net, "his **office**". He **tucked** his jersey in on one side. Wife **Janet Jones**, actress. He lit the **Vancouver** flame, 2010. He once owned the rarest **Honus Wagner** card. You miss 100 percent of the **shots** you don't take. Hall of Fame with no wait, 1999. Coached **Phoenix**.
+"**The Great One**", born in **Brantford**, **Ontario**, in **1961**, holds more **records** than any other **hockey** **player**. His total of **2,857** points is so high that his **assists** alone would lead the list. In **1981–82** he **scored** **92** goals, still the most for a **season**. His career mark of **894** goals stood until **Alex Ovechkin** passed it in **April 2025**. He learned to skate on a **rink** in his backyard. The **center** liked to work from behind the net, his "**office**", and tucked in his shirt on one side.
+
+He won **four** Stanley Cups with the **Edmonton Oilers**, and **nine** Hart Trophies as the **NHL's** MVP. On **August 9, 1988**, he was traded to the **Los Angeles Kings**, and Canada mourned. He later played for **St. Louis** and the New York **Rangers**. The whole league retired his number, **99**. He married the actress **Janet Jones**, and lit the Olympic flame in **Vancouver** in 2010. He's credited with saying that you miss all the **shots** you don't take.
 
 # Gordie Howe
 about: Mr. Hockey
 related: Detroit; Wayne Gretzky
 
-**Floral**, **Saskatchewan**, **1928–2016**. **Red Wings**, **1946–71**, number **9**, four Cups. **801** goals. He came back at 45 to play with sons **Mark** and **Marty** in **Houston** and **Hartford**, and quit at **52**, in his fifth **decade**. In 1997 he played a shift at 69. A "**hat trick**" of his: a goal, an assist and a **fight**. A Windsor–Detroit **bridge** named for him. In ***Ferris Bueller*** Cameron wears his shirt.
+"**Mr. Hockey**", **1928–2016**, came from **Saskatchewan** and **played** 25 years for the Detroit Red **Wings**, where he won four Stanley Cups. He held the **career** **record** for goals, **801**, until Wayne Gretzky passed him, and he was an All-Star more often than any other **player**. He came back at 45 to play beside his sons **Mark** and **Marty** for the Houston **Aeros**, in a rival league, the **WHA**. He quit at **52**. A goal, an assist and a **fight** in one game is called his "**hat trick**". A new **bridge** between Detroit and Windsor has his name. In ***Ferris Bueller's Day Off*** Cameron wears his shirt.
 
 # Detroit
 id: detroit-sports
@@ -194,13 +209,13 @@ about: Hockeytown, home of the Red Wings
 related: Gordie Howe
 namesake: yes
 
-Fans throw **octopuses** on the ice, since 1952, when eight wins took the Cup. The **Tigers**, **Lions** and **Pistons**. **Joe Louis Arena**.
+This **city's** hockey **team** is the **Red Wings**, and it calls itself "**Hockeytown**". Fans throw **octopuses** on the ice, a custom that began in 1952. The other teams are baseball's **Tigers**, football's **Lions** and basketball's **Pistons**. The Pistons came from **Fort** **Wayne**, Indiana, where an owner who made car parts named them. The Wings used to play at **Joe Louis Arena**. The Lions have a game each **Thanksgiving**.
 
 # Bobby Orr
 about: Bruins defenseman who flew
 related: Boston
 
-**Parry Sound**, Ontario. Number **4**. The photo of him in midair after the goal that won the Cup, **May 10, 1970**. The only defenseman to lead in **points**, twice. Bad **knees**. His crooked agent, **Alan Eagleson**.
+This Boston Bruins player changed **hockey** by showing that a **defenseman** could lead the attack. He's the only one at that position to lead the league in **points**, and he did it twice. He came from **Parry Sound**, Ontario, and wore number **4**. A famous picture shows him flying through the air just after his goal won the **Stanley Cup** on **May 10, 1970**. Bad **knees** ended his career early. His agent, **Alan Eagleson**, cheated him and went to prison.
 
 # Boston
 id: boston-sports
@@ -208,13 +223,15 @@ about: Home of the Red Sox, Celtics and Bruins
 related: the Red Sox; the Boston Celtics; Bobby Orr
 namesake: yes
 
-The **Braves** left for **Milwaukee** in 1953. The **Bruins** were the first US team in the NHL, 1924. The **Marathon** is on Patriots' Day.
+This **city's** teams are the **Red Sox** in **baseball**, the **Celtics** in basketball and the **Bruins** in hockey. The Bruins, in 1924, were the first US team in the NHL. The **Braves** baseball team was **located** **here** from 1876 to 1952, then went to **Milwaukee**, and in time to Atlanta. The **Marathon** is run each April on **Patriots' Day**. Fenway Park is the oldest in the major **leagues**.
 
 # The Stanley Cup
 about: Hockey's trophy, from 1893
 related: The Montreal Canadiens; Wayne Gretzky
 
-**Lord Stanley of Preston**, governor general, paid about $50. First won by **Montreal**. Every winner's **name** goes on it, with misspellings. Each player gets it for a **day**: it's been at the bottom of **Mario Lemieux's** pool, held cereal and babies. A keeper with white **gloves**. Not given in **1919**, for the flu, or **2005**, a lockout. Players who haven't won won't **touch** it. The **Conn Smythe** is for the playoffs' best. The last Canadian winner was Montreal, **1993**.
+This **trophy** goes to the **team** that wins the NHL playoffs. It was **donated** by **Lord Stanley**, the governor general of **Canada**, and first given in **1893**. The names of the players on the **winning** team are cut into it, some of them misspelled. Each player gets to keep it for a **day**, and it's been in a swimming pool and has held cereal. A keeper with white **gloves** goes along. **Montreal** has won it most, and was also the last Canadian winner, in **1993**; an early power was **Ottawa**.
+
+It wasn't given in **1919**, because of the flu, or in **2005**, because of a labor fight. It's superstition not to **touch** it until you've won it. The original is in the **Hall** of **Fame** in Toronto. The **Conn Smythe** Trophy is for the best player in the playoffs.
 
 # The Montreal Canadiens
 about: The Habs, with 24 Cups
@@ -226,10 +243,10 @@ Founded in **1909**, before the league itself, "the **Habs**" have won **24** St
 about: Three goals in a game
 related: Gordie Howe
 
-Fans throw **hats** on the ice. From **cricket**, **1858**, when **H.H. Stephenson** took three wickets with three balls and got a hat. **Geoff Hurst** had one in the World Cup final, **1966**; **Mbappé**, 2022.
+This **term** is used when the **same** **player** has **scored** three goals in a **single** game of **hockey** or soccer. Hockey fans throw their **hats** on the ice. It comes from **cricket**: in **1858** **H.H. Stephenson** took three wickets with three balls in a row, and was given a hat. **Geoff Hurst** had one for England in the World Cup final of **1966**, and **Kylian Mbappé** one for France in 2022.
 
 # The Zamboni
 about: Ice-smoothing machine
 related: The Stanley Cup
 
-**Frank**, **Paramount**, **California**, **1949**. **Sonja Henie** bought early ones. **Charlie Brown**: people like to stare at a stream, a fire and it. Top speed about 9 mph.
+This machine makes the **ice** at a rink smooth again. It shaves off the top, washes it and lays down hot water. **Frank** Zamboni invented it in **1949** at his rink in **Paramount**, **California**. The skater **Sonja Henie** bought early ones for her shows. **Charlie Brown** says that people love to stare at one going around. It goes about 9 miles an hour.
