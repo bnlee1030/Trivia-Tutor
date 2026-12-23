@@ -2,288 +2,302 @@
 about: Consumption, the lung disease of poets
 related: Whooping cough; leprosy
 
-**TB**, once "**consumption**", as it wasted you, and "the white plague". **Robert Koch** found the bacillus on **March 24, 1882**. It spreads by **coughs**. It killed **Keats**, **Chopin**, all the **Brontës** or so, **Chekhov**, **Kafka**, **Orwell**, **Doc Holliday** and **Vivien Leigh**; **Mimì** in ***La Bohème*** and **Violetta** in ***La Traviata***. **Sanatoriums**, as in ***The Magic Mountain***, and **Saranac Lake**. **Streptomycin**, **Selman Waksman**, 1943. Skin tests: **tine**, PPD. In bones, **Pott's** disease; in the neck glands, **scrofula**, "the king's evil". The **BCG** vaccine. **Christmas Seals** raise money.
+This **infectious** lung disease is called **TB** for short. It was once "**consumption**", because it wasted people away, and it was a **leading** **cause** of death. **Robert Koch** **discovered** the bacterium that **causes** it, and told the world on **March 24, 1882**. It spreads by **coughs**. A **skin test**, such as the **tine** or the Mantoux, shows whether you've met it. In the bones it's **Pott's** disease, and in the glands of the neck it was **scrofula**, "the king's evil". **Christmas Seals** raised money to fight it.
+
+Patients went to rest homes in good air, **sanatoriums**, such as the one that Dr. **Trudeau** ran at **Saranac Lake**, New York. ***The Magic Mountain*** is set in one. **Streptomycin**, found in 1943 in the lab of **Selman Waksman**, was the first cure. It killed **Keats**, **Chopin**, **Emily Brontë**, **Chekhov**, **Kafka**, **Orwell**, **Doc Holliday** and **Vivien Leigh**. In opera it kills **Mimì** in ***La Bohème*** and **Violetta** in ***La Traviata***.
 
 # Rabies
 about: Bite-borne virus once called hydrophobia
 related: Louis Pasteur; Tetanus
 
-A virus in **saliva**, from a **dog**, **bat**, **raccoon** or **skunk**. "**Hydrophobia**", fear of **water**, since swallowing brings spasms. Foam at the mouth. Once it shows, nearly always **fatal**. **Pasteur** first used his vaccine on **Joseph Meister**, nine, on **July 6, 1885**. ***Old Yeller*** and ***Cujo*** had it. Latin for "**rage**"; "lyssa" is Greek. The **UK** is free of it. **Opossums** seldom get it.
+This **viral** **disease** attacks the brain. It's **transmitted** by the **bite** of an **infected** animal, since the virus is in the **saliva**. Most people who get it were **bitten** by **dogs**, but in the US it's more often **bats**, and **raccoons**, **skunks** and foxes carry it. Once the signs show, it's nearly always **fatal**. It was called **hydrophobia**, fear of **water**, because the sick person can't swallow. The name is Latin for "**rage**".
+
+**Louis Pasteur** first used his vaccine on a boy of nine, **Joseph Meister**, on **July 6, 1885**. The dogs in ***Old Yeller*** and ***Cujo*** have it. Britain is free of it.
 
 # Tetanus
 about: Lockjaw
 related: Botulism; Rabies
 
-From ***Clostridium tetani***, which lives in **soil** and enters by a deep wound, a **rusty nail** in common talk. Muscles lock, the **jaw** first. The **DTaP** shot, with **diphtheria** and **pertussis**; a **booster** every **ten** years. **Thoreau's** brother **John** died of it, from a razor cut, and **John Roebling**, of the **Brooklyn** Bridge. Greek for "**stretched**".
+This **bacterial** **disease** is also called **lockjaw**, because **stiffness** of the jaw is one of the first **symptoms**. The **spores** of ***Clostridium tetani*** live in **soil**, and get in through a deep wound, such as one from a dirty **nail**. The name is from the Greek for "**stretched**". **Immunization** **against** it is the T in the **DTaP** shot, with **diphtheria** and **pertussis**, and adults need a **booster** every **ten** years. **Thoreau's** brother **John** died of it after a razor cut, and so did **John Roebling**, who planned the **Brooklyn** Bridge.
 
 # Whooping cough
 about: Pertussis
 related: Tetanus; Tuberculosis
 
-A bacterium, ***Bordetella pertussis***. The **whoop** is the breath in after a fit of coughs. Worst for **babies**. The **P** in **DTP**. The "**hundred-day**" cough. **Pearl Kendrick** and Grace Eldering, of **Grand Rapids**, made the vaccine in the 1930s. The **crane** is a bird.
+This **respiratory** **disease** is also called **pertussis**, and the vaccine **against** it is the **P** in the **DTP** shot. The "whoop" is the sound of the breath drawn in after a fit of coughing. It's worst for **babies**. **Jules** **Bordet** found the bacterium. **Pearl Kendrick** and **Grace Eldering**, of **Grand Rapids**, made a good vaccine in the 1930s, and **cases** fell sharply. An **antitussive** is a drug to **suppress** a cough. The whooping **crane** is a rare bird.
 
 # leprosy
 about: Hansen's disease
 related: Tuberculosis
 
-**Gerhard Hansen**, a **Norwegian**, found the germ in **1873**. It deadens nerves. Hard to catch: 95 percent are immune. **Father Damien** cared for those on **Molokai**, **Hawaii**, and died of it. **Carville**, Louisiana, had the US hospital. In the **Bible** **Naaman** bathed in the Jordan, and **Jesus** healed ten, of whom one gave **thanks**. **Armadillos** carry it. **Baldwin IV** of Jerusalem. **Thalidomide** treats it.
+This bacterial disease affects the **skin** and the nerves, so people lose feeling in their hands and feet. It's also called **Hansen's** disease, for the **Norwegian** who found in **1873** what **causes** it. Most people can't catch it. **Father Damien** cared for patients on **Molokai**, **Hawaii**, and died of it himself. **Alice** **Ball**, a **chemist** in Hawaii, **developed** the first good **treatment** in 1915. **Carville**, Louisiana, had the US hospital. In the Bible **Naaman** is cured in the Jordan, and **Jesus** heals ten, of whom only one says **thanks**. **Armadillos** can carry it.
 
 # Rubella
 about: German measles
 related: chicken pox
 
-A **three-day** rash. The danger is to an **unborn** child: deafness and blindness. The **R** in **MMR**, with **measles**, rubeola, and **mumps**, by **Maurice Hilleman**. "German" since German doctors told it from measles. Latin for "little **red**". **Gene Tierney** caught it from a fan; **Agatha Christie** used that in ***The Mirror Crack'd***. The Americas were free by **2015**.
+This is the **medical** name for **German measles**, a **disease** with a mild rash that lasts about **three** days. If a woman has it early in pregnancy it can leave the baby deaf or blind. The **R** in the **MMR** **vaccine** **stands** for it; the others are **measles** and **mumps**. The name is Latin for "little **red**". The actress **Gene Tierney** caught it from a fan while pregnant, and **Agatha Christie** used **another** case like it in ***The Mirror Crack'd***. The Americas were declared free of it in **2015**.
 
 # varicella
 about: The chicken pox virus
 related: chicken pox; shingles
 
-**Varicella-zoster**. A little "**variola**", which is smallpox. A **herpes** virus. The vaccine came to the US in **1995**.
+This is the medical name for **chicken pox**. The virus that **causes** both it and **shingles** is **varicella-zoster**, a kind of **herpes**. The word means a little "**variola**", which is smallpox. A vaccine came to the US in **1995**.
 
 # chicken pox
 about: Itchy childhood rash
 related: varicella; shingles
 
-**Varicella**. Itchy red **blisters** come in crops; **calamine** lotion and oatmeal baths. Don't give **aspirin**: **Reye's** syndrome. Mild in children, worse in adults. The virus hides in **nerves**, and may come back as **shingles**. No one's sure why **chicken**. Parents held **parties** to catch it. Now rare with the vaccine.
+This **kids'** **disease**, also called **varicella**, covers the **skin** with itchy red **blisters**. **Calamine** lotion helps. Children shouldn't be given **aspirin** for it, because of **Reye's** syndrome. It's worse in adults. The **same** virus, varicella-**zoster**, hides in the nerves and **causes** **shingles** later in life. Parents once held **parties** so that children would catch it early. Since a vaccine became **available** in 1995 it's grown rare. No one is sure why it's named for a chicken.
 
 # shingles
 about: Chicken pox's return
 related: chicken pox; varicella
 
-**Herpes zoster**, a painful rash in a **band** on one side of the body, mostly past **50**. Latin ***cingulum***, "**belt**", as is Greek *zoster*. **Shingrix** is the shot. **David Letterman** had it. **Roof** ones are slates or wood.
+This **disease** is a painful rash in a **band** on one side of the body, mostly in people over **50**. It's **caused** by the **same** **virus** as **chicken pox**, which stays in the nerves for years, so only people who've had that can get it. The medical name is **herpes zoster**. The word is from the Latin for "**belt**", and so is *zoster* from the Greek. A **vaccine**, **Shingrix**, helps to **prevent** it. **David Letterman** had it. On a **roof** they're thin pieces of wood or slate.
 
 # Mononucleosis
 about: The kissing disease
 related: Hypertension
 
-From the **Epstein-Barr** virus, a herpes, spread by **saliva**. Teenagers and college students: fever, sore throat, swollen glands, and weeks of **fatigue**. The **spleen** can burst, so no contact sports. "**Glandular fever**" in Britain. It may lead to **MS**.
+This **infectious** **illness** is **commonly** called "**mono**" or the **kissing** disease, because it spreads by **saliva**. It's **caused** by the **Epstein-Barr** virus. Teenagers and college students get it, with a fever, a sore throat, swollen glands and weeks of **tiredness**. The **spleen** swells and could burst, so patients should stay out of rough sports. The British call it **glandular fever**.
 
 # Hypertension
 about: High blood pressure
 related: blood pressure
 
-"The **silent killer**", since you don't feel it. Now **130/80** or more. **Salt**, weight and stress. It leads to **stroke** and heart failure. **Franklin Roosevelt** died of it. "**White coat**" kind is from the nerves of seeing a doctor. **Beta blockers**, **diuretics**. The low sort is **hypotension**.
+This is the **medical** **term** for **high blood pressure**. The **condition** is called "the **silent killer**", since you usually don't feel it. It raises the **risk** of **stroke** and heart disease. You can **reduce** it by eating less **salt**, losing weight and exercising, or with drugs such as **beta blockers** and **diuretics**. **Franklin Roosevelt** died of a stroke that it brought on. The "**white coat**" kind comes only from the nerves of seeing a doctor. Low pressure is **hypotension**.
 
 # blood pressure
 about: Systolic over diastolic
 related: Hypertension
 
-**120 over 80**: **systolic**, as the heart beats, over **diastolic**, as it rests, in millimeters of **mercury**. A **sphygmomanometer** has a cuff and a **stethoscope**. The Rev. **Stephen Hales** first took it, of a **horse**, in 1733. One of the **vital signs**, with pulse, breath and temperature.
+A **doctor** will **measure** this with a cuff around the arm. At rest it **should** be about **120 over 80**. The higher number is **systolic**, when the heart beats, and the **lower** one **diastolic**, when it rests. The **reading** is in millimeters of **mercury**. The **measuring** device is a **sphygmomanometer**, a word loved by spelling bees. An **elevation** of it is **hypertension**. It's one of the **vital signs**, with pulse, breathing and temperature. **Stephen Hales** first took it, from a **horse**, in 1733.
 
 # Gout
 about: Joint pain from uric acid
 related: uric acid; arthritis
 
-It strikes the **big toe** first, at night. Once blamed on **port** and rich meat: "the disease of **kings**". **Henry VIII**, **Ben Franklin**, who wrote a dialogue with it, **Samuel Johnson** and **Charles V**. **Colchicine**, from the autumn **crocus**. It's a kind of **arthritis**. **Cherries** may help. Old cartoons show a bandaged foot on a **stool**.
+This **painful** kind of **arthritis** is **caused** by a **buildup** of **uric acid**, which forms crystals in the joints. It **often** **affects** the **big toe** first, with great **inflammation**. It was called the disease of **kings**, and blamed on rich meat and **port**. **Henry VIII**, **Ben Franklin** and **Samuel Johnson** had it. Old drugs came from the autumn **crocus**, and **Gertrude Elion** helped to develop **allopurinol**. Old cartoons show a fat man with a bandaged foot on a **stool**.
 
 # uric acid
 about: The cause of gout
 related: Gout
 
-From breaking down **purines**, in **liver**, anchovies, shellfish and beer. In **birds** it's the white of the droppings. It can make **kidney stones** too. **Dalmatians** have a lot.
+Too much of this in the blood causes **gout**, and it can make **kidney stones**. The body makes it when it breaks down **purines**, which are in **liver**, anchovies, shellfish and beer. It's also the white part of **bird** droppings.
 
 # Jaundice
 about: Yellow skin and eyes
 related: The liver; Yellow fever
 
-Too much **bilirubin**, from old red cells, when the **liver** isn't working. Newborns get it, and are put under **blue light**. French ***jaune***, "**yellow**". Hepatitis brings it. A jaundiced **eye** is a sour view.
+In this **condition** the skin and eyes are **yellowish**. It's **caused** by too much **bilirubin**, a **bile** pigment, in the **blood**, usually because the **liver** isn't working well. It's **common** in newborns, who are put under **blue light** until the **discoloration** fades. **Hepatitis** can bring it on. The name is from the French ***jaune***, "**yellow**". To look at something with a jaundiced **eye** is to take a sour view of it.
 
 # Malaria
 about: Mosquito-borne fever of the tropics
 related: quinine; Yellow fever
 
-A **parasite**, ***Plasmodium***, carried by the female ***Anopheles*** mosquito. Italian for "**bad air**", of the marshes. **Chills** and fever come round every few days. **Sir Ronald Ross** showed how it spreads, in **India**, **1897**, and **Laveran** found the parasite. It kills some **600,000** a year, mostly children in **Africa**. **Quinine**, and **artemisinin**, from sweet **wormwood**, which won **Tu Youyou** a **Nobel** in 2015. **DDT** and bed **nets**. The **sickle cell** trait guards against it. **Alexander** may have died of it, and **Oliver Cromwell**. **Bill Gates** fights it, and once let mosquitoes loose at a **TED** talk. The vaccine, 2021. The "**ague**".
+This **tropical** **disease** is **caused** by a **parasite**, ***Plasmodium***, which is **transmitted** by the bite of a female ***Anopheles*** **mosquito**. **Chills** and fever come back every few days. The name is Italian for "**bad air**", since people blamed the marshes. **Ronald Ross** showed the true **cause** in **India** in **1897**. It still kills some **600,000** people a year, mostly small children in **Africa**. Bed **nets** and **DDT** help.
+
+**Quinine**, from the **bark** of a tree, was the first treatment, then **chloroquine**, and now **artemisinin**, for which **Tu Youyou** won a **Nobel** in 2015. People with one gene for **sickle cell** have some protection. **Oliver Cromwell** died with it. **Bill Gates** fights it, and once let mosquitoes loose at a **TED** talk to make his point.
 
 # quinine
 about: Malaria drug from tree bark
 related: Malaria
 
-From the bark of the **cinchona** tree, of **Peru** and the Andes, "**Jesuits' bark**", or fever tree. It's what makes **tonic water** bitter: the British in **India** took it with **gin**. It **glows** blue under black light. The word is **Quechua**, for bark. The Dutch grew it on **Java**. **Hahnemann** began homeopathy with it.
+This **alkaloid**, **derived** from the bark of the **cinchona** tree of the Andes, was the only **effective** **remedy** for **malaria** for **hundreds** of years. **Jesuits** brought it to Europe to **treat** fevers. It gives **tonic water** its bitter taste, and the British in **India** drank that with **gin** as a **treatment**. It **glows** blue under black light. The word is from **Quechua**, for "bark". The Dutch grew the trees on **Java**.
 
 # Yellow fever
 about: Yellow jack, beaten by Walter Reed
 related: Walter Reed; Malaria; Jaundice
 
-A virus carried by ***Aedes aegypti***. **Jaundice** and "**black vomit**". Also "**yellow jack**", for the quarantine flag. **Philadelphia**, **1793**, lost a tenth of its people; the government fled; **Benjamin Rush** bled patients. **Memphis**, **1878**. **New Orleans**. It killed **Toussaint L'Ouverture's** foes, the French in **Haiti**, and builders of the **Panama** Canal, till **William Gorgas** drained the water. **Carlos Finlay**, a **Cuban**, first blamed the mosquito, in 1881; **Walter Reed** proved it in **1900**. **Max Theiler's** vaccine won the Nobel in 1951. The first human **virus** found.
+This **tropical** **disease** is a virus **borne** by the mosquito ***Aedes aegypti***. Its **colorful** name comes from **jaundice**, which turns the skin yellow. It was also called "**yellow jack**", for the flag of a quarantined ship. An **epidemic** in **Philadelphia** in **1793** killed a tenth of the people, and the government fled. **Memphis** suffered in **1878**, and **New Orleans** many times. It destroyed the French army in **Haiti**, and killed workers on the **Panama** Canal until **William Gorgas** got rid of the mosquitoes.
+
+**Carlos Finlay**, of **Cuba**, first blamed the mosquito, and **Walter Reed** proved it in **1900**. **Max Theiler** won the Nobel for the vaccine. **Scarlet** fever is a different illness. The medical word for any fever is **pyrexia**.
 
 # Walter Reed
 about: Army doctor who beat yellow fever
 related: Yellow fever
 
-**1851–1902**, of **Gloucester County**, **Virginia**. Major, US Army. In **Cuba**, in **1900**, with volunteers, he showed that **mosquitoes**, not dirty bedding, spread yellow fever; **Jesse Lazear**, of his team, died of a bite, and **James Carroll** fell ill. Reed died of a burst **appendix**. The army's hospital in **Washington** opened in **1909**; **Eisenhower** and **Pershing** died there. After a **2007** scandal over moldy rooms it moved to **Bethesda**, **Maryland**, in 2011, joined with the navy's; presidents have their checkups there.
+This US Army **surgeon** and **bacteriologist**, **1851–1902**, came from **Virginia**. He was **curator** of the Army Medical Museum. In **1900** he led a **commission** in **Cuba** that proved that **mosquitoes** spread **yellow fever**. The volunteers risked their lives, and **Jesse Lazear**, of his team, died. Reed himself died of a burst **appendix**.
+
+The Army's **medical** **center** in **Washington**, opened in **1909**, had his name. **Eisenhower** and **Pershing** died there. After a scandal in **2007** over poor care and moldy rooms, it closed, and since 2011 it's been joined with the Navy's hospital at **Bethesda**, **Maryland**. This is the **military** hospital where presidents have their checkups.
 
 # Lyme disease
 about: Tick-borne bull's-eye rash
 related: Connecticut; Malaria
 
-From **deer ticks**; a bacterium, ***Borrelia burgdorferi***, for **Willy Burgdorfer**. A **bull's-eye** rash, then sore joints. Found in **1975** in **Old Lyme**, **Connecticut**, where many children seemed to have arthritis: **Polly Murray**, a mother, kept notes. **Doxycycline**. White-footed **mice** carry it. **Shania Twain** and **Justin Bieber** had it.
+**Deer ticks** spread this bacterial illness, which is common in the **northern** states. The first of the **symptoms** is often a red rash like a **bull's-eye**, and then come fever and sore joints. It was **identified** in **1975** in the **town** of Lyme, **Connecticut**, where a mother, **Polly Murray**, noticed how many children seemed to have arthritis. **Willy Burgdorfer** found the germ, which is named for him, in 1981. **Antibiotics** cure it if they're given early, and a **blood** test can show it. White-footed **mice** carry it.
 
 # Connecticut
 id: connecticut-lyme
 about: Home state of Lyme disease
 related: Lyme disease
 
-**Lyme** and **Old Lyme** are where the **river** of the state's name meets **Long Island Sound**. **Yale's** doctors, with **Allen Steere**, named the disease. The first life saved by **penicillin** in America was at **New Haven**, 1942, on **Anne Miller**.
+**Lyme** disease is named for the towns of **Lyme** and **Old Lyme** in this state, where the **river** of the same name meets **Long Island Sound**. Doctors from **Yale**, led by **Allen Steere**, studied it. In 1942, at **New Haven**, **Anne Miller** was the first American whose life was saved by **penicillin**.
 
 # Bubonic plague
 about: The Black Death
 related: Cholera; smallpox
 
-From ***Yersinia pestis***, in **fleas** on **rats**; **Alexandre Yersin** found it in **Hong Kong**, 1894. **Buboes** are swollen glands in the **groin** and armpit. **1347–51**: it killed a third or more of **Europe**. ***The Decameron***. **London**, **1665**: **Defoe's** ***Journal***, and **Eyam**, the village that shut itself in. **Venice** made ships wait **40** days, *quaranta*: **quarantine**. **Camus** set his in **Oran**. **Prairie dogs** have it today. "Ring Around the Rosie" probably isn't on it. Killing **cats** made it worse, it's said.
+This **deadly** **infectious** **disease** is **spread** by **fleas** that live on **rats**. The bacterium is ***Yersinia pestis***, for **Alexandre Yersin**, who found it in **Hong Kong** in 1894. **Buboes** are the swollen glands that it causes. The **epidemic** of **1347–51**, called the **Black Death**, **devastated** Europe and killed a third or more of its people. **Boccaccio's** ***Decameron*** is told by people hiding from it. London had its last great one in **1665**. **Venice** made ships wait **40** days, which gives us the word **quarantine**.
+
+**Camus's** ***The Plague*** is set in **Oran**. **Prairie dogs** in the American West can still have the old **scourge**. The rhyme "Ring Around the Rosie" probably isn't about it.
 
 # Cholera
 about: Dirty-water disease
 related: Typhoid; water
 
-A **bacterium**, ***Vibrio cholerae***, brings violent **diarrhea**, and death by dehydration in hours. In **1854** **John Snow** traced it to the **Broad Street** pump in **London**, and had the handle taken off: the start of **epidemiology**. **Koch** found the germ. It killed **Tchaikovsky** and President **Polk**, perhaps. From the **Ganges**. **Haiti**, 2010. **Salt** and sugar water saves most. ***Love in the Time of*** it is by **García Márquez**.
+This **bacterial** **infection** is **waterborne**, **caused** by **contaminated** water, and can kill in hours through loss of fluid. In an **outbreak** in **London** in **1854** **John Snow** traced it to the pump on **Broad Street** and had the handle taken off. That was the start of **epidemiology**. **Robert** **Koch** identified the bacterium. It may have killed **Tchaikovsky** and President **Polk**. A drink of water, **salt** and sugar saves most patients. **Haiti** had a bad outbreak from 2010. **Gabriel García Márquez** wrote ***Love in the Time of Cholera***, and it's the disease in ***Death in Venice***.
 
 # water
 id: water-science
 about: H2O
 related: Cholera; Hydrogen; Oxygen
 
-Two **hydrogen** and one **oxygen**. Freezes at **32°F**, boils at **212**. It's most **dense** at 39°F, so **ice** floats. It covers **71** percent of Earth, 97 percent of it salt. You're about **60** percent it. The universal **solvent**. **Cavendish** showed what it was made of. **Heavy** it has **deuterium**. ***Hydro-*** and ***aqua***. **Electrolysis** splits it.
+This is **H2O**, two atoms of **hydrogen** and one of **oxygen**. **Henry Cavendish** showed what it's made of. It freezes at **32°F** and boils at **212**. **Ice** floats because water is most **dense** at 39°F. It covers **71** percent of Earth, though 97 percent of that is salty, and you're about **60** percent water yourself. It's called the universal **solvent**. The **heavy** kind has **deuterium**. ***Hydro-*** and ***aqua*** mean it. Dirty water spreads **cholera** and typhoid.
 
 # Typhoid
 about: Fever spread by food and water
 related: Typhoid Mary; Cholera
 
-***Salmonella typhi***. Rose spots and weeks of fever. It killed **Prince Albert** (1861), as was said, **Wilbur Wright** (1912), **Franz Schubert**, maybe, and **Willie Lincoln**. Not **typhus**, from **lice**. It killed more than bullets in the **Boer** and Spanish wars.
+This **disease**, a long fever with rose-colored spots, is spread by food and water. The germ is a kind of **salmonella**. It killed **Wilbur Wright** in 1912, **Lincoln's** son **Willie** and, it was long said, **Prince Albert**. In the Spanish-American War it killed more soldiers than bullets did. **Mary** **Mallon** was a healthy **carrier**. **Typhus** is a different disease, spread by **lice**.
 
 # Typhoid Mary
 about: Mary Mallon, the healthy carrier
 related: Typhoid
 
-**Mary Mallon**, 1869–1938, an **Irish** cook in **New York**, who infected some **50** people and was never ill. **George Soper** tracked her down in **1907**; she chased him with a carving **fork**. **Peach** ice cream was her dish. Set free, she cooked again, at a maternity hospital, as "Mary Brown", and spent 26 years in all on **North Brother** Island. **Anthony Bourdain** wrote a book on her.
+This was the **nickname** of **Mary Mallon**, 1869–1938, an **Irish** cook in New York. She was never sick, but she **spread** the **disease** to some **50** people in the **early** 1900s. **George Soper** tracked her down in **1907**, and she chased him off with a carving **fork**. She was let go on the promise that she'd stop cooking, but was caught at it again in a hospital, under the name Mary Brown. She was kept for 26 years in all on **North Brother** Island. The words now mean anyone who spreads a **certain** kind of trouble. **Anthony Bourdain** wrote a book about her.
 
 # Botulism
 about: Deadly food poisoning
 related: Tetanus; Trichinosis
 
-***Clostridium botulinum***, in badly **canned** food: dented or bulging cans. The strongest **poison** known. It paralyzes. Latin for "**sausage**", ***botulus***. Don't give **honey** to babies under one. **Botox**, a tiny dose, eases **wrinkles**, squints and migraines.
+This **often** **fatal** **form** of food poisoning **comes** from **improperly** **canned** food, so throw out a can that bulges. The bacterium that **causes** it makes the strongest **toxin** known, which paralyzes the muscles. The name is from the Latin for "**sausage**". Babies under one shouldn't have **honey** because of it. **Botox** is a tiny dose of the same poison, used to smooth **wrinkles** and ease migraines.
 
 # Trichinosis
 about: Worm from undercooked pork
 related: Botulism
 
-A **roundworm**, ***Trichinella***, that settles in muscle. Cook **pork** well; also **bear**. **James Paget** saw the worms as a student in 1835. Rare in pigs now. One reason given for Jewish and Muslim **laws**.
+This **parasitic** **disease** is **caused** in **humans** by **eating** the undercooked **meat** of **pigs** or **bears**. The **cause** is a tiny **roundworm** that settles in the muscles. **James Paget** saw it as a medical student in 1835. Pigs in the US rarely have it now. Some think it's why Jewish and Muslim law forbids **pork**.
 
 # Hemophilia
 about: Blood that won't clot
 related: platelets; Sickle cell anemia
 
-Lacking **factor VIII**. Carried by **mothers**, on the **X** chromosome, and suffered by **sons**. **Queen Victoria** passed it to **Leopold**, and to the royal houses of **Spain** and **Russia**: **Alexei**, whom **Rasputin** seemed to help. Greek for "**blood** love". **Ryan White**, of **Indiana**, got **AIDS** from a transfusion. The **Talmud** let a third son off circumcision.
+In this **hereditary** **disorder** the blood doesn't clot **normally**, so the **bleeding** goes on and on. The patient lacks a **clotting** factor, usually **factor VIII**; one form is called **Christmas** **disease**, after a patient, Stephen Christmas. It's carried on the **X** chromosome, so **mothers** pass it to **sons**. **Queen Victoria** was a carrier, and it reached the royal houses of **Spain** and **Russia**. **Rasputin** gained power because he seemed to help the czar's son, **Alexei**. **Ryan White**, a boy in **Indiana**, got **AIDS** from a treatment for it.
 
 # Sickle cell anemia
 about: Crescent-shaped red cells
 related: anemia; Malaria; hemoglobin
 
-Inherited from **both** parents. Red cells bend to a **sickle**, and block vessels: pain. About one in **365** African Americans. With **one** gene you have the trait, and some guard against **malaria**. **Linus Pauling**, in **1949**, called it a "molecular disease". **Miles Davis** and **T-Boz** had it. In **2023** a **CRISPR** cure was approved.
+This inherited **blood** disorder is **characterized** by **misshapen** red cells, curved like a crescent **instead** of round. They block small vessels and cause great **pain**. It's most common **among** people of African **descent**, and about one in **365** African Americans has it. You need the gene from **both** parents. A person with only one has some protection from **malaria**. **Linus Pauling** called it a "molecular disease" in 1949. **Miles Davis** had it. A treatment using **CRISPR** was approved in **2023**.
 
 # diabetes
 about: Too much sugar in the blood
 related: insulin; The pancreas
 
-Type **1**, once "juvenile", needs **insulin**; type **2**, 90 percent or more, comes with weight and age. Greek for "**siphon**", for all the urine; *mellitus* is "**honeyed**", as doctors tasted it. The **A1C** test. **Metformin**. It harms eyes, kidneys and feet. **Mary Tyler Moore**, **Jackie Robinson**, **Halle Berry**, **Billie Jean King** and Justice **Sotomayor** had it. **Gestational** kind in pregnancy. The **Pima** have much of it. **Ozempic**. **Wilford Brimley** spoke for it.
+In this **disease** there's too much **glucose** in the blood, because of a **deficiency** of **insulin** or because the body doesn't use it well. Type **1** often begins in childhood, and patients are **dependent** on insulin. Type **2**, the common **form**, comes with age and weight. The **condition** of some women in pregnancy is **gestational**. The name is Greek for "**siphon**", for all the urine; *mellitus* means "**honeyed**". **Metformin** and **Ozempic** treat it. The **disorder** can harm the eyes, kidneys and feet.
+
+**Frederick Banting** and **Charles Best** found insulin in 1921. **Mary Tyler Moore**, **Jackie Robinson**, **Halle Berry**, **Billie Jean King** and **Sonia Sotomayor** have had it.
 
 # Lou Gehrig's disease
 about: ALS
 related: Parkinson's
 
-**Amyotrophic lateral sclerosis**. It kills the **nerves** that move muscles, and leaves the mind. **Gehrig**, of the Yankees, spoke on **July 4, 1939**, calling himself the **luckiest** man, and died at 37. **Stephen Hawking** lived 55 years with it. In France it's **Charcot's**. **Jacob Javits**, **Charles Mingus**, and **Morrie**, of ***Tuesdays with***.
+The medical name is **amyotrophic lateral sclerosis**, or **ALS**. It kills the nerves that move the **muscles**, but usually leaves the mind clear. The **ballplayer** it's named for was the **Yankees'** first baseman. He said goodbye on **July 4, 1939**, calling himself the **luckiest** man on the face of the earth, and died at 37. **Stephen Hawking** lived with it for 55 years. **Morrie** Schwartz, of ***Tuesdays with Morrie***, had it. People poured **ice buckets** over their heads in 2014 to raise money for it.
 
 # Parkinson's
 about: Tremor disease of lost dopamine
 related: dopamine; Lou Gehrig's disease
 
-**James Parkinson**, of London, wrote an "Essay on the **Shaking Palsy**" in **1817**. Cells that make **dopamine** die. **Michael J. Fox**, diagnosed at 29, whose foundation leads the research; **Muhammad Ali**, **Janet Reno**, **Pope John Paul II**, **Billy Graham**, **Neil Diamond**. **L-dopa**, as in **Oliver Sacks's** ***Awakenings***. The unrelated law says that **work** expands to fill the time.
+This **neurological** **disorder** begins when cells in the **brain** that make **dopamine** die. A **tremor** in one hand is often the first **sign**. The London **doctor** **James Parkinson** described the "**Shaking Palsy**" in **1817**. **Michael J. Fox** was diagnosed at 29, and his foundation leads the research. **Muhammad Ali**, **Pope John Paul II**, **Janet Reno** and **Neil Diamond** have had it. **L-dopa** treats it; in **Oliver Sacks's** ***Awakenings*** it wakes patients with a similar illness. **Parkinson's Law**, by someone else, says that **work** grows to fill the time you have for it.
 
 # dopamine
 about: Reward chemical of the brain
 related: Parkinson's
 
-A **neurotransmitter**. It drives wanting; **cocaine** raises it, as do **likes** on a phone. Too little: **Parkinson's**; too much: **schizophrenia**, it was thought. **Arvid Carlsson** won a Nobel for it. **Serotonin** is another.
+This chemical carries messages in the brain; it's a **neurotransmitter**. It gives a feeling of reward and makes us want more. **Cocaine** raises it. Too little causes **Parkinson's**, which is treated with **L-dopa**, which the brain turns into it. **Arvid Carlsson** won a Nobel for work on it. **Serotonin** is another such chemical.
 
 # glaucoma
 about: Eye pressure that steals sight
 related: cataracts
 
-Fluid builds up and harms the **optic nerve**. **Side** vision goes first: "the thief of sight". The **puff** of air tests for it. **Marijuana** is said to help. **Bono's** tinted glasses are for it. It runs in families, and hits Black Americans more. Greek for "**bluish** gray".
+In this eye **disease** the **aqueous** fluid builds up, and the **abnormally** **high** pressure harms the **optic nerve**. Side vision goes first, so slowly that the **condition** is called the thief of sight. A **tonometer** measures the pressure, sometimes with a **puff** of air. The name is from the Greek for "**gray**" or bluish. The **disorder** runs in families, and is more common in Black Americans. **Bono** wears tinted glasses because of it. **Marijuana** is said to ease it.
 
 # cataracts
 about: Clouded lens of the eye
 related: glaucoma
 
-With age the **lens** goes cloudy. The world's top cause of **blindness**. A plastic lens takes its place, the commonest surgery in America. **Monet** had them, and his colors went red and muddy. **Bach** went blind after an operation. Also big **waterfalls**, such as the **Nile's** six.
+In this **condition** the **eye's** **lens** **loses** its clearness and grows cloudy, usually with age. It's the world's top cause of **blindness** and **vision** **loss**. Doctors replace the cloudy **lenses** with plastic ones, one of the most common operations there is. **Monet** had it, and the colors in his late paintings changed. It can be **caused** by X-rays or too much sun. The word also means great **waterfalls**, such as the **Nile's** six.
 
 # osteoporosis
 about: Porous, brittle bones
 related: arthritis; Vitamin D
 
-Greek for "**porous bone**". Mostly **women** after **menopause**, when **estrogen** drops. **Calcium**, **vitamin D** and weights help. Broken **hips**; a stoop, the "dowager's hump". **Sally Field** sold **Boniva**. **Astronauts** lose bone too. **DEXA** scan.
+In this **condition** the bones **become** thin and brittle, and **fractures** of the **hip**, wrist and spine are common. The name is Greek for "**porous bone**". The **thinning** speeds up in **women** after **menopause**, when **estrogen** drops. **Calcium**, **vitamin D** and lifting weights help to prevent the **disease**. A **DEXA** scan measures bone **density**. **Fosamax** and **Boniva**, which **Sally Field** advertised, are drugs for the **disorder**. **Astronauts** lose bone in space, too.
 
 # arthritis
 about: Inflamed joints
 related: Gout; osteoporosis
 
-Greek ***arthron***, "**joint**". **Osteo-**, wear and tear, is the commonest; **rheumatoid** is the body attacking itself. Over 100 kinds, and **gout** is one. **Renoir** painted with a brush strapped to his hand. **Cortisone** (1948). **Edith Piaf** had it. **Lyme** can bring it on. **Dogs** get it too.
+This **disease** is an **inflammatory** **condition** of the joints, and the name is from the Greek ***arthron***, "**joint**". It brings **pain** and stiffness. There are over 100 kinds. **Osteoarthritis**, the commonest, is a **degenerative** wearing down. In **rheumatoid** arthritis the body attacks itself; **Still's** disease was the name for the **juvenile** kind. **Gout** is another. **Renoir** had it so badly that he painted with a brush tied to his hand. **Cortisone** was first used for it in 1948.
 
 # Vitamin C
 about: Ascorbic acid, against scurvy
 related: scurvy; Vitamin D
 
-**Ascorbic** means "no **scurvy**". **Citrus**, **strawberries**, **peppers**, broccoli, **rose hips**, kiwi. Humans, **guinea pigs** and apes can't make it. **Albert Szent-Györgyi**, a **Hungarian**, found it, using **paprika**, and won the Nobel in **1937**. **Linus Pauling** took big doses for **colds** and cancer. Heat kills it. It helps you take in **iron**.
+This is **ascorbic acid**, a name that means "no **scurvy**". It's **common** in **citrus** fruit, but a red **pepper** has a higher **content** than an **orange**. **Strawberries**, broccoli, kiwi, **rose hips** and guava are also good sources. The body needs it to make **collagen** and to take in **iron**. People, apes and **guinea pigs** can't make it. **Albert Szent-Györgyi**, a **Hungarian**, found it, using **paprika**, and won a Nobel in **1937**. **Linus Pauling** took **megadoses** for **colds**. **Cooking** destroys much of it.
 
 # scurvy
 about: Sailors' disease of no fresh fruit
 related: Vitamin C
 
-Bleeding **gums**, loose teeth, old wounds opening. **James Lind**, a Scot, in **1747** gave sailors of HMS ***Salisbury*** **oranges and lemons**: one of the first clinical trials. The navy took up lemon and then **lime** juice: "**limeys**". **Captain Cook** used **sauerkraut**. **Magellan** and **da Gama** lost most of their men to it. A "scurvy **dog**" is pirate talk.
+This disease is **caused** by a **deficiency** of **ascorbic** acid, vitamin C. Bleeding **gums** and loose teeth are a **symptom**. It killed sailors on long voyages, because of the **lack** of fresh food; **Magellan** and **da Gama** lost many men to it. **James Lind**, a Scottish naval doctor, showed in **1747** that it could be cured and **prevented** with **citrus** fruit, in one of the first clinical trials. The navy gave out lemon and then **lime** juice, so British sailors were "**limeys**". **Captain Cook** used **sauerkraut**.
 
 # Vitamin D
 about: The sunshine vitamin
 related: rickets; Vitamin C
 
-Your skin makes it in **sunlight**. **Cod-liver oil**, egg yolks, **salmon**, and fortified **milk**. It lets you take in **calcium**. **Rickets** in children. **Vitamin D3** is cholecalciferol. **Fat**-soluble, like **A**, **E** and **K**. **Harry Steenbock**, of **Wisconsin**, patented adding it by ultraviolet light, 1923.
+This is the "**sunshine**" vitamin, **produced** in the **body** by **exposure** of the skin to **sunlight**. It's also in **cod-liver oil**, egg yolks and **salmon**, and is added to milk and other **dairy** foods. It helps in the **absorption** of **calcium**, and so makes strong **bones**. A lack of it causes **rickets** in children and **osteomalacia** in adults. **Harry Steenbock**, of **Wisconsin**, found how to add it to food with ultraviolet light. Like **A**, **E** and **K**, it dissolves in **fat**.
 
 # rickets
 about: Bowed legs of childhood
 related: Vitamin D
 
-Soft bones and **bowlegs**, from no vitamin D. It was common in smoky industrial **cities**. In adults it's **osteomalacia**. **Tiny Tim** is thought to have had it.
+This **bone** **disease** of **children** gives them soft bones and **bowlegs**. The usual **cause** is a **lack** of **vitamin D**, or of **calcium** or **phosphate**. It was common in smoky cities where children got little **sun**. In adults it's called **osteomalacia**. Some think that **Tiny Tim** had it.
 
 # Vitamin A
 about: Vision vitamin of carrots and liver
 related: Vitamin D; Vitamin K
 
-**Retinol**; plants give **beta-carotene**, which the body turns into it. **Carrots**, sweet potatoes, **liver**. Lack causes **night blindness**. The first vitamin found, **1913**, by **Elmer McCollum**. **Golden rice** has it. Too much is poison: polar bear liver. **Retin-A** for acne. The British said it was carrots, not **radar**, that helped their pilots see at night.
+A **deficiency** of this vitamin causes **night blindness**, for the eye needs it to **produce** **visual** **purple**, the pigment that lets you see in dim **light**. The body **converts** **beta-carotene**, from **carrots** and sweet potatoes, into it. It's also in **liver** and egg yolks, and it's added to **skim** milk. **Elmer McCollum** discovered it in **1913**, the first of the vitamins. "**Golden rice**" was bred to have it. Too much is poisonous, as explorers who ate polar bear liver learned. **Retin-A**, for acne, is a form of it.
 
 # Vitamin K
 about: Clotting vitamin
 related: Vitamin A
 
-For German ***Koagulation***: found by **Henrik Dam**, a **Dane**. Green **leafy** vegetables: **kale** and spinach. Babies get a **shot** at birth. It works against **warfarin**. "**Special K**" is a cereal, and also **ketamine**.
+This vitamin is **vital** in making **blood** **clot**, and stops **bleeding**. The letter comes from the German for "coagulation". **Henrik Dam**, a **Dane**, shared the **Nobel** **Prize** of 1943 for **discovering** it. It's in green **leafy** vegetables such as **kale** and spinach. Newborn babies get a **shot** of it. It works against the drug **warfarin**. **Special K** is a cereal.
 
 # thiamine
 about: Vitamin B1
 related: beriberi; niacin
 
-In whole **grains**, **pork** and beans. Polishing **rice** takes it off. **Drunks** may lack it. **Sulfur** is in it, and in the name, "thio". **Casimir Funk**, who coined "**vitamine**", was after it.
+This is **vitamin B1**, found in whole **grains**, **pork** and beans. A lack of it causes **beriberi**. Polishing **rice** takes it away. **Casimir Funk** was after it when he made up the word "**vitamin**". Heavy drinkers often lack it.
 
 # beriberi
 about: Disease of too little B1
 related: thiamine
 
-**Sinhalese** for "**I can't, I can't**", or weakness. **Christiaan Eijkman**, in **Java**, saw that **chickens** fed white rice got it, and won the Nobel in 1929.
+This disease with a **double**-**talk** name is **caused** by a **deficiency** of **vitamin** B1, or **thiamine**. It weakens the legs and the heart. The name is **Sinhalese** for "**I can't, I can't**". It was common in Asia among people who lived on white **rice**. **Christiaan Eijkman**, in **Java**, saw that **chickens** fed on it fell ill, too, and won a Nobel.
 
 # niacin
 about: Vitamin B3
 related: thiamine
 
-**Nicotinic acid**, renamed so that people wouldn't think of **tobacco**. Lack is **pellagra**: the four **D's**: diarrhea, dermatitis, dementia, death. **Joseph Goldberger** showed that it came of a **corn** diet in the South; soaking corn in **lime**, as **Mexicans** do, frees it. It lowers **cholesterol**, and makes you **flush**.
+This is **vitamin B3**, also called **nicotinic acid**; the new name was chosen so that people wouldn't think of **tobacco**. A **deficiency** **causes** **pellagra**, known for its four **D's**, dermatitis, diarrhea, dementia and death. **Joseph Goldberger** showed that it came from the poor **corn** diet of the South. In **dogs** the same lack is called black **tongue**. It **helps** to lower **cholesterol**, but makes the skin **flush**.
 
 # anemia
 about: Too few red blood cells
 related: hemoglobin; Sickle cell anemia
 
-Tired and pale. Most often a lack of **iron**. **Pernicious** kind is a lack of **B12**, once cured by eating **liver**: **Minot** and **Murphy's** Nobel, 1934. **Aplastic** kind: **Marie Curie** and **Eleanor Roosevelt**. Greek for "without **blood**". **Geritol** ads warned of "**tired blood**". "Greensickness" in girls.
+In this **condition** there's a **deficiency** of red blood cells or of **hemoglobin**, and the person is pale and tired. The most common **cause** is a lack of **iron**. The **pernicious** kind is a **disorder** in taking in **vitamin** **B12**; doctors learned to **treat** it with **liver**, and **Minot** and **Murphy** won a Nobel for it. **Marie Curie** died of the **aplastic** kind. The name of the **disease** is Greek for "without **blood**". Ads for **Geritol** warned of "**tired blood**".
