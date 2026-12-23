@@ -2,88 +2,89 @@
 about: January's birthstone
 related: amethyst; ruby
 
-Most often deep **red**. The name comes from the **pomegranate**, whose seeds it looks like. **Noah** is said to have lit the ark with one. It's also hard enough for **sandpaper**. **New York's** state gem.
+This is **January's** birthstone, most often a deep red **stone**. The name comes from the **pomegranate**, since the gems look like its seeds. In legend **Noah** lit the ark with one. It's hard enough to be used on **sandpaper**. It's the state gem of **New York**. With gold it's a school **color** of **Florida** State.
 
 # amethyst
 id: amethyst-life
 about: February's birthstone
 related: Garnet
 
-Purple **quartz**. Greek for "**not drunk**": the Greeks thought it kept you sober, and made cups of it. **Bishops** wear it in rings. The myth has a maiden turned to stone while **Bacchus** poured wine over her. **Brazil** and **Uruguay** mine it.
+This is **February's** birthstone, a purple or **violet** kind of **quartz**. Heat can turn it yellow. The name is Greek for "**not drunk**", because the Greeks thought that it kept you sober, and drank from cups made of it. In one story **Bacchus** poured wine over a girl who'd been turned to stone. **Bishops** wear it in their rings. **Brazil** and **Uruguay** have big mines.
 
 # aquamarine
 about: March's birthstone
 related: emerald
 
-Latin for "**sea water**". A blue-green **beryl**, like emerald. Sailors wore it for safety. **Colorado's** state gem. **Bloodstone** is March's other stone.
+This is **March's** birthstone, a **greenish**-blue, sea-**colored** gem. The name is Latin for "**sea water**". It's a kind of **beryl**, as the emerald is. Sailors wore it to keep them safe, and it was thought to give courage. It's the state gem of **Colorado**. March's other birthstone is the **bloodstone**.
 
 # diamond
 id: diamond-birthstone
 about: April's birthstone, and the 60th anniversary
 related: the ring; April
 
-Pure **carbon**, and **10** on the **Mohs** scale. Greek ***adamas***, "**unconquerable**". The four C's are cut, color, clarity and **carat**. **Archduke Maximilian** gave the first known engagement ring of it, to **Mary of Burgundy**, **1477**. "**Forever**", said De Beers. **Marilyn Monroe** called them a girl's best **friend**. The **Hope** is blue. A baseball **infield**.
+This is **April's** birthstone, and the traditional **gift** for a 60th anniversary. It's pure **carbon**, and the hardest natural **stone**, at **10** on the **Mohs** scale. The name comes from the Greek for "**unconquerable**". The four C's by which it's judged are cut, color, clarity and **carat**. In **1477** **Archduke Maximilian** gave a ring set with them to **Mary of Burgundy**, the first known one for an engagement. De Beers's ads said that they're **forever**, and **Marilyn Monroe** sang that they're a girl's best **friend**. The **Hope** is a famous blue one. It's also a baseball **infield**. **Jim Brady**, a rich New Yorker, was nicknamed for his.
 
 # emerald
 id: emerald-life
 about: May's birthstone
 related: aquamarine; May
 
-Green **beryl**. **Colombia** has the best. **Cleopatra** loved them. The **Isle** is Ireland; the **City** is Oz, and Seattle too. Nero is said to have watched gladiators through one. ***Romancing the Stone's*** stone was one. The 55th anniversary.
+This is the birthstone for the **month** of **May**, a green kind of **beryl**. Green is also the color of **envy**. The best come from **Colombia**. **Cleopatra** loved them, and **Nero** is said to have watched gladiators through one. It goes with the 55th anniversary. **Ireland** is the Emerald **Isle**, and the Emerald **City** is in Oz, or a nickname of **Seattle**. The jewel that they hunt for in ***Romancing the Stone*** is one.
 
 # pearl
 id: pearl-birthstone
 about: June's birthstone, from an oyster
 related: June
 
-The only birthstone from an **animal**. An **oyster** coats a grain of grit with **nacre**. The 30th anniversary. **Kokichi Mikimoto** of Japan made them grow on demand, **1893**. In **Steinbeck's** story, Kino finds a huge one. **Vermeer's** girl has an earring. **Hester Prynne's** daughter. Cleopatra drank one in **vinegar** on a bet. Don't cast them before **swine**. **Minnie** of the Grand Ole Opry; **Bailey**.
+This is **June's** birthstone, the only **traditional** one that's **organic**: it **comes** from an **animal**. An **oyster** coats a bit of grit with layers of **nacre**. A **cultured** one is started on purpose by people, and **Kokichi Mikimoto**, of Japan, worked out how in **1893**. It goes with the 30th anniversary.
+**Cleopatra** is said to have dissolved one in **vinegar** and drunk it on a bet. In **Steinbeck's** ***The Pearl*** Kino finds a huge one, and it brings only trouble. **Vermeer** painted a girl with one as an earring. It's the name of **Hester Prynne's** daughter in ***The Scarlet Letter***. The Bible says not to cast them before **swine**. **Minnie** Pearl was a star of the Grand Ole Opry, and Pearl **Bailey** was a singer.
 
 # ruby
 id: ruby-birthstone
 about: July's birthstone
 related: sapphire; July
 
-Red **corundum**, colored by **chromium**. The best, "pigeon's **blood**", are from **Burma**. The 40th anniversary. **Dorothy's** slippers were silver in the book. A good wife's price is far above them, says **Proverbs**. The first **laser**, 1960, used one. **Jack**, who shot **Oswald**; **Bridges**, of New Orleans.
+This is **July's** birthstone, and the gift for a 40th anniversary. It's the mineral **corundum**, made red by **chromium**. The best, the color of "pigeon's **blood**", are from **Burma**. **Dorothy's** slippers were made of them in the film, though they were silver in the book. In **Proverbs** the price of a good wife is far above them. The first **laser**, in 1960, used one. People with the name are **Jack** Ruby, who shot **Oswald**, and Ruby **Bridges**, the little girl who integrated a school in New Orleans.
 
 # sapphire
 id: sapphire-life
 about: September's birthstone
 related: ruby; September
 
-**Corundum** of any color but red, most often **blue**. **Kashmir**, **Sri Lanka**, **Montana**. **Princess Diana's** ring, now **Kate's**. The 45th anniversary. The **Star of India** is in New York's natural history museum, and was stolen in 1964. The author of ***Push*** has the name.
+This is **September's** birthstone, a **precious** gem that's a **variety** of **corundum**. It's most often **blue**, but can be any color except red. You can **find** fine ones in **Thailand**, **Sri Lanka**, **Kashmir** and **Montana**. **Princess Diana's** engagement ring has one, and **Kate** wears it now. It goes with the 45th anniversary. The **Star of India** is in the natural history museum in New York, and was stolen for a time in 1964. **Sapphire** is also the name of the author of ***Push***.
 
 # opal
 about: October's birthstone
 related: October
 
-It flashes many colors, and holds **water**. **Australia** has nearly all: **Coober Pedy**, where people live underground. **Scott's** ***Anne of Geierstein*** gave it a name for bad **luck**. October's other is **tourmaline**.
+This is **October's** birthstone, though people born then have a **choice**, since **tourmaline** is one, too. It flashes many colors, and has **water** in it. Nearly all of them come from **Australia**. At **Coober Pedy** the miners live underground to escape the heat. A novel by **Walter Scott**, ***Anne of Geierstein***, gave it a name for bad **luck**.
 
 # topaz
 about: November's birthstone
 related: November
 
-Most often **yellow**; **Brazil** has the most. **8** on the Mohs scale. **Citrine** is November's other. **Utah's** state gem, and the name of a camp there that held **Japanese Americans**. A **Leon Uris** novel that Hitchcock filmed. **Blue** ones are mostly treated.
+This is **November's** birthstone. The **stone** can be many colors, and the best-known **color** is a **golden** yellow, like honey or sherry. The finest kind is called "**Imperial**". **Blue** ones have usually been treated. It's **8** on the Mohs scale, and **Brazil** has the most. **Citrine** is November's other stone. It's the state gem of **Utah**, where a camp with the name held **Japanese Americans** in the war. **Leon Uris** wrote a spy novel called ***Topaz***, and **Hitchcock** filmed it.
 
 # turquoise
 id: turquoise-life
 about: December's birthstone
 related: December
 
-French for "**Turkish**", since it came to Europe through Turkey, though it's from **Persia**. Blue-green, from **copper**. **Navajo** silver jewelry. **Arizona**, **New Mexico**. The mask of **Tutankhamun** has it. December also has **zircon** and **tanzanite**.
+This is one of **December's** birthstones, with **zircon** and **tanzanite**. The name is French for "**Turkish**", because it came to Europe through Turkey, though the stones were from **Persia**. **Copper** gives it its blue-green color. The **Navajo** set it in silver jewelry, and it's mined in **Arizona** and **New Mexico**. It's in the gold mask of **Tutankhamun**.
 
 # paper
 id: paper-anniversary
 about: First-anniversary gift
 related: wood; crystal
 
-**Cotton** is second and **leather** third. **Tickets**, a book or a photo will do.
+This is the traditional gift for a **first** wedding anniversary. **Cotton** is for the second and **leather** for the third. A book, a photo or **tickets** to a show will do.
 
 # wood
 id: wood-anniversary
 about: Fifth-anniversary gift
 related: paper
 
-The modern list says **silverware**. Knock on it for luck, perhaps from spirits in **trees**.
+This is the **traditional** gift for a **fifth** wedding anniversary. The modern list says **silverware**. People knock on it for luck, perhaps because spirits were once thought to live in **trees**.
 
 # crystal
 id: crystal-anniversary
@@ -91,7 +92,7 @@ about: Fifteenth-anniversary gift
 related: china
 namesake: yes
 
-**Waterford**, Ireland; **Baccarat**, France; **Swarovski**, Austria. Adding **lead** makes it sparkle. A ball drops in **Times Square**.
+This is the traditional gift for a **fifteenth** wedding anniversary. It's glass that sparkles because **lead** has been added. **Waterford**, in Ireland, **Baccarat**, in France, and **Swarovski**, in Austria, are famous makers. The New Year's Eve ball in **Times Square** is covered with it.
 
 # china
 id: china-anniversary
@@ -99,7 +100,8 @@ about: Twentieth-anniversary gift, and the country
 related: crystal
 namesake: yes
 
-**Porcelain** first came from there. **Bone** china has cow bone ash in it. **Spode**, **Wedgwood**, **Lenox**. **Tea** things. A **bull** in the shop.
+This is the traditional gift for a **twentieth** wedding anniversary. It's another name for **porcelain**, which was first made in the country. **Bone** china has the ash of cow bones in it. **Wedgwood**, **Spode** and **Lenox** are well-known makers, and it's used for **tea** sets. A clumsy person is like a **bull** in a shop full of it.
+Clues also ask for the country, for its New **Year's** customs. The holiday comes in **January** or February, with lion dances, and ends two weeks later with a lantern festival.
 
 # silver
 id: silver-anniversary
@@ -107,7 +109,7 @@ about: Twenty-fifth-anniversary gift
 related: gold
 namesake: yes
 
-A **jubilee** is one too. **Sterling** is 92.5 percent. The Lone Ranger's **horse**.
+This is the traditional gift for a **twenty-fifth** wedding anniversary, which is also called a **jubilee**. **Sterling** is 92.5 percent pure. The **Lone Ranger's** horse had the name.
 
 # gold
 id: gold-anniversary
@@ -115,7 +117,7 @@ about: Fiftieth-anniversary gift
 related: silver; diamond
 namesake: yes
 
-**Wedding** bands. The Bible's **jubilee** came every 50 years.
+This is the traditional gift for a **fiftieth** wedding anniversary. Most **wedding** bands are made of it. The number fits the Bible, where a **jubilee** came every 50 years.
 
 # blue
 id: blue-bride
@@ -123,13 +125,14 @@ about: The last thing a bride needs
 related: the ring
 namesake: yes
 
-Something old, new, borrowed, and this; the English rhyme adds a **sixpence** in her shoe. Many brides wear a **garter** of it. It stood for faithfulness.
+A bride is supposed to have something old, something new, something borrowed, and something of this color. The English rhyme adds a **sixpence** in her shoe. Many brides wear a **garter** of it. The color stood for being faithful.
 
 # The best man
 about: Groom's chief attendant
 related: the ring
 
-He keeps the **ring**, signs as a witness and gives a **toast** at the reception. Legend says he once helped the groom **capture** the bride and fend off her family. The bride's is the **maid**, or matron, **of honor**. The **stag** or bachelor party is his to plan. **Gore Vidal's** 1960 play of the name is about two men who want to be president. **Taye Diggs's** film was 1999. ***The Hangover*** and ***Four Weddings and a Funeral*** have memorable ones.
+This is the **person** who stands beside the groom at a **wedding**. **Traditionally** he keeps the **ring**, plans the **bachelor** party, signs the **marriage** papers as a witness, and **makes** the first **toast**. The story goes that the **post** began when a groom needed a strong friend to help him **capture** the bride and fight off her family. The bride's helper is the **maid**, or matron, **of honor**.
+**Gore Vidal's** play ***The Best Man***, 1960, is about two rivals for a nomination for president. **Taye Diggs** starred in a film with the name in 1999.
 
 # the ring
 id: wedding-ring
@@ -137,25 +140,25 @@ about: Token of marriage
 related: The best man; diamond
 namesake: yes
 
-Worn on the **fourth finger** of the left hand, as a vein, the ***vena amoris***, was thought to run to the **heart**. Germans and Russians wear it on the right. The Irish **Claddagh** has hands, a heart and a crown.
+This is the sign of a marriage. In America and Britain it's worn on the **fourth finger** of the left hand. People once thought that a vein, the ***vena amoris***, ran from there straight to the **heart**. Germans and Russians wear it on the right hand. The Irish **Claddagh** kind has two hands that hold a heart with a crown on it.
 
 # Aries
 about: The ram, first sign
 related: Taurus; Pisces
 
-**March 21 to April 19**. The year starts with it, at the spring **equinox**. A **fire** sign, ruled by **Mars**, bold and quick-tempered. The ram had the **Golden Fleece** that **Jason** sought. **Leonardo**, **Jefferson** and **Lady Gaga**.
+This is the **first** sign of the zodiac, the **ram**, for people born from **March 21 to April 19**. It starts at the spring **equinox**. It's a **fire** sign, ruled by **Mars**, and its people are said to be bold and quick-tempered. In myth the ram had the **Golden Fleece**, which **Jason** went to find. **Leonardo da Vinci**, **Thomas Jefferson** and **Lady Gaga** were born under it.
 
 # Taurus
 about: The bull
 related: Aries; Gemini
 
-**April 20 to May 20**. **Earth** sign, ruled by **Venus**; stubborn. **Zeus** became a bull to carry off **Europa**. Its star is **Aldebaran**, and it has the **Pleiades** and the **Crab Nebula**. **Ford's** best-selling sedan. **Shakespeare**, **Queen Elizabeth II**.
+This is the sign of the **bull**, for people born from **April 20 to May 20**. It's an **earth** sign, ruled by **Venus**, and its people are said to be stubborn, as you **might** expect of the **bullish**. In myth **Zeus** became a bull to carry off **Europa**. The constellation's brightest star is **Aldebaran**, and the **Pleiades** and the **Crab Nebula** are in it. **Ford** had a best-selling car with the name. **Shakespeare** and **Queen Elizabeth II** were born under it.
 
 # Gemini
 about: The twins
 related: Taurus; Cancer
 
-**May 21 to June 20**. **Air** sign, two-sided and talkative, ruled by **Mercury**. **Castor** and **Pollux**, sons of **Leda**. **NASA's** two-man program, 1965–66. **JFK**, **Marilyn Monroe**, **Donald Trump**.
+This is the sign of the **twins**, for people born from **May 21 to June 20**. They're **Castor** and **Pollux**, the sons of **Leda**. It's an **air** sign, ruled by **Mercury**, and its people are said to be talkative and to have two sides. **NASA** gave the name to its flights with two men, in 1965 and 1966. **John Kennedy**, **Marilyn Monroe** and **Donald Trump** were born under it.
 
 # Cancer
 id: cancer-zodiac
@@ -163,52 +166,53 @@ about: The crab
 related: Leo; Gemini
 only: sign|zodiac|[Cc]rab|born|[Tt]ropic|constell
 
-**June 21 to July 22**. A **water** sign, ruled by the **moon**, moody and home-loving; people born then may say "**Moon Child**". **Hercules** crushed the crab while it bit him, as he fought the **Hydra**. The **tropic** is about 23½ degrees north. **Henry Miller's** novel, 1934, was banned in the US until 1961.
+This is the sign of the **crab**, for people born from **June 21 to July 22**. It's a **water** sign, ruled by the **moon**, and its people are said to be **sensitive**, moody or even **crabby**, and fond of home. Since the name is also a **disease**, some say "**Moon Child**" instead. In myth a crab bit **Hercules** while he fought the **Hydra**, and he crushed it. The **tropic** with the name is about 23½ degrees north of the equator. **Henry Miller's** novel ***Tropic of Cancer***, 1934, was banned in the US until 1961.
 
 # Leo
 about: The lion
 related: Cancer; Virgo
 
-**July 23 to August 22**. **Fire** sign, ruled by the **sun**, proud and fond of the spotlight. The **Nemean** lion that **Hercules** strangled. Its star is **Regulus**. The name of 14 popes; **Leo XIV** is the first American one. **MGM's** lion. **Barack Obama**, **Madonna**, **Napoleon**. **DiCaprio** for short, but a **Scorpio**. **Tolstoy**.
+This is the sign of the **lion**, for people born from **July 23 to August 22**. It's a **fire** sign, ruled by the **sun**. If **you're** one, you're said to be proud and to love the spotlight. The lion is the **Nemean** one that **Hercules** strangled. Its brightest star is **Regulus**. **Barack Obama**, **Madonna** and **Napoleon** were born under it.
+Fourteen popes have had the name, and **Leo XIV** is the first from the United States. It's the name of **MGM's** lion, and of **Tolstoy** in English. **DiCaprio** is called this for short, though he's a **Scorpio**.
 
 # Virgo
 about: The virgin
 related: Leo; Libra
 
-**August 23 to September 22**. **Earth** sign, ruled by **Mercury**; neat, picky, a perfectionist. She holds an ear of wheat, the star **Spica**, and may be **Astraea**, goddess of justice, or **Demeter**. The only sign that's a **woman**. The second-largest constellation. **Mother Teresa**, **Beyoncé**, **Sophia Loren**.
+This is the sign of the **virgin**, for people born from **August 23 to September 22**. It's an **earth** sign, ruled by **Mercury**, and its people are said to be neat, shy, picky perfectionists. The **maidenly** sign stands for **purity**, **innocence** and being **chaste**. Yet she holds an ear of wheat, the star **Spica**, and is also **associated** with **fertility**, and with **Demeter**. It's an odd mix of **chastity** and harvest. She may also be **Astraea**, the goddess of justice. She's the only **woman** in the zodiac. It's the second-largest constellation. **Mother Teresa** and **Beyoncé** were born under it.
 
 # Libra
 about: The scales
 related: Virgo; Scorpio
 
-**September 23 to October 22**. The only sign that isn't a living thing: an **object**. **Air** sign, ruled by **Venus**; it seeks **balance** and can't make up its mind. The **autumn equinox** begins it. Its stars were once the **claws** of the scorpion. Latin for "**pound**", so lb. **Gandhi**, **John Lennon**, **Eisenhower**, **Serena Williams**.
+This is the sign of the scales, for people born from **September 23 to October 22**. It's the only sign in the **zodiac** that's an **object** and not a living thing. The **pair** of scales means that its people are **balanced**, fair, and slow to make up their minds, since they see both **sides**. It's an **air** sign, ruled by **Venus**, and starts at the **autumn equinox**. The Greeks saw its stars as the **claws** of the scorpion. The name is Latin for "**pound**", which is why we write lb. **Gandhi**, **John Lennon**, **Eisenhower** and **Serena Williams** were born under it.
 
 # Scorpio
 about: The scorpion
 related: Libra; Sagittarius
 
-**October 23 to November 21**. **Water** sign, ruled by **Pluto** and Mars; intense, secretive and jealous. The star **Antares** is its red heart. It **stung** **Orion** to death, so the two are never in the sky together. **Marie Curie**, **Picasso**, **Hillary Clinton**. The killer in ***Dirty Harry***.
+This is the sign of the scorpion, an **arachnid**, for people born from **October 23 to November 21**. It's a **water** sign, ruled by **Pluto** and Mars. Its people are said to be by **nature** passionate, **aggressive**, secretive and jealous, so **beware** of their **sting**. The red star **Antares** is its heart. In myth it stung **Orion** to death, and the two are never in the sky together. **Marie Curie**, **Picasso** and **Hillary Clinton** were born under it. The killer in ***Dirty Harry*** takes the name.
 
 # Sagittarius
 about: The archer
 related: Scorpio; Capricorn
 
-**November 22 to December 21**. A **centaur** with a **bow**, by some **Chiron**. **Fire** sign, ruled by **Jupiter**; loves travel and blunt truth. The center of the **Milky Way** lies there, and its stars look like a **teapot**. **Beethoven**, **Mark Twain**, **Taylor Swift**, **Winston Churchill**.
+This is the sign of the **archer**, for people born from **November 22 to December 21**. He's a **centaur**, half man and half horse, with a **bow**, and may be **Chiron**. It's a **fire** sign, ruled by **Jupiter**. If **you're** one, you're said to love travel and tell the blunt truth. The center of the **Milky Way** lies in the constellation, whose bright stars look like a **teapot**. **Beethoven**, **Mark Twain**, **Winston Churchill** and **Taylor Swift** were born under it.
 
 # Capricorn
 about: The goat
 related: Sagittarius; Aquarius
 
-**December 22 to January 19**. A goat with a **fish's tail**: **Pan** jumped in a river to flee **Typhon**. **Earth** sign, ruled by **Saturn**; hardworking. The **winter solstice** begins it. The **tropic** runs through **Australia**, **Brazil** and South Africa. **Martin Luther King**, **Nixon**, **Elvis**, **Isaac Newton**, **Joan of Arc**.
+This is the sign of the **goat**, the tenth of the **zodiac**, for people born from **December 22 to January 19**. The **goatlike** creature has a **fish's tail**: the god **Pan** jumped into a river to get away from the monster **Typhon**. It's an **earth** sign, ruled by **Saturn**, and its people are said to work hard. It starts at the **winter solstice**. The **tropic** with the name runs through **Australia**, **Brazil** and South Africa. **Martin Luther King**, **Nixon**, **Elvis** and **Isaac Newton** were born under it.
 
 # Aquarius
 about: The water bearer
 related: Capricorn; Pisces
 
-**January 20 to February 18**. In spite of the water, an **air** sign, ruled by **Uranus**. **Ganymede**, cupbearer of the gods. The **5th Dimension** sang of its dawning **Age**, from ***Hair***. **Lincoln** and **Darwin**, born on the same day, and **Oprah**.
+This is the sign of the water bearer, or water **carrier**, for people born from **January 20 to February 18**. In spite of the water it's an **air** sign. It's ruled by **Uranus**, and its people are said to be kind and helpful. The figure is **Ganymede**, who carried the cups of the gods. The **5th Dimension** sang of the dawning of its **Age**, in a song from ***Hair***. **Lincoln** and **Darwin**, who were born on the same day, and **Oprah Winfrey** have the sign.
 
 # Pisces
 about: The fish, last sign
 related: Aquarius; Aries
 
-**February 19 to March 20**. **Two** fish tied by a cord: **Aphrodite** and **Eros** fleeing Typhon. **Water** sign, ruled by **Neptune**; dreamy. The sun is in it at the spring equinox now. **Einstein**, **Michelangelo**, **Washington**.
+This is the **last** sign of the zodiac, the **fish**, for people born from **February 19 to March 20**. There are **two** fish tied by a cord. The sign is **connected** to a myth in which **Aphrodite** and **Eros** turned into fish to get away from **Typhon**. It's a **water** sign, ruled by **Neptune**. It may sound **fishy**, but its people are said to be kind, dreamy, and **often** good dancers. **Einstein**, **Michelangelo** and **Washington** were born under it.
