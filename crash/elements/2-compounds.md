@@ -109,6 +109,7 @@ Turns **litmus red**; tastes **sour**. Gives up a **proton**. **Citric**, **acet
 # a base
 about: Slippery, pH over 7
 related: an acid; pH
+namesake: yes
 
 Turns **litmus blue**; bitter and **slippery**. **Lye**, ammonia, **baking soda**, lime. **Alkali** is one that dissolves. With an acid it makes a **salt** and water: "**neutralize**". Also in DNA: **A, C, G, T**. In ball, 90 feet apart.
 

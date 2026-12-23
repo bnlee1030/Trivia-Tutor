@@ -168,6 +168,7 @@ id: chicago-reactor
 about: City of the first chain reaction
 related: Enrico Fermi; chain reaction
 only: reaction|nuclear|Fermi|atomic|reactor|Stagg|physic|laboratory|University
+namesake: yes
 
 The University, under the west stands of the old football field. **Henry Moore's** ***Nuclear Energy*** marks it. **Argonne** Laboratory grew from it. The *Bulletin of the Atomic Scientists*, with its **Doomsday Clock**, is there too.
 

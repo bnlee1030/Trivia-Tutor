@@ -1,7 +1,7 @@
 # Mercury
 id: mercury-planet
 about: Smallest planet, closest to the Sun
-related: Venus; the Sun; mercury
+related: Venus; the Sun; mercury-element
 not: Freddie|Queen|Ford|Lincoln|Hg|quicksilver|thermometer|liquid|element|metal|dime|amalgam|cinnabar|WNBA|Orson|Theatre
 
 ## Facts
@@ -36,6 +36,7 @@ The only planet named for a **goddess**, of love. Its features are for **women**
 id: earth-planet
 about: Third and densest planet
 related: The Moon; Venus; Mars
+namesake: yes
 
 **Third** from the Sun; fifth largest. The **densest**, and the only one not named for a Greek or Roman god. **4.54 billion** years old. **24,901** miles round: **Eratosthenes** got it nearly right with a well and a stick, about 240 BC. It's an **oblate** spheroid, fatter at the **equator**. Tilted **23½°**: hence **seasons**. **67,000** mph around the Sun; nearest in **January**. **365¼** days. **Crust**, **mantle**, outer and inner **core**. ***Terra***, ***Gaia***.
 ***Earthrise***, **Apollo 8**, 1968; the "**Blue Marble**", Apollo 17; **Sagan's** "**Pale Blue Dot**", 1990. The Day is **April 22**, since **1970**. **Pearl Buck's** ***The Good*** one. **Wind & Fire**. The **meek** get it. **Van Allen** belts.
@@ -183,6 +184,7 @@ related: Uranus; infrared
 id: shakespeare-moons
 about: Source of Uranus's moon names
 related: Uranus
+namesake: yes
 
 **John Herschel** began it, 1852. **Titania** and **Oberon**, **Ariel**, **Miranda**, **Puck**, **Cordelia**, **Ophelia**, **Juliet**, **Portia**, **Caliban**, **Sycorax**. Miranda has the tallest **cliff** known, 12 miles.
 

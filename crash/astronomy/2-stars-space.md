@@ -230,6 +230,7 @@ related: golf; John Glenn; Yuri Gagarin
 id: golf-moon
 about: Sport Alan Shepard played on the Moon
 related: Alan Shepard
+namesake: yes
 
 **February 6, 1971**, at **Fra Mauro**. A **six-iron** head on a soil scoop; the club's at the **USGA** museum, in New Jersey. "Miles and miles", he said: really 24 and **40** yards. On Earth, **St Andrews**, **18** holes.
 
@@ -315,6 +316,7 @@ id: columbia-shuttle
 about: First shuttle to fly, lost in 2003
 related: Challenger; the International Space Station
 only: shuttle|Shuttle|space|Space|astronaut|Apollo|orbit|Moon|moon
+namesake: yes
 
 **April 12, 1981**, **John Young** and **Robert Crippen**. On **February 1, 2003**, it broke up over **Texas**; **foam** had holed its wing at launch. **Ilan Ramon**, first **Israeli**, **Kalpana Chawla**. **Eileen Collins** was the first woman to command one, on it, 1999. Apollo 11's command ship. Others: ***Discovery***, ***Atlantis***, the last, **2011**, and ***Endeavour***.
 
