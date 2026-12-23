@@ -46,6 +46,7 @@ related: Muhammad Ali; George Foreman
 # Joe Louis
 about: The Brown Bomber
 related: Jack Johnson; Rocky Marciano
+nolink: Alabama
 
 "The **Brown Bomber**", **1914–81**, was **heavyweight** **champ** from **1937** to **1949**, nearly **12** years, longer than anyone. He **successfully** **defended** the title **25** times, a **boxing** record. He was born in **Alabama** as Joe Louis **Barrow**, and raised in **Detroit**. He lost to the German **Max Schmeling** in **1936**, then knocked him out in the first round on **June 22, 1938**, a **fight** that the whole world followed. The two became friends.
 
