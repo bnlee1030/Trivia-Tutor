@@ -40,6 +40,7 @@ In the northeast of **Mississippi**, named for a **gum tree**. **Elvis** was bor
 # Michael Jackson
 about: The King of Pop
 related: Thriller; Janet Jackson; Motown
+nolink: Prince
 
 ## Life
 Born **August 29, 1958**, in **Gary**, **Indiana**, the seventh of nine living children. He was five when he joined his brothers in the **Jackson 5**: "**I Want You Back**", "**ABC**", "**The Love You Save**" and "**I'll Be There**" were four No. 1s in a row for **Motown**. His own "**Ben**" (1972) is about a **rat**.

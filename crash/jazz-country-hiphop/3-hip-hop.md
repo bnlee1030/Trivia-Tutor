@@ -26,6 +26,7 @@ related: Aerosmith; LL Cool J
 about: Political rap group of "Fight the Power"
 related: Chuck D; Flavor Flav
 not: Cagney|gangster film|1931
+nolink: 1989
 
 **Long Island**, **1980s**. **Chuck D**, **Flavor Flav**, **Terminator X** and **Professor Griff**. ***It Takes a Nation of Millions to Hold Us Back*** and ***Fear of a Black Planet***. "**Fight the Power**" was written for **Spike Lee's** ***Do the Right Thing*** (**1989**). The logo is a man in a rifle's **crosshairs**. The film of 1931 has **James Cagney** with a **grapefruit**.
 
