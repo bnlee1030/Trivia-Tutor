@@ -37,7 +37,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -q '.[sort]'
+      - run: pip install -q -e '.[sort]'  # -e so the program reads and writes docs/ in this checkout
       - name: Download new games from J-Archive
         run: trivia-tutor archive sync --max-games "${{ inputs.max_games || '400' }}" --minutes 35 ${{ inputs.backfill && '--backfill' || '' }}
       - name: Sort clues into topics (free)
