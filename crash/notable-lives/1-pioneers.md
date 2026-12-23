@@ -4,11 +4,11 @@ about: First woman to fly the Atlantic alone
 related: Sally Ride; Nellie Bly
 
 ## Life
-Born in **Atchison**, **Kansas**, **1897**. She worked as a nurse's aide in Toronto and a social worker in Boston. **Neta Snook** taught her to fly, and her first plane was a yellow one, the *Canary*. She married publisher **George Putnam** in 1931 after he asked six times, and kept her own name. She helped found the **Ninety-Nines**, a group of women pilots, and was its first president. She was an editor at ***Cosmopolitan***, had a line of clothes and luggage, and taught at **Purdue**, which paid for her last plane.
+This **aviatrix** was born in **Atchison**, **Kansas**, in **1897**. She worked as a nurse's aide in Toronto and a social worker in Boston. **Neta Snook** taught her to fly, and she called her first plane, a yellow one, the *Canary*. In 1931 she married the publisher **George Putnam**, who'd asked her six times, and she kept her own name. She was the first president of the **Ninety-Nines**, a group of women pilots. She also wrote for ***Cosmopolitan***, had a line of clothes and luggage, and taught at **Purdue**, which paid for her last plane.
 ## Flights
-In **1928** she was the first woman to **cross** the Atlantic by air, as a passenger in the ***Friendship***; the press called her "**Lady Lindy**". On **May 20–21, 1932**, five years to the day after Lindbergh, she flew it alone, from **Newfoundland** to a pasture near **Londonderry**, Northern Ireland, in a red **Lockheed Vega**. She got the **Distinguished Flying Cross**. In **1935** she was first to fly alone from **Hawaii** to California.
+In **1928** she became the first woman to fly **across** the Atlantic, as a passenger in the ***Friendship***. The press called her "**Lady Lindy**". On **May 20–21, 1932**, five years after Lindbergh, she made the trip **solo**, from **Newfoundland** to a pasture in Northern Ireland, in a red **Lockheed Vega**. She got the **Distinguished Flying Cross**. In **1935** she was the first person to fly alone from **Hawaii** to California.
 ## The last flight
-She set out to circle the globe at the equator in a **Lockheed Electra** with navigator **Fred Noonan**. They left **Lae**, **New Guinea**, on **July 2, 1937**, and never reached **Howland Island**. The Coast Guard ship ***Itasca*** heard her radio. She was declared dead in 1939. Some think she came down on **Nikumaroro**.
+In 1937 she set out to circle the globe near the equator, in a **Lockheed Electra**, with the navigator **Fred Noonan**. They left **Lae**, **New Guinea**, on **July 2**, and **disappeared** over the **Pacific** on the way to tiny **Howland Island**. A Coast Guard ship, the ***Itasca***, heard her radio. She was declared dead in 1939. One theory of the **disappearance** is that she came down on the island of **Nikumaroro**.
 ## Clues to expect
 - She took this First Lady for a night flight in evening dress | Eleanor Roosevelt
 - Hilary Swank played her in this 2009 film | Amelia
@@ -19,9 +19,9 @@ about: First American woman in space, 1983
 related: Amelia Earhart
 nolink: Columbia
 
-**June 18, 1983**, aboard ***Challenger***, at **32**, then the youngest American in space. Two Soviet women, **Valentina Tereshkova** and **Svetlana Savitskaya**, had gone before. She flew again in **1984**. Born in **Encino**, **Los Angeles**, **1951**; a ranked junior **tennis** player whom **Billie Jean King** urged to turn pro. At **Stanford** she took degrees in **physics** and **English**, and answered a **newspaper** ad for astronauts. She worked the shuttle's robot **arm**.
+She became the first American woman in space on **June 18, 1983**, aboard ***Challenger***. At **32** she was the youngest American to go. Two Soviet women, **Valentina Tereshkova** and **Svetlana Savitskaya**, had gone before her. She worked the shuttle's robot **arm**. Her second **flight** was in **1984**, on a **mission** with **Kathryn** **Sullivan**, the first American woman to walk in space.
 
-She sat on the boards that looked into the loss of both ***Challenger*** and ***Columbia***, the only person on both. **Sally Ride Science** gets girls into science. After she died in **2012** her family told of her 27 years with **Tam O'Shaughnessy**. She's on a **quarter**. The crowd sang along to "**Mustang Sally**".
+She was born in **Los Angeles** in **1951**, and was such a good **tennis** player that **Billie Jean King** told her to turn pro. She took degrees in **physics** and **English** at **Stanford**, and joined **NASA** after she saw a **newspaper** ad. She was the only person to serve on both panels that looked into the losses of ***Challenger*** and ***Columbia***. She started **Sally Ride Science** to get girls interested. When she died, in **2012**, her family told the public of her 27 years with **Tam O'Shaughnessy**. She's on a **quarter**, and people sang "**Mustang Sally**" at her launch.
 
 # Helen Keller
 id: helen-keller-life
@@ -29,11 +29,11 @@ about: Deaf and blind writer from Alabama
 related: Harriet Tubman; Susan B. Anthony
 
 ## Life
-Born at **Ivy Green**, **Tuscumbia**, **Alabama**, **1880**. An illness at **19 months** left her deaf and blind. **Alexander Graham Bell** sent her parents to the **Perkins** School in Boston, which sent **Anne Sullivan**, 20 and nearly blind herself, in **March 1887**. A month later, at the **pump**, Sullivan spelled "**water**" into her hand, and she understood that things have names. She learned some 30 words that day.
+She was born at **Ivy Green**, in **Tuscumbia**, **Alabama**, on **June** 27, **1880**. An illness at **19 months** took her **sight** and hearing. **Alexander Graham Bell** sent her parents to the **Perkins** School in Boston, and it sent them a **teacher**, **Anne Sullivan**, who was 20 and nearly blind herself. She came in **March 1887**. A month later, at the water **pump**, Sullivan spelled "**water**" into the **girl's** hand, and she understood that things have names.
 ## Work
-She went to **Radcliffe** and graduated with honors in **1904**, the first deaf-blind person with a **bachelor's** degree. ***The Story of My Life***, **1903**. She toured in **vaudeville**, was a **Socialist** and a suffragist, helped found the **ACLU**, and worked for the **American Foundation for the Blind**. **Mark Twain** was a friend, and called Sullivan a miracle worker. She brought the first **Akita** dog to America. **Lyndon Johnson** gave her the Medal of Freedom. Her ashes are in **Washington National Cathedral**.
+She graduated from **Radcliffe** with honors in **1904**, the first deaf-blind person with a **bachelor's** degree. Her book ***The Story of My Life*** came out in **1903**, and ***Teacher*** is about Anne Sullivan **Macy**. She was a **Socialist**, worked for votes for women, helped to found the **ACLU**, and raised money for the **American Foundation for the Blind**. She even toured in **vaudeville**. **Mark Twain** was a friend. She brought the first **Akita** dog to America. Her ashes are in **Washington National Cathedral**, beside her teacher's.
 ## Stage and screen
-**William Gibson's** ***The Miracle Worker***: **Patty Duke** and **Anne Bancroft** both won Oscars, 1962. Duke played Sullivan on TV in 1979. She's on the **Alabama** quarter, with **braille**.
+**William Gibson's** ***The Miracle Worker*** tells of the two. **Patty Duke** and **Anne Bancroft** both won Oscars for the film of 1962. Keller is on the **Alabama** quarter, with her name in **braille**.
 ## Clues to expect
 - Helen's word for water before she lost her hearing | wah-wah
 - She took over from Sullivan as companion | Polly Thomson
@@ -43,11 +43,11 @@ about: She kept her bus seat, 1955
 related: Martin Luther King, Jr.; Harriet Tubman
 
 ## The day
-**December 1, 1955**, **Montgomery**, **Alabama**: driver **James Blake** told her to give up her seat to a white man, and she wouldn't. She was fined $14. She said later that she wasn't tired in body, only tired of giving in. **Claudette Colvin**, 15, had done the same nine months before.
+On **December 1, 1955**, in **Montgomery**, **Alabama**, the bus driver **James Blake** told her to give up her seat to a white man, and she **refused**. She was **arrested** and fined $14 for **refusing**. She wrote later that she wasn't tired in body, only tired of giving in. **Claudette Colvin**, 15, had been arrested in a similar **incident** nine months before.
 ## After
-The bus **boycott** lasted **381** days, led by **Martin Luther King**, and the Supreme Court ended bus segregation in **1956**. She was a **seamstress** in a department store and secretary of the local **NAACP**. She lost her job and moved to **Detroit**, where she worked for Congressman **John Conyers**.
+Black people stayed off the buses for **381** days, in a **boycott** led by the young **Martin Luther King**, and in **1956** the Supreme Court ended segregation on them. She's called the mother of the **civil** **rights** **movement**. She was a **seamstress** in a department store and secretary of the local **NAACP**. She lost her job, moved to **Detroit**, and worked for Congressman **John Conyers**.
 ## Honors
-Born in **Tuskegee**, **1913**; died in **2005**. The first **woman** to lie in honor in the Capitol **Rotunda**, and she has a full statue there. The bus is in the **Henry Ford** Museum. Medal of Freedom, 1996. She sued **OutKast** over a song. **Angela Bassett** played her.
+She was born in **Tuskegee** in **1913** and died in **2005**. She was the first **woman** to lie in honor in the Capitol **Rotunda**. The bus is in the **Henry Ford** Museum. **Clinton** gave her the Medal of Freedom in 1996. She sued **OutKast** over a song that used her name. **Angela Bassett** played her.
 ## Clues to expect
 - Photographer of the same last name, director of Shaft | Gordon Parks
 
@@ -57,11 +57,11 @@ about: Suffragist arrested for voting
 related: Elizabeth Cady Stanton; Harriet Tubman
 
 ## Life
-A **Quaker**, born in **Adams**, **Massachusetts**, **1820**; home in **Rochester**, **New York**. She taught school for a quarter of a man's pay. B is for **Brownell**. She worked for **temperance** and against slavery before the vote. **Amelia Bloomer** introduced her to **Elizabeth Cady Stanton** in **1851**. She never married.
+She was a **Quaker**, born in **Adams**, **Massachusetts**, in **1820**, and lived in **Rochester**, **New York**. The B is for **Brownell**. She taught school for a quarter of what men were paid. She worked for **temperance** and against slavery before she took up **women's** **rights**. **Amelia Bloomer** introduced her to **Elizabeth Cady Stanton** in **1851**, and they were partners for 50 years. She never married.
 ## The vote
-She cast a ballot for **Grant** in **1872**, was arrested and fined **$100**, and never paid. She edited ***The Revolution***. She led the **National American Woman Suffrage Association** until 1900. She died in **1906**, 14 years before the **19th Amendment**, which is called by her name.
+In the **election** of **1872** she voted for **Grant**, and was arrested. She was fined **$100**, and never paid it. She put out a paper, ***The Revolution***, which asked for **equal** pay, and led the **National American Woman Suffrage Association** until 1900. She died in **1906**, 14 years before the **19th Amendment** gave **women** the vote. It's called by her name.
 ## Honors
-The **dollar** coin, **1979**. The marble Portrait Monument in the **Capitol** shows her with **Stanton** and **Lucretia Mott**. Voters leave stickers at her grave in **Mount Hope** Cemetery.
+She was put on a **dollar** coin in **1979**. A marble statue in the **Capitol** shows her with **Stanton** and **Lucretia Mott**. Voters leave their stickers on her grave in **Mount Hope** Cemetery.
 ## Clues to expect
 - Opera on her by Virgil Thomson, words by Gertrude Stein | The Mother of Us All
 
@@ -69,7 +69,9 @@ The **dollar** coin, **1979**. The marble Portrait Monument in the **Capitol** s
 about: Organizer of the Seneca Falls convention
 related: Susan B. Anthony; Amelia Bloomer
 
-**1815–1902**. At **Seneca Falls**, **New York**, **July 1848**, with **Lucretia Mott**, she read the **Declaration of Sentiments**, modeled on Jefferson's, and asked for the **vote**. She had "**obey**" left out of her wedding vows, 1840, and went to London for an antislavery meeting on her honeymoon. **Seven** children. ***The Woman's Bible***. In **1866** she ran for **Congress** and got 24 votes.
+This leader of the **women's** movement lived from **1815** to **1902**. She was a **judge's** daughter. When she **married** **Henry** **Brewster** Stanton in 1840, she **insisted** that the word "**obey**" be left out of the vows. They spent their honeymoon in London, at an antislavery meeting that wouldn't seat women, and there she met **Lucretia Mott**. In **July 1848** the two held the first women's rights convention, at **Seneca Falls**, **New York**. She read its **Declaration of Sentiments**, modeled on **Jefferson's**, and asked for the **vote**.
+
+She had **seven** children, so **Susan B. Anthony** did the traveling while she wrote the speeches. In **1866** she ran for **Congress** and got 24 votes. ***The Woman's Bible*** shocked even her friends.
 
 # Harriet Tubman
 id: harriet-tubman-life
@@ -77,19 +79,21 @@ about: Conductor of the Underground Railroad
 related: Susan B. Anthony; Clara Barton
 
 ## Life
-Born **Araminta Ross**, about **1822**, on Maryland's **Eastern Shore**, **Dorchester County**. A two-pound **weight** thrown by an overseer hit her head, and she had sleeping spells ever after. She escaped to **Philadelphia** in **1849**. She made about **13** trips back and led out some 70 people, her parents among them. She never lost a passenger. She was called "**Moses**". Some songs had hidden meanings.
+She was born a **slave**, with the name **Araminta Ross**, on Maryland's **Eastern Shore** about **1822**. A heavy **weight** thrown by an overseer hit her head, and she had sudden sleeping spells ever after. She escaped to **Philadelphia** in **1849**. Then the **abolitionist** went back about **13** times and led some 70 **slaves** to **freedom** on the **Underground Railroad**, her parents among them. She said that she never lost a passenger. She was called "**Moses**".
 ## The war
-She was a **spy**, scout, cook and nurse for the Union in **South Carolina**. The **Combahee River** raid, **June 1863**, freed over 700 people. She fought years for a pension. **John Brown** called her "General".
+In the **Civil** War she was a **spy**, scout, cook and nurse for the Union in **South Carolina**. Her raid up the **Combahee River** in **June 1863** freed over 700 people. She had to fight for years to get a pension. **John Brown** called her "General".
 ## After
-**Auburn**, **New York**, on land from **William Seward**; she's buried there. She spoke for women's votes. Died **1913**. First Black woman on a US **stamp**, 1978. She was picked in **2016** to take **Andrew Jackson's** place on the **$20** bill. **Cynthia Erivo** played her, **2019**.
+She settled in **Auburn**, **New York**, on land bought from **William Seward**, and spoke for women's votes. She died in **1913**. In 1978 she was the first Black woman **honored** on a US **postage** **stamp**. In **2016** she was picked to replace **Andrew Jackson** on the **$20** bill. **Cynthia Erivo** played her in **2019**.
 ## Clues to expect
-- Maryland's Underground Railroad stationmaster in Delaware, a Quaker | Thomas Garrett
+- Quaker stationmaster of the Underground Railroad in Delaware who helped her | Thomas Garrett
 
 # Carrie Nation
 about: Hatchet-swinging foe of saloons
 related: Susan B. Anthony; Emily Post
 
-Born in **Kentucky**, **1846**; her first husband drank himself to death. In **Kansas**, where bars were already against the law, she began in **Kiowa**, **1900**, with **rocks**, then took up a **hatchet** in **Wichita**, at the Carey Hotel, where she smashed a nude painting, too. She stood nearly **six feet** tall and dressed in black. Arrested some **30** times, she paid her fines by selling little **hatchet pins** and lecturing. She called her raids "**hatchetations**". Her second husband, **David**, a preacher, divorced her. She disliked tobacco and **corsets** as well. The saying in bars was "All Nations welcome but Carrie". She lived in **Medicine Lodge** and died in 1911. **Prohibition** came nine years later.
+This foe of **liquor** is remembered for **wielding** a **hatchet**. She was born in **Kentucky** in **1846**, and her first husband drank himself to death. Saloons were already against the law in **Kansas**, but no one closed them, so in **1900** she began her **crusade** by throwing **rocks** at the bars in **Kiowa**. She took up the hatchet in **Wichita**. The saloon **smasher** stood nearly **six feet** tall and dressed in black. She was arrested some **30** times, and paid her fines with lectures and by selling little **hatchet pins**. She called her raids "**hatchetations**".
+
+Her second husband, **David**, a preacher, divorced her. The **temperance** worker also hated tobacco and **corsets**. Bars put up signs that welcomed all nations but Carrie. She lived in **Medicine Lodge**, and later in **Arkansas**, in a house called Hatchet Hall. She died in 1911, nine years before **Prohibition**.
 
 # Clara Barton
 id: clara-barton-life
@@ -98,11 +102,11 @@ related: The Red Cross; Florence Nightingale
 nolink: Oxford
 
 ## Life
-Born on **Christmas** Day, **1821**, **Oxford**, **Massachusetts**. Shy, she became a teacher and opened a free school in **Bordentown**, **New Jersey**, then quit when a man was put over her. She was a clerk in the **Patent Office** in Washington, one of the first women with a federal post at equal pay.
+She was born **Clarissa** Barton on **Christmas** Day, **1821**, in **Oxford**, **Massachusetts**. Though she was shy, she became a teacher, and opened a free school in **Bordentown**, **New Jersey**. She quit when a man was put over her. She was a clerk in the **Patent Office** in Washington, one of the first women with a government job at equal pay.
 ## The war
-She brought supplies to the front herself; at **Antietam** a bullet went through her sleeve. "**Angel of the Battlefield**". Afterward she ran an office that traced more than 20,000 **missing** soldiers, and marked the graves at **Andersonville**.
+In the **Civil** War the self-taught **nurse** brought supplies to the **army** at the front and cared for the **wounded**. At **Antietam** a bullet went through her sleeve. She was called the "**Angel of the Battlefield**". Afterward she ran an office that traced more than 20,000 **missing** soldiers, and marked the graves at **Andersonville**.
 ## The Red Cross
-She met it in **Geneva** and saw it at work in the **Franco-Prussian** War. She founded the American one in **1881** and led it until **1904**. The **Johnstown Flood**, **1889**; the **Galveston** hurricane, 1900; Cuba, at 76. Her house at **Glen Echo**, **Maryland**, is a historic site. A stop on the **New Jersey Turnpike** has her name.
+She learned of it in **Geneva** and saw it at work in the **Franco-Prussian** War. She founded the American branch in **1881** and led it until **1904**. It helped in **peace** as well as war, after the **Johnstown Flood** of **1889** and the **Galveston** hurricane of 1900. She went to Cuba herself at 76. Her house at **Glen Echo**, **Maryland**, is a historic site. A stop on the **New Jersey Turnpike** has her name.
 ## Clues to expect
 - She got the US to sign this treaty in 1882 | the Geneva Convention
 
@@ -112,11 +116,11 @@ about: The Lady with the Lamp
 related: Clara Barton; Marie Curie
 
 ## Life
-Born in **Florence**, **Italy**, **1820**, to rich English parents who hated the idea of her nursing. Her sister was born in Naples and named **Parthenope**. She trained at **Kaiserswerth**, Germany.
+This English **nurse** was named for her city of **birth**, in **Italy**, where she was born on May 12, **1820**. Her sister was born in Naples and named **Parthenope**, its old Greek name. Their rich parents hated the idea of her nursing. She trained at **Kaiserswerth**, Germany.
 ## The Crimea
-In **1854** she took **38** nurses to the hospital at **Scutari**, across from **Constantinople**. More men were dying of **disease** than of wounds; with clean **drains** and air, the death rate fell. She walked the wards at night with a **lamp**. **Longfellow** made her a poem, "**Santa Filomena**". **Mary Seacole**, from **Jamaica**, set up her own place at the front.
+In **1854**, during the **Crimean** War, she took **38** nurses to the army hospital at **Scutari**, across from **Constantinople**. More **soldiers** were dying of **disease** than of wounds. With clean **drains** and fresh air, the death rate fell. She walked the wards at night with a **lamp**, and **Longfellow** wrote a poem about her, "**Santa Filomena**". **Mary Seacole**, from **Jamaica**, set up her own place at the front.
 ## After
-***Notes on Nursing***, **1859**. The school at **St. Thomas' Hospital**, London, 1860, made nursing a profession. She was a pioneer of **statistics**, and drew a "rose" or polar-area **diagram**. She spent much of her last 50 years in bed. First woman to get the **Order of Merit**, **1907**. She kept a pet **owl**, Athena. Died **1910**, at 90.
+She wrote ***Notes on Nursing***, **1859**. Her school at **St. Thomas' Hospital**, in London, opened in 1860 and made nursing a real profession. She was a pioneer of **statistics**, and drew a famous round **diagram** of the deaths. She spent much of her last 50 years in bed. In **1907** she was the first woman to get the **Order of Merit**. She kept a pet **owl**, Athena. She died in **1910**, at 90.
 ## Clues to expect
 - Nurses once took a pledge in her name, like doctors' to him | Hippocrates
 - International Nurses Day, her birthday | May 12
@@ -125,24 +129,30 @@ In **1854** she took **38** nurses to the hospital at **Scutari**, across from *
 about: First woman to swim the English Channel
 related: the English Channel
 
-**August 6, 1926**, at 20, from **Cap Gris-Nez** to **Kingsdown**, in 14½ hours, nearly **two hours** faster than any man had. She was covered in **grease** and wore goggles sealed with wax. A New Yorker, daughter of a **butcher**. Two million people cheered her ticker-tape parade. She'd won a gold in the relay at the **1924** Olympics. She lost her **hearing**, and taught deaf children to swim. ***Young Woman and the Sea***, 2024, **Daisy Ridley**.
+She was the first woman to **swim** the **English Channel**. On **August 6, 1926**, at 20, the New Yorker **swam** **across** from **Cap Gris-Nez**, in France, in 14½ hours, and **broke** the **men's** **record** by nearly **two hours**. She was covered in **grease** against the cold. She'd been a **medalist** at the **1924** Olympics, with a gold in the relay. Two million people cheered her ticker-tape parade. She was a **butcher's** daughter. She lost most of her **hearing**, and taught deaf children to swim. **Daisy Ridley** played her in ***Young Woman and the Sea***, 2024.
 
 # the English Channel
 id: english-channel-lives
 about: Water between England and France
 related: Gertrude Ederle
 
-The French call it **La Manche**, "the **sleeve**". **21 miles** at the narrowest, the Strait of **Dover**. **Matthew Webb** swam it first, **1875**. **Louis Blériot** flew over it, **July 25, 1909**, in 37 minutes, and **Harriet Quimby** was the first woman to, 1912. **Blanchard** and **Jeffries** crossed by **balloon**, 1785. The ***Gossamer Albatross*** was pedaled over, **1979**. The **tunnel**, or "**Chunnel**", opened in **1994**, from **Folkestone** to **Calais**. The Spanish **Armada** was beaten there, **1588**. William the Conqueror and the **D-Day** ships crossed it the other two ways. **Jersey**, **Guernsey** and **Sark** are its islands. The **Isle of Wight** is in it. It was dry land in the ice age.
+This **body** of water lies between **England** and **France**. The French call it **La Manche**, "the **sleeve**". At its narrowest, the Strait of **Dover**, it's **21 miles** **across**. **Le** **Havre**, **Calais** and **Cherbourg** are French ports on it. The **Isle of Wight** is in it, and so are the Channel Islands, **Jersey**, **Guernsey** and **Sark**. It was dry land in the ice age.
+
+**Matthew Webb** was the first to **swim** it, in **1875**, and **Gertrude Ederle** the first woman, in 1926. **Blanchard** and **Jeffries** crossed it by **balloon** in 1785. **Louis** **Blériot** was the first to fly a **plane** over it, on **July 25, 1909**, in 37 minutes, and **Harriet Quimby** was the first woman, in 1912. In **1979** a man pedaled the ***Gossamer Albatross*** over the **waterway**. The **tunnel** under it, the "**Chunnel**", opened in **1994**, from **Folkestone** to near **Calais**. The Spanish **Armada** was fought there in **1588**. William the Conqueror crossed it one way in 1066, and the **D-Day** ships the other in 1944.
 
 # Betsy Ross
 about: Philadelphia seamstress of the first flag, by legend
 related: Molly Brown
 
-Born **Elizabeth Griscom**, a **Quaker**, **1752**; she was put out of the meeting for marrying **John**, an Anglican and an **upholsterer**. The story says **George Washington**, **Robert Morris** and **George Ross** came to her shop on **Arch Street** in **1776**, and she showed them a **five**-pointed star could be cut with one **snip**. Her grandson **William Canby** first told it in **1870**. She did make flags for **Pennsylvania's** navy. More likely **Francis Hopkinson**, a signer, designed the Stars and Stripes. **Thirteen** stars in a circle. She wed three times and had seven daughters. A **bridge** over the **Delaware** has her name.
+This Philadelphia **seamstress** and **flagmaker** is said to have sewn the first Stars and Stripes. The story goes that **George Washington**, **Robert Morris** and **George Ross** came to her shop on **Arch Street** in **1776**, and that she showed them how to cut a **five**-pointed star with one **snip**. Her grandson, **William Canby**, first told it in **1870**, and there's no proof. **She's** known to have been paid for **making** flags for **Pennsylvania's** navy. **Francis Hopkinson**, a signer of the Declaration, more likely designed the flag.
+
+She was born **Elizabeth Griscom**, a **Quaker**, on **January** 1, **1752**. The Quakers put her out for marrying **John** Ross, an Anglican. He was an **upholsterer**, and she kept up the **business** after her **husband** died in the war. She married three times, had seven daughters, and **lived** to 84. A **bridge** over the **Delaware** has her name.
 
 # Molly Brown
 about: The unsinkable Titanic survivor
 related: Betsy Ross
 nolink: Hannibal
 
-**Margaret Tobin**, born in **Hannibal**, **Missouri**, **1867**. Husband **J.J.** struck gold at the **Little Jonny** mine, **Leadville**, **Colorado**. Denver society's "Sacred 36" snubbed her. In **Lifeboat 6** she rowed and wanted to turn back for others. No one called her **Molly** in life; it came from the **Meredith Willson** musical, **1960**, with **Tammy Grimes**; **Debbie Reynolds** in the film. **Kathy Bates** played her in 1997. **Gemini 3** had the name, given by **Gus Grissom**, whose first capsule sank. She ran for the Senate.
+She **survived** the ***Titanic***, and was called "**unsinkable**" for it. In **Lifeboat 6** the **heroine** helped to row, and wanted to go back for others. Asked how she'd lived through it, she's said to have **replied** that it was the usual Brown luck. She was born **Margaret Tobin** in **Hannibal**, **Missouri**, in **1867**. Her husband, **J.J.**, struck gold at **Leadville**, **Colorado**, and the rich of Denver snubbed her. Her **Victorian** house there is a museum.
+
+No one called her Molly in her lifetime; that came from **Meredith Willson's** musical of **1960**. **Debbie Reynolds** starred in the film, and **Kathy Bates** played her in ***Titanic***. **Gus Grissom** gave the name to **Gemini 3**, since his first capsule had sunk.
