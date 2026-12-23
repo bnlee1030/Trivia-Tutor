@@ -2,274 +2,282 @@
 about: How plants make food from light
 related: chlorophyll; carbon dioxide; Oxygen
 
-Greek for "**putting together with light**". **Sunlight**, **water** and **carbon dioxide** become **glucose**, a sugar, and **oxygen**. In the **chloroplasts**, which have **chlorophyll**. The **light** reactions, then the dark, or **Calvin**, cycle: **Melvin Calvin**, Nobel 1961. **Jan Ingenhousz**, 1779, saw that it needs light; **Joseph Priestley**, that a plant freshens air. **Algae** and **cyanobacteria** do half or more of the world's. Plants are **autotrophs**. **Respiration** is the reverse.
+It's the **process** by which **green plants** use the **energy** of sunlight to make food. They take in **carbon dioxide** and **water** and turn them into a sugar, **glucose**, and give off **oxygen**. The name is Greek for "**putting together with light**". It takes place in parts of the cell called **chloroplasts**, which hold the green pigment **chlorophyll**. **Algae** and some **bacteria** do it, too, and those in the oceans make about half the world's oxygen.
+
+**Jan Ingenhousz** showed in 1779 that it needs light. **Melvin Calvin** won the **1961** **Nobel** Prize for working out the steps that turn carbon dioxide into sugar, now called the **Calvin cycle**. The reverse process, by which living things burn sugar for energy, is **respiration**.
 
 # chlorophyll
 about: Green pigment of plants
 related: Photosynthesis; Deciduous
 
-Greek for "**green leaf**". It takes in **red** and **blue** light, and throws back green. Built round **magnesium**, as **hemoglobin** is round iron. In fall it breaks down, and yellow **carotenoids** show; reds are **anthocyanins**. **Fungi** have none. **Clorets** and **toothpaste** touted it in the 1950s. Without light, a plant turns pale: **etiolated**, as with white **asparagus**.
+It's the **green** pigment in **leaves** and **algae** that **absorbs** light for **photosynthesis**. It takes in red and blue light and reflects green. The name is Greek for "**green leaf**". At the center of its molecule is **magnesium**, as iron is in hemoglobin. In autumn it breaks down, and the yellow and orange colors already in the leaf show through. **Fungi** **lack** it, so they can't make their own food. In the 1950s it was put in **toothpaste** and gum to freshen breath.
 
 # Xylem
 about: Tissue that carries water up
 related: phloem
 
-Greek for "**wood**", as in **xylophone**. From the **roots**. Dead cells. The old rings are **heartwood**, the new **sapwood**. Water is pulled up as leaves lose it: **transpiration**.
+It's the **woody** tissue in **vascular** plants that carries **water** and minerals up from the **roots**. The name is from the Greek for "**wood**", like the **xylophone**. In a tree trunk it forms the newer **sapwood** and the old, dead **heartwood**. Its partner, **phloem**, carries food.
 
 # phloem
 about: Tissue that carries food
 related: Xylem
 
-**Sugars** made in the leaves go down. The inner **bark**; cutting a ring of it, **girdling**, kills a tree. **Aphids** tap it. Pronounced "flow-em".
+It's the tissue in vascular plants that carries **food**, the sugars made in the leaves, to the rest of the **plant**. In a tree it's in the inner **bark**, so cutting away a ring of bark kills the tree. It's said "**flow-em**". **Xylem** carries the water.
 
 # the stamen
 about: Male part of a flower
 related: the anther; the pistil; pollen
 
-A stalk, the **filament**, with the **anther** on top. All together, the **androecium**. **Saffron** is the **stigma**, not this.
+It's the **male reproductive organ** of a **flower**. It has a thin stalk, the **filament**, with the **anther** on top, which makes the **pollen**. The female part is the **pistil**. A flower with both is called **perfect**.
 
 # the anther
 about: Pollen-bearing tip of the stamen
 related: the stamen; pollen
 
-Greek for "**flowery**". Florists snip a **lily's**, which stain. Bees shake some by **buzzing**.
+It's the tip of the **stamen**, the male part of a **flower**, and it **contains** the **pollen**. It usually has four **pollen sacs**, which split open when it's ripe. The stalk that holds it up is the **filament**. Florists often snip these off **lilies** because the pollen stains.
 
 # pollen
 about: Powder that fertilizes plants
 related: the stamen; the pistil
 
-Carried by **bees**, wind, birds and bats. Male. **Ragweed's** gives **hay fever**; **goldenrod** gets blamed. Bees pack it in leg **baskets**. Study: **palynology**. **Pine** is a yellow dust. **Michael** writes on food, spelled with **a**.
+It's the fine powder, usually yellow, made by the **anther** of a **flower**, and it carries the plant's male cells. **Wind**, **insects** such as bees, birds and bats move it from one flower to another. Bees carry it home in "**baskets**" on their legs. Airborne **grains** from trees, grass and **ragweed** cause **hay fever**. **Goldenrod**, which blooms at the same time as ragweed, gets the blame unfairly.
 
 # the pistil
 about: Female part of a flower
 related: the stamen
 
-**Stigma**, sticky, on top; **style**; **ovary** at the base, which becomes the **fruit**. Also the **carpel**. Latin for "**pestle**". A **gun** sounds the same.
+It's the **female reproductive organ** of a flower. The sticky top, which catches pollen, is the **stigma**. The stalk is the **style**, and the **ovary** at the bottom **contains** the ovules that become **seeds**; the ovary itself grows into the fruit. The name is from the Latin for "**pestle**", for its shape. Clues like to play on "**pistol**". The male part is the **stamen**.
 
 # An annual
 about: Plant that lives one year
 related: a perennial; a biennial
 
-**Marigolds**, **petunias**, zinnias, corn, beans. Seed to seed in one season. A school **yearbook** too.
+It's a plant that **completes** its whole life **cycle**, from seed to seed, in a **single growing season**. **Marigolds**, **petunias**, corn and beans are examples, and you have to plant them again every year. A plant that comes back is a **perennial**. The word is also used for a book that comes out once a **year**.
 
 # a perennial
 about: Plant that comes back each year
 related: An annual; a biennial
 
-Latin for "through the **years**": three or more. **Peonies**, **hostas**, **daylilies**, asparagus, rhubarb. A candidate who runs again and again.
+It's a plant that **lives** for **more than two years**. **Peonies**, **daylilies** and **asparagus** come back each spring, and trees belong here, too. The name is from the Latin for "through the **years**". An **annual** lives one year and a **biennial** two. A person who keeps running for office and losing is this kind of candidate.
 
 # a biennial
 about: Plant that lives two years
 related: An annual; a perennial
 
-Leaves the first year, flowers the second. **Carrots**, **parsley**, **foxglove**, **hollyhocks**, cabbage. The **Venice** or **Whitney** art show. **Biannual** is twice a year.
+It's a plant that takes **two years** to complete its life. It grows leaves in the first year, then flowers, makes seeds and dies in the second. **Carrots**, **parsley**, **foxglove** and **hollyhocks** are examples. The word also means something held every two years, such as the art shows at **Venice** and the **Whitney**. Don't confuse it with **biannual**, twice a year.
 
 # Deciduous
 about: Trees that drop their leaves
 related: maple; Hickory; chlorophyll
 
-Latin for "**fall off**". Oak, maple, **birch**. **Evergreen** is the other; the **larch** and **bald cypress** are conifers that do. **Baby** teeth and **antlers** are too.
+It describes trees that **lose** their leaves **each** fall, such as **oaks** and **maples**. The word is from the Latin for "**fall off**". The opposite is **evergreen**. The **larch** is unusual, as it belongs to the **pine** family but **sheds** its needles each year. The word is also used for a child's first set of **teeth**, or baby teeth.
 
 # Fungi
 about: Mushrooms, molds and yeasts
 related: Lichen
 
-No **chlorophyll**; cell walls of **chitin**, like insects'. Nearer to animals than plants. **Mycology**. Threads are **hyphae**; the mass is **mycelium**. **Spores**. **Yeast** makes bread and beer. **Penicillin**. **Ringworm** and **athlete's foot**. **Truffles**. **Death cap**. **Dutch elm** disease, chestnut **blight**. The biggest living thing is a **honey** one, 3½ square miles, **Oregon**. **Ergot**, and LSD. ***The Last of Us***.
+**Mushrooms**, **molds**, **yeasts**, **rusts** and **smuts** belong to this **kingdom** of **organisms**. They **lack** chlorophyll, so they can't make their own food; instead they live on dead or living things, and help **decompose** them. They spread by **spores**. A mushroom is just the fruit of a mass of threads called the **mycelium**. Their study is **mycology**.
+
+They give us **bread**, beer, **penicillin** and **truffles**. They also **cause** **athlete's foot**, **ringworm**, and the diseases that killed most American **chestnuts** and **elms**. A giant honey one in **Oregon** covers over three square miles and may be the largest living thing on Earth. In ***The Last of Us*** one turns people into monsters.
 
 # Lichen
 about: Fungus and alga living as one
 related: Fungi
 
-**Symbiosis**. The fungus gives shelter, the **alga** food. Grows on bare **rock**, very slowly. **Reindeer** "moss" is one. **Litmus** dye comes from it. Dies in dirty **air**. "**Liken**".
+It's a **fungus** and an **alga** living together as a **single** **organism**. This is **symbiosis**: the alga makes food, and the fungus gives it shelter and water. It grows very slowly on **rocks**, **trees** and old stones, even in the Arctic, where **reindeer** eat a kind called reindeer **moss**. It dies where the **air** is dirty, so it's used to measure pollution. **Litmus** comes from it. It's said the same as "**liken**".
 
 # The redwood
 about: Tallest tree
 related: the giant sequoia; the bristlecone pine
 
-***Sequoia sempervirens***, for the Cherokee **Sequoyah**. **Hyperion**, 380 feet, found 2006. Coast of northern **California** and a bit of **Oregon**, watered by **fog**. **Muir Woods**. 2,000 years. Thick bark resists **fire**. **Endor's** forest in ***Return of the Jedi***. **Julia Butterfly Hill** lived in **Luna** 738 days. **Woody Guthrie's** forest.
+The **coast** redwood of northern **California** and southern Oregon is the **tallest** kind of **tree** in the world. One named **Hyperion** is about 380 feet. It's rarely found more than 50 miles **inland**, as it needs the ocean's **fog**. Its thick, reddish bark resists **fire**, and it can live 2,000 years. The scientific name is ***Sequoia sempervirens***. You can see them at **Muir Woods**, near San Francisco. The forest moon of **Endor** in ***Return of the Jedi*** was filmed among them.
 
 # the giant sequoia
 about: Most massive tree
 related: The redwood
 
-**General Sherman**, **Sequoia** National Park, 275 feet, 2,000 years or more. The **Sierra Nevada**. **General Grant** is the nation's Christmas tree. Cones need **fire** to open.
+It's the most **massive** kind of tree in the world, though the coast redwood is taller. It grows only on the western slopes of California's **Sierra Nevada**. The **General Sherman**, in **Sequoia** National Park, is the largest by volume. It can live 3,000 years. The cones need the heat of a **fire** to open and drop their seeds. It's thought to be named for **Sequoyah**, who made the **Cherokee** alphabet.
 
 # the bristlecone pine
 about: Oldest tree
 related: the giant sequoia
 
-**Methuselah**, **White Mountains**, **California**, over 4,800 years; its place is secret. **Prometheus**, **Nevada**, was cut in 1964 and found to be older. **Great Basin** National Park.
+It's one of the **oldest** living things in the world. **Methuselah**, in the **White Mountains** of **California**, is over **4,800** years old, and its exact place is kept secret. Another, **Prometheus**, was cut down in Nevada in **1964** and found to be even older. It grows slowly in cold, dry, windy places high in the mountains.
 
 # The baobab
 about: Fat African tree that stores water
 related: The banyan
 
-Called "**upside-down**", its branches like roots. Trunk 30 feet through, up to 30,000 gallons. **Madagascar's** Avenue. In ***The Little Prince*** they threaten his planet. **Rafiki's** home. "**Monkey bread**".
+This tree of **Africa** has a very thick **trunk** that stores thousands of gallons of **water**. Its short branches look like roots, so it's called the **upside-down tree**. Most of its kinds live on **Madagascar**. In ***The Little Prince***, the prince has to pull up its seedlings before they split his tiny planet. **Rafiki** lives in one in ***The Lion King***. The fruit is called **monkey bread**.
 
 # Balsa
 about: Lightest wood
 related: Hickory
 
-Spanish for "**raft**". **Ecuador**. **Thor Heyerdahl's** ***Kon-Tiki***, **1947**, Peru to **Polynesia**, nine logs. **Model** airplanes. Technically a **hardwood**. **Mosquito** warplanes; wind turbines.
+It's the **lightest** wood in **commercial** use, but technically it's a hardwood. The name is Spanish for "**raft**". The fast-growing tree comes from tropical America, and **Ecuador** supplies most of it. In **1947** **Thor Heyerdahl** sailed the raft ***Kon-Tiki***, made of its logs, from Peru to Polynesia. It's used for **model airplanes**, and also for the blades of wind turbines.
 
 # Hickory
 about: Hard wood of bats, smoke and Old Jackson
 related: maple; Balsa
 
-The **pecan** is one, and kin to the **walnut**. **Andrew Jackson**, "**Old**". Smokes **bacon** and ribs. Axe handles, old **golf** clubs and **skis**. "**Dickory Dock**", the mouse. **Farms** sells sausage and cheese.
+It's a strong, **tough** wood used for ax handles and once for golf clubs, skis and baseball bats. **Andrew Jackson's** soldiers called him "**Old Hickory**" because he was as tough as the tree. The **pecan** is one kind, and the **shagbark** is another. The wood is burned to give bacon and ham a **smoky** flavor. In the nursery rhyme "Hickory Dickory **Dock**", a mouse runs up the clock.
 
 # maple
 about: Tree of syrup and Canada's flag
 related: Deciduous; Hickory
 
-**Forty** gallons of sap make one of **syrup**. **Vermont** leads the US; **Quebec** makes 70 percent, and keeps a reserve, robbed in **2012**. The **leaf** on **Canada's** flag, **1965**, with 11 points. **Toronto's** hockey team. Winged seeds, "**helicopters**", are **samaras**. **Barry Bonds's** bats; bowling lanes; violins. **Japanese**. State tree of **New York**, Vermont, Wisconsin and West Virginia. **Scott Joplin's** "Rag".
+The **sap** of the **sugar** maple, ***Acer saccharum***, is boiled down into **syrup**; it takes about 40 gallons of sap to make one. **Quebec** makes most of the world's supply, and **Vermont** the most in the US. A red **leaf** has been on **Canada's** flag since **1965**, and **Toronto's** hockey team is the Maple Leafs. The winged seeds spin down like **helicopters**. The hard wood is used for **bowling** lanes and baseball bats, and **bird's-eye** is a kind with small swirls. **Red** and **Japanese** are other **species**. **Scott Joplin** wrote the "**Maple Leaf Rag**".
 
 # Willow
 about: Weeping tree that gave us aspirin
 related: Aspirin
 
-***Salix***, so **salicylic** acid. By **water**. **Weeping**, from China: ***babylonica***. **Cricket** bats. **Baskets**. A blue **china** pattern with two lovers. **Pussy** kind. **Desdemona's** song. ***The Wind in the Willows***: **Mole**, **Rat**, **Toad**. **Whomping**, at Hogwarts. **Ron Howard's** 1988 film. **Buffy's** friend. **The Bidens'** cat. **Run**, Michigan's bomber plant.
+This tree grows near **water**. The **weeping** kind, ***Salix babylonica***, has long **drooping** branches. The bark was an old remedy for pain and gave us the chemical behind **aspirin**; its name, ***Salix***, is in "salicylic acid". The wood makes **cricket bats**, and the thin branches make **baskets**. The **pussy** one has soft gray buds.
+
+**Desdemona** sings about it before she dies in ***Othello***. **Kenneth Grahame** wrote ***The Wind in the Willows***, about **Mole**, **Rat** and **Toad**. The **Whomping** one at **Hogwarts** hits back. A blue-and-white **china** pattern shows one with two lovers, and it's the name of **Buffy's** best friend.
 
 # The banyan
 about: Fig with roots that become trunks
 related: The baobab
 
-**India's** national tree. Aerial **roots** drop from the branches. One in **Kolkata** covers over four acres. Named for **merchants** who sat under it. **Lahaina's**, 1873, lived through the 2023 fire. **Buddha's** **bodhi** is a kin.
+It's a kind of **fig** tree and the national tree of **India**. It sends down **roots** from its branches, and they become new **trunks**, so a **single** tree can look like a small forest. One near **Kolkata** covers several acres. It's named for the **merchants** who did business in its shade. The one in **Lahaina**, on **Maui**, planted in 1873, survived the fire of 2023.
 
 # Cedar
 about: Fragrant wood of chests and Lebanon
 related: Lebanon
 
-**Solomon's** Temple. On **Lebanon's** flag. Keeps **moths** off. **Pencils**. The **red** one is a juniper. Totem poles. **Rapids**, Iowa; **Point**, Ohio. **Gilgamesh** cut a forest. ***Snow Falling on Cedars***.
+**King Solomon** built his **Temple** with this fragrant wood from **Lebanon**, and the tree is on that country's **flag**. It repels **moths**, so it's used for chests and **closets**. It sharpens easily, and the **incense** kind is used for **pencils**. The four true **species** are **conifers** of the Mediterranean and the Himalayas, one of them the **deodar**. The eastern **red** kind is really a **juniper**. **Cedar Rapids** is in Iowa, and **Cedar Point** is an amusement park in Ohio.
 
 # Lebanon
 id: lebanon-cedar
 about: Its flag has a cedar
 related: Cedar
 
-Between **red** stripes. The **Phoenicians** built ships and **Egypt** tombs of it. Few are left: the **Cedars of God**. **Beirut**.
+This **Mideast** country has a green **cedar** tree on its **flag**, between two red stripes. In **ancient** times the **Phoenicians** built ships from its forests, and **Solomon** used the wood for his Temple. Only small groves are left, the best known being the **Cedars of God**. The capital is **Beirut**.
 
 # Bamboo
 about: Giant fast-growing grass
 related: Eucalyptus
 
-Up to three **feet** a day. Fastest-growing plant. **Pandas** eat 25 to 80 pounds daily. **Scaffolds** in **Hong Kong**. A kind may flower but once in 60 or **120** years, then die, all at once. **Edison's** filament. Shoots; flutes; **fishing** poles; fabric. The **Curtain** round China. It steams dumplings.
+It's a giant **grass** with a **tall**, **woody**, **hollow** stem, and it includes the fastest-growing plants in the world; some kinds can grow up to three **feet** a day. It's nearly the only **food** of the giant **panda**. It's used for flooring, **fishing poles**, flutes and window shades, and for **scaffolds** in **Hong Kong**. The shoots are eaten in **Chinese** cooking. Some kinds flower only once in many decades, all at the same time, and then die. **Edison** used it in light bulbs. The "**Bamboo Curtain**" was the Cold War border around Communist China.
 
 # Eucalyptus
 id: eucalyptus-tree
 about: Australian gum tree
 related: Bamboo
 
-About 700 kinds, called **gum**. **Koalas** eat little else. **Oil**, for cough drops, that makes the **Blue Mountains** blue, and burns. Greek for "**well covered**". The **mountain ash** is the tallest flowering plant, 330 feet. The **jarrah**. A **billabong's** **coolibah**, in "**Waltzing Matilda**". Planted in **California**. **Didgeridoos**, by termites.
+**Koalas** live on the **leaves** of these **Australian** trees, which people there call **gum trees**. There are about 700 kinds, among them the stringybark and the **mountain ash**, the tallest **flowering** plant in the world. The oil is used in medicines and **cough drops**, and its haze gives the **Blue Mountains**, near **Sydney**, their color. The leaves and bark burn easily. A red **resin** called **kino** also comes from them. The **coolibah** tree in "**Waltzing Matilda**" is one. They were planted all over **California**.
 
 # The ginkgo
 about: Living fossil with fan leaves
 related: the bristlecone pine
 
-***biloba***, "two lobed". **China**. The **maidenhair**. 200 million years, alone of its kind. Six lived through **Hiroshima**. Females **stink**. Sold for **memory**. Gold in the fall, all at once.
+It's also called the **maidenhair** **tree**, for its **fan-shaped** leaves. It's a **living fossil**, the only one left of a group that goes back some 200 million years. It comes from **China**, where it was grown at temples and held **sacred**. In fall the leaves turn gold and drop almost all at once, and the fleshy seeds smell terrible. Several survived the atomic bomb at **Hiroshima**. An extract is sold to help **memory**, though tests haven't shown that it works.
 
 # Tulips
 about: Dutch flowers of the 1630s craze
 related: Netherlands
 
-Turkish for "**turban**". From **Central Asia**, by the **Ottoman** Empire; **Clusius** planted them at **Leiden**, 1593. **Tulipmania**, crash **February 1637**: a bulb, ***Semper Augustus***, cost a house. Stripes were from a **virus**. **Keukenhof** has seven million. **Holland**, **Michigan**, has a festival. **Ottawa's**, a gift for sheltering **Juliana**. **Tiptoe through**, **Tiny Tim**, 1968. ***The Black Tulip***, **Dumas**. Eaten in the Hunger Winter.
+These **spring** flowers came to Europe from **Turkey**, and the name is from the word for "**turban**". They're a symbol of the **Netherlands**. In the 1630s "**tulip mania**" there drove the price of a single bulb as high as that of a house, until it crashed in **1637**. The most prized had striped petals, caused by a **virus**. **Keukenhof** is a famous garden of them. **Ottawa's** festival began with a gift from the Dutch **royal family**, who'd found shelter in Canada in the war. **Tiny Tim** sang about **tiptoeing** through them. You plant the bulbs in **fall**.
 
 # Netherlands
 id: netherlands-sci
 about: Land of tulips
 related: Tulips
 
-Three-quarters of the world's **bulbs**; the **Aalsmeer** flower auction. **Windmills**, and a quarter below **sea level**. **Orange**, for its royal house: orange **carrots** too. The **keeshond**, a barge dog.
+This country grows most of the world's **tulip** bulbs and leads in **exports** of cut **flowers**, with a giant flower **auction** at **Aalsmeer**. **Keukenhof** is its famous spring garden. About a quarter of the land is **below sea level**, and **windmills** once pumped it dry. Its national color is **orange**, for the royal house, and there's a story that Dutch growers made the **carrot** orange. The black **Friesian** horse and the **keeshond**, a barge dog, come from there.
 
 # The chrysanthemum
 about: Japan's imperial flower
 related: The lotus; The daisy
 
-Greek for "**gold flower**". The **throne** and crest, 16 petals. A "**mum**", for fall and **football** homecomings: Texas. **November**. For the **dead** in France and Italy. **Tea**. **China** first. **Pyrethrum** kills bugs. A **D.H. Lawrence** odor; a **Steinbeck** story. **Ruth Benedict's** ***The Chrysanthemum and the Sword***.
+It's the **emblem** of **Japan's** **emperor**, who sits on the throne of the same name, and it first came from **China**. The name is Greek for "**gold flower**". This **autumn** flower, or "**mum**", is worn at football games. Its **forms** include **pompon**, **spoon**, quill and spider. In France and Italy it's a flower for **graves**. A natural insect killer, **pyrethrum**, comes from some kinds. **Ruth Benedict's** book on Japan is ***The Chrysanthemum and the Sword***, and **Steinbeck** wrote a story called "The Chrysanthemums".
 
 # Edelweiss
 about: White star of the Alps
 related: The daisy
 
-German for "**noble white**". Woolly. High in the Alps; picking it proved love. In ***The Sound of Music***, **Captain von Trapp** sings it; it's no folk song, but the last **Hammerstein** wrote. On **Austria's** two-cent euro. **Switzerland's**.
+This small, woolly white **flower** grows high in the **Alps**, and its leaves form a **star**. The name is German for "**noble white**". Young men climbed dangerous cliffs to pick one for a sweetheart. In ***The Sound of Music***, **Captain von Trapp** sings to it, calling it "small and white, clean and **bright**". It sounds like a folk song, but **Rodgers and Hammerstein** wrote it for the show, and it was the last lyric **Hammerstein** wrote. It's a symbol of **Austria** and **Switzerland**.
 
 # The lotus
 about: Sacred flower that rises from mud
 related: The chrysanthemum
 
-**India's** and **Vietnam's** national flower. **Buddha** and **Brahma** sit on one. **Egypt**. **Odysseus's** men ate one and forgot home. A cross-legged **yoga** pose. British sports car, **Colin Chapman**: **Bond's** went under water. **1-2-3**. Seeds sprouted after 1,300 years. ***The White Lotus***, a hotel. The **Temple** in Delhi, **Baha'i**.
+This member of the **water lily** group, or one like it, is **sacred** to **Hindus** and **Buddhists**, because it rises clean from the mud. The **Buddha** is often shown sitting on one. It's the national flower of **India** and **Vietnam**, and was important in ancient **Egypt**. In the ***Odyssey***, sailors who eat it forget about going home. In **yoga** it's a cross-legged sitting **position**. It's also a British sports **car** and an early **spreadsheet**, 1-2-3. ***The White Lotus*** is a TV series set at luxury hotels.
 
 # The iris
 id: iris-sci
 about: Rainbow flower, and part of the eye
 related: Tulips
 
-**Greek** goddess of the **rainbow**, messenger. **Van Gogh** painted them at **Saint-Rémy**, 1889; sold 1987 for $53.9 million, now the **Getty**. The **fleur-de-lis** is one. **Tennessee's** flower. **Orris** root, in perfume and gin. Colored part of the **eye**, no two alike. **Murdoch**, writer. **Goo Goo Dolls**. **Beards** and falls. Also "flags".
+This **spring** flower shares its name with the **Greek** goddess of the **rainbow**, for its many colors. The **bearded** ones have fuzzy lower petals. The **fleur-de-lis** is a stylized one, though the name says **lily**. **Van Gogh** painted a famous picture of them in 1889, now at the **Getty**. It's the state flower of **Tennessee**. It's also the colored part of the **eye**, behind the **cornea**, and its pattern is different in everyone. The **Goo Goo Dolls** had a hit with the name. **Iris Murdoch** was a novelist.
 
 # The dandelion
 about: Lion's-tooth weed
 related: The daisy
 
-French ***dent de lion***, for its leaves. Yellow, then a **puffball** you **blow**. Greens in **salad**; roots for **coffee**; **wine**, **Ray Bradbury**, 1957. French ***pissenlit***, "wet the bed". From Europe; came with settlers. Milky **latex**, for rubber.
+The name of this yellow **lawn** weed is from the French for "**lion's tooth**", for its jagged leaves. The genus is ***Taraxacum***. After it flowers it turns into a white **puffball**, and children blow the **seeds** away and make a wish. The leaves can be eaten in **salads**, the flowers made into **wine**, and the roots into a drink like coffee. It's an old **herbal** remedy. **Ray Bradbury** wrote ***Dandelion Wine***, about a boy's summer in 1928.
 
 # The daisy
 id: daisy-sci
 about: The day's eye
 related: The dandelion; The chrysanthemum
 
-Old English "**day's eye**": it shuts at night. **He loves me**, he loves me not. **Oxeye**; **Shasta**, bred by **Luther Burbank**; **gerbera**. A **composite**, many small flowers. "**Fresh as a**". **Pushing up**, dead. ***Driving Miss Daisy***, 1989, **Jessica Tandy**. **Donald's** girl. **Buchanan**, in ***Gatsby***; **Duke**; **Mae**. A **bicycle** built for two. **LBJ's** ad, 1964. BB guns. **Henry James's** Miller.
+The name is from the Old English for "**day's eye**", because it opens in the morning and **closes** at night. The **oxeye** is the **common** wild kind, and **Luther Burbank** bred the **Shasta**. What looks like one flower is really many tiny ones. People pull off the **petals** to find out if "he **loves me**". To push them up is to be **dead**.
+
+The old song asks one to "**give me your answer**, do" and offers a **bicycle built for two**. **Daisy Buchanan** is Gatsby's love, **Daisy Duck** is Donald's, and **Henry James** wrote ***Daisy Miller***. **Jessica Tandy** won an Oscar for ***Driving Miss Daisy***. A 1964 TV ad for **Lyndon Johnson** showed a little girl with one and then an atomic blast.
 
 # Poinsettia
 about: Red Christmas plant from Mexico
 related: Mexico
 
-**Joel Poinsett**, of **South Carolina**, first US minister to **Mexico**, 1828. ***Flor de Nochebuena***. The red parts are leaves, **bracts**; the flowers are tiny and yellow. Needs long **nights**. Not deadly, only a bit bad for pets. The **Ecke** family, California. **December 12**.
+This **popular** **Christmas** plant is named for **Joel Poinsett**, the first US minister to **Mexico**, who brought it home to **South Carolina** in the 1820s. The red parts aren't petals but leaves called **bracts**; the true flowers are small and yellow. To turn red it needs long, dark nights. The **Aztecs** used it for dye and saw it as a symbol of **purity**. In the wild it can **grow** 10 feet tall. It isn't deadly poisonous, though many people think so.
 
 # The poppy
 about: Flower of opium and remembrance
 related: The iris
 
-***Papaver somniferum***, "**sleep-bringing**": **opium**, **morphine**, **heroin**. **Afghanistan**. **John McCrae's** "In **Flanders** Fields", **1915**; worn **November 11**. The **Wicked Witch's** field. **California's** state flower is gold. **Seeds**, on bagels, can fail a **drug** test. **Monet**, at Argenteuil. The wars of 1839 and 1856.
+The **opium** species, ***Papaver somniferum***, "sleep-bringing", gives us **opium**, **morphine** and **heroin**, and also the seeds used in **baking**. The red one of the fields of **Flanders** became a symbol of the dead of the First World War through **John McCrae's** poem. In Britain and Canada people wear one for **November 11**. In ***The Wizard of Oz*** a field of them puts Dorothy to sleep. The **golden** one is **California's** state flower. **Afghanistan** has long been the main source of opium.
 
 # Vanilla
 about: Flavor from an orchid
 related: an orchid
 
-The only common food from an **orchid**. **Mexico**, the **Totonac**; **Madagascar** leads. **Edmond Albius**, a slave of 12 on **Réunion**, found how to pollinate it by **hand**, **1841**. Second dearest spice, after **saffron**. Most is fake **vanillin**. It means **plain**.
+This flavoring comes from the pod of an **orchid**, native to **Mexico**. **Madagascar** now grows the most. The flowers have to be pollinated by **hand**, a method found in **1841** by **Edmond Albius**, a 12-year-old enslaved boy on **Réunion**. That makes it one of the costliest spices, after **saffron**, and most of what we eat is an artificial version, **vanillin**. The word has also come to mean **plain** or ordinary.
 
 # an orchid
 about: Largest and showiest flower family
 related: Vanilla
 
-Over 25,000 kinds. Greek for "**testicle**", for its root. **Prom** corsages: ***Cattleya***. **Lady's slipper** is **Minnesota's**. Some look like female **bees**. **Darwin** foretold a moth with a foot-long tongue. **Nero Wolfe**. **Susan Orlean's** ***The Orchid Thief***, filmed as ***Adaptation***. **Singapore's** flower.
+It belongs to one of the two largest families of flowering **plants**, with over 25,000 species, most of them **tropical**. This **exotic** flower is popular in **corsages**. The name is from the Greek for "**testicle**", for the shape of its roots. **Vanilla** comes from one. The **Vanda Miss Joaquim** is the national flower of **Singapore**, and the **lady's slipper** is Minnesota's state flower. The detective **Nero Wolfe** grew them. **Susan Orlean's** ***The Orchid Thief*** was turned into the film ***Adaptation***.
 
 # A Venus flytrap
 about: Carnivorous plant of the Carolinas
 related: The poppy
 
-***Dionaea muscipula***. Wild only near **Wilmington**, **North Carolina**, and just into South. **Bogs** short of **nitrogen**. **Two** touches of a **hair** in 20 seconds shut it, in a tenth of one. Ten days to eat. **Darwin**: "most **wonderful** plants in the world". A state crime to dig it. **Pitcher** plants and **sundews** are others. ***Little Shop of Horrors***: **Audrey II**. **Johnny Fever's** partner on **WKRP**. **Mario's** Piranha.
+This **carnivorous** plant catches **insects** and spiders in **hinged** leaves that snap shut. It has to be touched **twice**, on tiny trigger hairs, before it closes, and then takes about ten days to **digest** its meal. It gets **nitrogen** that way, as the soil it lives in is poor. In the wild it grows only near **Wilmington**, **North Carolina**, and a bit into South Carolina. It belongs to the **sundew** family. **Darwin** called it one of the most wonderful plants in the world. **Audrey II**, in ***Little Shop of Horrors***, is a man-eating one.
 
 # hemlock
 about: Poison that killed Socrates
 related: belladonna; foxglove
 
-**Socrates**, **399 BC**. Of the **parsley** or carrot family, purple-spotted. Numbs from the feet **up**. **Water** kind is worse. The **tree** isn't poisonous: **Pennsylvania's**. **Macbeth's** witches. **Keats** felt as if he'd drunk it. A **Society** once ran for suicide's right.
+This **poisonous** **herb**, a relative of **parsley** and the **carrot**, killed **Socrates** in **399 BC**. An Athenian court had sentenced him to **drink** a **brew** made from it, as was usual for criminals. It **grows** on **roadsides** and has purple spots on its stem. It paralyzes the body, starting with the legs. The **tree** of the same name isn't poisonous, and is the state tree of **Pennsylvania**. **Macbeth's** witches add its root to their pot.
 
 # belladonna
 about: Deadly nightshade
 related: hemlock; foxglove
 
-Italian for "**beautiful lady**": drops widened the **pupils**. **Atropine**, for **Atropos**, the Fate. Kin to **tomatoes** and **potatoes**. An antidote to **nerve gas**. **Stevie Nicks**, 1981: ***Bella Donna***.
+This **poisonous** **plant** is also called **deadly nightshade**. The name is Italian for "**beautiful lady**", because women used drops of it to make their **pupils** larger. It gives us the drug **atropine**, named for **Atropos**, the Fate who cuts the thread of life. Eye doctors use that, and it's an antidote to **nerve gas**. Its harmless relatives include the **tomato** and **potato**. **Stevie Nicks** called her 1981 album ***Bella Donna***.
 
 # foxglove
 id: foxglove-sci
 about: Heart-medicine flower
 related: belladonna; a biennial
 
-***Digitalis***, "**finger**". **William Withering**, 1785, for **dropsy**. **Digoxin** strengthens the heart. All parts poison. **Purple** bells. **Van Gogh's** ***Dr. Gachet*** holds one.
+This **plant**, ***Digitalis purpurea***, with its tall spikes of purple bells, is the **source** of the heart medicine **digitalis**. **William Withering** wrote about its use in **1785**. All of the plant, **leaves** included, is poisonous. The Latin name is from "**finger**", as the flowers fit over one. One story says that the name was first "**folk's glove**", for the **fairies**. In **Van Gogh's** portrait of **Dr. Gachet**, the doctor has a sprig of it.
 
 # Poison ivy
 about: Leaves of three, let it be
 related: hemlock
 
-***Toxicodendron radicans***. It isn't an ivy, and **deer** and birds eat it. **Urushiol**, oil that gives a rash; as little as a grain of salt. Kin to **cashews** and **mangoes**. White **berries**. Burning it is dangerous. **Jewelweed**; **calamine**. **Pamela Isley**, **Batman's** foe, **Uma Thurman**. **The Coasters**, 1959. **Oak** and **sumac**.
+"**Leaves of three**, let it be" is the way to know this **plant**, which grows as a **vine** or a shrub. It isn't a true ivy. An oil called **urushiol** causes an **itchy** rash, or **dermatitis**. The rash is an allergy, and some people don't get it. It's harmful to breathe the smoke if the plant is burned. **Cashews** and **mangoes** are its relatives, and so are poison **oak** and **sumac**. **Calamine** lotion eases the itch. It's also a villain in **Batman**, played by **Uma Thurman**, and a 1959 song by **the Coasters**.
