@@ -2,243 +2,260 @@
 about: Come on down and guess the price
 related: Bob Barker; Drew Carey
 
-First **1956–65**, with **Bill Cullen**; on CBS since **September 4, 1972**, the longest-running **game show** in America. The announcer, **Johnny Olson** and then **Rod Roddy**, tells people to come on **down** to **Contestants' Row**. The nearest bid without going **over** wins. **Plinko**, chips down a pegged board, since 1983; **Cliff Hangers**, a yodeling climber; **Hole in One**; the **Showcase Showdown** wheel, up to a **dollar**; the **Showcase**. In **2008** a man bid exactly right. "**Barker's Beauties**": **Janice Pennington**, **Dian Parkinson**. **Adam Sandler** fought its host in ***Happy Gilmore***.
+This is the longest-running **game show** in America. An early **version**, with **Bill Cullen**, ran from **1956** to 1965, and the **daytime** show has been on CBS since **September 4, 1972**, and is **still** going. The announcer, first **Johnny Olson**, once of ***Jeopardy!***, and then **Rod Roddy**, calls people to come on **down** to **Contestants' Row**. They guess what a prize costs, and the nearest bid without going **over** wins.
+
+In **Plinko** chips fall down a board full of pegs, and in **Cliff Hangers** a yodeling climber goes up a mountain. Players spin a big **wheel** to get into the **Showcase**. **Bob Barker** hosted until 2007, and then **Drew Carey**. The models were "**Barker's Beauties**". In **2008** a man bid on his showcase to the exact dollar.
 
 # Bob Barker
 about: Price Is Right host who spoke up for animals
 related: The Price Is Right; Truth or Consequences; Drew Carey
 
-**1923–2023**, dying at **99**. Born in **Darrington**, Washington, and raised on the **Rosebud** Sioux reservation, South Dakota, where his mother taught; he was part **Sioux**. A navy pilot. ***Truth or Consequences***, **1956–75**, and ***The Price Is Right***, **1972–2007**. He told viewers to have their pets **spayed or neutered**, and quit **Miss USA** in 1988 over **fur** coats. He let his hair go white in 1987. A thin **microphone**. An anti-whaling ship had his name.
+This host, **1923–2023**, had ***The Price Is Right*** from **1972** to **2007**, after 18 years with ***Truth or Consequences***. He grew up on the **Rosebud** Sioux reservation in South Dakota, where his mother taught, and was part **Sioux**. He was a navy pilot. He ended each show by asking people to **help** **control** the pet **population** and have their animals **spayed or neutered**. He quit **Miss USA** in 1988 over **fur** coats. He used a long, thin **microphone**. In ***Happy Gilmore*** he beats up **Adam Sandler**. His book is ***Priceless Memories***. He died at **99**.
 
 # Drew Carey
 about: Cleveland comic who hosts The Price Is Right
 related: The Price Is Right; Bob Barker
 
-Born in **1958** in **Cleveland**. A **marine** reservist: the buzz cut and black **glasses**. ***The Drew Carey Show*** (**1995–2004**): an office worker at **Winfred-Louder** store, with **Mimi**, **Kathy Kinney**, in blue eye shadow, and **Buzz Beer**, beer and coffee; "**Cleveland Rocks**". ***Whose Line Is It Anyway?***, where the **points** don't matter. ***The Price Is Right*** since **2007**. ***Dirty Jokes and Beer***. He lost 80 pounds, and part-owns the **Seattle Sounders**. He won $500,000 for libraries on ***Millionaire***.
+This comic was born in **1958** in **Cleveland**. He was in the **marine** reserves, and kept the buzz cut and black **glasses**. On his **sitcom**, ***The Drew Carey Show***, **1995–2004**, he worked in the office of a department store, with **Mimi**, played by **Kathy Kinney**, who wore blue eye shadow. Its theme song was "**Cleveland Rocks**". He also hosted ***Whose Line Is It Anyway?***, on which the **points** don't matter. He's hosted ***The Price Is Right*** since **2007**. He's a part owner of the **Seattle Sounders**, the soccer team.
 
 # Family Feud
 about: Two families guess what the survey says
 related: Richard Dawson; Steve Harvey
 
-ABC, from **July 12, 1976**, a spin-off of a part of ***Match Game***. **100** people are asked, and the top answers are on the board. **Three** strikes, and the others can **steal**. **Fast Money**: 200 points. Hosts: **Richard Dawson**, **Ray Combs**, **Louie Anderson**, **Richard Karn**, of ***Home Improvement***, **John O'Hurley**, J. Peterman of ***Seinfeld***, and **Steve Harvey**, since **2010**. **Mark Goodson** and Bill Todman made it. The **Hatfields and McCoys** played for a pig in 1979.
+On this ABC show, which began on **July 12, 1976**, two **clans** try to guess the top answers that **100** people gave to a question. A family that gets **three** strikes gives the other side a chance to **steal**. In **Fast Money** two players need 200 points. **Richard Dawson** was the first host. **Ray Combs**, **Louie Anderson**, **Richard Karn**, of ***Home Improvement***, and **John O'Hurley**, of ***Seinfeld***, followed, and **Steve Harvey** has done it since **2010**. In 1979 the **Hatfields** played **against** the **McCoys**, with a pig as a prize.
 
 # Richard Dawson
 about: Kissing host of Family Feud
 related: Family Feud; Match Game
 
-**1932–2012**, born **Colin Emm**, in **Gosport**, England. Corporal **Newkirk**, the pickpocket of ***Hogan's Heroes***, **1965–71**. The star of ***Match Game's*** panel. ***Family Feud***, **1976–85** and 1994–95: he **kissed** the women, for luck, as his mother had him, and shouted that the **survey** said. He met his second wife as a contestant. He was the evil host **Damon Killian** in ***The Running Man***. He'd been married to **Diana Dors**.
+This first host of ***Family Feud***, **1932–2012**, was born **Colin Emm** in **Gosport**, England. He was known for **kissing** the women who played, and for saying that the **survey** said. He met his second wife that way. Before that he was Corporal **Newkirk**, the pickpocket, on ***Hogan's Heroes***, and a star of the panel on ***Match Game***. In ***The Running Man*** he plays an evil game-show host. **Diana Dors** was his first wife.
 
 # Steve Harvey
 about: Family Feud host with a big mustache
 related: Family Feud
 
-Born in **1957** in **Welch**, **West Virginia**, raised in Cleveland. He once lived in his **car**. One of the **Original Kings of Comedy**. ***The Steve Harvey Show***. ***Act Like a Lady, Think Like a Man***. In **2015** he named **Colombia** as **Miss Universe** when it was the **Philippines**. **Lori** is his stepdaughter.
+This comic was born in **1957** in **Welch**, **West Virginia**, and raised in Cleveland. He once lived in his **car**. He was one of the **Original Kings of Comedy**, and wrote ***Act Like a Lady, Think Like a Man***. He's hosted ***Family Feud*** since 2010, and had his own daytime **talk** show. As host of **Miss Universe** in **2015** he named **Colombia** the winner when it was the **Philippines**.
 
 # Let's Make a Deal
 about: Costumes, trades and three doors
 related: Monty Hall
 
-NBC, from **December 30, 1963**. "The marketplace of America". People come dressed as anything, since a woman held up a sign in verse. Trade what you have for what's in the **box**, behind the **curtain** or door No. **1**, 2 or 3. A bad prize is a **zonk**, such as a goat. **Carol Merrill** showed the prizes. **Wayne Brady** has hosted since **2009**. He'd pay for odd things in your **purse**.
+This show began on NBC on **December 30, 1963**, with **Monty Hall**. People come in **costumes** and trade what they have for something they can't see, in a **box** or behind door No. **1**, 2 or 3. A joke prize, such as a goat, is called a **zonk**. **Carol Merrill** showed the prizes. At the end Hall would pay people for odd things in their **purses**. **Wayne Brady** has hosted it since **2009**.
 
 # Monty Hall
 about: Let's Make a Deal host with a math puzzle
 related: Let's Make a Deal
 
-**1921–2017**, born **Monte Halparin**, in **Winnipeg**, **Canada**. He cocreated the show. He raised nearly a billion dollars for **charity**. **Joanna Gleason**, the Tony winner, is his daughter. The **problem**: you pick one of three doors; he opens another, with a **goat**; should you **switch**? Yes: it wins **two** times in three. **Marilyn vos Savant** said so in ***Parade*** in **1990**, and thousands wrote to say she was wrong.
+He was born **Monte** **Halperin** in **Winnipeg**, **Canada**, in **1921**, and hosted ***Let's Make a Deal***, so he was called America's top trader, or big **dealer**. He raised nearly a billion dollars for **charity**. The actress **Joanna Gleason** is his daughter.
+
+A famous math **problem** has his name. You pick one of three doors. The host, who knows what's behind each, opens another and shows a **goat**. Should you **switch** to the last door? You should, because that wins **two** times in three. **Marilyn vos Savant** said so in ***Parade*** in **1990**, and thousands of readers wrote to say that she was wrong.
 
 # Pat Sajak
 about: Wheel of Fortune's host for 41 years
 related: Wheel of Fortune; Vanna White; Ryan Seacrest
 
-Born in **1946** in **Chicago**. He was an army **disc jockey** in **Vietnam**, on the show made famous by Adrian Cronauer, and once cut off Nixon's Christmas message. A **weatherman** in **Nashville** and Los Angeles. **1981** to **June 2024**, a record for one game show. A CBS late-night show failed in 1990. His daughter **Maggie** works there.
+He hosted ***Wheel of Fortune*** from **1981** to **June 2024**, the longest anyone has hosted one game show. **Vanna White** turned the letters, and players could buy a **vowel**. He was born in **Chicago** in **1946**, and was an army **disc jockey** in **Vietnam**. He was a **weatherman** in Nashville and Los Angeles. His late-night talk show on CBS failed in 1990.
 
 # Ryan Seacrest
 about: Host of American Idol, New Year's and the Wheel
 related: American Idol; Wheel of Fortune
 
-Born in **1974** in **Atlanta**. ***American Idol*** from **2002**, on which he'd say "**Seacrest, out**". ***American Top 40***, after **Casey Kasem**; ***Dick Clark's New Year's Rockin' Eve***; ***Live with Kelly and***; the red carpet on **E!**; and ***Wheel***, since **September 2024**. He made ***Keeping Up with the Kardashians***.
+This host was born in **Atlanta** in **1974**. He's been on ***American Idol*** since **2002**, and took over ***American Top 40*** from **Casey Kasem** and the ***New Year's Rockin' Eve*** show from **Dick Clark**. In **September 2024** he replaced **Pat Sajak** on ***Wheel of Fortune***. He was a morning host with **Kelly Ripa**, and he produced ***Keeping Up with the Kardashians***.
 
 # Hollywood Squares
 about: Tic-tac-toe with nine stars
 related: Paul Lynde; What's My Line?
 
-NBC, **1966–81**, with **Peter Marshall**. Players say if they **agree** or disagree with a star's answer, to get an **X** or an **O**. A "**Secret Square**". **Paul Lynde** in the center, **Rose Marie**, **Wally Cox**, **Charley Weaver**, **George Gobel**. Stars were given **jokes**, called zingers. **Joan Rivers**, and later **Whoopi Goldberg** (1998), had the middle; **Tom Bergeron** hosted. **Marshall** was brother of **Joanne Dru**. ***Hip Hop*** and country kinds, and **Drew Barrymore** now.
+On this show nine **celebrities** sit in a giant **tic-tac-toe** board. A player says whether a star's answer is right, and wins the square for an **X** or an **O**. Three in a row, **across**, down or **diagonally**, wins. The **original**, with **Peter Marshall**, ran on NBC from **1966**, and ***Jeopardy!*** **followed** it on the network's schedule for years. **Paul Lynde** had the center square. **Rose Marie**, **Wally Cox** and **George Gobel** were regulars, and writers gave them **jokes** to tell. **Joan Rivers** and **Whoopi Goldberg** had the center later, when **Tom Bergeron** hosted. **Drew Barrymore** has it now.
 
 # Paul Lynde
 about: Snide center square
 related: Hollywood Squares
 
-**1926–82**, of **Mount Vernon**, **Ohio**. ***Bye Bye Birdie***, as the father, on stage and film, who sings of "**Kids**". **Uncle Arthur** on ***Bewitched***. The rat **Templeton** in ***Charlotte's Web***. ***The Paul Lynde Halloween Special*** (1976), with **KISS**.
+This comic actor, **1926–82**, of **Mount Vernon**, **Ohio**, is best known for his snide jokes as the **center square** on ***Hollywood Squares***. He was the father in ***Bye Bye Birdie***, and sang "**Kids**". He was **Uncle Arthur** on ***Bewitched***, and the voice of the rat **Templeton** in ***Charlotte's Web***.
 
 # The Newlywed Game
 about: Couples guess each other's answers
 related: Let's Make a Deal
 
-ABC, **1966**, by **Chuck Barris**, who also made ***The Dating Game*** and ***The Gong Show***, and claimed to be a **CIA** killer. **Bob Eubanks**, who'd brought the **Beatles** to the **Hollywood Bowl**, hosted, and asked about "**making whoopee**". Married under **two** years. Answers on blue **cards**. The prize was chosen just for you. **Carnie Wilson** and **Sherri Shepherd** later.
+On this ABC show, begun in **1966**, **recently** married couples are asked **questions** apart from each other, and each must **predict** what the other said. **Bob Eubanks** hosted, and was known for asking about "**making whoopee**". He'd earlier brought the **Beatles** to the **Hollywood Bowl**. **Chuck Barris** created it, along with ***The Dating Game*** and ***The Gong Show***, and claimed in a book that he'd been a **CIA** killer.
 
 # You Bet Your Life
 about: Groucho's quiz with a secret word
 related: Groucho Marx
 
-Radio **1947**, TV **1950–61**. If you say the **secret word**, a **duck** with a mustache and cigar comes down with **$100**. The announcer was **George Fenneman**. If you lost, he asked who's buried in **Grant's Tomb**, or what color a white horse is. **DeSoto**, of Plymouth, was the sponsor. **Bill Cosby**, and **Jay Leno** (2021), tried it.
+**Groucho Marx** **hosted** this quiz on radio from **1947** and on TV from **1950** to 1961. The **theme** was "**Hooray** for **Captain** **Spaulding**", from ***Animal Crackers***. If a player said the **secret word**, a toy **duck** came down with **$100**. The questions mattered less than Groucho's jokes. To players who'd won nothing he gave an easy one, such as who's buried in **Grant's Tomb**. **George Fenneman** was the announcer, and **DeSoto** cars the sponsor. **Bill Cosby** and **Jay Leno** tried it later.
 
 # Groucho Marx
 about: Marx Brother with a cigar and greasepaint mustache
 related: You Bet Your Life
 
-**Julius**, **1890–1977**, of New York. His brothers: **Chico**, the piano and an Italian accent; **Harpo**, silent, with a **horn**; **Zeppo**; and **Gummo**, who left. Their uncle was **Al Shean**. ***The Cocoanuts***, ***Animal Crackers***, as **Captain Spaulding**, who shot an **elephant** in his **pajamas**, ***Monkey Business***, ***Horse Feathers***, as **Professor Wagstaff**, of **Huxley** College, ***Duck Soup*** (**1933**), as **Rufus T. Firefly** of **Freedonia**, with a mirror scene, ***A Night at the Opera***, as **Otis B. Driftwood**, with a packed **stateroom**, ***A Day at the Races***, as Dr. **Hackenbush**, a horse doctor, and ***At the Circus***, "**Lydia the Tattooed Lady**". **Margaret Dumont** is the rich woman he insults.
-A stooped **walk**, eyebrows. He wouldn't join a **club** that would have him. ***Groucho and Me***. Letters with **T.S. Eliot**. An honorary Oscar in 1974. He died three days after **Elvis**. The joke **glasses** with a nose are his face.
+This **funnyman**, **1890–1977**, was born **Julius** Marx in New York. He had a **mustache** of greasepaint, a cigar, glasses and a stooped **walk**. His brothers were **Chico**, who played the piano and spoke with an Italian accent, **Harpo**, who never spoke, **Zeppo**, and **Gummo**, who left the act early. **Margaret Dumont** played the rich lady whom he courts and insults.
+
+In ***Animal Crackers*** he's **Captain Spaulding**, who says he shot an **elephant** in his pajamas. In ***Horse Feathers*** he runs a college, and in ***Duck Soup***, **1933**, he's **Rufus T. Firefly**, who leads **Freedonia** to war. ***A Night at the Opera*** has a tiny **stateroom** packed with people. In ***A Day at the Races*** he's Dr. **Hackenbush**, a horse doctor. He sang "**Lydia the Tattooed Lady**". Later he hosted ***You Bet Your Life***.
+
+Many clues are lines that the **comedian** **quipped**, often with "**I've**" or "**I'll**": that he wouldn't join a **club** that would have him, and that if he **held** a woman any **closer** he'd be behind her. He wrote letters to **T.S. Eliot**. He died three days after **Elvis**.
 
 # What's My Line?
 about: Panelists guess your job
 related: To Tell the Truth
 
-CBS, **February 2, 1950**, to **1967**, on Sunday nights. **John Daly** hosted. **Arlene Francis**, **Dorothy Kilgallen**, **Bennett Cerf** of **Random House**, and **Steve Allen**, who asked if it was bigger than a **breadbox**. Yes-or-no questions; ten **noes** win $50. In evening clothes and, for the **mystery guest**, **blindfolds**. **Salvador Dalí** said yes to nearly all. **Colonel Sanders** came in 1963. The first mystery guest was **Phil Rizzuto**.
+On this **popular** Sunday-night show, on CBS from **1950** to **1967**, a panel tried to guess a guest's **occupation** by asking yes-or-no questions. Each guest was asked to "enter and **sign** in, **please**". **John Daly** hosted. The panel wore evening clothes, and **might** have **Arlene Francis**, **Dorothy Kilgallen**, the publisher **Bennett Cerf** and **Steve Allen**, who first asked whether a thing was bigger than a **breadbox**. For the **mystery guest**, someone famous, they put on **blindfolds**. **Salvador Dalí** confused them by saying yes to nearly everything. **Colonel Sanders** was once a guest with an **occupation** they had to guess.
 
 # Password
 id: password-show
 about: One-word clues to a secret word
 related: What's My Line?
 
-CBS, **1961**, with **Allen Ludden**, who met **Betty White** as a guest, and married her in **1963**; she'd worn the ring round her neck, and an Easter **bunny** with earrings won her. He'd whisper to viewers. ***Password Plus***, ***Super***, and ***Million Dollar***. NBC's of **2022** has **Keke Palmer** and **Jimmy Fallon**. **Swordfish** was the Marx Brothers'. "123456" is the commonest.
+On this show, on CBS from **1961**, one partner gives **one-word** clues so that the other will say a secret word. **Allen Ludden** **hosted** it, and he met **Betty White** when she was a guest; they married in **1963**. Later **versions** were ***Password Plus*** and ***Super Password***, with **Bert Convy**. The newest **version**, from **2022**, has **Keke Palmer** and **Jimmy Fallon**. On a computer "123456" is still among the commonest.
 
 # Concentration
 about: Matching prizes and a rebus
 related: Password
 
-NBC, **1958–73**, with **Hugh Downs**, later of ***20/20***. A board of **30** numbers: match two, and part of a picture puzzle, a **rebus**, is shown. The longest daytime game on NBC. **Alex Trebek** did ***Classic*** (1987–91). The card game is also called **Memory** or Pelmanism.
+On this game, on NBC from **1958** to 1973, players matched prizes on a board of **30** numbers. Each match uncovered part of a **rebus**, a picture puzzle, which they had to solve. **Hugh Downs**, later of ***20/20***, **hosted** it first, and **Alex Trebek** did the "**Classic**" **version** from 1987. The card game with the name is also called **Memory**.
 
 # Match Game
 about: Fill in the blank
 related: Richard Dawson; Family Feud
 
-CBS, **1973–79**, with **Gene Rayburn** and his long, thin **microphone**. Six stars write a word for the **blank**, often rude: "**Dumb Dora** was so dumb...". **Brett Somers**, **Charles Nelson Reilly** and **Richard Dawson**. "**Old Man Periwinkle**". **Alec Baldwin** did it from **2016**.
+On this show players try to fill in a **blank** with the same word that six stars wrote, and the sentences are often a bit rude. **Gene Rayburn** **hosted** it, with a long, thin **microphone**. The best-known run was on CBS from **1973**, with **Brett Somers**, **Charles Nelson Reilly** and **Richard Dawson** on the panel. "**Dumb Dora**" was in many of the questions. **Alec Baldwin** brought it back in **2016**.
 
 # To Tell the Truth
 about: Which of three is the real one?
 related: What's My Line?
 
-CBS, from **December 18, 1956**, with **Bud Collyer**, radio's **Superman**. Three people claim to be the same person, and only the true one can't **lie**. At the end the real one is asked to **stand up**. **Kitty Carlisle**, **Orson Bean**, **Peggy Cass**, **Tom Poston**. **Garry Moore**. **Anthony Anderson**, with his mother. **Frank Abagnale** was on. **Eminem** borrowed the question.
+On this show three people all claim to be the same person, and a panel has to pick the real one. Only the real one must tell the truth. At the end the **host** asks the real one to "**please** **stand up**". It began on CBS in **1956** with **Bud Collyer**, who'd been **Superman** on the radio. **Kitty Carlisle** and **Peggy Cass** were on the panel for years. **Frank Abagnale**, of ***Catch Me If You Can***, was a guest. **Anthony Anderson** did the last version, with his mother.
 
 # Truth or Consequences
 about: Stunt show, and a New Mexico town
 related: Bob Barker
 
-Radio **1940**, by **Ralph Edwards**, who also made ***This Is Your Life***. Miss a trick question before **Beulah the Buzzer**, and you do a stunt. **Bob Barker** from **1956**. In **1950**, for the tenth birthday, **Hot Springs**, **New Mexico**, on the **Rio Grande** in **Sierra** County, took the name; Edwards came each May for 50 years. "**T or C**". **Spaceport America** is near.
+This radio **program** began in **1940**, created by **Ralph Edwards**, who also did ***This Is Your Life***. A player who missed a silly question had to do a stunt. **Bob Barker** **hosted** it on TV from **1956**. For the tenth birthday, in **1950**, the show promised to broadcast from a town that took its name, and **Hot Springs**, **New Mexico**, **renamed** itself. It's the county **seat** of **Sierra** County, on the **Rio Grande**. People call it "**T or C**", and **Spaceport America** is nearby.
 
 # Who Wants to Be a Millionaire
 about: Fifteen questions and lifelines
 related: Regis Philbin
 
-From **Britain**, **1998**, with **Chris Tarrant**; ABC, **August 16, 1999**, up to five nights a week. **Lifelines**: **50:50**, **phone** a friend, ask the **audience**. **Fastest finger**. The first US winner, **John Carpenter**, of the **IRS**, phoned his father only to say he'd win: the question was on **Nixon** and ***Laugh-In***. **Meredith Vieira**, then **Jimmy Kimmel**. ***Slumdog Millionaire*** (**2008**) is on **India's**. Major **Charles Ingram** was convicted of cheating by **coughs**. The title is a **Cole Porter** song.
+This show came from **Britain**, where it began in **1998**. The ABC one began on **August 16, 1999**, **hosted** by **Regis Philbin**, who'd ask whether that was your "final **answer**". There are **15** questions. A player can get **help** from three **lifelines**: **50:50**, which takes away two wrong answers, **phoning** a friend, and asking the **audience**. The first big winner in the US, **John Carpenter**, of the **IRS**, called his father only to say that he was about to win. **Meredith Vieira** and **Jimmy Kimmel** came later.
+
+A British major, **Charles Ingram**, was convicted of cheating by means of **coughs** from the audience. In ***Slumdog Millionaire***, **2008**, a poor boy plays it in **India**. The title comes from a **Cole Porter** song.
 
 # Regis Philbin
 about: Talk host with the most hours on TV
 related: Who Wants to Be a Millionaire
 
-**1931–2020**, of the **Bronx**; **Notre Dame**. **Joey Bishop's** sidekick. ***Live with Regis and Kathie Lee*** (**1988–2000**), with **Kathie Lee Gifford**, then **Kelly Ripa**. On ***Millionaire*** he asked if that was your **final answer**, and wore ties the color of his shirts. ***Guinness***: over **16,700** hours on camera. **Joy** is his wife. ***America's Got Talent***, first season. **Dana Carvey** did him.
+This **talk** show host, **1931–2020**, came from the **Bronx**. He was named for Regis **High** School, where his father had gone, and studied at **Notre Dame**. He began as **Joey Bishop's** sidekick. His morning show was ***Live with Regis and Kathie Lee***, with **Kathie Lee Gifford**, and then with **Kelly Ripa**. He made ***Who Wants to Be a Millionaire*** a hit, and started a fashion for ties the same color as the shirt. He holds the record for the most hours on US television, over **16,700**.
 
 # Deal or No Deal
 about: Howie Mandel and 26 briefcases
 related: Let's Make a Deal
 nolink: 24
 
-NBC, **2005**, from the **Netherlands**. Cases hold a **penny** to **$1 million**. The **Banker** phones with an offer. **26** models; **Meghan Markle** held No. **24**. **Howie Mandel**, bald, bumps **fists**, since he fears **germs**. No skill, only odds. A version is set on an **island**.
+This NBC show, begun in **2005**, came from the **Netherlands**. A player picks one of **26** cases, held by models, each with a sum from a **penny** to **$1 million**. As the others are opened, the **Banker** phones with an offer to stop. **Howie Mandel** hosts, and bumps **fists** instead of shaking hands because he fears **germs**. **Meghan Markle** was once one of the models.
 
 # The Weakest Link
 about: Insults and a vote after every round
 related: Who Wants to Be a Millionaire
 
-**BBC**, **2000**; NBC, **2001**. **Anne Robinson**, in black, told the loser that you're the one, and said **goodbye**. Contestants build a **chain** of answers and must shout to **bank**. **George Gray**; **Jane Lynch** since 2020. The proverb is that a chain is only as **strong** as it.
+This quiz came from the **BBC** in **2000**, and was on NBC the next year. After each round the players vote out one of their own. **Anne Robinson**, who **hosted** in black, told each loser that they were "the weakest link", and said a sharp **goodbye**. The team builds a **chain** of right answers and has to **bank** the money before someone misses. **Jane Lynch** has done it since 2020. The proverb says that a chain is only as strong as this.
 
 # Art Fleming
 about: First host of Jeopardy!
 related: Merv Griffin
 
-**1924–95**, of New York. NBC, **1964–75**, and 1978–79. **Don Pardo** announced. **Merv Griffin** saw him in a **TWA** ad. He plays himself in ***Airplane II*** and in "**I Lost on Jeopardy**", by **"Weird Al"**. He turned down the new version.
+He was the first host of ***Jeopardy!***, on NBC from **1964** to **1975**. **Merv Griffin**, who made the show, saw him in an ad for an airline. **Don Pardo** was the announcer. He plays himself in ***Airplane II*** and in the video of "**I Lost on Jeopardy**", by **Weird Al** Yankovic. **Alex Trebek** took over when the show came back in 1984.
 
 # American Idol
 about: Singing contest that made Kelly Clarkson
 related: Simon Cowell; Kelly Clarkson; Ryan Seacrest
 
-Fox, **June 11, 2002**, to 2016, and **ABC** since **2018**. From Britain's ***Pop Idol***, by **Simon Fuller**. Judges **Simon Cowell**, **Paula Abdul** and **Randy Jackson**, who calls you **dawg**; then **Steven Tyler**, **Jennifer Lopez**, **Keith Urban**, **Katy Perry**, **Lionel Richie**, **Luke Bryan** and **Carrie Underwood**. Winners: **Clarkson**, **Ruben Studdard**, over **Clay Aiken**, **Fantasia**, **Underwood**, **Taylor Hicks**, **Jordin Sparks**, **David Cook**, **Kris Allen**, over **Adam Lambert**, **Scotty McCreery**, **Phillip Phillips**. **Jennifer Hudson** came **seventh**, and **Chris Daughtry** fourth. No. 1 for **eight** seasons. A **golden ticket** sends you to Hollywood. **William Hung** sang "**She Bangs**".
+This singing **competition** began on Fox on **June 11, 2002**, and has been on **ABC** since **2018**. It was based on Britain's ***Pop Idol***, by **Simon Fuller**. **Ryan Seacrest** hosts. The first judges were **Simon Cowell**, who was blunt, **Paula Abdul**, who was kind, and **Randy Jackson**, who called people "**dawg**". Another **judge** was **Jennifer Lopez**, who **joined** in 2011 with **Steven Tyler**. **Katy Perry**, **Lionel Richie** and **Luke Bryan** came with ABC. A singer who gets through has a **golden ticket** to Hollywood.
+
+**Kelly Clarkson** won first. **Ruben Studdard** beat **Clay Aiken**, and **Fantasia**, **Carrie Underwood**, **Taylor Hicks**, **Jordin Sparks** and **David Cook** followed. **Kris Allen** beat **Adam Lambert**. **Jennifer Hudson** came only **seventh**, and went on to win an Oscar. **Frenchie Davis**, who was dropped, joined the **cast** of ***Rent***. **William Hung** got famous for singing "**She Bangs**" badly. It was the top show on TV for **eight** seasons.
 
 # Simon Cowell
 about: Blunt British judge
 related: American Idol
 
-Born in **1959** in London. ***Pop Idol***, ***American Idol***, 2002–10, ***The X Factor***, where he put together **One Direction**, and ***Britain's*** and ***America's Got Talent***. High **trousers** and tight T-shirts. He was at **EMI's** mail room. **Susan Boyle** surprised him in **2009**. He broke his **back** on an electric bike in 2020. ***I Don't Mean to Be Rude, But...***
+This blunt British judge was born in London in **1959**. He was on ***American Idol*** from **2002** to 2010, and once **told** a singer that she sounded like **Cher** after a trip to the dentist. He started ***The X Factor***, where he put together **One Direction**, and ***America's Got Talent***. **Susan Boyle** surprised him on the British one in **2009**. He's known for high **trousers** and tight T-shirts.
 
 # Kelly Clarkson
 about: First American Idol
 related: American Idol
 
-Born in **1982** in **Fort Worth**, raised in **Burleson**, **Texas**. She was a cocktail waitress. She beat **Justin Guarini** on **September 4, 2002**, and they made ***From Justin to Kelly***, a flop. "**A Moment Like This**", "**Miss Independent**", "**Since U Been Gone**", "**Because of You**", "**Breakaway**", and "**Stronger (What Doesn't Kill You)**". She sang at **Obama's** second inauguration. ***The Voice***. ***The Kelly Clarkson Show***, since **2019**, opens with "**Kellyoke**". Her ex is **Brandon Blackstock**, Reba's stepson. The first with two pop vocal album Grammys.
+She was the first winner of ***American Idol***, on **September 4, 2002**, when she beat **Justin Guarini**. She was born in **Fort Worth** in **1982** and raised in **Burleson**, **Texas**. "**A Moment Like This**" made a record leap to the top of the **Billboard** chart. Her other **hits** include "**Miss Independent**", "**Since U Been Gone**", "**Because of You**", "**Behind** These **Hazel** Eyes", "My Life Would **Suck** Without You" and "**Stronger (What Doesn't Kill You)**". She was a coach on ***The Voice***. Her **daytime** **talk** show, begun in **2019**, opens with a cover song, called "**Kellyoke**". The film ***From Justin to Kelly*** was a flop.
 
 # Big Brother
 id: big-brother-show
 about: Housemates watched around the clock
 related: Survivor; Orwell
 
-CBS, since **July 5, 2000**, from the **Netherlands**, **1999**, by **John de Mol**. **Julie Chen** hosts: "But **first**". "**Houseguests**" are shut in with cameras, no phones. **Head of Household**, the power of **veto**, a **Diary Room**, evictions. The name's from ***Nineteen Eighty-Four***, whose posters say that he's **watching** you. **Janis Joplin** sang with ***and the Holding Company***. A mentoring group, with **Big Sisters**, began in **1904**.
+In **Orwell's** ***Nineteen Eighty-Four*** he's the leader of **Oceania**, whose face is on every poster with the warning that he's **watching** you. **Winston** **Smith** writes against him in a diary, and in the end loves him.
+
+The CBS **reality** show, on since **July 5, 2000**, came from the **Netherlands**. The **contestants**, called "**houseguests**", are shut in a house full of cameras with no phones, and vote each other out through the **season**. Each week one is **Head of Household**, and another wins the power of **veto**. They talk to the camera in the **Diary Room**. **Julie Chen** hosts.
+
+The group that gives a child an older friend, like a **sibling**, began in **1904**, and has **Big Sisters** as well. **Janis Joplin** sang with ***Big Brother and the Holding Company***.
 
 # Orwell
 id: orwell-tv
 about: Author behind Big Brother's name
 related: Big Brother
 
-**Eric Blair**, **1903–50**. His estate sued CBS, which settled. **Room 101** is a British show too. **Apple's** "**1984**" ad ran once in the **Super Bowl**.
+**George** Orwell was the pen name of **Eric Blair**, **1903–50**. Big Brother and **Room 101** both come from his ***Nineteen Eighty-Four***, and both have been the names of TV shows. **Apple's** famous "**1984**" ad ran in the **Super Bowl** that year.
 
 # The Amazing Race
 about: Teams of two dash round the world
 related: Survivor
 
-CBS, since **September 5, 2001**. **Phil Keoghan**, a **New Zealander** with a raised eyebrow, tells the last to the **mat** that they've been **eliminated**. **Clues** in yellow envelopes; a **Detour** gives two choices, a **Roadblock** is for one person, a **U-Turn**, a **Fast Forward**. The **Pit Stop**. **$1 million**. It won **ten** Emmys for best reality contest, the first seven in a row. **Travelocity's** gnome. Couples, siblings, clowns.
+On this CBS **competition**, on since **September 5, 2001**, teams of two race through **cities** on many **continents** for a **cash** **prize** of **$1 million**. **Clues** come in yellow envelopes. In a **Detour** they choose between two tasks, and in a **Roadblock** only one of the pair can work. The last team to reach the **Pit Stop** may be **eliminated**. It's **hosted** by **Phil Keoghan**, a **New Zealander**. The **show's** ten Emmys include the first seven ever given for a reality contest. **Travelocity's** gnome is often on it.
 
 # The Bachelor
 about: One man, many women and roses
 related: Survivor
 
-ABC, since **March 25, 2002**, by **Mike Fleiss**. **Chris Harrison** hosted to 2021, then **Jesse Palmer**, once a bachelor and quarterback. Will you accept this **rose**? The first was **Alex Michel**. ***The Bachelorette*** (**2003**): **Trista Rehn** married **Ryan Sutter**. The limo, the hometown visit, the **Fantasy Suite**. ***Bachelor in Paradise***. ***The Golden*** one (2023) was **72**. The first Black one was **Matt James**, 2021.
+On this ABC show, on since **March 25, 2002**, one man chooses among some 25 women, and gives a **rose** to each one he wants to stay. **Chris Harrison** hosted until 2021, and then **Jesse Palmer**. The first bachelor was **Alex Michel**. ***The Bachelorette*** turned it around in **2003**, and **Trista Rehn** married the man she chose, **Ryan Sutter**. Couples visit home towns, and near the end the **Fantasy Suite**. ***The Golden Bachelor***, of 2023, was **72**.
 
 # Project Runway
 about: Designers make it work
 related: Heidi Klum
 
-**Bravo**, **December 1, 2004**, then **Lifetime**. **Heidi Klum** says that in fashion one day you're **in**, and the next you're out, and ends "**Auf Wiedersehen**". **Tim Gunn**, of **Parsons**, tells them to **make it work**. **Michael Kors** and **Nina Garcia** judge. The first task was clothes from a **grocery** store. **Mood** Fabrics. The finale is at **Bryant Park**, in Fashion Week. **Christian Siriano** won the fourth, and now mentors.
+On this **reality** **competition**, begun on **Bravo** in **December 2004**, fashion designers get a task and little time to do it. **Heidi Klum**, the host, says that in fashion one day you're **in** and the next you're out, and tells the loser "**Auf Wiedersehen**". **Tim Gunn**, the mentor, tells them to **make it work**. **Michael Kors** and **Nina Garcia** judged. The first task was to make clothes from things in a **grocery** store. The last designers show their work at New York **Fashion Week**. **Christian Siriano**, who won in 2008, is the best-known winner.
 
 # Heidi Klum
 about: German supermodel and TV host
 related: Project Runway
 
-Born in **1973** in **Bergisch Gladbach**, near **Cologne**. The **1998** ***Sports Illustrated*** Swimsuit cover. A **Victoria's Secret** Angel. ***Project Runway***, an Emmy; ***America's Got Talent***; ***Germany's Next Topmodel***; ***Making the Cut***. She was married to **Seal**, with vows renewed each year, and then **Tom Kaulitz**. Huge **Halloween** costumes: a **worm** in 2022. Her legs were insured for $2.2 million, one for less over a scar.
+This German supermodel and host was born in **1973** near **Cologne**. She was on the cover of the ***Sports Illustrated*** Swimsuit Issue in **1998**, and was a **Victoria's Secret** Angel. She hosted ***Project Runway***, and has judged ***America's Got Talent***. She was married to a **celebrity** hairstylist, then to the singer **Seal**, and then to **Tom Kaulitz**. She's known for huge **Halloween** costumes, such as a **worm** in 2022.
 
 # Top Chef
 about: Cooks told to pack their knives
 related: Project Runway
 
-**Bravo**, since **March 8, 2006**. The loser packs their **knives** and goes. The **Quickfire** Challenge. **Tom Colicchio** judges; **Padma Lakshmi**, once married to **Salman Rushdie**, hosted to 2023, then **Kristen Kish**, a winner. **Gail Simmons**. **Restaurant Wars**. A new city each season. **Harold Dieterle** won first. ***Masters*** and ***Just Desserts***.
+On this **Bravo** cooking **competition**, on since **March 8, 2006**, the loser is told to "**please** pack your **knives** and go". Each show has a short **Quickfire** Challenge first. **Tom Colicchio** is the head judge. **Padma Lakshmi** hosted until 2023, and then **Kristen Kish**, who'd once won. In **Restaurant Wars** the teams open a place overnight. The show moves to a new city each season.
 
 # Dancing with the Stars
 about: Celebrities, pros and a Mirrorball Trophy
 related: American Idol
 
-ABC, since **June 1, 2005**, from the **BBC's** ***Strictly Come Dancing***. **Tom Bergeron** hosted to 2019, **Tyra Banks**, then **Alfonso Ribeiro** and **Julianne Hough**. Judges **Len Goodman**, **Bruno Tonioli** and **Carrie Ann Inaba**, on ten-point **paddles**. **Kelly Monaco** won first; **Emmitt Smith**, **Apolo Ohno**, **Kristi Yamaguchi**, **Shawn Johnson**, **Donny Osmond**, **Jennifer Grey**, **Hines Ward**, **Bindi Irwin**. **Derek Hough** has won most, six. **Bristol Palin**, **Tom DeLay**, **Buzz Aldrin**, **Rick Perry** and **Sean Spicer** danced.
+On this ABC **competition**, on since **June 1, 2005**, each **celeb** has a professional **partner**, and they do a **waltz**, a **samba** and other **moves** for the judges and the voters at home. It's based on the **BBC's** ***Strictly Come Dancing***, and is called "**DWTS**". The prize is the **Mirrorball** Trophy. **Tom Bergeron** hosted until 2019, and then **Tyra Banks**, **Alfonso Ribeiro** and **Julianne Hough**. **Len Goodman**, **Bruno Tonioli** and **Carrie Ann Inaba** held up **paddles** with scores.
+
+**Kelly Monaco** won first, and **Emmitt Smith**, **Apolo Ohno**, **Kristi Yamaguchi**, **Shawn Johnson**, **Donny Osmond**, **Jennifer Grey** and **Bindi Irwin** later. **Derek Hough** has won the most of any professional. Other **celebs** who danced were **Bristol Palin**, **Buzz Aldrin** and **Rick Perry**.
 
 # Jersey Shore
 about: Snooki, the Situation and GTL
 related: The Bachelor
 
-**MTV**, **2009–12**. A house in **Seaside Heights**. **Snooki**, **Nicole Polizzi**, 4 feet 8; "**The Situation**", **Mike Sorrentino**, named for his abs and jailed for taxes; **Pauly D**, a DJ, with stiff hair; **JWoww**; **Vinny**; **Ronnie** and **Sammi Sweetheart**. **GTL**: gym, tan, **laundry**. T-shirt time. **Fist** pumping. "**Guido**" upset Italian Americans. Hurricane **Sandy** hit it in 2012. ***Family Vacation***.
+This **MTV** reality show, **2009–12**, was set in a house at **Seaside Heights**, in the **Garden** State. The **show's** stars were **Snooki**, whose real name is **Nicole Polizzi**, **The Situation**, **Mike Sorrentino**, named for his abs, **JWoww**, **Vinny**, **Ronnie**, **Sammi** and **Pauly D**, a DJ with stiff hair. Their day was "**GTL**": gym, tan, **laundry**. They pumped their **fists** as they danced. Many Italian Americans were angry that they called themselves "**guidos**". The town was badly hit by Hurricane **Sandy** in 2012.
 
 # America's Next Top Model
 about: Tyra Banks's modeling contest
 related: Tyra Banks
 
-**UPN**, then the CW, **2003–18**. **Tyra** hands out photos. **Jay Manuel**, **J. Alexander**, "Miss J", who teaches the walk, and **Nigel Barker**. **Adrianne Curry** won first. **Winnie Harlow** and **Yaya DaCosta** were on it. **Nyle DiMarco**, who's deaf, won the 22nd. "We were all **rooting** for you", she shouted.
+**Tyra Banks** created and hosted this modeling contest, called "**ANTM**", which ran from **2003** to 2018. She handed a photo to each woman who was staying. **J. Alexander**, "**Miss J**", taught them how to walk. **Adrianne Curry** won first. **Winnie Harlow** became famous after it, and **Nyle DiMarco**, who's deaf, won in 2015.
 
 # Tyra Banks
 about: Model who smizes
 related: America's Next Top Model
 
-Born in **1973** in **Inglewood**, California. The first Black woman alone on ***Sports Illustrated's*** Swimsuit cover, **1997**. A **Victoria's Secret** Angel. ***The Tyra Banks Show***, 2005–10, two Emmys; she wore a **fat suit**, and answered pictures of her own weight. "**Smize**" is to smile with the eyes. ***Life-Size***, as a doll come alive; ***Coyote Ugly***. ***Modelland***. She took a course at **Harvard** Business School.
+This model and TV **host** was born in **1973** in **Inglewood**, California. In **1997** she was the first Black woman to be alone on the cover of ***Sports Illustrated's*** Swimsuit Issue. She was a **Victoria's Secret** Angel. She's the **creator** of ***America's Next Top Model***, where she sat on the **judging** panel. She also had her own **talk** show from 2005 to 2010, and once wore a **fat suit** to see how people would treat her. She made up the word "**smize**", to smile with the eyes. She played a doll that comes alive in ***Life-Size***.
