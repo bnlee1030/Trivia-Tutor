@@ -217,6 +217,11 @@ form.row { margin-top: 10px; }
 .kinds button, .letters button { appearance: none; border: 0; padding: 0; background: none; font: inherit; color: var(--muted); cursor: pointer; }
 .kinds button { height: 38px; font-style: italic; text-underline-offset: 5px; }
 .kinds [aria-pressed="true"] { color: var(--fg); text-decoration: underline; text-decoration-color: var(--gilt); }
+.years { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px 0; }
+.years a { padding: 8px 0; font-size: 19px; color: var(--fg); }
+.films > .sub { margin-top: 2px; } .films .pairs { margin-top: 10px; } .films h2 { margin-top: 22px; }
+#film-years h1 { margin-top: 18px; } .btn.after { margin-top: 16px; }
+.steps { display: flex; gap: 12px; margin-top: 16px; } .steps .btn { flex: 1 1 0; }
 .letters { display: grid; grid-template-columns: repeat(9, 1fr); margin: 4px 0 12px; }
 .letters button { height: 40px; border-radius: 10px; font-size: 19px; }
 .letters [aria-pressed="true"] { background: var(--ox); color: var(--ivory); }

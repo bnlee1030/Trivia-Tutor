@@ -1,0 +1,16 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+globalThis.localStorage ??= { getItem: () => null, setItem() {}, removeItem() {} };
+const { findFilms } = await import("../../docs/js/abridged.js");
+const { films } = JSON.parse(readFileSync(new URL("../../docs/data/abridged/films.json", import.meta.url)));
+const top = (q) => { const f = findFilms(films, q)[0]; return f && `${f.title} ${f.year}`; };
+
+test("a movie can be found by title, person or line", () => {
+  for (const [q, want] of [["titanic", "Titanic 1997"], ["godfather", "The Godfather 1972"], ["amelie", "Amélie 2001"], ["mash", "M\\*A\\*S\\*H 1970"],
+    ["rick blaine", "Casablanca 1942"], ["it", "It 2017"], ["schindler's list", "Schindler’s List 1993"]]) assert.equal(top(q), want, q);
+  assert.ok(findFilms(films, "meryl streep").length > 15);
+  assert.equal(findFilms(films, "1994").every((f) => f.year === 1994), true);
+  assert.deepEqual(findFilms(films, "zzyxqua"), []);
+  assert.deepEqual(findFilms(films, "a"), []);
+});
