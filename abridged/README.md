@@ -1,9 +1,9 @@
 # Abridged
 
-Overviews of shows, films, books and stage works, for answering trivia about things you'll never watch or read.
-There is a folder per category: `tv/`, `film/`, `books/` and `stage/`.
+Overviews of shows, films, books, stage works, poems, art, albums, classical music and games, for answering trivia about things you'll never watch, read or hear.
+There is a folder per category: `tv/`, `film/`, `books/`, `stage/`, `poems/`, `art/`, `albums/`, `classical/` and `games/`.
 
-Big shows get a file each, in the format below. Other shows, all movies, all books and all stage works use the compact format further down.
+Big shows get a file each, in the format below. Other shows, and everything in the other folders, use the compact format further down.
 
 ## Format
 
@@ -103,3 +103,21 @@ The plots, characters and quotes were written from memory, so fix any that look 
 
 The works were chosen by how often they come up in the clue archive, plus Pulitzer and Tony winners and recent hits.
 The text was written from memory. Years and credits were compared with the archive's clues where a clue gives them, so fix any that look wrong.
+
+## Poems, art, albums, classical music and games
+
+These five folders also work like `books/`: a file per shelf, and `# Title | Genre, Place | Maker | Year` headings.
+
+- `poems/` has nursery rhymes too, and books of poems. Epics that read like stories, such as "The Odyssey", are in `books/`.
+- `art/` has paintings, sculpture and monuments. Say where the work hangs, in bold if clues ask for it.
+- `albums/` gives the hits in bold and quotes, then the cover or the story. The genre is one or two words, with no place.
+- `classical/` leaves operas and ballets to `stage/`.
+- `games/` has video games, comic books, comic strips, and board and card games. The maker can be a company.
+- Two works can share a title if the year or the maker differs. Rodin, Klimt, Munch and Brancusi all have a "Kiss".
+- Links to crash courses are set in `LIBRARIES` in `trivia_tutor/abridged.py`. Titles and names are matched when the page's description fits the category, and exceptions go in `pages` and `people`. `None` means no link.
+- Bands have "and" in their names, so album credits are split only for the pairs listed in `album_people`.
+
+To add another library, make the folder, add it to `LIBRARIES`, and add it to `LIBS` in `docs/js/abridged.js`. That gives it pages, a card and search.
+
+The works were chosen by how often they come up in the clue archive, plus well-known recent ones.
+The text was written from memory. It was compared with the archive's clues that name each title, so fix any that look wrong.

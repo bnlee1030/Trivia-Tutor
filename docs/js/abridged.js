@@ -1,6 +1,6 @@
-// Abridged: overviews of TV shows, movies, books and stage works, for trivia about things you'll never watch or read. Lives inside the Learn tab.
+// Abridged: overviews of TV shows, movies, books, stage works, poems, art, albums, classical music and games. Lives inside the Learn tab.
 // Nineteen shows have a full overview and a quiz; the rest are short entries, and so is every movie, listed by year,
-// and every book and stage work, listed by shelf and by author. Text comes from abridged/ in the repo.
+// and everything else (see LIBS), listed by shelf and by who made it. Text comes from abridged/ in the repo.
 import { $, $$, esc, fmtNum, getJSON } from "./util.js";
 import * as srs from "./srs.js";
 import { SHOWS, candle, showIcon, showSpine } from "./look.js";
@@ -44,16 +44,17 @@ const minutes = (t) => Math.max(1, Math.round(t.replace(/[*#|]/g, " ").split(/\s
 // ------------------------------------------------------------------ the shelf
 
 export async function shelfView() {
-  const [{ shows }, { films }, { books }, { books: works }] = await Promise.all([index(), filmIndex(), libIndex("books"), libIndex("stage")]);
+  const [{ shows }, counts] = await Promise.all([index(), getJSON("data/abridged/counts.json")]);
   const byId = Object.fromEntries(shows.filter((s) => s.id).map((s) => [s.id, s]));
   const big = SHOWS.filter((s) => byId[s.id]);
   const pile = (name) => big.filter((s) => s.shelf === name).map((s) => showSpine(s, plain(byId[s.id].title), showHref(s))).join("");
   return `
     ${learnHead("abridged")}
     <a class="find" href="#/shows">Find any of ${fmtNum(shows.length)} TV shows</a>
-    <a class="card big-link" href="#/films"><b>Movies, year by year</b><span>${fmtNum(films.length)} short entries: the 20 to 30 films that matter most from each year since 1930, and some silents. Search by title, actor or character.</span></a>
-    <a class="card big-link" href="#/books"><b>Books, by era and author</b><span>${fmtNum(books.length)} short entries: the plot, the characters, the first line. Know a character but not the book? Search the name.</span></a>
-    <a class="card big-link" href="#/stage"><b>Plays, musicals, opera and ballet</b><span>${fmtNum(works.length)} short entries, from the Greeks to Broadway now: the plot, the characters, the famous songs and lines.</span></a>
+    <div class="list">
+      <a class="item" href="#/films"><b>Movies</b><small>${fmtNum(counts.films)} movies, year by year since 1930</small></a>
+      ${Object.entries(LIBS).map(([lib, L]) => `<a class="item" href="#/${lib}"><b>${L.card}</b><small>${count(lib, counts[lib])}${L.about}</small></a>`).join("\n      ")}
+    </div>
     <h2>TV shows</h2>
     <p class="lede">For shows you’ll never watch. These ${big.length} come up so often that each gets a full overview and a quiz. The number on the spine is how often it’s been the answer.</p>
     <div class="bookcase piles">
@@ -201,17 +202,44 @@ export async function filmView(key) {
     <a class="btn wide after" href="#/films/${f.year}">More from ${f.year}</a>`;
 }
 
-// ------------------------------------------------------------------ books, and stage works
+// ------------------------------------------------------------------ books, stage works and the rest
 
-// Both are lists of entries on shelves, so they share these pages. `lib` is "books" or "stage", which is also the address.
-const LIBS = {
+// All are lists of entries on shelves, so they share these pages. A library's name here is also its address and its data file.
+export const LIBS = {
   books: {
     title: "Books", one: "book", many: "books", entry: "book", by: "By author", ask: "A book, an author or a character",
+    card: "Books", about: ", from Gilgamesh to now",
     intro: "For books you’ll never read: the plot with the ending, who’s who, and what clues tend to ask.",
   },
   stage: {
     title: "On stage", one: "work", many: "works", entry: "work", by: "By writer or composer", ask: "A title, a writer, a song or a character",
+    card: "Plays, musicals, opera and ballet", about: ", from the Greeks to Broadway now",
     intro: "Plays, musicals, operas and ballets you’ll never see: the plot with the ending, who’s who, the famous songs, and what clues tend to ask.",
+  },
+  poems: {
+    title: "Poems", one: "poem", many: "poems", entry: "poem", by: "By poet", ask: "A title, a poet or a line",
+    card: "Poems and nursery rhymes", about: ": the lines that get quoted",
+    intro: "The lines that get quoted, what each poem is about, and who wrote it. Books of poems are here too.",
+  },
+  art: {
+    title: "Art", one: "work", many: "works", entry: "artwork", by: "By artist", ask: "A title, an artist, a museum or a detail",
+    card: "Paintings and sculpture", about: ", from cave walls to a taped banana",
+    intro: "What’s in the picture, the story behind it, and where it hangs. Search for a museum to see what it has.",
+  },
+  albums: {
+    title: "Albums", one: "album", many: "albums", entry: "album", by: "By artist", ask: "An album, an artist or a song",
+    card: "Albums", about: ": the hits, the cover, the story",
+    intro: "The hits, the cover, and the story behind each one.",
+  },
+  classical: {
+    title: "Classical music", one: "piece", many: "pieces", entry: "piece", by: "By composer", ask: "A piece, a composer, a nickname or a film",
+    card: "Classical music", about: ": the nicknames, and the films that used them",
+    intro: "Nicknames, the stories behind them, and the films that used them. Operas and ballets are under Plays, musicals, opera and ballet.",
+  },
+  games: {
+    title: "Games and comics", one: "entry", many: "entries", entry: "title", by: "By maker", ask: "A game, a comic or a character",
+    card: "Games and comics", about: ": video games, heroes, strips and board games",
+    intro: "Video games, comic books, comic strips and board games, with who’s who and what clues tend to ask.",
   },
 };
 const libP = {};
@@ -221,7 +249,7 @@ const bookHref = (lib, b) => `#/${LIBS[lib].entry}/${enc(b.key)}`;
 const authorHref = (lib, a) => `#/${lib}/by/${enc(a.key)}`;
 const wrote = (a, b) => (b.who ? b.who.includes(a.name) : b.by === a.name);
 const bookItems = (lib, list) => list.map((b) => `<a class="item" href="${bookHref(lib, b)}"><b>${esc(plain(b.title))}</b><small>${esc(b.about)}, ${esc(b.when)}</small></a>`).join("");
-const bookQ = { books: "", stage: "" }; // kept while you look at an entry and come back
+const bookQ = Object.fromEntries(Object.keys(LIBS).map((lib) => [lib, ""])); // kept while you look at an entry and come back
 
 /** Title matches first, then the author's books, then who's in it: a character's name, then any mention. */
 export function findBooks(books, q) {
