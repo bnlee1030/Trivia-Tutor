@@ -129,7 +129,7 @@ In geometry it's a line **segment** that **joins** two points on a circle, the *
 about: Line that touches a circle at one point
 related: A chord; Calculus
 
-This is a **straight** line that touches a **curve** at only **one** point. The word is Latin for "**touching**". A **secant** is a line that **intersects** the circle at two. In **trig** it's a **ratio** for an **angle** of a right triangle: the **opposite** side over the **adjacent**. To go off on one is to stray from the subject, in a **digression**.
+This is a **straight** line that touches a **curve** at only **one** point. The word is Latin for "**touching**". A **secant** is a line that **intersects** the circle at two. In trigonometry, or **trig**, it's a **ratio** for an **angle** of a right triangle: the **opposite** side over the **adjacent**. To go off on one is to stray from the subject, in a **digression**.
 
 # an arc
 about: Part of a circle's edge
