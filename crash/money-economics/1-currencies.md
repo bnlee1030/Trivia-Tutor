@@ -2,56 +2,56 @@
 about: Japan's currency
 related: The yuan; The won
 
-Its name means "**round object**". The sign is **¥**. Introduced in **1871**, under the **Meiji** emperor. **100 sen** made one. The coin of **50** has a hole. A yen is also a longing, from a **Cantonese** word for opium craving. One is worth less than a **cent**.
+This is the **Japanese** **monetary** **unit**, and its sign is **¥**. The name means "**round object**". It was introduced in **1871**, under the **Meiji** emperor. It was once divided into smaller **denominations**, **100 sen** and 1,000 rin, but they're gone. One is worth less than a **cent**, so it takes well over 100 to make a **dollar**. The coin of one is **aluminum**, and those of 5 and 50 have a hole. In English the word also means a **desire**, or longing, and that one comes from **Cantonese**.
 
 # The yuan
 about: China's currency
 related: The yen
 
-Also called the **renminbi**, "the people's money". Ten **jiao** make one. **Mao** is on every note. China printed the first **paper money**, under the **Song**, and **Marco Polo** marveled at it.
+This is the **basic** **monetary** **unit** of **China**. The money is also called the **renminbi**, "the people's money". It's divided into ten **jiao**, or 100 **fen**. It began as a silver **coin**. **Mao** is on every note. China printed the first **paper money** in the world, and **Marco Polo** was amazed by it. The **dynasty** founded by **Kublai Khan** has the same name in English.
 
 # The won
 about: Korea's currency, North and South
 related: The yen
 
-**King Sejong**, who made the alphabet, is on the 10,000 note. The name is kin to **yen** and **yuan**, "round".
+This is the currency of both **North** and **South Korea**. It takes over 1,000 of the South's to make a dollar. **King Sejong**, who gave Korea its alphabet, is on the 10,000 note. The name is related to **yen** and **yuan**, and means "round".
 
 # The rupee
 about: Currency of India and its neighbors
 related: The baht; the pound
 
-**India**, **Pakistan**, **Nepal**, **Sri Lanka**, **Mauritius** and the **Seychelles** use one. It's from **Sanskrit** for worked **silver**. India's makes **100 paise**, shows **Gandhi**, and got its own sign, **₹**, in **2010**. In 2016 India cancelled its biggest notes overnight. **Indonesia's** is the **rupiah**.
+This is the **main** **monetary** **unit** of **India**, **Pakistan**, **Nepal**, **Sri Lanka**, **Mauritius** and the **Seychelles**. The name **comes** from the **Sanskrit** for worked **silver**, which the **coin** was made of. India's is divided into **100 paise**. It shows **Gandhi**, and got its own sign, **₹**, in **2010**. In 2016 India cancelled its two biggest notes overnight, to fight hidden money. **Indonesia** **uses** the **rupiah**.
 
 # The baht
 about: Thailand's currency
 related: Thailand
 
-It makes **100 satang**. Its fall in **July 1997** set off the Asian financial crisis. The king's face is on it.
+This is the monetary **unit** of **Thailand**, and is divided into **100 satang**. The king is on the notes. Its sudden fall in **July 1997** set off a money crisis all over Asia.
 
 # Thailand
 id: thailand-baht
 about: Country of the baht
 related: The baht
 
-Once **Siam**. The only land in Southeast Asia never a European colony. **Bangkok**.
+This country, whose money is the **baht**, was once called **Siam**. It's the only one in Southeast Asia that was never a European colony. **Bangkok** is the capital.
 
 # The dong
 about: Vietnam's currency
 related: The baht
 
-**Ho Chi Minh** is on every note. About 25,000 make a dollar, so buyers there are easily millionaires.
+This is the currency of **Vietnam**. **Ho Chi Minh** is on every note. About 25,000 make a dollar, so any visitor is a millionaire.
 
 # The ruble
 about: Russia's currency
 related: The zloty
 
-It makes **100 kopecks**, and was the first decimal currency, under **Peter the Great**, 1704. The name is from a word for "**chop**", as pieces were cut from a silver bar. **Belarus** has one too. It crashed in **1998**. **Rubble** sounds like it.
+This is the **Russian** **monetary** **unit**, and is **equal** to **100 kopecks**. Under **Peter the Great**, in 1704, it was the first decimal currency. The name is from a word for "**chop**", since pieces were once cut from a bar of silver. The whole Soviet Union used it, and the new countries mostly **replaced** it with their own: **Tajikistan** with the somoni, and Turkmenistan and Azerbaijan with the **manat**. **Belarus** kept the name. It crashed in **1998**. It sounds like broken stone, **rubble**.
 
 # The zloty
 about: Poland's currency
 related: Poland; The ruble
 
-Polish for "**golden**". It makes **100 groszy**. Poland is in the EU but hasn't taken the euro.
+This is the **basic** monetary **unit** of **Poland**, and its name is Polish for "**golden**". It's divided into **100 groszy**. Poland is in the European Union, but hasn't taken the **euro**.
 
 # Poland
 id: poland-zloty
@@ -59,7 +59,7 @@ about: Country of the zloty
 related: The zloty
 namesake: yes
 
-**Copernicus**, **Chopin** and **Marie Curie** have all been on its money. King **Jan Sobieski**, who saved **Vienna** in 1683, was too. **Solidarity** began in the **Gdańsk** shipyard.
+This country's money is the **zloty**. **Copernicus**, **Chopin** and **Marie Curie** have been on it. The country has also **honored** its **native** son **John Paul II**, the first Polish **pope**, with coins. King **Jan Sobieski**, who saved **Vienna** from the Turks in 1683, is on a note. **Solidarity** began in the shipyard at **Gdańsk**. The capital is **Warsaw**.
 
 # Hungary
 id: hungary-forint
@@ -67,26 +67,26 @@ about: Country of the forint
 related: Poland
 namesake: yes
 
-In **1946** it had the worst **inflation** ever: prices doubled every 15 hours. The **forint** replaced the **pengő**, and is named for **Florence's** florin.
+This country's money is the **forint**, named for the florin, a gold coin of **Florence**. It replaced the **pengő** in **1946**, after the worst **inflation** ever known, when prices doubled every 15 hours. The capital is **Budapest**.
 
 # The franc
 about: Swiss money, and once French
 related: Switzerland; the euro
 
-France used it until **2002**; so did **Belgium** and **Luxembourg**. **Switzerland** still does, with 100 **centimes** or **rappen**. Much of **West Africa** uses the **CFA** one. The French one came in **1360**, to ransom King **John**. Its name is from "**Francorum Rex**", king of the Franks.
+This is the **basic** **monetary** **unit** of **Switzerland**, and is divided into 100 **centimes**, or **rappen**. **France**, **Belgium** and **Luxembourg** used the **currency** until the euro came in **2002**. Many African countries that were once French, such as **Mali** and **Burkina** **Faso**, use one called the **CFA**. The first was made in **1360**, to pay for the freedom of King **John** of France. The name is from the Latin on it, "king of the **Franks**".
 
 # Switzerland
 id: switzerland-franc
 about: Country of the Swiss franc
 related: The franc
 
-Its coins and stamps say **Helvetia**, a Latin name that favors none of its **four** languages. Secret **numbered** bank accounts. **UBS**; **Credit Suisse** fell in 2023. **Davos** has the World Economic Forum. Home of **Nestlé**.
+This **Alpine** **nation** has its own **currency**, the **franc**, which little **Liechtenstein** uses, too. Its coins and stamps say **Helvetia**, a Latin name that favors none of its **four** languages. It's known for banks with secret **numbered** accounts. In the 1990s its banks agreed to look for the **assets** of victims of the Holocaust. **Nestlé** is based there. The World Economic Forum meets at **Davos** each winter.
 
 # The rand
 about: South Africa's currency
 related: South Africa
 
-Named for the **Witwatersrand**, the ridge near **Johannesburg** where **gold** was found in 1886. It came in **1961**. **Mandela** is on the notes, with the **Big Five** animals on the back. The gold coin is the **Krugerrand**. **Ayn** and **McNally** have the name.
+This is the South **African** **monetary** **unit**. It's named for the **Witwatersrand**, the gold **mining** **area** near **Johannesburg**. It came in **1961**, and took the place of the pound. **Nelson Mandela** is on the notes, with the **Big Five** animals on the back. The gold coin is the **Krugerrand**. **Lesotho** and **Eswatini** accept it, too. **Ayn** Rand was a writer, and Rand **McNally** makes maps.
 
 # South Africa
 id: south-africa-rand
@@ -95,13 +95,13 @@ related: The rand
 only: [Cc]urrenc|rand|gold|Gold|diamond|coin|[Mm]oney|[Ee]conom|[Mm]ine|[Ee]xport|platinum|Krugerrand
 namesake: yes
 
-The **Cullinan** diamond, 1905; **De Beers**, at **Kimberley**. Long the world's top **gold** producer. It has most of the world's **platinum**. The **Krugerrand**, 1967, was the first one-ounce gold coin sold to investors, and was banned in the US over **apartheid**.
+This **African** country's money is the **rand**, and its wealth has been in the ground. It was long the world's top producer of **gold**, and it has most of the world's **platinum**. **De Beers** grew up around the **diamond** mines at **Kimberley**. The **Cullinan**, the largest diamond ever found, came from here in 1905. The **Krugerrand**, of 1967, was the first gold **coin** made for investors, and the US banned it over **apartheid**. The **Cape** and **Natal** were the old British colonies.
 
 # The shekel
 about: Israel's currency, and a Bible weight
 related: Israel
 
-At first a **weight**, of about 11 grams of silver. It makes **100 agorot**. **Judas's** thirty pieces of silver were likely these. Slang for money. **Jesus** upset the tables of the men who changed them.
+This is the **Israeli** **unit** of currency, and is divided into **100 agorot**. It began as a **Hebrew** and Babylonian **weight**, **equal** to a bit under half an **ounce**. In the **biblical** story, **Judas's** thirty pieces of silver were probably these. In slang the plural means money.
 
 # Israel
 id: israel-shekel
@@ -109,25 +109,25 @@ about: Country of the shekel
 related: The shekel
 namesake: yes
 
-The new one came in **1985**, after prices rose 400 percent in a year. Before it, the **lira**, or pound.
+This country's money is the new **shekel**. It came in **1985**, after prices had risen about 400 percent in a year. Before the shekel there was a pound, or **lira**. A **menorah** is on some of its **coins**, and is the country's emblem.
 
 # The riyal
 about: Money of Saudi Arabia and Qatar
 related: The dinar
 
-Also **Oman**, **Yemen** and, as rial, **Iran**. From Spanish ***real***, "royal".
+This is the money of **Saudi Arabia**, **Qatar**, **Oman** and **Yemen**, and, spelled rial, of **Iran**. The name comes from the Spanish ***real***, "royal", an old silver coin.
 
 # The dinar
 about: Money of Jordan, Iraq, Kuwait and more
 related: The riyal
 
-From the Roman **denarius**. **Kuwait's** is the world's most valuable unit, over three dollars. **Algeria**, **Tunisia**, **Libya**, **Bahrain** and **Serbia** have one. **Saddam Hussein's** face was on Iraq's until 2003.
+This **currency** is used in Muslim **countries** such as **Jordan**, **Iraq**, **Kuwait**, **Algeria**, **Tunisia**, **Libya** and **Bahrain**, and also in **Serbia**. The name is from the **Latin** ***denarius***, a Roman coin, and that's from the word for "**ten**". Kuwait's is the most valuable unit of money in the world, worth over three dollars. **Saddam Hussein's** face was on Iraq's until 2003.
 
 # The peso
 about: Money of Mexico and many former Spanish lands
 related: The bolivar; the euro
 
-Spanish for "**weight**". **Mexico**, **Argentina**, **Chile**, **Colombia**, **Cuba**, the **Dominican Republic**, **Uruguay** and the **Philippines**. It makes **100 centavos**. The old **piece of eight** was one, and the **$** sign likely came from it. **Frida Kahlo** and **Diego Rivera** shared a note.
+This is the **basic** **monetary** **unit** of **Mexico**, and of **Argentina**, **Chile**, **Colombia**, **Cuba**, the **Dominican Republic**, **Uruguay** and the **Philippines**. The name is Spanish for "**weight**". It's divided into **100 centavos**. The old Spanish "**piece of eight**" was one, and was **common** money in the American colonies. The **$** sign likely came from it. **Frida Kahlo** and **Diego Rivera** once shared a Mexican note. **Spain** itself used the **peseta**.
 
 # Brazil
 id: brazil-real
@@ -135,40 +135,40 @@ about: Country of the real
 related: The peso
 namesake: yes
 
-The **real**, "royal", came in **1994** and stopped wild inflation. Plural **reais**. The first two letters of BRICS: **Brazil, Russia**, India, China, South Africa. Its past monies include the **cruzeiro**. **Coffee**, soybeans and iron ore.
+This country's **currency** is the **real**, which means "royal". It came in **1994** and stopped years of wild inflation. Earlier money included the **cruzeiro**. It's the first letter of **BRICS**, the group with **Russia**, India, China and South Africa. It grows more **coffee** than any other country, and sells soybeans and iron ore.
 
 # The bolivar
 about: Venezuela's currency
 related: Venezuela
 
-For **Simón Bolívar**, the **Liberator**, born in **Caracas**. It lost nearly all its value after 2016, and 14 zeros have been cut. **Bolivia's** is the **boliviano**.
+This is the monetary **unit** of **Venezuela**. It's named for the country's **native** son **Simón Bolívar**, "the **Liberator**", who was born in **Caracas**. It lost nearly all its value after 2016, and 14 zeros have been cut from it in all. **Bolivia's** money, the **boliviano**, honors him, too.
 
 # Venezuela
 id: venezuela-bolivar
 about: Country of the bolivar
 related: The bolivar
 
-The name is "**Little Venice**". It has the largest known **oil** reserves, and a founder's seat in **OPEC**. Inflation passed a **million** percent in 2018.
+This country's money is the **bolivar**. The name means "**Little Venice**", since explorers saw houses on stilts there. It has the largest known reserves of **oil** in the world, and helped to found **OPEC**. In 2018 inflation passed a **million** percent. The capital is **Caracas**.
 
 # The quetzal
 about: Guatemala's currency, named for a bird
 related: Guatemala
 
-The **Maya** used the bird's long green **tail** feathers as money. The bird is said to die in a cage, so it stands for liberty. **Quetzalcoatl** was the feathered serpent.
+This is the currency of **Guatemala**, named for the national **bird**. The bird is bright green with a very long **tail**, and the **Maya** used its feathers as money. It's said to die in a cage, so it stands for freedom. **Quetzalcoatl**, the feathered serpent, was a god of the Aztecs.
 
 # Guatemala
 id: guatemala-quetzal
 about: Country of the quetzal
 related: The quetzal
 
-The bird is on its **flag** too. **Bananas** and **United Fruit**, against which President **Árbenz** moved, before the CIA's coup of **1954**.
+This **Central** American country's money is the **quetzal**, and the bird is on its **flag**, too. It grew **bananas** for the **United Fruit** Company. When President **Árbenz** took some of the company's land, the CIA helped to overthrow him, in **1954**. It was the heart of the **Maya** world, and has the ruins of **Tikal**.
 
 # The balboa
 id: balboa-biz
 about: Panama's currency
 related: Panama
 
-For **Vasco Núñez de Balboa**, who saw the **Pacific** in **1513**. It's equal to the **US dollar**, and only coins are made; the paper is American.
+This is the currency of **Panama**. It's named for the **explorer** **Vasco Núñez de Balboa**, the first European to see the **Pacific** from America, in **1513**. It's worth exactly one **US dollar**, and Panama makes only coins. The paper money used there is American.
 
 # Panama
 id: panama-balboa
@@ -176,47 +176,47 @@ about: Country of the balboa
 related: The balboa
 namesake: yes
 
-It uses US dollars as well. The **Canal**, 1914, was handed over on **December 31, 1999**. The **Panama Papers**, 2016, showed hidden wealth. The **hat** is from **Ecuador**, which uses the dollar too.
+This **Central** American country's **monetary** **unit** is the **balboa**, but it uses US dollars, too. The **Canal** opened in 1914, and the US handed it over on **December 31, 1999**. The country is nicknamed the Crossroads of the World. The **Panama Papers**, of 2016, showed where rich people hid their money. The **hat** is really from **Ecuador**.
 
 # the euro
 about: Shared currency of much of Europe
 related: mark; lira; drachma; The franc
 
-It began on paper **January 1, 1999**, and in **cash January 1, 2002**. **Twelve** nations then; **21** with **Bulgaria** in 2026. The sign **€** is from the Greek **epsilon**. The European Central Bank is in **Frankfurt**. The **Maastricht** Treaty planned it. Notes show made-up **bridges** and windows. **Britain**, **Denmark** and **Sweden** stayed out. **Montenegro**, **Kosovo** and the **Vatican** use it.
+This **monetary** **unit** began on paper on **January 1, 1999**, and in **cash** on **January 1, 2002**. **Twelve** **countries** used it then, and it took the place of money such as the franc, the mark, the lira and the Finnish **markka**. **Cyprus**, Malta and others joined later, and **Bulgaria**, in 2026, is the 21st. The sign, **€**, comes from the Greek **epsilon**. The **Maastricht** Treaty planned it, and the European Central Bank is in **Frankfurt**. The notes show made-up **bridges** and windows, so that no country is favored. **Britain**, **Denmark** and **Sweden** stayed out.
 
 # mark
 id: mark-biz
 about: Germany's money before the euro
 related: the euro; Inflation
 
-It made **100 pfennigs**. In **1923** a loaf of bread cost **200 billion**, and people used **wheelbarrows**. **Finland** had the **markka**.
+This was the **German** **currency** before the euro. The **monetary** **unit** was divided into **100 pfennigs**. In **1923** a loaf of bread cost **200 billion** of them, and people carried money in **wheelbarrows**. It had once been a unit of weight for silver. The name is also that of a **Gospel** writer. **Finland** had the **markka**.
 
 # lira
 about: Italy's old money, and Turkey's now
 related: the euro
 
-From Latin ***libra***, a **pound**. It was worth so little that a coffee cost over a thousand. **Turkey** dropped six zeros from its own in 2005. **Malta** had one too.
+**Italy** was **using** this **currency** until the euro came, and so were San **Marino** and the Vatican. The **monetary** **unit** goes back to a **pound** of silver, and the name is from the Latin ***libra***. By the end it was worth so little that a coffee cost over a thousand. **Turkey** still **uses** one, and dropped six zeros from it in 2005.
 
 # drachma
 about: Greece's old money
 related: the euro
 
-Greek for "**handful**", of six **obols**. In use for some **2,500** years before the euro. It made **100 lepta**. **Percy Jackson** pays with golden ones.
+This was the **currency** of **Greece** before the euro, and **ancient** Greece had a silver **coin** with the name. The word means "**handful**", because its **value** was once **equal** to a handful of **arrows**, or metal spits. The modern **unit** was divided into **100 lepta**. In the old one there were six **obols**. In the **Percy Jackson** books heroes pay with golden ones.
 
 # peseta
 about: Spain's old money
 related: the euro; The peso
 
-It made **100 céntimos**. "Little **piece**", from Catalan. Used from **1868** to **2002**.
+This was the **Spanish** **currency** from **1868** until the euro took over in **2002**. The **unit** was divided into **100 céntimos**. The name means "little **piece**", or little peso.
 
 # guilder
 about: Dutch money before the euro
 related: the euro
 
-Also called the **florin**, so its sign was **ƒ**. **Aruba** still has one, and **Curaçao** and **St. Maarten** had theirs until 2025. The **Pied Piper** of Hamelin was promised a **thousand**. **Peter Minuit** paid **60** for **Manhattan**. ***The Princess Bride*** has a land of the name.
+This was the **currency** of the **Netherlands** before the euro. The name of the **monetary** **unit** is from the Dutch for "**golden**". It was also called the **florin**, so its sign was **ƒ**. **Curaçao** and St. Maarten, once in the Netherlands **Antilles**, used one until 2025, and **Aruba** still **uses** its florin. **Peter Minuit** is said to have paid **60** of them for **Manhattan**. The **Pied Piper** was promised a **thousand**. In ***The Princess Bride*** it's the enemy country.
 
 # escudo
 about: Portugal's old money
 related: the euro
 
-It means "**shield**". It made **100 centavos**. Before it, the **real**. **Cape Verde** still has one.
+This was **Portugal's** currency before the euro, and was divided into **100 centavos**. The name means "**shield**", which was on the old coin. **Cape Verde**, once Portuguese, still uses one.
