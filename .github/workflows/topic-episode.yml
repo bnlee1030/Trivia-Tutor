@@ -1,7 +1,7 @@
 name: Topic episode
 run-name: "Topic episode: ${{ inputs.topic }}"
 
-# Started from the app, or from the Actions tab: Actions -> Topic episode -> Run workflow.
+# Started from the Actions tab (the app's podcast buttons are removed for now): Actions -> Topic episode -> Run workflow.
 on:
   workflow_dispatch:
     inputs:

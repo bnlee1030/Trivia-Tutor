@@ -1,7 +1,7 @@
 {
   "name": "Trivia Tutor",
   "short_name": "Trivia Tutor",
-  "description": "Learn every Jeopardy! answer: topic notes, past clues, study guide and podcasts.",
+  "description": "Learn every Jeopardy! answer: topic notes, past clues and study guide.",
   "start_url": "./#/",
   "scope": "./",
   "display": "standalone",

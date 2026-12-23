@@ -1,13 +1,12 @@
 name: Weekly tuning
 run-name: "Weekly tuning"
 
-# Every Sunday evening Claude reads the week's episode reviews and your ratings, and proposes
+# When run, Claude reads the week's episode reviews and your ratings, and proposes
 # small changes to podcast/style.md and the knobs in podcast/show.json, within their bounds.
 # They arrive as a pull request: merge to apply, close to reject.
 # Requires: Settings -> Actions -> General -> "Allow GitHub Actions to create and approve pull requests".
 on:
-  schedule:
-    - cron: "41 21 * * 0"
+  # Paused along with the podcast. To bring it back, add:  schedule: [{cron: "41 21 * * 0"}]
   workflow_dispatch:
 
 permissions:

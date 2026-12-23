@@ -2,10 +2,8 @@ name: Daily episode
 run-name: "Episode: ${{ inputs.game_id && format('Jeopardy! game {0}', inputs.game_id) || inputs.date && format('Jeopardy! {0}', inputs.date) || inputs.format || 'today''s show' }}"
 
 on:
-  schedule:
-    # 11:17 UTC (~6am Eastern), every day, so it's ready for the walk to work. What runs is set by the
-    # schedule in podcast/show.json: by default the Daily Drill (short, free voice) every day.
-    - cron: "17 11 * * *"
+  # Paused: the podcast features are off for now, so this only runs by hand. To bring the morning
+  # episode back, add:  schedule: [{cron: "17 11 * * *"}]
   workflow_dispatch:
     inputs:
       format:

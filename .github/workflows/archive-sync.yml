@@ -2,7 +2,7 @@ name: Archive sync
 run-name: "Archive sync"
 
 # Daily: add new games from J-Archive, sort them into topics, rebuild the study guide.
-# Runs before the morning Jeopardy! episode. Use "backfill" to fill older gaps.
+# Use "backfill" to fill older gaps.
 on:
   schedule:
     - cron: "23 12 * * *"

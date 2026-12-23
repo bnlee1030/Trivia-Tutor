@@ -63,7 +63,7 @@ export async function termView(id) {
         ${n ? `<h2>${n === 1 ? "The one clue it answered" : `All ${fmtNum(n)} clues it answered`}</h2>` : ""}
         <div id="clues">${t.clues.slice(0, FIRST).map(clueHTML).join("")}</div>
         ${n > FIRST ? `<button class="btn wide" id="more-clues">Show all ${fmtNum(n)}</button>` : ""}
-        <p class="more"><a href="${pathToHash([t.title])}">Make your own notes or a podcast on this</a></p>
+        <p class="more"><a href="${pathToHash([t.title])}">Make your own notes on this</a></p>
       </div>
     </article>`;
 }

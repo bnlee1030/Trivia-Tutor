@@ -14,7 +14,6 @@ const DEFAULTS = {
   githubToken: "",
   anthropicKey: "",
   model: "claude-opus-5-5",
-  podcastMinutes: 15,
 };
 
 export function getSettings() {

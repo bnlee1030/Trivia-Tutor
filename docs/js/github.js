@@ -1,7 +1,5 @@
 // GitHub is the app's backend:
 //  - the "library" branch stores your notes and subtopics (one JSON file per topic)
-//  - workflow_dispatch starts podcast jobs on GitHub Actions
-//  - the Actions runs list shows job progress
 import { getSettings } from "./settings.js";
 
 const LIB_BRANCH = "library";
@@ -106,42 +104,6 @@ export async function saveEntry(key, entry) {
     }),
   });
   return { ...data, _sha: res?.content?.sha };
-}
-
-// ---- podcast jobs
-
-export async function startTopicPodcast({ topic, context = "", topicId = "", minutes = 15 }) {
-  const ref = await defaultBranch();
-  await gh("/actions/workflows/topic-episode.yml/dispatches", {
-    method: "POST",
-    body: JSON.stringify({ ref, inputs: { topic, context, topic_id: topicId, minutes: String(minutes) } }),
-  });
-}
-
-export async function startJeopardyPodcast({ date = "", gameId = "", minutes = 30 }) {
-  const ref = await defaultBranch();
-  await gh("/actions/workflows/daily-jeopardy.yml/dispatches", {
-    method: "POST",
-    body: JSON.stringify({ ref, inputs: { date, game_id: String(gameId || ""), minutes: String(minutes) } }),
-  });
-}
-
-export async function startDrill() {
-  const ref = await defaultBranch();
-  await gh("/actions/workflows/daily-jeopardy.yml/dispatches", {
-    method: "POST",
-    body: JSON.stringify({ ref, inputs: { format: "drill" } }),
-  });
-}
-
-export async function recentRuns() {
-  const res = await gh("/actions/runs?per_page=20");
-  return (res?.workflow_runs || []).filter((r) => /(daily-jeopardy|topic-episode)\.yml/.test(r.path || ""));
-}
-
-export async function episodesFromRepo() {
-  const file = await gh(`/contents/docs/episodes.json?ref=${await defaultBranch()}`);
-  return file ? JSON.parse(b64decode(file.content)) : null;
 }
 
 // ---- generic JSON files on the library branch (study progress, generated decks)

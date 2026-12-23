@@ -6,7 +6,6 @@ import * as archive from "./archive.js";
 import * as claude from "./claude.js";
 import * as learn from "./learn.js";
 import * as train from "./train.js";
-import { listenView, listenMount, loadEpisodes } from "./listen.js";
 import * as srs from "./srs.js";
 import * as decks from "./decks.js";
 import * as trainer from "./trainer.js";
@@ -98,15 +97,9 @@ const empty = (msg) => `<div class="empty">${msg}</div>`;
 function setupBanner() {
   const missing = [];
   if (!hasClaude()) missing.push("an Anthropic API key (for notes)");
-  if (!hasGitHub()) missing.push("a GitHub token (for podcasts and saving your library)");
+  if (!hasGitHub()) missing.push("a GitHub token (for saving your library)");
   if (!missing.length) return "";
   return `<a class="banner" href="#/settings">Finish setup: add ${missing.join(" and ")} →</a>`;
-}
-
-function podcastControls(id, minutes) {
-  const opts = [8, 15, 25, 40].map((m) => `<option value="${m}" ${m === minutes ? "selected" : ""}>${m} min</option>`).join("");
-  return `<div class="row"><select id="${id}-min" aria-label="Length">${opts}</select>
-    <button class="btn primary" id="${id}">Make podcast</button></div>`;
 }
 
 // ------------------------------------------------------------------ views
@@ -134,7 +127,7 @@ async function exploreView() {
     <div class="crumbs"><a href="#/learn">Learn</a></div>
     <h1>Explore</h1>
     ${setupBanner()}
-    <p class="muted">Pick a subject, then keep drilling down: Science &amp; Nature › Birds › Flightless birds › Cassowary. Every topic gets notes, real past clues and a podcast button.</p>
+    <p class="muted">Pick a subject, then keep drilling down: Science &amp; Nature › Birds › Flightless birds › Cassowary. Every topic gets notes and real past clues.</p>
     <div class="list">${tx.topics.map((t) => `
       <a class="item" href="${pathToHash([t.name])}">
         <b>${esc(t.name)}</b>
@@ -143,7 +136,7 @@ async function exploreView() {
     ${recent.length ? `<h2>Recently opened</h2><div class="chips">${recent.map((r) => `<a class="chip" href="${pathToHash(r.path)}">${esc(r.path[r.path.length - 1])}</a>`).join("")}</div>` : ""}`;
 }
 
-// The topic page: notes, Jeopardy! history, subtopics, podcast.
+// The topic page: notes, Jeopardy! history, subtopics.
 async function topicView(path) {
   const key = pathKey(path);
   const name = path[path.length - 1];
@@ -155,11 +148,6 @@ async function topicView(path) {
     <h1>${esc(name)}</h1>
     ${tnode?.child ? `<section class="card"><div class="row between"><h3>Learn it</h3><a class="btn small primary" href="${train.quizHref("topic:" + tnode.child.id)}">Quiz me</a></div>
       <div id="topic-lessons" class="list"></div></section>` : ""}
-    <section class="card">
-      <h3>Podcast</h3>
-      <p class="muted">Two hosts teach you ${esc(name)}${path.length > 1 ? ` (in the context of ${esc(path.slice(0, -1).join(" › "))})` : ""}, plus how it shows up on Jeopardy!</p>
-      ${podcastControls("pod", getSettings().podcastMinutes)}
-    </section>
     <section class="card">
       <div class="row between"><h3>Notes</h3><button class="btn small" id="write-notes">${entry.notes ? "Rewrite" : "Write notes"}</button></div>
       <div id="notes" class="prose">${entry.notes ? md(entry.notes) : `<p class="muted">No notes yet. Tap “Write notes” for the trivia-ready version: key facts, how Jeopardy! asks about it, and memory hooks.</p>`}</div>
@@ -295,18 +283,6 @@ async function topicMount(path, token) {
     $("#child-name").value = "";
     try { entry = await gh.saveEntry(key, entry); } catch (err) { toast(err.message); }
   });
-
-  $("#pod").addEventListener("click", async (e) => {
-    const minutes = +$("#pod-min").value;
-    const btn = e.currentTarget;
-    btn.disabled = true;
-    try {
-      await gh.startTopicPodcast({ topic: name, context: path.slice(0, -1).join(" > "), topicId: tnode?.child?.id || "", minutes });
-      saveSettings({ podcastMinutes: minutes });
-      toast("Podcast started. It'll be in Listen in about 5–10 minutes.", 5000);
-    } catch (err) { toast(err.message); }
-    finally { btn.disabled = false; }
-  });
 }
 
 const triggersHTML = (triggers) => triggers?.length
@@ -415,10 +391,8 @@ async function jeopardyView() {
     <section class="card">
       <h3>Latest game</h3>
       ${latest ? `<p><b>${esc(gameName(latest[2], latest[1]))}</b>${latest[2] ? ` · ${esc(fmtDate(latest[1]))}` : ""}</p>
-        <div class="row"><a class="btn" href="#/game/${latest[0]}">View clues</a>
-        <button class="btn primary" data-pod-game="${latest[0]}">Podcast</button></div>`
-        : `<p class="muted">The archive isn't built yet, but you can still request the newest game:</p>
-           <button class="btn primary" data-pod-latest>Podcast of the latest game</button>`}
+        <div class="row"><a class="btn" href="#/game/${latest[0]}">View clues</a></div>`
+        : `<p class="muted">The archive isn't built yet.</p>`}
     </section>
     <section class="card">
       <h3>Any date</h3>
@@ -433,27 +407,13 @@ async function jeopardyView() {
 
 async function jeopardyMount() {
   const idx = await archive.gamesIndex();
-  const podGame = async (gameId, date = "") => {
-    if (+gameId < 0) { // imported from a dataset: no J-Archive id, so ask by air date
-      date = Object.values(idx.seasons || {}).flat().find((g) => g[0] === +gameId)?.[1] || date;
-      gameId = "";
-    }
-    try {
-      await gh.startJeopardyPodcast({ gameId, date });
-      toast("Podcast started. Check Listen in about 10 minutes.", 5000);
-    } catch (err) { toast(err.message); }
-  };
-  $$("[data-pod-game]").forEach((b) => b.addEventListener("click", () => podGame(b.dataset.podGame)));
-  $("[data-pod-latest]")?.addEventListener("click", () => podGame(""));
-
   $("#by-date").addEventListener("submit", (e) => {
     e.preventDefault();
     const d = $("#date").value;
     const game = Object.values(idx.seasons || {}).flat().find((g) => g[1] === d);
     $("#date-result").innerHTML = game
-      ? `<div class="item"><b>${esc(gameName(game[2], d))}</b>${game[2] ? `<small>${esc(fmtDate(d))}</small>` : ""}<div class="row"><a class="btn" href="#/game/${game[0]}">View clues</a><button class="btn primary" id="date-pod">Podcast</button></div></div>`
-      : `<p class="muted">That date isn't in the local archive (no show that day, or not synced yet). You can still try: GitHub will look it up on J-Archive.</p><button class="btn primary" id="date-pod">Podcast for ${esc(fmtDate(d))}</button>`;
-    $("#date-pod").addEventListener("click", () => podGame(game ? game[0] : "", game ? "" : d));
+      ? `<div class="item"><b>${esc(gameName(game[2], d))}</b>${game[2] ? `<small>${esc(fmtDate(d))}</small>` : ""}<div class="row"><a class="btn" href="#/game/${game[0]}">View clues</a></div></div>`
+      : `<p class="muted">That date isn't in the local archive (no show that day, or not synced yet).</p>`;
   });
 
   const sel = $("#season");
@@ -471,8 +431,6 @@ async function gameView(gameId) {
   const data = await archive.gameClues(gameId);
   if (!data) return `<h1>Game ${esc(gameId)}</h1>${empty("This game isn't in the local archive yet.")}`;
   const { meta, clues } = data;
-  const eps = await loadEpisodes();
-  const ep = eps.find((e) => e.game_id === +gameId || (e.kind === "jeopardy" && e.air_date && e.air_date === meta.date));
   const rounds = { J: "Jeopardy!", DJ: "Double Jeopardy!", FJ: "Final Jeopardy!", TB: "Tiebreaker" };
   let html = "";
   for (const [code, label] of Object.entries(rounds)) {
@@ -488,24 +446,8 @@ async function gameView(gameId) {
     <div class="crumbs"><a href="#/jeopardy">Jeopardy!</a> › Season ${esc(meta.season)}</div>
     <h1>${esc(gameName(meta.show, meta.date))}</h1>
     <p class="muted">${meta.show ? `${esc(fmtDate(meta.date))} · ` : ""}${clues.length} clues · tap a clue to reveal the response</p>
-    <section class="card">
-      ${ep ? `<b>${esc(ep.title)}</b><audio controls preload="none" src="${esc(ep.audio_url)}"></audio>`
-        : `<div class="row"><button class="btn primary" id="game-pod">Make a podcast of this game</button></div>`}
-    </section>
     ${html || empty("No clues stored for this game.")}`;
 }
-
-async function gameMount(gameId) {
-  const data = await archive.gameClues(gameId);
-  $("#game-pod")?.addEventListener("click", async () => {
-    try {
-      await gh.startJeopardyPodcast(+gameId < 0 ? { date: data?.meta?.date } : { gameId });
-      toast("Podcast started. Check Listen in about 10 minutes.", 5000);
-    } catch (err) { toast(err.message); }
-  });
-}
-
-// ---- Listen
 
 // ---- Settings
 
@@ -518,7 +460,7 @@ function settingsView() {
       <label>GitHub repository<input name="repo" value="${esc(s.repo)}" placeholder="owner/Trivia-Tutor"></label>
       <label>GitHub token
         <input name="githubToken" type="password" value="${esc(s.githubToken)}" placeholder="github_pat_…" autocomplete="off">
-        <small>A fine-grained token for just this repo with <b>Contents</b> and <b>Actions</b> set to read &amp; write.
+        <small>A fine-grained token for just this repo with <b>Contents</b> set to read &amp; write.
         <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Create one</a>.</small></label>
       <label>Anthropic API key
         <input name="anthropicKey" type="password" value="${esc(s.anthropicKey)}" placeholder="sk-ant-…" autocomplete="off">
@@ -577,8 +519,7 @@ const routes = [
   [/^#\/t\/(.+)$/, (m, t) => { const p = m[1].split("/").map(decodeURIComponent); return [topicView(p), () => topicMount(p, t)]; }, "learn"],
   [/^#\/study(?:\/(\w+))?$/, (m) => [studyView(m[1]), studyMount], "learn"],
   [/^#\/jeopardy$/, () => [jeopardyView(), jeopardyMount], "jeopardy"],
-  [/^#\/game\/(-?\d+)$/, (m) => [gameView(m[1]), () => gameMount(m[1])], "jeopardy"],
-  [/^#\/listen$/, (m, t) => [listenView(), () => listenMount(t, () => t === renderToken)], "listen"],
+  [/^#\/game\/(-?\d+)$/, (m) => [gameView(m[1]), null], "jeopardy"],
   [/^#\/settings$/, () => [settingsView(), settingsMount], "settings"],
   [/^#\/learn(?:\/(asked))?$/, (m) => [train.learnView(m[1]), () => train.learnMount(m[1])], "learn"],
   [/^#\/area\/(.+)$/, (m) => [train.areaView(decodeURIComponent(m[1])), null], "learn"],
@@ -598,7 +539,7 @@ const routes = [
 
 // ---- going back. An installed app has no browser button, so every screen below a tab gets its own.
 
-const TABS = /^#\/(learn|abridged|pop|practice|jeopardy|listen)?$/;
+const TABS = /^#\/(learn|abridged|pop|practice|jeopardy)?$/;
 const trail = [{ hash: location.hash || "#/", y: 0 }]; // screens opened since the app started, and how far down each was
 let returnTo = 0;
 history.scrollRestoration = "manual";
