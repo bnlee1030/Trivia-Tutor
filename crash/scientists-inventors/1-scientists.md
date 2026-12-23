@@ -4,189 +4,205 @@ about: Naturalist of evolution
 related: the Beagle; Galápagos; natural selection; Linnaeus
 
 ## Life
-Born in **Shrewsbury**, **February 12, 1809**, the same day as **Lincoln**. He quit medicine at **Edinburgh**, sickened by surgery, and studied to be a clergyman at **Cambridge**, where he collected **beetles**. Grandfathers **Erasmus Darwin**, poet and doctor, and **Josiah Wedgwood**, potter. He married his cousin **Emma Wedgwood**; ten children. **Down House**, **Kent**. Sick for 40 years. Buried in **Westminster Abbey**, 1882, near **Newton**.
+This English **naturalist** was born in **Shrewsbury** on **February 12, 1809**, the same day as **Abraham Lincoln**. His grandfathers were the doctor and poet **Erasmus Darwin** and the potter **Josiah Wedgwood**. He gave up medicine at **Edinburgh** because he couldn't bear surgery, and studied at **Cambridge** to be a clergyman. He married his cousin **Emma Wedgwood**, and they had ten children at **Down House**, in **Kent**. He was often ill. He's buried in **Westminster Abbey**, near **Newton**.
 ## Work
-The ***Beagle***, **1831–36**. **Thomas Malthus**, on population, gave him the key. He waited 20 years, until **Alfred Russel Wallace** sent him the same idea in **1858**. ***On the Origin of Species***, **1859**, sold out in a day. "**Survival of the fittest**" was **Herbert Spencer's** phrase. ***The Descent of Man***, **1871**. Also **barnacles**, eight years; **coral reefs**; orchids; **earthworms**, his last book. **T.H. Huxley** was his "**bulldog**", who debated Bishop **Wilberforce**.
+He sailed on the ***Beagle*** from **1831** to 1836, and called the voyage the most important event of his life. The animals and fossils he saw in **South America** and the **Galápagos** made him think that species change. He hit on **natural selection** after reading **Thomas Malthus** on population, but put off publishing for 20 years. Then **Alfred Russel Wallace** sent him the same idea, and in **1859** he brought out ***On the Origin of Species***.
+
+In ***The Descent of Man***, **1871**, he wrote that people and apes share ancestors. He also wrote about **barnacles**, coral reefs and **earthworms**. The phrase "**survival of the fittest**" was **Herbert Spencer's**. **T.H. Huxley** defended him so fiercely that he was called "Darwin's **bulldog**".
 ## Clues to expect
 - Irving Stone's novel of his life | The Origin
 - 1925 trial over teaching his theory in Dayton, Tennessee | the Scopes trial
-- British bill that bore his face, 2000–2018 | the 10-pound note
+- His face was on this British bill from 2000 to 2018 | the 10-pound note
 - Capital of Australia's Northern Territory | Darwin
-- Award for removing yourself from the gene pool | the Darwin Award
+- Joke prize for removing yourself from the gene pool | the Darwin Award
 
 # the Beagle
 about: Ship that carried Darwin, or a hound
 related: Charles Darwin; Galápagos
 
-Under Captain **Robert FitzRoy**, from **Plymouth**, **December 1831** to **October 1836**. Nearly five years to survey **South America**; Darwin, 22, unpaid, was company for the captain, and **seasick**. He sent home fossils and rode with **gauchos**. FitzRoy, who later began weather **forecasts**, thought the book blasphemy. Britain's lost **Mars** lander, **Christmas 2003**, was the ***2***.
+This ship of the British navy, under Captain **Robert FitzRoy**, carried **Charles Darwin** around the world between **December 1831** and **October 1836**. Its job was to map the coast of **South America**. Darwin, who was 22, went as an unpaid **naturalist** and company for the captain, and was often **seasick**. The ship stopped at the **Galápagos** Islands in 1835. FitzRoy later started Britain's weather **forecasts**. A British **Mars** lander named after the ship was lost at **Christmas 2003**.
 
-The **dog**: a small hound that trails **rabbits**, good enough at smelling to check bags at **airports**. **Snoopy**. **LBJ's** **Him** and **Her**, lifted by the ears. **Uno** won Westminster, **2008**.
+The **dog** is a small hound bred to hunt **rabbits** and hares. It has such a good nose that it's used to check bags at airports. **Snoopy**, **Charlie Brown's** dog, is the most famous. President **Lyndon Johnson** had two, **Him** and **Her**, and was criticized for lifting one by the **ears**.
 
 # Galápagos
 id: galapagos-darwin
 about: Darwin's islands of finches and tortoises
 related: Charles Darwin; the Beagle; A Galápagos tortoise
 
-**Ecuador's**, 600 miles out, on the **equator**. He spent five weeks, **1835**. **Isabela** is the largest; **Santa Cruz** has the Darwin station. **Finches** with a beak for each food; swimming **iguanas**; **blue-footed boobies**; a **penguin**. Volcanic. **Peter** and **Rosemary Grant** watched the birds evolve. **Vonnegut's** 1985 novel.
+These volcanic islands belong to **Ecuador** and lie on the **equator**, some 600 miles out in the Pacific. **Darwin** spent five weeks there in **1835**. He later saw that each island's **finches** had beaks suited to a different food, which helped lead him to his theory. They're named for their giant **tortoises**. They also have **iguanas** that swim in the sea, **blue-footed boobies**, and the only **penguin** that lives north of the equator. **Kurt Vonnegut** wrote a novel with the name.
 
 # natural selection
 about: How evolution works
 related: Charles Darwin; genetics
 
-More are born than can live; those best **suited** breed, and pass it on. **Darwin** and **Wallace**, read together to the **Linnean Society**, **1858**. Breeders' **artificial** kind was his model: **pigeons**. The **peppered moth** turned dark in sooty England. Germs that resist **antibiotics**. **Sexual** selection explains the **peacock**.
+It's the **process** by which living things **evolve**. More young are born than can survive, and those best **suited** to their surroundings live to breed and pass on their traits. **Charles Darwin** and **Alfred Russel Wallace** both thought of it, and their papers were read together in London in **1858**. The full title of Darwin's book is ***On the Origin of Species by Means of*** it. Another name is "**survival of the fittest**". Germs that come to resist **antibiotics** are an example we can see today. When people choose which animals to breed, it's **artificial** selection.
 
 # Gregor Mendel
 about: Monk who founded genetics with peas
 related: pea; genetics; Charles Darwin
 
-**Augustinian**, at **Brünn**, now **Brno**, **Czech Republic**. From 1856 he grew some 28,000 **pea** plants, tall and short, round and wrinkled. **Dominant** and **recessive**: **3 to 1**. His paper of **1866** was ignored; he became **abbot**, fought a tax, and died in **1884**. Three men found it again in **1900**: **de Vries**, Correns and Tschermak. He failed his **teaching** exam twice. He also kept **bees** and the weather. **Laws** of segregation and independent assortment.
+This **monk** discovered the basic laws of **heredity** by growing **peas** in his **monastery** garden at **Brünn**, Austria, now **Brno** in the Czech Republic. He's called the father of **genetics**. In the 1850s and 1860s he crossed thousands of plants, tall with short and round-seeded with wrinkled. He saw that traits don't blend, but are passed on whole. Some are **dominant** and some **recessive**, so in the second generation they show up **three to one**.
+
+He published his experiments in **1866**, and hardly anyone noticed. He became **abbot**, and died in **1884**. In **1900** three scientists, **Hugo de Vries** among them, found the same laws and discovered that he'd been there first. He'd failed his exam to be a **teacher**, twice.
 
 # pea
 about: Mendel's plant
 related: Gregor Mendel
 
-It fertilizes itself, so it's easy to control. **Seven** traits. **Sweet** ones were **William Bateson's** test. The **princess** felt one through twenty mattresses. **Jefferson's** favorite vegetable. **Split**, in soup.
+It's the plant **Mendel** used to work out the laws of heredity. It was a good choice because it grows fast, can **fertilize itself**, and has traits that are easy to tell apart, such as green or yellow seeds. In **Hans Christian Andersen's** tale, a real **princess** feels one through twenty mattresses. The seeds grow in a **pod**.
 
 # genetics
 about: Study of heredity
 related: Gregor Mendel; DNA
 
-**William Bateson** named it, 1905. **Thomas Hunt Morgan**, of **Columbia**, used **fruit flies**, and proved genes lie on **chromosomes**. **Punnett** squares. The **Human Genome** Project, **1990–2003**: about 20,000 genes. **Dolly**. **CRISPR**, **Jennifer Doudna** and **Emmanuelle Charpentier**, Nobel 2020.
+It's the study of **heredity**, how traits pass from parents to young. **Gregor Mendel** founded it, and **William Bateson** named it in 1905. **Thomas Hunt Morgan** used **fruit flies** to show that genes sit on **chromosomes**. The **Human Genome Project**, finished in **2003**, read all of our DNA, about 20,000 genes. **CRISPR**, a tool for editing genes, won the 2020 chemistry Nobel for **Jennifer Doudna** and **Emmanuelle Charpentier**.
 
 # Linnaeus
 about: Swede who named living things
 related: Charles Darwin; Watson and Crick
 
-**Carl**, **1707–78**, of **Uppsala**. ***Systema Naturae***, **1735**. **Binomial**: **genus** and **species**, in **Latin**. He gave us ***Homo sapiens***. Sorted plants by their **sex** parts, to some scandal, and named an ugly weed for a critic. A botanist who went to **Lapland** and posed in the dress. **Celsius** was a friend, and he turned his scale the right way up. On the 100-**krona** note. His own flower is the **twinflower**. His collection is in **London**.
+**Carl** Linnaeus, **1707–78**, was the **Swedish** **botanist** who set up the way we **name** and **classify** living things. In his system each one gets a two-part **Latin** name, its **genus** and **species**; that's **binomial nomenclature**. He gave our own species the name ***Homo sapiens***. His main book was ***Systema Naturae***, first published in **1735**. He taught at **Uppsala** and helped found the Swedish Academy of Sciences.
+
+He sorted plants by their **sexual** parts, which shocked some people, and was the first to use the signs for **male and female** in biology. He traveled in **Lapland**. He's also said to have turned his countryman **Celsius's** temperature scale the right way up.
 
 # Watson and Crick
 about: Pair who found DNA's shape
 related: DNA; Rosalind Franklin; Watson
 
-**James**, American, and **Francis**, English. The **Cavendish** Laboratory, **Cambridge**, **February 28, 1953**. Francis told **the Eagle** pub they'd found the "secret of **life**". ***Nature***, April 25. The **Nobel**, **1962**, with **Maurice Wilkins**. ***The Double Helix***, 1968, is James's side.
+**James** Watson, an American, and **Francis** Crick, an Englishman, worked out the structure of **DNA** at the **Cavendish** Laboratory in **Cambridge**, England, in **1953**. They built a **model** that showed it's a **double helix**. They relied on X-ray pictures by **Rosalind Franklin**. Crick is said to have announced in a pub, **the Eagle**, that they'd found the secret of **life**. They shared the **1962** **Nobel** Prize in medicine with **Maurice Wilkins**. Watson told his side in ***The Double Helix***. Crick died in 2004.
 
 # DNA
 about: Molecule of heredity
 related: Watson and Crick; Rosalind Franklin; genetics
 
 ## What it is
-**Deoxyribonucleic acid**. A **double helix**, like a twisted **ladder**. Rungs are pairs of bases: **adenine** with **thymine**, **cytosine** with **guanine**: **A, T, C, G**. In **RNA**, **uracil** takes thymine's place. Three billion pairs in a person, in **46** chromosomes; stretched out, six feet a cell. We share 98 percent or so with **chimps**. **Mitochondrial** comes only from the **mother**.
+**Deoxyribonucleic acid** is the material that carries **heredity** in living things. It has the shape of a **double helix**, like a twisted ladder. The rungs are pairs of bases: **adenine** with **thymine**, and **cytosine** with **guanine**, or **A, T, C and G**. In **RNA**, **uracil** replaces thymine. It's packed into **chromosomes**, 46 in a human cell, and holds the code for making **proteins**. The kind in the **mitochondria** comes only from the mother.
 ## History
-**Friedrich Miescher** found it in pus, **1869**. **Oswald Avery**, 1944, showed it carries heredity. **1953**, its shape. **Kary Mullis's** **PCR** copies it.
-## In court
-**Alec Jeffreys**, **Leicester**, **1984**: "**fingerprinting**". **Colin Pitchfork** was the first killer caught by it. The **Innocence Project**, **Barry Scheck**. The **blue dress**. **Richard III**, found under a **car park**, 2012; the **Romanovs**; **Jefferson** and **Sally Hemings**. The **Golden State Killer**, by a family tree site, 2018.
+**Friedrich Miescher** first found the substance in **1869**. **Oswald Avery** showed in 1944 that it carries heredity. **Watson and Crick** worked out its structure in **1953**, with help from **Rosalind Franklin's** X-ray photo. **Kary Mullis** found a way to copy it quickly, **PCR**.
+## In the news
+In **1984** the British scientist **Alec Jeffreys** found that it can identify a person, like a **fingerprint**. It has since convicted criminals, and the **Innocence Project** has used it to free people wrongly jailed. It proved that bones found under an English parking lot in 2012 were **Richard III's**, and it supported the story that **Jefferson** had children with **Sally Hemings**.
 ## Clues to expect
-- *Jurassic Park* got the dinosaurs' from these, in amber | mosquitoes
-- Spit in a tube for this company named for our chromosome pairs | 23andMe
-- Bases spell this 1997 Ethan Hawke film | Gattaca
+- *Jurassic Park* got the dinosaurs' from these, trapped in amber | mosquitoes
+- Send your spit to this company, named for our pairs of chromosomes | 23andMe
+- 1997 Ethan Hawke film whose title uses only the letters of the bases | Gattaca
 
 # Rosalind Franklin
 about: X-ray scientist who showed DNA's helix
 related: Watson and Crick; DNA
 
-**King's College**, **London**. **Photo 51**, **1952**, which **Wilkins** showed Watson without telling her. She died of **ovarian cancer** in **1958**, at 37; the **Nobel** isn't given to the dead. Also **viruses** and coal. Watson called her "Rosy". A European **Mars** rover. **Nicole Kidman** played her in London.
+This English scientist, **1920–58**, took **X-ray** pictures that were key to finding the shape of **DNA**. "**Photo 51**", made at **King's College**, London, in **1952**, showed that it's a **helix**. **Maurice Wilkins** let **James Watson** see it without telling her. She died of **ovarian cancer** at 37, four years before the men won the **Nobel**, which isn't given to the dead. She also did fine work on **coal** and **viruses**. A European **Mars** rover is named for her.
 
 # Pavlov
 about: Russian who made dogs drool
 related: Watson
 
-**Ivan**, **1849–1936**, a priest's son. The **conditioned reflex**: food came with a sound, a **metronome** more than a bell, until the sound alone made them **salivate**. His **Nobel**, **1904**, the first Russian's, was for **digestion**. He told the Soviets what he thought. **St. Petersburg**. In ***Brave New World*** the baby rooms have his name.
+**Ivan** Pavlov, **1849–1936**, was a **Russian** **physiologist** who worked in **St. Petersburg**. He noticed that **dogs** began to drool before they were fed. If he made a sound, such as a **bell** or metronome, each time food came, in the end the sound alone would make them **salivate**. He called this a **conditioned reflex**, and it became a basis of **behaviorism**. His **Nobel** Prize in medicine, in **1904**, was for earlier work on **digestion**. He was the first Russian to win one.
 
 # Luther Burbank
 about: Plant wizard of Santa Rosa
 related: George Washington Carver; The daisy
 
-**1849–1926**, born in **Lancaster, Massachusetts**. The **Russet** **potato** comes from his of **1871**; he sold it for **$150** to go to **Santa Rosa**, **California**. Over **800** new plants: the **Shasta daisy**, the **plumcot**, the **Santa Rosa** plum, the **freestone** peach, a **spineless cactus** and a white **blackberry**. Read **Darwin**. Friend of **Edison** and **Ford**, who came to see him in 1915. He said he was an "**infidel**", 1926, and got a flood of angry mail. **Arbor Day** in **California** is his birthday, **March 7**. **Frida Kahlo** painted him half tree. Not the TV city, which is **David's**.
+This American plant **breeder**, or **horticulturist**, **1849–1926**, developed over **800** new kinds of plants. In his native **Massachusetts** he raised a new **potato**, from which the **russet** came. He sold it for **$150** and moved to **Santa Rosa**, **California**, where he worked for 50 years. His best-known creations are the **Shasta daisy**, the **plumcot**, which crosses a plum and an apricot, the Santa Rosa **plum** and a **cactus** without spines.
+
+He was a friend of **Thomas Edison** and **Henry Ford**. California keeps **Arbor Day** on his birthday, **March 7**. **Frida Kahlo** painted him as half man, half tree. The city of **Burbank**, near Los Angeles, was named for someone else, a dentist. Plants couldn't be **patented** until after his death.
 
 # George Washington Carver
 about: Wizard of Tuskegee, with 300 uses for peanuts
 related: peanuts; Luther Burbank
 
 ## Life
-Born a **slave** near **Diamond**, **Missouri**, about **1864**; he and his mother were stolen by raiders, and he was got back for a **horse**. He studied art and piano, then farming, at **Iowa State**, its first black student, and teacher. **Booker T. Washington** called him to **Tuskegee**, **Alabama**, **1896**, for 47 years. He wore a flower in his **lapel**, and never married. Died **January 5, 1943**.
+He was born into **slavery** near **Diamond**, **Missouri**, about **1864**. He was kidnapped as a baby with his mother, and his owner got him back in trade for a **horse**. He loved plants and painting, and became the first Black student and then teacher at **Iowa State**. In **1896** **Booker T. Washington** invited him to the **Tuskegee** Institute in **Alabama**, and he stayed for 47 years. He usually wore a **flower** in his coat. He died in **1943**.
 ## Work
-**Cotton** wore out the soil; **peanuts** and **sweet potatoes** put **nitrogen** back or grew in poor land. About **300** products of the peanut, 118 of the sweet potato: dyes, ink, soap, milk. **Not** peanut butter. A wagon, the "**Jesup**", took lessons to farms. Spoke to **Congress**, 1921. **Henry Ford** was a friend.
+This **agricultural** scientist saw that **cotton** had worn out the South's soil, and told farmers to plant **peanuts** and **sweet potatoes**, which restore it. To make a market for them he developed some **300** products from the peanut, such as dyes, ink, soap and milk. **Peanut butter** wasn't one of them. He took lessons to farmers in a **wagon**. He spoke to **Congress** about peanuts in 1921. With his friend **Henry Ford** he looked for ways to make **rubber** from **goldenrod**.
 ## Clues to expect
-- His boyhood home was the first national monument to a black American, in this state | Missouri
-- He's on this 1951–54 coin with Booker T. Washington | a half dollar
-- The plant doctor treated this disease with peanut oil massage | polio
+- The first national monument to a Black American is his boyhood home in this state | Missouri
+- He shared a 1950s half dollar with this founder of Tuskegee | Booker T. Washington
+- He had a nickname like this Oz character's, "of Tuskegee" | the Wizard
 
 # peanuts
 about: Carver's crop, a legume
 related: George Washington Carver
 
-**Legumes**, not nuts, that ripen **underground**. **Goobers**, from **Kongo**. From **South America**. **Georgia** grows most: **Jimmy Carter**. **Dothan**, Alabama. **Planters'** monocled man. **Charles Schulz** hated the name of his strip. An old theater's cheap seats, the **gallery**. Aflatoxin.
+They aren't nuts but **legumes**, like beans, and their pods ripen **underground**. **George Washington Carver** urged Southern farmers to grow them, since they put **nitrogen** back in the soil. They came from **South America**. "**Goober**" is a word for them from Africa. **Georgia** grows the most in the US, and **Jimmy Carter** farmed them. **Planters'** mascot is the **monocled** Mr. Peanut. **Charles Schulz** disliked the name an editor gave his comic strip.
 
 # Leeuwenhoek
 about: Dutchman who first saw microbes
 related: Louis Pasteur
 
-**Antonie van**, **Delft**, **1632–1723**: a **draper**, who used lenses to count threads. He ground over 500, up to 270 power. "**Animalcules**" from pond water and his **teeth**, 1670s. **Sperm**, red blood cells, **bacteria**. Letters to the **Royal Society**. He handled **Vermeer's** estate.
+**Antonie van** Leeuwenhoek, **1632–1723**, was a cloth merchant of **Delft**, in the **Netherlands**, who made his own single-lens **microscopes**. In the **1670s** he became the first person to see **bacteria** and **protozoa**, which he called "**animalcules**", or little animals. He found them in pond water and in the scrapings from his **teeth**. He's called the father of **microbiology**. He sent his findings in letters to the **Royal Society** in London. He also looked after the estate of the painter **Vermeer**.
 
 # Jane Goodall
 id: jane-goodall-sci
 about: Friend of Gombe's chimpanzees
 related: The Leakeys; An orangutan
 
-**1934–2025**, of **London**. A secretary to **Louis Leakey**, she went to **Gombe Stream**, **Tanzania**, **July 1960**, with her **mother**, and no degree. **David Greybeard** stripped a twig to fish for **termites**: so man isn't the only **toolmaker**. She gave them **names**, not numbers: **Flo**, **Fifi**, Flint. They hunt, and wage **war**. A **Cambridge** doctorate with no BA. ***In the Shadow of Man***, 1971. **Roots & Shoots**. A stuffed toy, **Jubilee**. A **Dame**. Husband **Hugo van Lawick**, a photographer. She liked **Tarzan**, who "married the wrong Jane". **Dian Fossey** had **gorillas**; **Galdikas** orangutans.
+This English **primatologist**, **1934–2025**, spent decades studying wild **chimpanzees** at **Gombe**, in **Tanzania**. **Louis Leakey** sent her there in **1960**, though she had no degree. She saw a chimp she called **David Greybeard** strip a twig to fish for **termites**. That showed that people aren't the only animals that make **tools**. She also found that chimps hunt and eat **meat**, and even fight wars.
+
+She gave them **names** instead of numbers, such as **Flo**, a female who led the others. Her best-known book is ***In the Shadow of Man***. She founded **Roots & Shoots**, for young people, and spoke around the world for conservation until she died. Leakey's other two protégées were **Dian Fossey**, who studied **gorillas**, and **Birutė Galdikas**, who studied **orangutans**. As a girl she loved the **Tarzan** books, and joked that he married the wrong Jane.
 
 # The Leakeys
 about: Family of fossil hunters in Olduvai Gorge
 related: Jane Goodall
 
-**Louis** and **Mary**, **Tanzania**. She found "**Zinj**", 1959, and the **Laetoli** footprints, 3.6 million years, 1978. ***Homo habilis***, "handy man". Son **Richard**, **Lake Turkana**, **Kenya**: "Turkana Boy"; he lost his legs in a crash, and fought ivory poachers. **Lucy** was **Donald Johanson's**, Ethiopia, 1974.
+**Louis** and **Mary** Leakey found early human fossils in **Olduvai Gorge**, in **Tanzania**, and helped prove that people first evolved in **Africa**. In **1959** Mary found the skull nicknamed "**Zinj**". They named ***Homo habilis***, "handy man". In 1978 she uncovered the 3.6-million-year-old **footprints** at **Laetoli**. Their son **Richard** worked in **Kenya**, at **Lake Turkana**, and fought the killing of elephants for **ivory**. The famous "**Lucy**" was found by someone else, **Donald Johanson**, in Ethiopia.
 
 # Barbara McClintock
 about: Corn's jumping genes
 related: genetics
 
-**1902–92**. Genes move on the **chromosome**, "**transposons**": spotted **corn** showed it. Not believed for years. The **Nobel**, **1983**, the first woman to win Medicine alone. **Cold Spring Harbor**, **Cornell**.
+By studying the colored kernels of **corn**, this American scientist, **1902–92**, discovered that some genes can **move** from place to place on a chromosome. They're called "**jumping genes**", or transposons. She found them in the 1940s, but few people believed her until the 1970s. She won the **Nobel** Prize in medicine in **1983**, the first woman to win that one alone. She worked at **Cold Spring Harbor**, in New York.
 
 # Archimedes
 id: archimedes-sci
 about: Greek of the bath, the screw and the lever
 related: Galileo; James Watt
 
-**Syracuse**, **Sicily**, about 287–**212 BC**. "**Eureka!**", "I have found it": in the **bath**, he saw how to test King **Hiero's** **crown** for gold, and ran out naked. His principle: a body in fluid is held up by the weight of what it pushes aside. A **screw** lifts water. **Give me a place to stand** and a **lever**, and I'll move the Earth. **Pi**, between 3 10/71 and 3 1/7. A sphere is **two-thirds** of its cylinder; it was carved on his tomb, which **Cicero** found. **Mirrors** and claws against Roman ships. A **Roman** soldier killed him over his circles. On the **Fields Medal**. The **owl** in ***The Sword in the Stone***. **Indiana Jones** sought his dial.
+This **Greek** mathematician and inventor lived at **Syracuse**, in **Sicily**, about 287–**212 BC**. The story goes that he was asked whether the king's **crown** was pure gold. He saw the answer in his **bath**, when the water rose as he got in, and ran naked through the streets shouting "**Eureka!**", "I have found it". His principle of **buoyancy** says that a body in water is pushed up by the weight of the water it **displaces**.
+
+He explained the **lever**, and said that if he had a place to stand he could **move the Earth**. The **screw** named for him raises water. He made a close estimate of **pi**, and proved that a **sphere** has two-thirds the volume of the cylinder around it. His machines held off the **Romans**, but when the city fell a soldier killed him, supposedly as he worked on a drawing. **Merlin's** owl in ***The Sword in the Stone*** has his name.
 
 # Robert Boyle
 about: Gas law, and father of chemistry
 related: Joseph Priestley; Lavoisier
 
-**1627–91**, born in **Ireland**, an earl's son. **1662**: at one temperature, **pressure** and **volume** go opposite ways. ***The Sceptical Chymist***, 1661, broke with earth, air, fire and water. **Hooke** built his air pump. A founder of the **Royal Society**. **Charles's** law is of heat.
+**Boyle's law**, of **1662**, says that at a steady temperature a gas's **volume** goes down as its **pressure** goes up. He was born in **Ireland** in **1627**, the son of a rich earl, and is one of the founders of **chemistry**. In ***The Sceptical Chymist*** he attacked the old idea that everything is made of earth, air, fire and water. **Robert Hooke** built his **air pump**. He helped found the **Royal Society**. **Charles's law** is the one about volume and temperature.
 
 # Joseph Priestley
 about: Clergyman who found oxygen, and soda water
 related: Oxygen; Lavoisier; rubber
 
-**1733–1804**. A **Unitarian** minister of **Leeds** and **Birmingham**. **August 1, 1774**: he heated **mercury** oxide with a lens, and called the gas "**dephlogisticated** air". **Scheele** had it first, but published late. **Carbonated** water, from a brewery next door. **Laughing gas**, ammonia. Named **rubber**, for rubbing out pencil. A mob burned his house, **1791**, for liking the **French Revolution**. He moved to **Northumberland**, **Pennsylvania**. Franklin's friend.
+This English clergyman and **chemist** is credited with **discovering oxygen**, in **1774**, by heating a compound of **mercury**. He called it "**dephlogisticated air**". **Carl Wilhelm Scheele**, a Swede, had found it earlier but published later. Priestley also invented **soda water**, and named **rubber** for the way it rubs out pencil marks. A mob burned his house in **Birmingham** in 1791 because he backed the **French Revolution**. He moved to **Pennsylvania**, and died there in **1804**.
 
 # Lavoisier
 about: Father of modern chemistry, guillotined
 related: Oxygen; Joseph Priestley
 
-**Antoine**, **1743–94**. Named **oxygen** and **hydrogen**; killed off **phlogiston**; showed that **mass** isn't lost. The first list of **33** elements, 1789. He was a **tax** collector, so to the **guillotine**, **May 8, 1794**: **Lagrange** said it took a moment to cut off that head, and a century might not grow another. His wife, **Marie-Anne**, drew and translated; **David** painted them. She later wed **Count Rumford**.
+**Antoine** Lavoisier, a **Frenchman**, **1743–94**, is called the **father of modern chemistry**. He gave **oxygen** and **hydrogen** their names, and showed that burning is a joining with oxygen. He also showed that **mass** isn't lost in a chemical change. His book of **1789** is seen as the first modern chemistry **textbook**, and had a list of the elements. His wife, **Marie-Anne**, worked with him, and **David** painted them together. Because he was also a **tax** collector, he was sent to the **guillotine** in the French Revolution.
 
 # Michael Faraday
 about: Blacksmith's son who made the electric motor
 related: Nikola Tesla
 
-**1791–1867**. A **bookbinder's** apprentice who read what he bound. Helper to **Humphry Davy**. **1831**: **induction**, a moving magnet makes current, so the **generator**. The **farad** measures **capacitance**. A **cage** blocks fields: a car in lightning. **Christmas** Lectures, 1825: ***The Chemical History of a Candle***. **Benzene**. Turned down a knighthood, and **Westminster Abbey**. On **Einstein's** wall.
+This English **physicist**, **1791–1867**, was a blacksmith's son with little schooling. As a **bookbinder's** apprentice he read the books he worked on, and became the assistant of the chemist **Humphry Davy**. He made the first simple electric **motor**. In **1831** he discovered electromagnetic **induction**: moving a magnet in a coil of wire makes a current. That led to the **dynamo**, or generator. The **farad**, a unit of **capacitance**, is named for him, and a **Faraday cage** blocks electric fields. He started the Royal Institution's **Christmas** lectures for children, and gave one on the science of a **candle**.
 
 # Linus Pauling
 about: Winner of two unshared Nobels
 related: vitamin C; Watson and Crick
 
-**1901–94**, of **Oregon**. **Chemistry**, **1954**, for the **chemical bond**; **Peace**, **1962**, against **nuclear tests**: 11,000 scientists signed. The only one with two all his own. **Vitamin C** for **colds**, 1970, and huge doses. **Sickle cell** as a molecular disease. The **alpha helix**; but he got DNA wrong, with three strands. The State Department took his **passport**. **Caltech**. Electronegativity.
+He's the only person to win **two unshared Nobel Prizes**. The first was in **chemistry**, in **1954**, for his work on the **chemical bond**. The second was the **Peace** Prize for **1962**, for his fight against testing **nuclear** weapons in the air. He was born in **Oregon** in **1901** and taught at **Caltech**. His great book is ***The Nature of the Chemical Bond***.
+
+He showed that **sickle-cell** disease comes from a faulty molecule. He tried to find the structure of **DNA**, too, but wrongly gave it three strands. From 1970 he said that large doses of **vitamin C** could prevent **colds**, which most doctors don't accept. He died in 1994.
 
 # Fahrenheit
 about: Scale where water freezes at 32
 related: Celsius; Kelvin; Mercury
 
-**Gabriel**, born in **Danzig** (**Gdańsk**), **1686**, worked in Holland. Made the **mercury** thermometer, **1714**. **0** was salt and ice; the body, 96; water boils at **212**. Normal is **98.6**. Used in the **US** and few others. Nine-fifths of Celsius, plus 32. **Ray Bradbury's** ***451***, where **paper** burns. **Michael Moore's** ***9/11***, 2004.
+On this **temperature** scale water **freezes at 32 degrees** and **boils at 212**. Normal body heat is about **98.6**. **Gabriel** Fahrenheit, **1686–1736**, was born in **Danzig** and worked in Holland. In **1714** he made the first good **mercury** thermometer. He also found that the boiling point of a liquid changes with **air pressure**. The **US** is one of the few countries that still use the scale. To change from Celsius, multiply by nine-fifths and add 32. **Ray Bradbury's** ***Fahrenheit 451*** is named for the heat at which book paper is said to catch fire.
 
 # Celsius
 about: Scale of 0 to 100
 related: Fahrenheit; Kelvin; Linnaeus
 
-**Anders**, an **astronomer** of **Uppsala**, **Sweden**, **1742**. His had **100** as **freezing** and **0** as **boiling**; it was turned over after he died, 1744. Once called **centigrade**, "hundred steps", until **1948**. The body is **37**. At **minus 40** it equals Fahrenheit. He studied the **northern lights**. Double it and add 30, roughly. Degrees **C**. An energy drink.
+On this **temperature** scale water **freezes at 0** and **boils at 100**. It was once called **centigrade**, which means "a hundred steps". It's used for daily life in nearly every country but the US. Normal body heat is **37** degrees. It matches Fahrenheit at **minus 40**.
+
+**Anders** Celsius, a **Swedish** **astronomer** at **Uppsala**, proposed it in **1742**. His own version was upside down, with 0 for boiling and 100 for freezing, and was turned around soon after his death in 1744. He also studied the **northern lights**, and took part in a trip to Lapland to measure the shape of the Earth.

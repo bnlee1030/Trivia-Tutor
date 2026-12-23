@@ -3,47 +3,50 @@ about: First to fly, December 17, 1903
 related: Kitty Hawk; Dayton; Charles Lindbergh
 
 ## Life
-**Orville**, 1871, and **Wilbur**, 1867, of **Dayton**, **Ohio**, sons of a **bishop**. Neither finished high school or married. They printed a paper, then ran a **bicycle** shop, 1892. A toy **helicopter** began it. Sister **Katharine**. Wilbur died of **typhoid**, **1912**; Orville lived to **1948**.
+**Wilbur**, born in **1867**, and **Orville**, born in **1871**, lived in **Dayton**, **Ohio**, the sons of a bishop. Neither one married or got a high school diploma. They ran a **bicycle** shop. A toy **helicopter** had made them curious about flight. Wilbur died of **typhoid** in **1912**, and Orville lived until 1948.
 ## Flight
-A **wind tunnel**; **wing warping**, copied from birds; gliders, 1900–02. **Kitty Hawk**, really **Kill Devil Hills**, **North Carolina**. **10:35** a.m.: Orville, since Wilbur had won the **coin** toss and stalled three days before; **12** seconds, **120** feet, less than a **747's** wings. The fourth, Wilbur, 59 seconds, 852 feet. **John Daniels** took the photo, and five people saw it. **Charlie Taylor** built the engine. ***Flyer***. They wired their father, and asked to be home for **Christmas**.
+They tested wings in a homemade **wind tunnel**, flew **gliders**, and learned to steer by twisting the wings, called **wing warping**. On **December 17, 1903**, at **Kill Devil Hills** near **Kitty Hawk**, **North Carolina**, they made the first powered, controlled flight in an **airplane**. **Orville** was at the controls. It lasted **12 seconds** and covered **120 feet**, less than the wingspan of a jumbo jet. The fourth flight that day, by Wilbur, lasted 59 seconds. They sent their father a **telegram** that began "**Success**".
 ## After
-**Le Mans**, France, 1908. **Thomas Selfridge**, killed with Orville at **Fort Myer**, 1908, was the first plane death. They fought **Glenn Curtiss** over patents. The **Smithsonian** backed **Samuel Langley**, so the ***Flyer*** went to **London** until **1948**. **Neil Armstrong** took a bit to the Moon.
+In **1908** they sold a plane to the US **Army**, and Wilbur amazed crowds in **France**. That year **Thomas Selfridge**, a passenger with Orville, became the first person killed in a plane crash. They fought **Glenn Curtiss** over their patents. The ***Flyer*** is now in the **Smithsonian**, but was in London for years because of a quarrel over **Samuel Langley's** claim to be first.
 ## Clues to expect
-- "First in Flight" is on this state's plates | North Carolina
-- Birthplace of Aviation is this one's | Ohio
-- Biographer of the pair, 2015 | David McCullough
+- "First in Flight" is on this state's license plates | North Carolina
+- "Birthplace of Aviation" is on this one's | Ohio
+- He took pieces of their plane to the Moon | Neil Armstrong
+- He wrote the 2015 book about them | David McCullough
 
 # Kitty Hawk
 about: Where the Wrights flew
 related: The Wright Brothers
 
-**Outer Banks**, **North Carolina**. Picked for steady **wind**, soft **sand** and quiet. The town is four miles from the dunes at **Kill Devil Hills**. An **aircraft carrier**. **Apollo 14's** command module.
+The **Wright brothers** made the first airplane flight near this **village** on North Carolina's **Outer Banks**, on **December 17, 1903**. The spot itself is a few miles away, at **Kill Devil Hills**, where there's now a national memorial. They'd picked the **beach** for its steady **wind** and soft **sand**, and had made hundreds of **glider** flights there. An **aircraft carrier** and the command module of **Apollo 14** were named for it.
 
 # Dayton
 about: Ohio home of the Wrights
 related: The Wright Brothers
 
-**Wright-Patterson** Air Force Base; the **Air Force** museum; the Aviation Hall of Fame. **Paul Laurence Dunbar** was Orville's schoolmate. **NCR**, cash registers. The Bosnian **Accords**, **1995**. **Tennessee's** had the **Scopes** trial.
+This city in **Ohio** was the home of the **Wright brothers**, who built their airplane in their bicycle shop there. It has **Wright-Patterson** Air Force Base and the National Museum of the US **Air Force**. The poet **Paul Laurence Dunbar** was a schoolmate of Orville's. The **1995** agreement that ended the war in **Bosnia** was made there. The town of this name in **Tennessee** held the **Scopes** trial.
 
 # Charles Lindbergh
 about: Lone Eagle, first to fly the Atlantic alone
 related: the Spirit of St. Louis; Amelia Earhart; Paris
 
 ## Flight
-**May 20–21, 1927**. **Roosevelt Field**, **Long Island**, to **Le Bourget**, **Paris**: **33½** hours, 3,600 miles, for the **Orteig** Prize of $25,000. He was 25, an **airmail** pilot. Took **five** sandwiches, no radio or parachute; and hadn't slept. 150,000 met him. "**Lucky Lindy**"; the **Lindy Hop**. First ***Time*** Man of the Year. **Medal of Honor**.
+On **May 20–21, 1927**, this 25-year-old **airmail** pilot made the first **solo** nonstop flight across the **Atlantic**. He flew from **Roosevelt Field**, on Long Island, to **Le Bourget**, outside **Paris**, in 33½ hours, in the ***Spirit of St. Louis***. He won the $25,000 **Orteig** Prize. He became the world's biggest **hero**, "**Lucky Lindy**" and "**the Lone Eagle**". He was *Time's* first **Man of the Year**, and got the first **Distinguished Flying Cross** and the **Medal of Honor**.
 ## Life
-Born in **Detroit**, **1902**; raised in **Little Falls**, **Minnesota**; his father a congressman. Wife **Anne Morrow**, writer of ***Gift from the Sea***, whose father was ambassador to **Mexico**. The baby, **Charles Jr.**, kidnapped at **Hopewell**, **New Jersey**, **March 1, 1932**; **Bruno Hauptmann** was executed, 1936. **H.L. Mencken** called it the biggest story since the Resurrection. With **Alexis Carrel**, a **heart** pump. **America First**, against the war; a **Nazi** medal from **Göring**. Yet he flew 50 missions in the Pacific. **Pulitzer**, **1954**. Three secret families in Germany. Buried at **Maui**.
+He was born in **Detroit** in **1902** and grew up in **Minnesota**, where his father was a congressman. His wife, **Anne Morrow**, was a pilot and writer, the author of ***Gift from the Sea***. Their baby was **kidnapped** in New Jersey on **March 1, 1932**, and found dead; **Bruno Hauptmann** was executed for it. With Dr. **Alexis Carrel** he developed a pump that was a step toward an **artificial heart**.
+
+He accepted a medal from **Nazi** Germany, and spoke for **America First**, which wanted to keep the US out of the war. After Pearl Harbor he flew **combat** missions in the Pacific as a civilian. He won a **Pulitzer** in **1954** for his book about the flight. He died in 1974 and is buried on **Maui**.
 ## Clues to expect
-- Actor who was him in a 1957 film | James Stewart
+- He starred in the 1957 film about the flight | James Stewart
 - Philip Roth made him president in this novel | The Plot Against America
 - The kidnapping inspired this Agatha Christie mystery | Murder on the Orient Express
-- San Diego's airport was named for him | Lindbergh Field
+- 1920s dance said to be named for his "hop" | the Lindy
 
 # the Spirit of St. Louis
 about: Lindbergh's plane
 related: Charles Lindbergh
 
-**Ryan** Airlines, **San Diego**, in 60 days, for $10,580, paid by **St. Louis** businessmen. **One** engine, one wing. Fuel tank in **front**, so he needed a **periscope**. **N-X-211**. The **Smithsonian**. **Wicker** chair. His book of **1953**; **Billy Wilder's** film, 1957. 
+**Charles Lindbergh** flew this **monoplane** alone across the **Atlantic** in **May 1927**. **Ryan** Airlines, of **San Diego**, built it in about 60 days for some $10,000. It's named for the city of the businessmen who paid for it. It had **one** engine. An extra fuel tank in front blocked the view, so he used a **periscope**. It now hangs in the **Smithsonian's** Air and Space Museum. It's also the title of his **Pulitzer**-winning book and of the 1957 film with **James Stewart**.
 
 # New York
 id: new-york-transport
@@ -52,7 +55,9 @@ related: Charles Lindbergh; Paris
 only: [Ss]ubway|[Tt]rain|[Bb]ridge|[Aa]irport|[Ff]light|flew|[Ii]nvent|[Tt]axi|Canal|World's Fair|[Rr]ailroad|[Ff]err(y|ies)|[Ss]teamboat|[Tt]elephone|[Ee]levator|[Ss]cien|Edison|Lindbergh
 namesake: yes
 
-**Lindbergh** left from **Roosevelt Field**, 1927. The **Erie Canal**, 1825, **DeWitt Clinton's**. The **subway**, **October 27, 1904**, 472 stations. **Brooklyn Bridge**, **1883**, the **Roeblings**. **Grand Central**; **Penn**. **JFK**, once **Idlewild**; **LaGuardia**. **Staten Island** Ferry, free. World's Fairs, **1939** and **1964**. The **Holland** Tunnel is for its engineer.
+**Lindbergh** took off from **Roosevelt Field**, on Long Island, in **1927**. The **Erie Canal**, a project of Governor **DeWitt Clinton**, joined the Hudson to the Great Lakes in **1825** and made the city the top American port. The **Brooklyn Bridge**, by **John** and **Washington Roebling**, opened in **1883**. The **subway** opened in **1904** and has more stations than any other. **Edison's** first power station was on **Pearl Street**.
+
+Its main airports are **JFK**, once called **Idlewild**, and **LaGuardia**. The **Staten Island** Ferry is free. The **Verrazzano-Narrows** Bridge joins Staten Island to Brooklyn. The **Holland** Tunnel was named for its engineer. World's Fairs were held there in **1939** and **1964**.
 
 # Paris
 id: paris-flight
@@ -60,79 +65,81 @@ about: Lindbergh's landing place, and the first balloons
 related: Charles Lindbergh; The Montgolfier
 namesake: yes
 
-**Le Bourget**, 1927. First manned **balloon** flight, **November 21, 1783**: **Pilâtre de Rozier** and the marquis d'Arlandes; **Franklin** watched. **Charles de Gaulle** (**CDG**) and **Orly** airports. The **Métro**, **1900**. **Foucault's** pendulum, in the **Panthéon**. **Sèvres** has the **meter** and kilogram.
+**Lindbergh** landed at its **Le Bourget** field in **May 1927**. The first free flight by people, in a **Montgolfier** hot-air **balloon**, took off there in **November 1783**, and **Benjamin Franklin** watched. Its airports are **Charles de Gaulle** and **Orly**, and its subway is the **Métro**, opened in **1900**. The International Bureau of **Weights and Measures**, which looks after the **metric** system, is in nearby **Sèvres**. **Foucault** hung his pendulum in the **Panthéon** to show that the Earth turns.
 
 # Amelia Earhart
 about: Flyer lost in the Pacific, 1937
 related: Charles Lindbergh; The Wright Brothers
 
 ## Life
-**Atchison**, **Kansas**, **July 24, 1897**. A nurse's aide in **Toronto**, 1918. Lessons from **Neta Snook**, 1921; a yellow plane, the ***Canary***. A social worker in **Boston**. Married publisher **George Putnam**, 1931, after six proposals, with a note that she'd leave in a year if unhappy. "**Lady Lindy**". Aviation editor of ***Cosmopolitan***. A **clothing** line and luggage. **Purdue** bought her plane. First head of the **Ninety-Nines**. She took **Eleanor Roosevelt** up at night in evening dress.
+She was born in **Atchison**, **Kansas**, in **1897**. She nursed wounded soldiers in **Toronto**, took flying lessons in California, and was a **social worker** in **Boston**. She married the publisher **George Putnam** in 1931. The press called her "**Lady Lindy**". She helped found the **Ninety-Nines**, a group for women pilots, and was its first president. She worked at **Purdue** University, which helped pay for her last plane.
 ## Flights
-**1928**, first woman over the **Atlantic**, as a passenger: "a sack of **potatoes**". **May 20–21, 1932**, alone, five years to the day after Lindbergh: **Newfoundland** to **Londonderry**, Northern Ireland; **Distinguished Flying Cross**. **1935**, **Hawaii** to **California**, first person alone.
+In **1928** she became the first woman to fly across the **Atlantic**, but only as a passenger; she said she was just baggage, like a sack of **potatoes**. On **May 20–21, 1932**, five years after Lindbergh, she was the first woman to do it **solo**, from **Newfoundland** to **Northern Ireland**. In **1935** she was the first person to fly alone from **Hawaii** to California.
 ## Lost
-**July 2, 1937**, with **Fred Noonan**, in a **Lockheed Electra**, from **Lae**, **New Guinea**, for **Howland Island**. The cutter ***Itasca*** heard her. The Navy spent $4 million. **Nikumaroro** is one theory; capture by the **Japanese**, another. Declared dead 1939.
+In **1937** she tried to fly around the world near the equator with her navigator, **Fred Noonan**, in a **Lockheed Electra**. On **July 2** they left **Lae**, **New Guinea**, for tiny **Howland Island** in the Pacific and **disappeared**. The Coast Guard cutter ***Itasca*** had heard her on the radio. A huge search found nothing. People still argue over whether they crashed at sea or landed on another island, **Nikumaroro**.
 ## Clues to expect
-- She played her in the 2009 film | Hilary Swank
-- She played her in *Night at the Museum 2* | Amy Adams
-- Her autobiographical book of 1932 | The Fun of It
+- She played her in the 2009 film *Amelia* | Hilary Swank
+- She played her in the second *Night at the Museum* | Amy Adams
+- Her 1932 book on flying | The Fun of It
 
 # Chuck Yeager
 about: First to break the sound barrier
 related: the sound barrier
 
-**1923–2020**, of **Myra**, **West Virginia**. **October 14, 1947**, Mach 1.06, in the **Bell X-1**, ***Glamorous Glennis***, for his wife, dropped from a **B-29**, over **Muroc**, now **Edwards**, **California**. With two broken **ribs**, from a **horse**; he used a broom handle to shut the door. An ace: five in a day, 1944; shot down and escaped over the **Pyrenees**. No **college**, so no astronaut. **Sam Shepard**, ***The Right Stuff***; the real one's a bartender. Broke it again at **89**. **Brigadier general**. Ads for **AC Delco**. A computer flight game.
+On **October 14, 1947**, this Air Force **test pilot** became the first person to fly **faster than sound**. He was over the desert at **Muroc**, now **Edwards** Air Force Base, in California. His **rocket** plane, the **Bell X-1**, was dropped from a bomber. He'd named it ***Glamorous Glennis*** for his wife. He'd broken two **ribs** falling from a **horse**, and used a piece of a **broomstick** to close the hatch.
+
+He was born in **Myra**, **West Virginia**, in **1923**. In the Second World War he was an ace who once shot down five planes in a day. He'd never been to college, so he couldn't be an astronaut. **Tom Wolfe** wrote about him in ***The Right Stuff***, and **Sam Shepard** played him in the film. He became a general, and flew faster than sound again at 89. He died in 2020.
 
 # the sound barrier
 about: Mach 1
 related: Chuck Yeager; The Concorde
 
-About **767** mph at sea level, less up high. **Ernst Mach**. A **sonic boom**. **Jacqueline Cochran**, first woman, **1953**. On land, ***ThrustSSC***, **Andy Green**, **1997**, Nevada. **Felix Baumgartner**, falling, **2012**. A **whip's** crack. **David Lean** film, 1952.
+Flying faster than sound means passing **Mach 1**, about **767 miles an hour** at sea level, and slower high up, where it's cold. **Chuck Yeager** first did it in **1947**, in the **Bell X-1**. The unit is named for the physicist **Ernst Mach**. The plane makes a **sonic boom**. **Jacqueline Cochran** was the first woman to do it, in **1953**. The car ***ThrustSSC*** did it on land in **1997**, and **Felix Baumgartner** did it in a fall from a balloon in **2012**. The crack of a **whip** is a small sonic boom.
 
 # Howard Hughes
 about: Billionaire flyer, filmmaker and recluse
 related: the Spruce Goose
 
 ## Life
-**Houston**, **December 24, 1905**. The **Hughes Tool** Company, from his father's oil **drill bit**; he had it at 18. Dates: **Katharine Hepburn**, **Ava Gardner**. Wives **Ella Rice** and **Jean Peters**.
+He was born in **Texas** in **1905**, and at 18 inherited his father's **Hughes Tool** Company, which made **drill bits** for oil wells. He dated movie stars such as **Katharine Hepburn** and **Ava Gardner**.
 ## Work
-Films ***Hell's Angels***, **1930**, with **Jean Harlow**; ***Scarface***; ***The Outlaw***, 1943, for which he designed a bra for **Jane Russell**. Bought **RKO**, 1948. The **H-1** racer, 352 mph, 1935. Round the world in 91 hours, **1938**. The **XF-11** crash, Beverly Hills, **1946**. **TWA**. **Hughes Aircraft**, satellites. The **Medical Institute**. The ***Glomar Explorer*** raised a **Soviet** sub for the CIA.
+In Hollywood he made ***Hell's Angels***, **1930**, with **Jean Harlow**, and ***The Outlaw***, which made **Jane Russell** a star. He owned **RKO Pictures** from 1948. In **aviation** he set speed records, and in **1938** flew around the world in under four days. He controlled **TWA** and founded **Hughes Aircraft**. In 1946 he nearly died when he crashed a test plane in **Beverly Hills**. The next year he flew his giant wooden plane, the **Spruce Goose**. The **CIA** used his name as cover when it raised a sunken **Soviet** submarine.
 ## Recluse
-**Las Vegas's** **Desert Inn**, 1966: told to leave, he bought it. **Germs**; long nails and hair; ***Ice Station Zebra*** over and over. **Mormon** aides. **Clifford Irving's** fake autobiography, **1971–72**. Died on a **plane** to Houston, **April 5, 1976**. **Melvin Dummar's** will, ***Melvin and Howard***.
+In his last years he was an **eccentric** who hid from the world and was terrified of **germs**. He lived on the top floors of the **Desert Inn** in **Las Vegas**, and bought the hotel when asked to leave. In **1971** **Clifford Irving** sold a fake **autobiography** of him, and went to prison. He died on a **plane** on the way to **Houston** in **April 1976**. **Melvin Dummar**, who said he'd once given him a ride, turned up with a will, which was ruled a fake.
 ## Clues to expect
 - He played him in *The Aviator* | Leonardo DiCaprio
-- Warren Beatty's film of him, 2016 | Rules Don't Apply
+- Warren Beatty directed and starred in this 2016 film about him | Rules Don't Apply
 - Marvel's Stan Lee modeled this armored hero on him | Iron Man
 
 # the Spruce Goose
 about: Hughes's giant wooden plane
 related: Howard Hughes
 
-The **H-4 Hercules**, a **flying boat**. Mostly **birch**, since metal was short. **320** feet of wing, a record until **2019**. **Eight** engines, to carry 750 troops. Flew once, **November 2, 1947**, **Long Beach** harbor, a mile, 70 feet up. **Henry Kaiser** was first partner. He hated the name. Was by the ***Queen Mary***; now **McMinnville**, **Oregon**.
+It's the **rhyming nickname** of **Howard Hughes's** giant **flying boat**, the **H-4 Hercules**. It was meant to carry 700 or more soldiers across the sea, and was built of **wood** because metal was scarce in the war. Most of it is really **birch**. Its **wingspan**, 320 feet, was a record until 2019. Hughes flew it only once, for about a **mile** at 70 feet, over the harbor at **Long Beach**, **California**, on **November 2, 1947**. It's now in the **Evergreen** museum at **McMinnville**, **Oregon**.
 
 # The Montgolfier
 about: French brothers of the hot-air balloon
 related: Paris; The Hindenburg
 
-**Joseph** and **Étienne**, **papermakers** of **Annonay**. **June 1783**. **September 19**, at **Versailles**, before **Louis XVI**: a **sheep**, a **duck** and a **rooster**. **November 21**, men. They thought **smoke** did it. **Jacques Charles** used **hydrogen**, days later.
+**Joseph** and **Étienne** Montgolfier were **French** brothers from a **papermaking** family who invented the **hot-air balloon**. In **September 1783**, at **Versailles**, they sent up a **sheep**, a **duck** and a **rooster** for **Louis XVI**. That **November**, two men made the first free flight, over **Paris**. The brothers thought that **smoke** itself did the lifting. **Jacques Charles** flew a **hydrogen** balloon a few days later.
 
 # The Hindenburg
 about: Airship that burned in 1937
 related: Lakehurst; Hydrogen
 
-**May 6, 1937**, **Lakehurst**, **New Jersey**. **Zeppelin** LZ 129, **804** feet, three times a **747**. **Hydrogen**, as the US wouldn't sell **helium**. **36** died of 97 aboard, one on the ground; 34 seconds. **Herbert Morrison**, of Chicago's **WLS**: "Oh, the **humanity**". A smoking room, and an **aluminum** piano. Named for the president who made **Hitler** chancellor. On a **Led Zeppelin** cover. **George C. Scott** film, 1975.
+This **German** **airship** burst into **flames** while landing at **Lakehurst**, **New Jersey**, on **May 6, 1937**, and **36** people died. At **804 feet** it was one of the two largest aircraft ever flown, over three times as long as a **747**. The **zeppelin** was filled with **hydrogen**, which burns, because the US wouldn't sell Germany its **helium**. On a recording, reporter **Herbert Morrison** cries, "Oh, the **humanity**!" It was named for the German president who'd made **Hitler** chancellor. The picture is on the first **Led Zeppelin** album.
 
 # Lakehurst
 about: Where the Hindenburg burned
 related: The Hindenburg
 
-**New Jersey** naval air station, in the Pine Barrens. Home of the Navy's airships, the ***Shenandoah***, ***Los Angeles*** and ***Akron***.
+The German airship ***Hindenburg*** burned here, in **New Jersey**, on **May 6, 1937**. It was a **naval air station**, and the home of the Navy's own airships, such as the ***Shenandoah***. It's now part of a joint base with **Fort Dix** and McGuire.
 
 # The Concorde
 about: Supersonic airliner
 related: the sound barrier
 
-**British** and **French**: **BAC** and **Aérospatiale**; the final **e** was argued over. First flew **March 2, 1969**, **Toulouse**; service **January 21, 1976**, to **Bahrain** and **Rio**; **Mach 2**, 1,350 mph, 60,000 feet. New York to London in 3½ hours, record 2:52. The **nose** drooped to land. **100** seats. **20** built. Crash, **Paris**, **July 25, 2000**, 113 dead, from a metal strip. Last flight **2003**. The Soviets' **Tu-144**, "**Concordski**". The US gave up its **SST**, 1971. **Phil Collins** played **Live Aid** in London and Philadelphia by it. French for "**harmony**".
+This **supersonic** passenger plane was built by **Britain** and **France** together, and its name means "**harmony**" or agreement. It began regular service in **January 1976**, for **British Airways** and **Air France**. It flew at **twice the speed of sound**, and crossed from London to New York in about three and a half hours. The **nose** drooped for landing so the pilot could see. Only 20 were built. One crashed near **Paris** in **July 2000**, and the last flights were in **October 2003**. The Soviet copy was nicknamed the "**Concordski**". **Phil Collins** used it to play both London and Philadelphia at **Live Aid**.
 
 # Henry Ford
 about: Maker of the Model T
@@ -140,118 +147,123 @@ related: the Model T; The Edsel; Thomas Edison
 nolink: Taurus
 
 ## Life
-**Dearborn**, **Michigan**, **July 30, 1863**, on a farm. An engineer for **Edison's** company. **Quadricycle**, **1896**. Company, **June 1903**. Wife **Clara**; only son **Edsel**, died 1943; grandson **Henry II**, "Hank the Deuce", fired **Lee Iacocca** and tried to buy **Ferrari**. Died **1947** by candlelight, in a flood.
+He was born on a farm near **Dearborn**, **Michigan**, in **1863**, and worked for **Edison's** company in Detroit. He built his first car, the **Quadricycle**, in **1896**, and founded the Ford Motor Company in **1903**. **Clara** was his wife and **Edsel** his only child. His estate was called **Fair Lane**. He died in **1947**. His grandson **Henry II** later ran the company.
 ## Work
-The **Model T**, **1908**. Moving **assembly line**, **Highland Park**, **1913**: a chassis from 12½ hours to 93 minutes. **$5** a day, **January 1914**. **River Rouge**. **Model A**, 1927; **V-8**, 1932, which **Clyde Barrow** wrote to praise. **Willow Run**, B-24s. **Fordlândia**, Brazil.
+The **Model T**, of **1908**, was the first car many ordinary people could afford. In **1913** he began to use a moving **assembly line**, and in **1914** he doubled pay to **$5 a day**. The **Model A** followed in 1927. At **Willow Run** the company turned out bombers in the Second World War.
 ## Views
-"History is more or less **bunk**." **Peace Ship**, 1915. Lost a race for **senator**, 1918. ***The Dearborn Independent***, against **Jews**; a **Nazi** medal, 1938. **Harry Bennett** beat union men at the **Overpass**, 1937. Liked **square dances** and **soybeans**: a suit, a car. **Greenfield Village**. Camped with Edison, **Firestone** and **John Burroughs**: "**Vagabonds**".
+This **industrialist** said that history is more or less **bunk**, but he built **Greenfield Village**, a museum of old American buildings. In 1915 he sailed on a "**Peace Ship**" to try to end the war. His newspaper attacked **Jews**, and he took a medal from **Nazi** Germany. His guards beat up union men in 1937. He liked **square dancing**, and made things out of **soybeans**. He went camping with **Edison** and **Harvey Firestone**.
 ## The company
-**Mustang**, **April 1964**; **Thunderbird**; **Taurus**; **Explorer**; **Pinto**, that burned; **F-150**. "**Fix** Or Repair Daily". Took no bailout, 2009.
+The **automaker** brought out the **Thunderbird** in 1954 and the **Mustang** in **April 1964**. The **Edsel** was its great flop. The **Pinto** could catch fire if hit from behind. The **F-150** pickup has long been America's best-selling vehicle.
 ## Clues to expect
-- In *Brave New World* years are counted A.F., after him | Ford
-- Any color, "so long as it is" this | black
-- Gerald's joke: "I am a Ford, not" this | a Lincoln
+- In *Brave New World* years are counted from this man's Model T | Ford
+- Customers could have any color "so long as it is" this | black
+- Gerald Ford said, "I am a Ford, not" this | a Lincoln
+- The word for the way machines build cars, coined at Ford in 1946 | automation
 
 # the Model T
 about: Tin Lizzie, 1908–27
 related: Henry Ford
 
-**15 million**, a record until the **VW Beetle**, **1972**. **$850**, down to **$260**. "**Flivver**". **Black** only, 1914–25, as it dried fast. **20** horsepower, 40 mph, started with a **crank**. **Three** pedals. Backed up steep hills. **Car of the Century**, 1999. **Laurel and Hardy** wrecked them.
+**Henry Ford** built 15 million of these cars between **1908** and **1927**, a record until the **Volkswagen Beetle** passed it in 1972. It was called the "**Tin Lizzie**" or "flivver". The moving **assembly line** at the **Highland Park**, Michigan, **plant** made it so cheap that the price fell from **$850** to under $300. For years it came only in **black**, which dried fastest. You started the early ones with a hand **crank**, and it could go about 40 miles an hour. In 1999 it was voted **Car of the Century**.
 
 # The Edsel
 about: Ford's great flop
 related: Henry Ford
 
-**"E Day"**, **September 4, 1957**; dead by **November 1959**. Named for Henry's **son**. Poet **Marianne Moore** offered "**Utopian Turtletop**". The grille like a **horse collar**, or "an **Oldsmobile** sucking a lemon". **Corsair**, **Citation**, Pacer, **Ranger**. Lost $250 million or more. **Recession**. **Teletouch** shift on the wheel. **Bing Crosby's** TV show.
+**Ford** **introduced** this car in **September 1957** and gave it up in 1959. It was named for **Henry Ford's** son. It was launched with huge publicity, to compete with General Motors' **Oldsmobile**, but it cost too much, came out in a **recession**, and had an odd grille that people compared to a **horse collar**. Its **models** included the **Ranger**, **Pacer**, **Corsair** and **Citation**. Ford lost some $250 million, and the name now means any big **failure**. The poet **Marianne Moore** had been asked for names, and offered "**Utopian Turtletop**".
 
 # The Titanic
 id: titanic-ship
 about: Ship that hit an iceberg, April 1912
 related: the Lusitania; Marconi
 
-**White Star**, built in **Belfast**, **Harland & Wolff**. **Southampton**, **Cherbourg**, **Queenstown**. Hit at **11:40** p.m., **April 14, 1912**; sank at 2:20. About **1,500** died of 2,200; boats for half. Captain **Edward Smith**; **Bruce Ismay** got off. **John Jacob Astor**; **Benjamin Guggenheim**, dressed as a gentleman; the **Strauses**, of **Macy's**. **Molly Brown**. ***Carpathia***; the ***Californian*** didn't come. The fourth **funnel** was for show. **Robert Ballard** found it, **1985**, 12,500 feet down. ***Olympic*** and ***Britannic***. **Millvina Dean**, last survivor, 2009. ***Titan*** sub, **2023**. ***A Night to Remember***.
+This British **liner** hit an **iceberg** on its **maiden voyage**, late on **April 14, 1912**, and sank in under three hours. About **1,500** of the 2,200 people aboard died, and there were lifeboats for only half. It belonged to the **White Star** Line and had been built in **Belfast**. It had left **Southampton** for **New York**, and people had called it **unsinkable**. Captain **Edward Smith** and its designer, **Thomas Andrews**, went down with it. The ***Carpathia*** picked up the survivors.
+
+Among the dead were **John Jacob Astor** and **Isidor Straus**, of Macy's, whose wife chose to stay with him. **Margaret Brown**, of Denver, became known as "**the Unsinkable Molly Brown**". **Robert Ballard** found the wreck in **1985**, over two miles down. In **2023** the ***Titan*** submersible was lost on a trip to see it. **Walter Lord** wrote ***A Night to Remember***, and **James Cameron's** film won 11 Oscars.
 
 # the Lusitania
 id: lusitania-sci
 about: Liner sunk by a U-boat, 1915
 related: The Titanic
 
-**Cunard**. **May 7, 1915**, off **Kinsale**, **Ireland**; **U-20**; 18 minutes; **1,198** dead, **128** Americans, with **Alfred Vanderbilt**. From New York to **Liverpool**. The **Germans** had put a warning in the papers. Carried **shells**. **William Jennings Bryan** quit over Wilson's note. Roman name of **Portugal**. Sister ***Mauretania***. **Winsor McCay's** cartoon; **Erik Larson's** ***Dead Wake***.
+A German **submarine**, the **U-20**, **torpedoed** this British liner off **Ireland** on **May 7, 1915**, and it **sank** in 18 minutes. Nearly **1,200** people died, **128** of them **Americans**. That turned American feeling against Germany, though the US didn't enter the war until 1917. The ship was sailing from New York to **Liverpool**, and Germany had printed a **warning** in New York papers. It belonged to **Cunard**, and had been the fastest liner when it was new, in 1907. It carried some ammunition. **William Jennings Bryan** resigned as secretary of state because he thought Wilson's protest too harsh. The name is that of a Roman **province**, now mostly **Portugal**.
 
 # The Orient Express
 about: Luxury train, Paris to Istanbul
 related: Paris; Shinkansen
 
-**October 4, 1883**. **Georges Nagelmackers**, **Belgian**, **Wagons-Lits**. **Constantinople**; the full rails came 1889. **Agatha Christie**, **1934**: **Poirot**, a snowdrift, and they **all** did it. Films, **1974**, **Ingrid Bergman's** Oscar, and **2017**. ***From Russia with Love***. **Graham Greene's** ***Stamboul Train***. The **1918** Armistice was signed in one of its firm's cars, and **Hitler** used it for **1940**. **Dracula's** hunters. **Mata Hari**. Regular runs to Istanbul ended **1977**.
+This luxury **train** began running in **1883**, from **Paris** toward **Constantinople**, now **Istanbul**. A Belgian, **Georges Nagelmackers**, founded it. It was called "the king of trains and the train of kings". One of its routes went through the **Simplon** Tunnel. In **Agatha Christie's** ***Murder on the Orient Express***, **1934**, it's stopped by **snow**, and **Hercule Poirot** finds that all the suspects did it. **James Bond** fights on it in ***From Russia with Love***. The regular run to Istanbul ended in 1977.
 
 # Shinkansen
 about: Japan's bullet train
 related: The Orient Express
 
-"**New trunk line**". **October 1, 1964**, for the **Tokyo** Olympics; Tokyo to **Osaka**. 200 mph. No crash deaths. Its nose was shaped like a **kingfisher's** beak. Late by under a minute. France's **TGV**, 1981.
+It's **Japan's** network of **high-speed** trains, known in English as the **bullet train**. The name means "**new trunk line**". The first ran between **Tokyo** and **Osaka** in **October 1964**, just before the Tokyo **Olympics**. The trains now go about 200 miles an hour, are nearly always on time, and have never had a passenger killed in a crash. The nose of one was shaped after the beak of a **kingfisher**. France's version is the **TGV**.
 
 # Volvo
 about: Safe Swedish cars
 related: Saab
 
-Latin for "**I roll**". **Gothenburg**, **1927**, from **SKF** bearings. **Nils Bohlin's** three-point **seat belt**, **1959**, given free to all. **Ford** bought it, 1999; **Geely**, of **China**, 2010. **Boxy**. **Irv Gordon** drove his 3 million miles. ***Crazy People***: "boxy but good". **Simon Templar's**. The logo is the iron, or male, sign.
+This **Swedish** **automaker** is known for **safety**. The name is Latin for "**I roll**". It was founded in **Gothenburg** in **1927**. In **1959** its engineer **Nils Bohlin** designed the three-point **seat belt**, and the company let everyone use it free. In 1990 it had to apologize for an **ad** in which a **monster truck** failed to crush its car, because the car had been strengthened. Its cars were long thought of as **boxy**. **Ford** bought the car business in 1999, and China's **Geely** in 2010; the **truck** company is separate.
 
 # Saab
 about: Swedish carmaker that began with planes
 related: Volvo
 
-***Svenska Aeroplan***, 1937; the **Gripen** jet. **Trollhättan**. Ignition by the **shifter**. **GM** sold it; bankrupt **2011**. **Jerry Seinfeld** drove one. **Vonnegut** ran a dealership, and blamed it for no Nobel.
+This **Swedish** company was founded in **1937** to make **airplanes**, and the name is short for the Swedish words for that. It began to make cars in the 1940s. They had unusual touches, such as an **ignition** down by the gearshift. **GM** owned the car side for years, and it went bankrupt in **2011**; the other company still makes fighter jets, such as the **Gripen**. **Kurt Vonnegut** once ran a dealership on Cape Cod.
 
 # Fiat
 about: Italian maker of Turin
 related: Ferrari
 
-***Fabbrica Italiana Automobili Torino***, **1899**. The **Agnelli** family. The **500**. A test **track** on the **Lingotto** roof, in ***The Italian Job***. Merged with **Chrysler**, 2014; now **Stellantis**. "**Fix It Again, Tony**". Latin for "let it be **done**": an order, or money by decree.
+This **Italian** carmaker was founded in **Turin** in **1899**, and the name is short for "Italian Automobile Factory of Turin". The **Agnelli** family ran it. The tiny **500** is its best-loved car. An old factory had a test **track** on its roof. It took over **Chrysler**, and both are now part of **Stellantis**. The word is also Latin for "**let it be done**", so it can mean an official order. Joke: "Fix It Again, Tony."
 
 # Ferrari
 about: Red cars with a prancing horse
 related: Fiat
 
-**Enzo**, **1898–1988**, once of **Alfa Romeo**. **Maranello**, near **Modena**, **1947**. The **horse** was of First World War ace **Francesco Baracca**. ***Testarossa***, "**redhead**", ***Miami Vice***. **Magnum's** 308. **Ferris Bueller's** friend's **250 GT**, 1961. **Schumacher**, five titles there. **Le Mans**, **1966**, lost to **Ford**. **Dino**, for a son. Ticker **RACE**. **Adam Driver**, 2023.
+**Enzo** Ferrari, **1898–1988**, drove **race cars** and ran a team for **Alfa Romeo** before building his own, from **1947**, at **Maranello**, near **Modena** in **Italy**. The badge, a **prancing horse**, was that of a flying ace of the First World War, **Francesco Baracca**. The cars are famous in **red**. Models include the **Testarossa**, "redhead", the **Mondial** and the **Dino**, named for his son who died young.
+
+**Ferris Bueller** borrows a **250 GT**, and **Magnum, P.I.**, drove a 308. **Michael Schumacher** won five Formula One titles with the team. In 1966 **Ford** beat it at **Le Mans**, as shown in ***Ford v Ferrari***.
 
 # Hyundai
 about: South Korean carmaker
 related: Volvo; Lufthansa
 
-Korean for "**modern**". **Chung Ju-yung**, **1947**, a builder; he took 1,001 **cows** to **North Korea**. **Ulsan**, the largest car plant. **Pony**; **Excel**, 1986, $4,995; **Elantra**, **Sonata**, **Santa Fe**, **Tucson**, **Genesis**. **Montgomery**, **Alabama**. Ten-year warranty. Rhymes with "**Sunday**". Owns part of **Kia**. Ships.
+The name is Korean for "**modern**". **Chung Ju-yung** founded the group in **South Korea** in **1947** as a building company. The **Pony**, of 1975, was the country's first car of its own. The **Excel** went on sale in the US in 1986 and was a hit because it was cheap. Later models are the **Elantra**, **Sonata**, **Santa Fe** and **Tucson**. It builds cars in **Montgomery**, **Alabama**. The luxury brand is **Genesis**, and it's a partner of **Kia**. The company says its name rhymes with "**Sunday**".
 
 # Renault
 about: French maker of Le Car
 related: Peugeot; Fiat
 
-**Louis**, **Billancourt**, **1898**. Its **taxis** took soldiers to the **Marne**, **1914**. The state took it in **1945**. **Dauphine**. **AMC**. **Nissan**, and **Carlos Ghosn**, who fled Japan in a box. Captain **Louis**, of ***Casablanca***, was shocked.
+**Louis** Renault and his brothers founded this **French** carmaker near Paris in **1898**. In **1914** Paris taxis, many of them its cars, carried soldiers to the First Battle of the **Marne**. The state took it over in **1945**. In the US it sold the small "**Le Car**" in the 1970s. It has a partnership with **Nissan**; **Carlos Ghosn**, who ran both, fled Japan in 2019 hidden in a box. In ***Casablanca***, Captain Renault is the police chief played by **Claude Rains**.
 
 # Peugeot
 about: French cars with a lion
 related: Renault
 
-Began with **pepper** mills, saws and **bicycles**; the **lion**, 1847, for teeth. The oldest name in cars: **1889**. **Zero** in the middle of its numbers. **Columbo's** 403 convertible. **Paris–Dakar**. **Stellantis**. Left the US, 1991.
+This **French** company is the world's **oldest** car manufacturer still in business; it built its first cars around **1890**. Before that the family made saws, **pepper mills** and **bicycles**. The badge is a **lion**. Its model numbers have a **zero** in the middle. It took over **Citroën** in the 1970s, and then **Chrysler's** European branch, and for a time was Europe's biggest carmaker. It's now part of **Stellantis**. **Columbo**, the TV detective, drove an old 403.
 
 # Qantas
 about: Australia's airline, with a kangaroo
 related: A kangaroo; KLM
 
-***Queensland and Northern Territory Aerial Services***: a Q with no **U**. **Winton**, **November 1920**. "**Flying Kangaroo**". ***Rain Man***: **Raymond** says it never crashed. **Sydney**. A **koala** hated it in ads. Perth to **London** nonstop, 2018.
+It's **Australia's** largest airline, and the name is an **acronym** for **Queensland and Northern Territory Aerial Services**. That's why it has a Q without a **U**. It was founded in **1920**, and is one of the world's oldest airlines. The tails carry a **kangaroo**, and it's called "the Flying Kangaroo". In 1979 it was the first to offer **business class**. In ***Rain Man***, **Raymond** will fly only this one, because it's never crashed. In its old American ads a **koala** said he hated it.
 
 # KLM
 about: Dutch airline, oldest by name
 related: Lufthansa; Qantas
 
-***Koninklijke Luchtvaart Maatschappij***, "**Royal**". **1919**. **Schiphol**, **Amsterdam**, below sea level. **Tenerife**, **March 27, 1977**: 583 dead, with **Pan Am**. Gives **Delft** houses of gin in business class. **Air France**, 2004.
+It's the **Dutch** airline, founded in **1919**, and the oldest still flying under its first name. The letters stand for words that mean **Royal Dutch Airlines**. Its home is **Schiphol** Airport, near **Amsterdam**. Its first flight, in **1920**, went between Amsterdam and London. "**Flying Dutchman**" was its frequent-flyer program. In **1977** one of its jets hit a **Pan Am** plane on the runway at **Tenerife**, and 583 people died, the worst accident in aviation. It joined with **Air France** in 2004.
 
 # Aer Lingus
 about: Irish airline with a shamrock
 related: KLM; Lufthansa
 
-Irish for "**air fleet**", ***loingeas***. **1936**. **Green**; planes named for **saints**. **Dublin**; **Shannon** had the first **duty-free**, 1947, and **Irish coffee**. It flew the **pope**, 1979. **IAG**, with **British Airways**. **Ryanair** wanted it.
+It's the national airline of **Ireland**, and the name comes from the Irish for "**air fleet**". Its planes have a green **shamrock** on the **tail** and are named for **saints**. The first flight, in **1936**, went from **Dublin** to **Bristol**, England. **Shannon** Airport, an early stop on Atlantic flights, had the first **duty-free** shop and gave us **Irish coffee**. **Ryanair** is its rival.
 
 # Lufthansa
 about: German airline with a crane
 related: KLM; Aer Lingus
 
-"**Air**" and the **Hanseatic** League. **1926**, again **1953–55**. **Cologne**, **Frankfurt**. The **crane**. The heist at **JFK**, **December 11, 1978**, $5.8 million: ***Goodfellas***. **Mogadishu**, 1977, hijack rescue. **Star Alliance**. Owns **Swiss**, **Austrian**.
+It's the national airline of **Germany**. The name joins the German for "**air**" with the **Hanseatic** League, the old group of trading cities. The logo is a **crane** in flight. It was founded in **1926**, closed at the end of the war, and **revived** in West Germany in **1955**. Its chief hub is **Frankfurt**. In **1978** thieves stole nearly $6 million from its cargo building at **JFK** Airport, and the heist is in ***Goodfellas***.

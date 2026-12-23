@@ -3,214 +3,236 @@ about: Wizard of Menlo Park
 related: Menlo Park; the phonograph; Nikola Tesla; Henry Ford
 
 ## Life
-**Thomas Alva**, born in **Milan, Ohio**, **February 11, 1847**, now **Inventors' Day**. Raised in **Port Huron**, Michigan. Three months of **school**; his mother taught him. He sold papers on a **train**, had a lab in the baggage car, and went partly **deaf**. A **telegraph** man; he nicknamed two children **Dot** and **Dash**, and proposed to his second wife, **Mina**, in **Morse**. Son **Charles** was governor of New Jersey. A winter home in **Fort Myers**, Florida, by **Ford's**. Died in **West Orange**, **October 18, 1931**; Hoover asked for lights to be dimmed. His last breath is said to be in a tube at Ford's museum.
+He was born in **Milan**, **Ohio**, on **February 11, 1847**, and grew up in **Port Huron**, Michigan. He had only a few months of **school**, and his mother taught him. As a boy he sold newspapers on a **train**, and he was hard of **hearing** from then on. He became a **telegraph** operator, and nicknamed two of his children **Dot** and **Dash**. He spent winters in **Fort Myers**, Florida, next door to his friend **Henry Ford**. He died in New Jersey in **1931**.
 ## Work
-**1,093** US patents. First, a **vote recorder**, 1868, that nobody wanted. An improved **stock ticker** paid for his shop in **Newark**. **Menlo Park**, 1876; **West Orange**, 1887. The **phonograph**, **1877**. The **light bulb**, **October 1879**: carbonized **cotton** thread burned 13 hours or more; later **bamboo**. **Pearl Street** station, New York, **1882**. The **kinetoscope**; the **Black Maria**, first film studio; ***The Great Train Robbery***; the first ***Frankenstein***, 1910. Carbon telephone transmitter; **alkaline** battery; cement houses. **General Electric**. He backed **DC** against **Westinghouse** and **Tesla's AC**.
-## Words
-Genius is one percent **inspiration**, ninety-nine percent **perspiration**. **Spencer Tracy** and **Mickey Rooney** both played him in 1940.
+He held **1,093** US patents. The "**Wizard of Menlo Park**" set up a laboratory there, in **New Jersey**, in 1876, and a bigger one at **West Orange** in 1887. The **phonograph**, of **1877**, was his favorite invention. In **1879** he made a practical **light bulb**, with a filament of carbonized thread. He opened a power station on **Pearl Street** in New York in **1882**, and invented a **meter** so he could bill for the electricity. In the "war of the currents" he backed **direct current** against the **AC** of **Westinghouse** and **Tesla**, and lost.
+
+He also gave us the **kinetoscope**, for watching moving pictures, and the first film studio, the **Black Maria**. His company became part of **General Electric**. He said that genius is one percent **inspiration** and ninety-nine percent **perspiration**.
 ## Clues to expect
-- The "Edison effect" led to this glass electronic part | the vacuum tube
-- Con Ed is this city's power company | New York
-- He's said to have favored this word for answering the phone | hello
+- He played him as a man in 1940, while Mickey Rooney was the boy | Spencer Tracy
+- Consolidated Edison is this city's power company | New York
+- He preferred this word for answering the phone; Bell liked "Ahoy" | hello
+- His first patent was for a machine to record these, in 1869 | votes
 
 # Menlo Park
 about: Edison's New Jersey laboratory
 related: Thomas Edison; the phonograph
 
-**1876–87**, called an "**invention factory**". The town is now **Edison**. **Henry Ford** moved the buildings to **Greenfield Village**, **Dearborn**. The one in **California** has **Facebook** and venture capital, and is where **Google** began, in a garage.
+**Thomas Edison** had his famous laboratory in this **New Jersey** town from **1876** to the mid-1880s, and called it an "**invention factory**". He made the **phonograph** and the **light bulb** there, and it gave him the nickname "Wizard of" it. The township is now called **Edison**. **Henry Ford** rebuilt the lab in his museum village at **Dearborn**, Michigan. The town of the same name in **California** is the home of **Facebook**.
 
 # the phonograph
 about: Edison's talking machine, 1877
 related: Thomas Edison; Menlo Park
 
-His **favorite**. "**Mary Had a Little Lamb**", on **tinfoil** round a **cylinder**. **Emile Berliner's** flat **disc**, the **gramophone**, 1887, gave its name to the **Grammy**. **Victrola**: **Nipper** the dog, "**His Master's Voice**". Greek for "sound **writer**". 78, **45**, 33⅓.
+**Thomas Edison** invented it in **1877**, and it was his favorite. It **recorded** and played back sound. The first words on it were "**Mary Had a Little Lamb**", on **tinfoil** wrapped around a **cylinder**. The name is Greek for "**sound writer**". **Emile Berliner** improved it with flat **discs**; he called his machine the **gramophone**, which is where the **Grammy** gets its name. In the famous picture "**His Master's Voice**", the dog **Nipper** listens to one.
 
 # Alexander Graham Bell
 about: Inventor of the telephone
 related: the telephone; Watson
 
 ## Life
-**Edinburgh**, **March 3, 1847**. He gave himself the "Graham". Moved to **Brantford**, **Ontario**, 1870, then **Boston**. A teacher of the **deaf**, as his father was, of "**Visible Speech**"; his mother and his wife, **Mabel Hubbard**, were deaf. He sent **Helen Keller** to **Annie Sullivan's** school; she dedicated her book to him. Summers and grave at **Baddeck**, **Nova Scotia**; phones went silent for a **minute** at his funeral, **1922**.
+He was born in **Edinburgh**, **Scotland**, in **1847**, and moved to **Canada** and then **Boston**. He was a teacher of the **deaf**; both his mother and his wife, **Mabel**, couldn't hear. He helped **Helen Keller's** family find her teacher, and she dedicated her autobiography to him. He had a summer home in **Nova Scotia**, and is buried there. When he died in **1922** the telephones of North America went silent for a minute.
 ## Work
-Patent **174,465**, **March 7, 1876**; **Elisha Gray** filed the same day, February 14. **March 10**: "**Mr. Watson, come here**, I want to see you". He showed it at the **Centennial** in **Philadelphia**, where **Dom Pedro** of Brazil was amazed. **Western Union** turned it down for $100,000. The **photophone**, on light. A **metal detector**, to find **Garfield's** bullet, 1881: the bedsprings fooled it. A **hydrofoil** and the ***Silver Dart***. Second head of **National Geographic**; a founder of ***Science***. He wouldn't have a phone in his study.
+He got the patent for the **telephone** on **March 7, 1876**; **Elisha Gray** had filed papers for one on the same day. Three days later he spoke the first words over it, to his assistant: "**Mr. Watson, come here**, I want to see you." He showed it that summer at the **Centennial** fair in **Philadelphia**. He also invented the **photophone**, which sent sound on a beam of **light**, and a **metal detector**, which he used to look for the bullet in President **Garfield**. Later he worked on **hydrofoils** and airplanes. He was president of the **National Geographic Society**.
 ## Clues to expect
-- He played him in 1939, so "Ameche" became slang for a phone | Don Ameche
-- Unit of sound named for him, in tenths | the decibel
-- He liked this sailor's hello | Ahoy
+- He played him in 1939, and his name became slang for a phone | Don Ameche
+- Unit of loudness named for him | the decibel
+- He wanted people to answer the phone with this sailor's greeting | Ahoy
+- This rich company was offered his patent for $100,000 and turned it down | Western Union
 
 # the telephone
 about: Bell's device of 1876
 related: Alexander Graham Bell; Watson
 
-Greek for "**far voice**". **Antonio Meucci** was honored by the House in **2002**; **Elisha Gray** sued. The first exchange, **New Haven**, 1878: a book of one page. **Emma Nutt**, first woman operator. **Almon Strowger**, an **undertaker**, made the **dial**, as an operator sent calls to his rival. **Transcontinental**, **1915**. **Touch-tone**, 1963. **911**, **Haleyville**, Alabama, **1968**. **Martin Cooper's** **cell**, **1973**. **Rutherford Hayes** had the first in the White House. **Ma Bell** was broken up in **1984**.
+The name is Greek for "**far voice**". **Alexander Graham Bell** patented it in **1876**, patent No. 174,465. **Elisha Gray** had a similar **device** and fought him over it all the way to the Supreme Court. The Italian American **Antonio Meucci** had one earlier but couldn't afford the patent. The first exchange opened in **New Haven**, **Connecticut**, in **1878**. **Rutherford Hayes** was the first president with one in the White House.
+
+The **dial** was invented by **Almon Strowger**, an **undertaker** who thought an operator was sending his customers to a rival. New York and San Francisco were joined in **1915**. **Touch-tone** came in 1963, and the first **911** call was made in **Haleyville**, Alabama, in 1968. **Martin Cooper** made the first handheld **cell** call in **1973**. Bell Labs invented the **transistor** to improve phone equipment.
 
 # Watson
 about: Bell's helper, or Crick's partner
 related: Watson and Crick; Alexander Graham Bell; the telephone
 namesake: yes
 
-**Thomas**, **1854–1934**: "Mr. Watson, come here", **1876**. He took the first coast-to-coast call, 1915, and later built ships and acted Shakespeare.
+**Thomas** Watson was **Alexander Graham Bell's** assistant, and heard the first words spoken on the **telephone**, in **1876**: "Mr. Watson, come here."
 
-**James**, **1928–2025**, of **Chicago**, a **Quiz Kid**: **DNA**, 1953. He headed the **genome** project, 1988–92, and was first given his own, **2007**. He sold his Nobel medal, 2014. Shunned for what he said about race.
+**James** Watson, **1928–2025**, found the structure of **DNA** with **Francis Crick** in 1953. As a boy in Chicago he was a radio **Quiz Kid**. He led the **Human Genome Project** at its start, and in **2007** had his own genome put online. He lost his post over remarks about race.
 
-**Thomas** Sr. and Jr. ran **IBM**, whose computer of the name won ***Jeopardy!*** in **2011**. **John B.** was the father of **behaviorism**, and scared **Little Albert**. **Sherlock Holmes** had a doctor.
+Two men named Thomas Watson ran **IBM**, and its computer of that name won on ***Jeopardy!*** in **2011**. **John B.** Watson founded **behaviorism**. **Dr.** John Watson is the friend of **Sherlock Holmes**.
 
 # Samuel Morse
 about: Painter who sent dots and dashes
 related: the telegraph
 
-**1791–1872**, of **Charlestown**, Massachusetts; **Yale**. A **portrait** painter, of **Lafayette** and **Monroe**, and of the ***Gallery of the Louvre***. He was in Washington painting when his wife died in New Haven, and he learned too late. The idea came on the ship ***Sully***, 1832. **Alfred Vail** helped with the code. **May 24, 1844**, **Washington** to **Baltimore**: "**What hath God wrought**", from **Numbers**, picked by **Annie Ellsworth**. He brought **daguerreotypes** to America. He ran for mayor of **New York**, against **Catholics** and immigrants. Shortest letter: **E**, one dot; **T**, a dash. **SOS** is three, three, three.
+He was a well-known **artist**, **1791–1872**, before he was an **inventor**. He painted portraits of **Lafayette** and President **Monroe**, and was the first president of the **National Academy of Design**. In 1825, while he was painting in Washington, his wife died at home, and the news reached him too late. That may be why he cared about fast messages. The idea for the **telegraph** came to him on a **voyage** home from Europe in **1832**.
+
+On **May 24, 1844**, he sent the message "**What hath God wrought**", a Bible verse, from **Washington** to **Baltimore**. **Alfred Vail** helped him with the machine and the **code** of dots and dashes, in which **E** is a single dot. He ran for mayor of **New York** as an enemy of immigrants and Catholics, and lost. He also brought early **photography** to the US.
 
 # the telegraph
 about: Messages by wire
 related: Samuel Morse; Marconi
 
-Greek for "**far writing**". **Cooke** and **Wheatstone** in Britain, 1837. It ended the **Pony Express**, **October 1861**. **Cyrus Field's** **Atlantic cable**, **1858**, then **1866**. **Reuters** began with **pigeons**. **Western Union** sent its last telegram in **2006**. "**Stop**". The **Zimmermann** one. **Claude Chappe's** used arms on towers. A London **paper**. A Berkeley avenue.
+The name is Greek for "**far writing**". It was the first way to send messages by **electricity**. **Samuel Morse** sent his famous one from **Washington** to **Baltimore** in **1844**. Britain's **Cooke** and **Wheatstone** had a system in 1837. The line across the US, finished in **October 1861**, put the **Pony Express** out of business. **Cyrus Field** laid a cable across the **Atlantic**. **Western Union** sent its last telegram in 2006. As a verb, to telegraph is to give away what you're about to do.
 
 # Eli Whitney
 about: Inventor of the cotton gin
 related: the cotton gin; Samuel Colt
 
-**1765–1825**, **Westborough**, **Massachusetts**; **Yale**. On **Catharine Greene's** plantation near **Savannah**, **1793**. Copied so much he made little of it. **Muskets** with **interchangeable** parts, **1798**, for the government, at **New Haven** (**Hamden**), took ten years. As a boy he made **nails**.
+He was born in **Massachusetts** in **1765** and went to **Yale**. While staying on a plantation near **Savannah**, **Georgia**, in **1793**, he invented the **cotton gin**, which pulled the sticky **seeds** out of short-staple cotton. Others copied it, and he made little money. **Congress** refused to renew his **patent** in 1812.
+
+In **1798** he got a contract to make **muskets** for the army near **New Haven**, **Connecticut**. He promoted the idea of **interchangeable parts**, a step toward **mass production**.
 
 # the cotton gin
 about: Machine that pulls seeds from cotton
 related: Eli Whitney
 
-Short for "**engine**". Patented **March 14, 1794**. One could clean **50** pounds a day. It made cotton **king**, and so spread **slavery**. **Wire** teeth and brushes.
+**Eli Whitney** invented it in **1793** near **Savannah**, **Georgia**. Wire teeth pull the cotton **fiber** through slots too small for the **seeds**. "Gin" is short for "**engine**". One machine could clean as much as 50 people could by hand. It made cotton the South's great crop, and so it led to a huge growth in **slavery**.
 
 # Robert Fulton
 about: Man of the Clermont steamboat
 related: Clermont; James Watt; steam engine
 
-**1765–1815**, of **Lancaster County**, **Pennsylvania**. Began as a **painter** of miniatures; studied with **Benjamin West** in London. The **submarine** ***Nautilus***, for **Napoleon**, **1800**. Partner **Robert Livingston**, minister to France, who had bought **Louisiana**. **August 17, 1807**: **New York** to **Albany**, 150 miles in 32 hours. "**Fulton's Folly**". It wasn't the first: **John Fitch**, **1787**. Also a steam **warship**. **New York's** street and old **fish market**. Buried at **Trinity Church**. In **Statuary Hall**.
+He was born in **Pennsylvania** in **1765** and first worked as a **painter**, studying with **Benjamin West** in London. In France he built a **submarine**, the ***Nautilus***, and offered it to **Napoleon**. He tried out a **steamboat** on the **Seine** in **1803**. His partner was **Robert Livingston**, the American minister to France.
+
+On **August 17, 1807**, his boat, later known as the ***Clermont***, set off up the **Hudson** from **New York** to **Albany**, a trip of 150 miles that took 32 hours. People had called it "**Fulton's Folly**". It was the first steamboat to **succeed** as a business; **John Fitch** had built an earlier one in the 1780s. It used an engine by **James Watt's** company. He died in 1815 and is buried at **Trinity Church** in New York.
 
 # Clermont
 about: Fulton's Hudson steamboat
 related: Robert Fulton
 
-Name of **Livingston's** estate; first called the ***North River***. **142** feet; sailed at five miles an hour, **1807**. **Paddle wheels**. Also a French city, with **Michelin**; **Urban II** called the First **Crusade** there, **1095**.
+It's the name by which we know **Robert Fulton's** **steamboat** of **1807**, which ran on the **Hudson** River between **New York** and **Albany** until 1814. He really called it the ***North River Steamboat***. The other name is that of the estate of his backer, **Robert Livingston**. It moved at about five miles an hour with **paddle wheels** on its sides. The French city of the name is where Pope **Urban II** called for the First **Crusade** in **1095**, and is the home of **Michelin** tires.
 
 # James Watt
 about: Scot who made steam power work
 related: steam engine; Robert Fulton
 
-**Greenock**, **1736–1819**. An instrument maker at **Glasgow**, he was mending a **Newcomen** engine, **1763–65**, and thought of a separate **condenser**. Partner **Matthew Boulton**, of **Birmingham**. "**Horsepower**": 33,000 foot-pounds a minute. The **watt**, 1/746 of one. The **kettle** story. A **copying** press. On the £50 note. Another **James**, **Interior** secretary, 1981–83, banned the **Beach Boys** from the Mall.
+This **Scottish** **engineer**, **1736–1819**, didn't invent the **steam engine**, but he greatly **improved** it. While repairing a **Newcomen** engine at the University of **Glasgow** in the 1760s, he saw that it wasted steam and **fuel**, and he added a separate **condenser**. He made engines in **Birmingham** with his partner **Matthew Boulton**, and they powered the **Industrial Revolution**. **Robert Fulton** used one in his steamboat. He came up with the term "**horsepower**", and the **watt**, the unit of power, is named for him. A story says that he got the idea from a boiling **kettle**.
+
+**James G.** Watt, with the same name, was **Reagan's** secretary of the **Interior**. In 1983 he kept the **Beach Boys** from playing on the National Mall.
 
 # steam engine
 about: Power of the Industrial Revolution
 related: James Watt
 
-**Hero** of **Alexandria's** spinning toy. **Thomas Savery**, 1698; **Newcomen**, **1712**, to pump **mines**; **Watt**. **Richard Trevithick's** locomotive, 1804; **George Stephenson's** ***Rocket***, **1829**. **Tom Thumb** raced a horse. The **Stanley** brothers' car. **Turbines** still make most electricity.
+It powered the **Industrial Revolution**. **Hero** of Alexandria made a steam toy in ancient times. **Thomas Newcomen** built a useful one in **1712**, to pump water out of **mines**, and **James Watt** greatly improved it in the 1760s. **Richard Trevithick** built one that used **high pressure**, and in 1804 the first railway locomotive. **George Stephenson's** ***Rocket*** won a famous contest in **1829**. The **Stanley Steamer** was a car. Most power plants still use steam, to turn **turbines**.
 
 # Cyrus McCormick
 about: Virginian of the reaper
 related: the reaper; John Deere
 
-**1809–84**. **1831**, near **Steeles Tavern**, **Virginia**, finishing his father's work. **Chicago**, **1847**. Sold on **credit**, with a guarantee. **Obed Hussey** was a rival; **Abraham Lincoln** was hired on the other side in a patent suit. **International Harvester**, 1902. The strike at his works led to **Haymarket**, 1886.
+He invented the **mechanical reaper**, which cuts **grain**, and showed it in **Virginia** in **1831**. His father had tried for years and **failed**. In 1847 he built a factory in **Chicago**, close to the farms of the Midwest, and sold his machines on **credit**. It won a top medal at the Paris fair of **1855**. He fought long **patent** battles with rivals. His company became part of **International Harvester**. A strike at the works led to the **Haymarket** bombing in 1886. He died in **1884**.
 
 # the reaper
 about: Machine that cuts grain
 related: Cyrus McCormick
 
-One did the work of five men or more with **scythes**. The **combine** cuts and threshes. The **Grim** one: a skeleton with a scythe. **Blue Öyster Cult** said not to fear him.
+This farm machine **cuts standing grain**. **Cyrus McCormick** showed his in **1831**, and it did the work of several men with scythes. The later **combine** both cuts and threshes. The **Grim** one is Death, a skeleton in a hood who carries a **scythe**. **Blue Öyster Cult** had a hit in 1976 telling us not to fear him.
 
 # John Deere
 about: Blacksmith of the steel plow
 related: plow; Cyrus McCormick
 
-**1804–86**. From **Rutland**, **Vermont**, to **Grand Detour**, **Illinois**. **1837**, from a broken **saw** blade: sticky **prairie** soil slid off. **Moline**, 1848, where he was mayor and the firm still is. **Tractors** from 1918: **Waterloo**. **Green** and **yellow**, with a leaping **deer**. "**Nothing runs like a**". **Joe Diffie's** 1993 song. His plow is in the **Smithsonian**.
+He was a **blacksmith** from **Vermont** who moved to **Grand Detour**, **Illinois**. Iron plows stuck in the sticky **prairie** soil, so in **1837** he made one of polished **steel** from an old **saw** blade. The soil slid off it, so it was called **self-cleaning**. He moved his business to **Moline**, Illinois, and served as its mayor. He died in 1886.
+
+The company is still a leading maker of **farm equipment**. It began to make **tractors** in 1918. They're **green** and **yellow**, and the **logo** is a leaping deer. The slogan is "**Nothing Runs Like a Deere**".
 
 # plow
 about: It turns the soil
 related: John Deere
 
-**Jefferson** designed a better **moldboard**. **Cincinnatus** left his to save Rome. **Swords** into them, **Isaiah**. **Jethro Tull** made the seed **drill**. The **Big Dipper**, in England. **Snow**. ***Speed-the-Plow***, **Mamet**.
+It turns over the soil before planting. **John Deere** made a **steel** one in 1837 that could handle prairie soil. **Thomas Jefferson** designed a better curved blade, or **moldboard**. The Roman **Cincinnatus** left his in the field to save Rome, then went back to it. The Book of **Isaiah** says people will beat their **swords** into them. In Britain the **Big Dipper** is known by this name. Another kind clears **snow**.
 
 # Elias Howe
 about: Sewing machine patent, 1846
 related: Singer; the sewing machine
 
-**1819–67**, **Spencer**, **Massachusetts**. A **lockstitch**, and the needle's **eye** at its **point**; it's said he dreamed of spears with holes. He won **royalties** from **Singer**, **1854**, $5 a machine, and grew rich. Raised a Union regiment and served as a **private**. An early **zipper**. ***Help!*** is dedicated to him.
+This **Massachusetts** inventor got the patent for the **sewing machine** in **1846**. It made a **lockstitch**, and its needle had the **eye** at the **point**; a story says he dreamed of spears with holes in the tips. At first he couldn't sell it, and he sold the English rights to a **corset** maker, **William Thomas**. When **Isaac Singer** and others copied it he sued and won. He got **royalties** on every machine sold in the US until he died in 1867, and grew rich. The Beatles' film ***Help!*** is jokingly dedicated to him.
 
 # Singer
 about: Sewing machine maker
 related: Elias Howe; the sewing machine
 
-**Isaac Merritt**, **1811–75**, once an **actor**. **1851**, with a foot **treadle**. Lawyer **Edward Clark**: **installment** plans, and the **Dakota** apartments. Some 24 children by five women. **Elizabeth**, New Jersey. His **New York** tower was the tallest building, 1908, and was torn down, 1968. Novelist **Isaac Bashevis** is no relation.
+**Isaac Merritt** Singer, **1811–75**, had been an **actor**. In **1851** he patented an improved **sewing machine**, worked by a foot **treadle**. **Elias Howe** sued him over the design and won. With his partner **Edward Clark** he sold machines on the **installment** plan, and the company became the largest maker in the world. Its New York tower was the world's tallest building in 1908. The writer **Isaac Bashevis** Singer won the **Nobel** for his stories in **Yiddish**.
 
 # the sewing machine
 about: Howe's and Singer's invention
 related: Elias Howe; Singer
 
-**Barthélemy Thimonnier's**, France, **1830**; angry **tailors** smashed them. **Walter Hunt**, who made the **safety pin**, had one and didn't patent it. **Gandhi** praised it. **Bobbin**. "Father of" the first patent **pool**.
+**Elias Howe** patented his in **1846**, and **Isaac Singer** improved it with a foot **treadle** and sold it to homes. A French tailor, **Barthélemy Thimonnier**, had one around 1830, but other **tailors** smashed his machines for fear of losing work. Its parts include the **bobbin**, which holds the lower thread, the **presser foot** and the **feed dog**. Electric motors replaced the treadle, and later models could do a **zigzag** stitch.
 
 # Elisha Otis
 about: Safety elevator man
 related: elevator
 
-**1811–61**, of **Vermont**. At New York's **Crystal Palace**, **1854**, he had the **rope** cut: "All safe, gentlemen." The first for passengers, **Haughwout** store, **1857**. **Yonkers**. The firm did the **Eiffel Tower** and the **Empire State**. It made **skyscrapers** possible.
+He invented the safety **brake** that made the **elevator** safe for people. At a fair in New York in **1854** he rode up on a platform, had the **rope cut**, and didn't fall. The first passenger one went into a New York store in **1857**. Without it there'd be no **skyscrapers**. He also invented a **steam plow**. He was born in **Vermont** in 1811 and died in 1861, and his sons built up the company, which put elevators in the **Eiffel Tower** and the **Empire State Building**.
 
 # elevator
 about: Otis's lift
 related: Elisha Otis
 
-A British "**lift**". **Louis XV** had a "flying chair" for a mistress. A **B-25** hit the **Empire State** in **1945**, and **Betty Lou Oliver** fell 75 floors and lived. **Muzak**. **Grain** ones: **Buffalo**. Part of a plane's **tail**. The **pitch** takes 30 seconds. **Paternoster**. **Willy Wonka's** is of glass.
+**Elisha Otis** made it safe with a **brake** that catches it if the rope breaks. The British call it a **lift**. In **1945** a bomber hit the **Empire State Building**, and an operator, **Betty Lou Oliver**, survived a fall of 75 stories in one. **Muzak** was the well-known name for the music in them. On a plane, it's the hinged part of the **tail** that makes the nose go up or down. On a farm, it's a tall building for storing **grain**. A quick talk to sell an idea is an elevator **pitch**.
 
 # Charles Goodyear
 about: Vulcanized rubber
 related: rubber
 
-**1800–60**, of **New Haven**. **1839**, **Woburn**, **Massachusetts**: he dropped rubber with **sulfur** on a hot **stove**. Before that it melted in summer and cracked in winter. Patent **1844**. Named for **Vulcan**, god of fire. **Daniel Webster** won his case; **Thomas Hancock** took the patent in **England**. In and out of **debtors'** prison; died owing $200,000. The **Akron** company, **1898**, by **Frank Seiberling**, only used the name; its **blimps** began in 1925. **Rival**: Firestone.
+This **inventor**, born in **New Haven**, **Connecticut**, in **1800**, found the way to make **rubber** useful. Plain rubber melted in summer and cracked in winter. In **1839** he's said to have dropped some mixed with **sulfur** on a hot **stove**, and found that it stayed firm and **elastic**. The process is called **vulcanization**, after **Vulcan**, the Roman god of fire. He got his patent in **1844**.
+
+He made little from it, was jailed for **debt** more than once, even in **Paris**, and owed $200,000 when he died in 1860. He wrote a book called ***Gum-Elastic***. The **tire** company in **Akron**, Ohio, founded in 1898, just took his name. It's also known for its **blimp**.
 
 # rubber
 about: Bouncy stuff from tree sap
 related: Charles Goodyear; Joseph Priestley
 
-**Latex** of ***Hevea***, **Brazil**; **Henry Wickham** took seeds out in **1876**, to **Malaya**. **Manaus** built an opera house on it. **Priestley** named it, for **erasing**. **Congo**, **Leopold II**. **Fordlândia**. **Synthetic** in the Second World War. ***Rubber Soul***. **Charles Macintosh's** coat.
+It's made from **latex**, the milky sap of a tree from **Brazil**. **Joseph Priestley** gave it its name because it could **rub out** pencil marks, and the British still call an eraser that. **Charles Goodyear** learned to **vulcanize** it in 1839, so it wouldn't melt or crack. **Charles Macintosh** used it to make **raincoats**. In 1876 seeds taken from Brazil started plantations in **Malaya**. In the **Congo** under **Leopold II**, people were brutally forced to collect it. ***Rubber Soul*** is a **Beatles** album.
 
 # Samuel Colt
 about: Maker of the revolver
 related: Eli Whitney
 
-**1814–62**, **Hartford**. At sea at 16, he saw the ship's **wheel** lock and whittled a gun. Patent **1836**. **Paterson**, New Jersey, failed. The **Texas Rangers**, and **Samuel Walker**. As "**Dr. Coult**" he gave **laughing gas** shows. An undersea **mine**. "**God** created men; he made them **equal**". The **Peacemaker**, **.45**, came after, 1873. His widow **Elizabeth**. An onion dome.
+He invented the **revolver**, a pistol with a turning **cylinder** that fires several shots without reloading. He's said to have got the idea at 16, from watching a **ship's wheel** on a **voyage** to **India**. He got his patent in **1836**. His first factory failed, but the **Texas Rangers** liked his guns, and an army order for the Mexican War made his fortune. His great works was in **Hartford**, **Connecticut**. He also invented an underwater **mine** set off by electricity. As a young man he toured giving shows of **laughing gas**. He died in 1862, before the famous **.45** came out.
 
 # Alfred Nobel
 about: Dynamite maker behind the prizes
 related: dynamite; Marie Curie
 
-**Stockholm**, **1833**; grew up in **St. Petersburg**. **Nitroglycerin** killed his brother **Emil**, **1864**. **1867**, **dynamite**; **blasting gelatin**; 355 patents. A paper ran his obituary by mistake, **1888**: "The **merchant of death** is dead". His will gave **five** prizes, first **1901**: physics, chemistry, medicine, literature, **peace**, given in **Oslo**. **Economics**, 1968, is the bank's. **Bertha von Suttner**, his secretary for a week, won Peace. Died **December 10, 1896**, at **San Remo**: the day they're given. **Nitroglycerin** was prescribed for his heart. **Bofors**. Element **102**.
+This **Swedish** **inventor**, **1833–96**, made his fortune from **explosives**. **Nitroglycerin** was powerful but dangerous, and an explosion at the family **factory** in 1864 killed his brother **Emil**. In **1867** he patented **dynamite**, which was much safer to handle. He also invented the **detonator** that sets it off.
+
+In 1888 a French paper mistook his brother's death for his, and called him a "**merchant of death**". That may be why he left his money for **prizes** to those who help mankind. The first were given in **1901**: physics, chemistry, medicine, literature and **peace**. They're awarded on **December 10**, the day he died, in **Stockholm**, except for peace, in **Oslo**. The **economics** prize was added in 1968. **Nobelium**, element 102, is named for him.
 
 # dynamite
 about: Nobel's safer explosive
 related: Alfred Nobel
 
-**Nitroglycerin** soaked in **kieselguhr**, clay of **diatoms**. Greek for "**power**". **Mount Rushmore**, the **Panama Canal**. **Not** TNT. **J.J.'s** "**Dy-no-mite!**", ***Good Times***. ***Napoleon Dynamite***. **BTS**. **Wile E.** has it.
+**Alfred Nobel** patented this explosive in **1867**. It's **nitroglycerin** soaked into a chalky earth, which makes it safer to handle. The name is from the Greek for "**power**". It isn't the same as TNT. It was used to carve most of **Mount Rushmore** and to dig the Panama Canal. Nobel founded his **prizes** with the money it made him. "**Dy-no-mite!**" was J.J.'s cry on ***Good Times***, and ***Napoleon Dynamite*** is a comedy of 2004.
 
 # Marconi
 about: Father of radio
 related: the telegraph; Nikola Tesla
 
-**Guglielmo**, **Bologna**, **1874–1937**; mother an Irish **Jameson**, of the whiskey. **Wireless** at 20, on his father's estate; **Italy** wasn't interested, so he went to **England**, **1896**. Across the **Channel**, 1899. **December 12, 1901**: the letter **S**, from **Poldhu**, **Cornwall**, to **Signal Hill**, **St. John's**, **Newfoundland**, on a kite. **Nobel** physics, **1909**, shared with **Karl Braun**. His operators saved lives on the ***Titanic***; he had meant to sail, and took the ***Lusitania***. **Hertz** found the waves. The US Supreme Court favored **Tesla's** patents, **1943**. A Fascist senator. When he died, all radio went **silent** two minutes. **Cape Cod**: **Wellfleet**. A ***Starship*** song says he plays the mamba.
+**Guglielmo** Marconi, **1874–1937**, an **Italian** **inventor**, is known as the **father of radio**, or **wireless** telegraphy. He was born in **Bologna** to an Italian father and an Irish mother. When Italy showed no interest in his work, he took it to **England**. In **1899** he sent a signal across the **English Channel**. On **December 12, 1901**, at **St. John's**, **Newfoundland**, he picked up the letter **S** in Morse code, sent across the **Atlantic** from **Cornwall**. His **antenna** was held up by a **kite**.
+
+He shared the **1909** **Nobel** Prize in physics with **Karl Braun**. In **1912** his operators on the ***Titanic*** sent the call for help that saved over 700 people, and he was hailed as a hero. He was made a **marquis** in 1929. **Tesla** claimed that Marconi had used his ideas. When he died, radio stations fell **silent** for two minutes.
 
 # Philo Farnsworth
 about: Farm boy who invented electronic television
 related: television
 
-**Utah** and **Rigby**, **Idaho**. At **14** he saw it in the rows of a plowed **field**. **San Francisco**, **September 7, 1927**: a line, then a **dollar** sign. Beat **RCA's** **Sarnoff** and **Zworykin** in court. Aaron **Sorkin's** Broadway play. He wouldn't let his children watch, but liked the **Moon** landing. The professor in ***Futurama***.
+This **pioneer** of electronic **television** grew up on farms in **Utah** and **Idaho**. At **14** he saw how a picture could be sent line by line, like the rows of a plowed **field**. He sent the first all-electronic picture in **San Francisco** in **September 1927**, and later showed a **dollar** sign. **RCA** fought him over the patents and lost, but he made little money. The town of **Rigby**, Idaho, calls itself the birthplace of television. **Aaron Sorkin** wrote a play about him.
 
 # television
 id: television-invention
 about: Medium of Farnsworth, Baird and Zworykin
 related: Philo Farnsworth
 
-**John Logie Baird**, **Scot**, London, **January 1926**, with a spinning disc. **Vladimir Zworykin**, Russian, **iconoscope** and **kinescope**. **Paul Nipkow**. Greek and **Latin** mixed. The **BBC**, 1936; New York **World's Fair**, 1939, **Roosevelt**. **Color**, 1954. **Remote**: Zenith's "**Lazy Bones**". **Newton Minow's** "vast **wasteland**", 1961. **Peter Goldmark**.
+The word mixes Greek and Latin for "**far sight**". The **Scottish** inventor **John Logie Baird** showed a mechanical one in **London** in **1926**. **Philo Farnsworth** sent the first all-electronic picture in 1927, and **Vladimir Zworykin** developed the camera tube at **RCA**. The **BBC** began regular service in 1936. **Franklin Roosevelt** appeared on it at the 1939 **World's Fair**. In 1961 **Newton Minow** called it a "vast **wasteland**".
 
 # Nikola Tesla
 about: Genius of alternating current
 related: Thomas Edison; Marconi; Michael Faraday
 
-A **Serb**, born in **Smiljan**, now **Croatia**, in a storm, **July 1856**. To New York **1884**, with four cents. Worked for **Edison** and quit over a $50,000 promise. **AC** motor, sold to **Westinghouse**. Lit the **Chicago** fair, **1893**, and **Niagara Falls**, 1896. The **coil**, **1891**. A **remote-control** boat, 1898. **Wardenclyffe** tower, Long Island, on **J.P. Morgan's** money. **Mark Twain** was a friend. **Death ray**. Loved **pigeons**; did things by **threes**. Died broke at the **New Yorker** Hotel, **1943**. The unit of **magnetic** field. **David Bowie**, in ***The Prestige***. **Musk's** cars, 2003. **Belgrade's** airport. A band, "Love Song".
+He was a **Serb**, born in **1856** in what's now **Croatia**, and came to New York in **1884**. He worked for **Thomas Edison**, but they fell out. He developed the **alternating current** motor and system, which **George Westinghouse** bought and used to beat Edison's direct current. It lit the **Chicago** World's Fair of **1893** and was used at **Niagara Falls**. His **coil** makes very high voltages. He also showed a **remote-controlled** boat.
+
+He tried to build a tower on **Long Island** to send **radio** and power around the world, but **J.P. Morgan** stopped paying. He claimed to have a "**death ray**", and was fond of **pigeons**. He died poor in a New York hotel in **January 1943**. A unit of **magnetic** strength is named for him, and so are the electric **car** and a museum in **Belgrade**. **David Bowie** played him in ***The Prestige***.
 
 # Benjamin Franklin
 id: benjamin-franklin-inventor
@@ -218,126 +240,126 @@ about: Printer, kite flyer and Founder
 related: bifocals; the lightning rod; The bald eagle
 
 ## Life
-**Boston**, **January 17, 1706**, the 15th of 17 children of a **candle** and soap maker. At 16 wrote as a widow, "**Silence Dogood**", for his brother's paper. Ran away to **Philadelphia** at 17, with a **bread roll** under each arm. A **printer**. Common-law wife **Deborah Read**; son **William**, last royal governor of **New Jersey**, stayed loyal, and they fell out. Died **April 17, 1790**; 20,000 came. At **Christ Church** people throw **pennies** on his grave.
+He was born in **Boston** on **January 17, 1706**, the son of a **candle** maker. As a boy he wrote letters for his brother's newspaper as "**Silence Dogood**". At 17 he ran away to **Philadelphia**, where he became a **printer**. **Deborah Read** was his wife. His son **William** stayed loyal to the king, and the two never made up. When he died in **1790** some 20,000 people came to the funeral. People throw **pennies** on his grave at **Christ Church** cemetery.
 ## Writing
-***Poor Richard's Almanack***, **1732–58**. ***The Pennsylvania Gazette***. An ***Autobiography***. Early to bed; a penny saved; **fish** and visitors smell in three days; **death and taxes**.
-## Inventions
-The **lightning rod**, **bifocals**, the **stove**, the **glass armonica**, a **catheter**, swim **fins**, the odometer. No patents. The **kite** and **key**, **June 1752**. "**Battery**", positive and negative. Charted the **Gulf Stream**.
+***Poor Richard's Almanack***, begun in **1732**, was full of sayings, such as "**Early to bed** and early to rise". He owned the ***Pennsylvania Gazette*** and wrote a famous ***Autobiography***. In a letter he said that nothing is certain but **death and taxes**.
+## Science
+In **1752** he flew a **kite** in a storm, with a **key** on the string, to show that lightning is electricity. He invented the **lightning rod**, **bifocals**, an iron **stove** and the **glass armonica**, and refused to patent them. He was the first to chart the **Gulf Stream**.
 ## Public life
-First lending **library**, 1731; **fire** company; **University of Pennsylvania**; hospital; American Philosophical Society. **Postmaster**, first of the United States. **Albany Plan**, 1754: "**Join, or Die**", the cut-up **snake**. Minister to **France**, **1776–85**, in a **fur** cap. The only one to sign the **Declaration**, the **French** alliance, the **Treaty of Paris** and the **Constitution**, at **81**. "A republic, if you can **keep** it." Led an **abolition** society.
+He helped found a lending **library**, a **fire** company, a hospital and the **University of Pennsylvania**. He was the first **postmaster general**. His cartoon of a snake in pieces said "**Join, or Die**". As minister to **France**, 1776–85, he was hugely popular and won its help in the war. He's the only man who signed the **Declaration**, the treaty with France, the peace with Britain and the **Constitution**, the last at **81**.
 ## Clues to expect
-- It's his face on this bill | the $100
-- He said of the Declaration that otherwise we'd "hang" this way | separately
-- Musical in which Howard Da Silva played him | 1776
-- Philadelphia airport's city bridge to Camden | the Benjamin Franklin Bridge
+- His face is on this bill | the $100
+- "We must all hang together, or" we shall do this | all hang separately
+- He wanted this to be the national bird rather than the eagle, or so the story goes | the turkey
+- Asked what sort of government we had: "A republic, if you can" do this | keep it
 
 # bifocals
 about: Franklin's split glasses
 related: Benjamin Franklin
 
-Far on **top**, near below, so he could see his food and who spoke at a **French** table. He told of them in a letter of **1784**. For **presbyopia**, aging eyes. "Progressive" ones have no line.
+**Benjamin Franklin** is credited with inventing these glasses, in the **1780s**, because he was tired of switching between two pairs. The **lenses** are split, with the top for **distance** and the bottom for **reading**. He wrote that they let him see both his food and the person across the table. Most people need them for **presbyopia**, the loss of near vision with age. **Trifocals** have three parts.
 
 # the lightning rod
 about: Franklin's roof spike
 related: Benjamin Franklin
 
-**1752**. On **church** steeples, at first said to defy God. **George III** wanted **blunt** ends, not pointed, to spite him. Someone who draws the blame. **Prokop Diviš**, a Czech priest.
+**Benjamin Franklin** invented this **protective device** about **1752**. It's a metal spike on the **highest point** of a building, with a wire that carries lightning safely into the **ground**. Some churches wouldn't use it at first, thinking it went against God's will. **George III** is said to have insisted on **blunt** tips, because the rebel Franklin favored sharp ones. The term is also used for a person who draws all the **criticism**.
 
 # Gutenberg
 id: gutenberg-sci
 about: Printer with movable type
 related: Benjamin Franklin
 
-**Johannes**, **Mainz**, about 1400–1468. A goldsmith. The **Bible** of about **1455**, in **Latin**, with **42** lines a page: some 48 are left of 180. **Morgan Library** has three. **Johann Fust** lent money and sued, taking the press. A **wine** press gave him the idea. **China** and **Korea** had movable type first: **Bi Sheng**. ***Time-Life's*** man of the millennium. **Project**, free e-books, 1971. **Steve**, of ***Police Academy***, isn't a relation. ***Gutenberg! The Musical!***
+**Johannes** Gutenberg, a **German** goldsmith of **Mainz**, developed the **printing press** with **movable type** in Europe around **1450**. He made metal letters that could be used again, and an **oil-based ink** that stuck to them. His **Bible**, of about **1455**, is in **Latin** with **42** lines to a page. Fewer than 50 are left, and they're among the world's most **valuable** books. **Johann Fust**, who'd lent him money, sued and took over the business. **China** and **Korea** had printed with movable type earlier. **Project Gutenberg** offers free **e-books**.
 
 # Clarence Birdseye
 about: Father of frozen food
 related: The microwave
 
-**Brooklyn**, **1886**. A fur trader in **Labrador**, **1912–15**, he saw **Inuit** fish freeze at once and taste fresh. **Quick** freezing makes small crystals. **Gloucester**, **Massachusetts**, 1924. Sold for $22 million, **1929**. First sales, **Springfield**, **March 1930**. **300** patents, one for a **whale** harpoon. **Swanson** did the **TV dinner**.
+He's the father of the **frozen food** industry. While trading furs in **Labrador** about 1912–15, he saw that fish the **Inuit** caught froze at once in the bitter cold and tasted fresh months later. He learned to freeze food **quickly**, so that only small ice crystals form. He started his business with **fish**, in the 1920s, and sold it in **1929** for $22 million. He held some 300 patents, among them a **harpoon** gun, a **heat lamp** and a way to **dehydrate** food.
 
 # George Ferris
 about: Man of the big wheel
 related: The microwave
 
-The **Chicago** World's Fair, **1893**, as an answer to the **Eiffel Tower**. **264** feet, 36 cars of 60 people, 50 cents. A **Pittsburgh** bridge man. Died at 37, bankrupt. The **London Eye**; Las Vegas's **High Roller**; Vienna's, in ***The Third Man***.
+This engineer built the first **Ferris wheel**, for the **Chicago** World's Fair of **1893**. It was meant to outdo the **Eiffel Tower**, from the Paris fair of 1889. It was 264 feet high and carried over 2,000 people at a time, at 50 cents a ride. He died three years later, at 37, nearly broke. Famous wheels today are the **London Eye** and Vienna's **Riesenrad**, which is in ***The Third Man***.
 
 # Hedy Lamarr
 about: Film star who invented frequency hopping
 related: Marconi
 
-**Vienna**, **1914–2000**, born Hedwig **Kiesler**. ***Ecstasy***, **1933**, nude. Fled an arms-dealer husband, **Fritz Mandl**. ***Algiers***; ***Samson and Delilah***, 1949, with **Victor Mature**. In **1942**, with composer **George Antheil**, patented a **torpedo** radio that jumps among 88 frequencies, like **piano** keys. It foreshadowed **Wi-Fi** and **Bluetooth**. The Navy shelved it. ***Blazing Saddles'*** **Hedley**; she sued.
+This glamorous **actress** was also an **inventor**. She was born in **Vienna** in **1914**, and shocked people by appearing nude in ***Ecstasy***. She fled her husband, an arms dealer, and became a star in ***Algiers***. She played opposite **Victor Mature** in ***Samson and Delilah***. In **1942** she and the composer **George Antheil** patented a way to keep a radio-controlled **torpedo** from being jammed, by jumping from one **frequency** to another. The idea is related to what's now used in **cell phones**, **Wi-Fi** and Bluetooth. In ***Blazing Saddles*** a man keeps telling people that his name is **Hedley**.
 
 # Tim Berners-Lee
 about: Father of the World Wide Web
 related: the World Wide Web
 
-**London**, **1955**. **CERN**, **Geneva**, **1989**, on a **NeXT** computer. **HTML**, **HTTP** and the **URL**. He gave it away. A knight, 2004. In the **2012** Olympics opening: "This is for **everyone**".
+This English computer scientist invented the **World Wide Web** in **1989**, while working at **CERN**, near **Geneva**. He wrote the first **browser** and gave us **HTML**, **HTTP** and the **URL**. He made it all **free** instead of patenting it. He was knighted in 2004, and appeared in the opening ceremony of the 2012 **London** Olympics, sending the message "This is for **everyone**."
 
 # the World Wide Web
 about: Pages linked over the internet
 related: Tim Berners-Lee
 
-**Three** Ws. **1991**, public. **Hypertext**. **Mosaic**, **Marc Andreessen**, 1993; **Netscape**. Not the same as the **internet**, from **ARPANET**, 1969. "**Surfing**". **Yahoo!** was a guide to it.
+**Tim Berners-Lee** created it at **CERN**, in **Geneva**, and it opened to the public in **1991**. It's a system of pages joined by **hypertext** links. It isn't the same thing as the **Internet**, the older network of computers that carries it, which grew out of **ARPANET**. ***Mosaic***, of 1993, by **Marc Andreessen**, was the first popular **browser**, and led to **Netscape**. It gives us the **www** in addresses.
 
 # Ada Lovelace
 about: First programmer
 related: Alan Turing
 
-**Lord Byron's** daughter, **1815–52**. **Charles Babbage's** Analytical Engine; her notes of **1843** had steps for **Bernoulli** numbers. A Pentagon computer **language**, 1980. She gambled. Dead at 36, as he was, and buried by him.
+She's often called the first computer **programmer**. She was the daughter of the poet **Lord Byron**, who left when she was a baby. She worked with **Charles Babbage** on his plan for an **Analytical Engine**, and in **1843** published notes that showed how the machine could be made to calculate. She died in 1852 at 36, the same age as her father, and is buried beside him. The US Defense Department named a programming language **Ada**.
 
 # Alan Turing
 about: Codebreaker and father of computer science
 related: Ada Lovelace
 
-**1912–54**. **Bletchley Park**, **Enigma**, the **Bombe**. A machine of 1936. The **test**, **1950**: can a computer pass for human? **King's**, Cambridge; **Princeton**. Convicted of **homosexuality**, **1952**; **cyanide** and an **apple**. Pardoned **2013**. The £50 note. **Benedict Cumberbatch**, ***The Imitation Game***. The **Award**, computing's Nobel. Ran a 2:46 marathon.
+This English mathematician, **1912–54**, is a founder of **computer science**. In the Second World War he worked at **Bletchley Park** and helped break the German **Enigma** code. In 1950 he suggested the **Turing test**: if you can't tell a computer's answers from a person's, it can be said to think. The **CAPTCHA** you see online is a kind of reverse one. In **1952** he was convicted for being **gay**, and two years later he died of **cyanide** poisoning. He was pardoned in 2013, and is on Britain's 50-pound note. **Benedict Cumberbatch** played him in ***The Imitation Game***.
 
 # Edwin Land
 about: Inventor of the instant camera
 related: Polaroid
 
-**1909–91**, **Bridgeport**. Left **Harvard**. **Polarizing** sheets, 1929, for sunglasses. His daughter, three, asked why she couldn't see her picture **now**: **1943**. On sale **November 1948**, **Boston**. **535** patents, third to Edison then. The **U-2** spy plane. He beat **Kodak** in court. A hero to **Steve Jobs**.
+He invented the **instant camera** and founded **Polaroid**. He'd left **Harvard** to work on **polarized light**, and made the first cheap polarizing sheets, used in **sunglasses**. In **1943** his little daughter asked why she couldn't see a photo right **away**. The camera went on sale in **1948**, and gave a print in 60 seconds. He also helped design the cameras of the **U-2** spy plane. **Polavision**, his instant movies of the 1970s, was a flop, and he soon left the company. He held over 500 patents, and died in 1991.
 
 # Polaroid
 id: polaroid-sci
 about: Instant pictures
 related: Edwin Land
 
-**Cambridge**, Massachusetts, **1937**. **60 seconds**. The **SX-70**, 1972; the **Swinger**, $19.95. **James Garner** and **Mariette Hartley's** ads. **Warhol**. Bankrupt **2001**; film ended **2008**, then came back. **OutKast** said to shake one, which you shouldn't. **3-D** glasses.
+**Edwin Land** founded this **Massachusetts** company in **1937** to sell **polarizing** material, as in sunglasses. Its first **instant camera** went on sale in **1948** and made a **print** in **60 seconds**. The **SX-70**, of 1972, was a folding one whose pictures developed in the open air. **James Garner** and **Mariette Hartley** starred in its ads. **Andy Warhol** loved the camera. The digital age drove the firm into bankruptcy in **2001**. **OutKast's** "Hey Ya!" says to **shake** the picture, which doesn't help.
 
 # Earl Tupper
 about: Man of the burping bowl
 related: Tupperware
 
-**New Hampshire**, **1907–83**. **Polyethylene** slag from **DuPont**. **1946**. Sold it for $16 million, 1958, and moved to **Costa Rica**.
+He invented **Tupperware**, the **plastic** food boxes with a lid that "**burps**" out air. He was a **New Hampshire**-born inventor who worked with a waste product from **DuPont** and turned it into a tough, flexible plastic he called **Poly-T**. It went on sale in **1946**. He sold the company in 1958 and moved to **Costa Rica**.
 
 # Tupperware
 about: Bowls sold at home parties
 related: Earl Tupper
 
-**Brownie Wise** ran the parties, and was the first woman on ***Business Week's*** cover, 1954; fired in 1958. The "**burp**". **Kissimmee**, Florida. Bankrupt, **2024**.
+**Earl Tupper** brought out these **plastic** food containers in **1946**. They sold poorly in stores until **Brownie Wise** thought of selling them at **home parties**, where a hostess showed them to her friends. In 1954 she was the first woman on the cover of ***Business Week***. The airtight lid makes a "**burp**". The company went bankrupt in 2024.
 
 # Velcro
 about: Hooks and loops, from burrs
 related: Teflon
 
-**George de Mestral**, **Swiss**, **1941**: **burrs** on his **dog**. French ***velours***, "velvet", and ***crochet***, "hook". Patent **1955**. **Nylon**. **NASA** made it known, but didn't invent it. Sneakers. **Letterman** jumped at a wall in a suit of it, 1984.
+**George de Mestral**, a **Swiss** **engineer**, came home from a walk with his dog in **1941** and wondered why **burrs** **stuck** to his clothes. Under a microscope he saw tiny **hooks**. He made a **nylon** **fastener** with hooks on one side and **loops** on the other, and patented it in the 1950s. The name joins the French words for **velvet** and **hook**. **NASA** used it but didn't invent it. **David Letterman** once wore a suit of it and jumped onto a wall.
 
 # Teflon
 about: Slippery accident of 1938
 related: Velcro; Post-its
 
-**Roy Plunkett**, **DuPont**, New Jersey, **April 6, 1938**: a gas tank that wouldn't empty. **PTFE**. First used in the **atom bomb** works. **Tefal** pans, France, 1954, for a fisherman's wife. A **gecko** can't stick to it. **Ronald Reagan**, by **Pat Schroeder**, 1983, as nothing stuck; **John Gotti**, the **Don**. ***Dark Waters***.
+**Roy Plunkett**, a chemist at **DuPont**, discovered it by accident in **1938**, when a gas in a tank turned into a slippery white powder. It's short for **polytetrafluoroethylene**, or PTFE. It was first used in making the **atom bomb**. Since almost nothing sticks to it, it makes a **nonstick** **coating** for **cookware**. **Pat Schroeder** called **Reagan** the Teflon president because no blame stuck to him, and mob boss **John Gotti** was the Teflon **Don**.
 
 # Post-its
 about: Sticky notes of a weak glue
 related: Teflon
 
-**3M**, **Minnesota**. **Spencer Silver's** weak glue, **1968**; **Art Fry** wanted a **hymnal** bookmark. Yellow by chance, the scrap paper on hand. **1980**. **Romy and Michele** claimed them. **Berger** broke up with **Carrie Bradshaw** on one.
+These **sticky notes** are made by **3M**, of **Minnesota**. In 1968 **Spencer Silver**, trying to make a strong glue, got a **weak** one that could be peeled off. Years later **Art Fry** used it to keep **bookmarks** in his **hymnal**. They went on sale across the US in **1980**. The first ones were **yellow** only because that was the scrap paper on hand. In a film, **Romy and Michele** pretend to have invented them. On ***Sex and the City*** a man breaks up with **Carrie** on one.
 
 # The microwave
 id: microwave-sci
 about: Oven born of a melted candy bar
 related: Clarence Birdseye
 
-**Percy Spencer**, **Raytheon**, **1945**, by a radar **magnetron**: the bar in his pocket melted. Then **popcorn**, then an egg. The **Radarange**, **1947**, six feet tall. **Amana**, home, 1967. It shakes **water** molecules. No metal.
+**Percy Spencer**, an engineer at **Raytheon**, got the idea for this **oven** in **1945**, when a **magnetron**, a part used in **radar**, melted a **candy bar** in his pocket. Next he tried it on **popcorn**. The first one sold was the **Radarange**, which was as tall as a person. **Amana** brought out one for homes in 1967. The waves heat food by shaking its **water** molecules. You shouldn't put **metal** in one.
