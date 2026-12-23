@@ -2,87 +2,93 @@
 about: Fiber from a boll
 related: denim; corduroy; seersucker
 
-Eli Whitney's **gin**, **1793**, pulled out the **seeds** and spread slavery. The **boll weevil** came from Mexico in **1892**; **Enterprise, Alabama**, has a statue of it. "**King**", said the South in 1858. **Egyptian** and **pima** have long threads. **Muslin**, **chintz**, **calico**, **gingham**, **percale** and **terry** are made of it. **Texas** grows the most in the US. Britain's **Manchester** was "Cottonopolis". A **bowl** game in **Dallas**. The **Club**, Harlem. **Candy**, spun sugar. **Mather**, the Puritan. "The fabric of our lives".
+This **natural** fiber grows in a **boll** around the seeds of **plants**. Eli Whitney's **gin**, of **1793**, pulled out the **seeds**, and made the crop pay, which spread slavery. In 1858 the South said that it was "**King**". The **boll weevil** came from Mexico in **1892**, and **Enterprise, Alabama**, has a statue of it. **Texas** grows the most in the US. **Egyptian** and **pima** kinds have long threads, good for **sheets**. When it's **mercerized**, treated with lye, it gains **strength** and shine. **Muslin**, **calico**, **chintz**, **gingham** and **terry** cloth are made of it.
+
+There's a **bowl** game in **Dallas** with the name, a famous **Club** in Harlem, spun-sugar **candy**, and the Puritan minister **Mather**. To take to something is to do this to it.
 
 # linen
 about: Cloth made from flax
 related: flax
 
-One of the oldest fabrics; **mummies** were wrapped in it. Cool, and it **wrinkles**. **Belfast** and **Belgium** made it. The **Shroud of Turin** is of it. Sheets and tablecloths are called this whatever they're made of. **Damask**.
+This **textile** is made from the **fiber** of **flax**. It's one of the most **ancient**, and the **Egyptians** wrapped **mummies** in it. It's cool in summer, and it **wrinkles**. **Belfast** was known for it, and so is **Belgium**. The **Shroud of Turin** is made of it. Sheets and tablecloths are called this whatever they're made of. **Flaxen** is the color of the raw threads.
 
 # flax
 about: Blue-flowered plant for linen
 related: linen
 
-Its seeds give **linseed** oil, for **paint** and **linoleum**. Soaking the stems is **retting**. "Flaxen" hair is pale yellow. Omega-3s in the seed. **New Zealand** has another plant by the name.
+This blue-flowered plant gives the **fibers** for **linen**, one of the **oldest** textiles. Its seeds give **linseed** oil, used in **paint** and **linoleum**, and people eat them for omega-3 fats. The stems are soaked to loosen the **fiber**. "Flaxen" hair, which **comes** from the word, is pale yellow.
 
 # silk
 about: Fiber of a moth's cocoon
 related: wool; nylon; A kimono
 
-The **worm** is the caterpillar of ***Bombyx mori***, and eats only **mulberry** leaves. One cocoon has up to a half **mile** of thread. **China** kept the secret; legend credits Empress **Leizu**, when a cocoon fell in her **tea**. Monks smuggled eggs to **Justinian** in hollow canes, about 552. The **Road**. **Lyon**. **Thai** kind was revived by **Jim Thompson**, who vanished in 1967. **Paterson**, New Jersey, was "Silk City". **Satin**, **taffeta** and **chiffon** were of it. Wartime **parachutes**. You can't make a **purse** of it from a sow's ear. **Spider** kind is stronger than steel.
+This **luxurious** **material** is spun by an **insect**, the caterpillar of a moth, ***Bombyx mori***, which eats only **mulberry** leaves. One **cocoon** has up to half a **mile** of thread. **China** kept the secret for centuries. Legend says that Empress **Leizu** found it when a cocoon fell in her **tea**. About 552 monks smuggled the eggs of the **insects** to the emperor **Justinian** in hollow canes. The **Road** across Asia is named for it. **Lyon** was the French center, and **Paterson**, New Jersey, was "Silk City". **Jim Thompson**, who brought back the Thai kind, vanished in 1967.
+
+**Peau** de **soie**, **satin**, **taffeta** and **chiffon** are kinds of the **fabric**. You can't make a **purse** of it from a sow's ear. A **spider's** is stronger than steel for its weight.
 
 # wool
 about: Sheep's fiber
 related: tweed; cashmere
 
-**Merino**, first from **Spain**, is fine. **Australia** leads. **Worsted** has long fibers combed straight. **Lanolin** is its grease. **Shearing**, **carding**, **spinning**. **Three bags** full from the black sheep. **Steel** kind scrubs pots. The Lord Chancellor sat on a **sack** of it. **Pulled** over your eyes. **Felt** is pressed from it.
+This **natural** fiber comes from **sheep**. **Merino**, a breed first from **Spain**, is **highly** **regarded** for its fine kind, and **Australia** leads the **trade**. **Types** of this **fabric** include **worsted**, made of long threads combed straight, and **felt**, which is pressed. The steps are **shearing**, **carding** and **spinning**. **Lanolin** is the grease in it. The black sheep of the rhyme has **three bags** full. The **steel** kind scrubs pots. To fool someone is to **pull** it over their eyes.
 
 # cashmere
 about: Soft goat's wool
 related: goats; wool
 
-Named for **Kashmir**. The undercoat of **goats**, combed in spring. **China** and **Mongolia** make the most. A fine kind is **pashmina**. It takes several goats a year to make one sweater.
+This **luxurious** **fabric** is made from the **downy** under**hair** of **goats**. It's named for **Kashmir**, near **Tibet**. **China** and **Mongolia** make the most of the **material** now. The hair is combed out in spring, and it takes several goats to make one sweater. **Pashmina** is a **fashionable**, very fine kind used for shawls.
 
 # goats
 id: goats-cashmere
 about: Source of cashmere and mohair
 related: cashmere
 
-**Mohair** is from the **Angora** kind; angora itself is from **rabbits**.
+These **animals** give **cashmere**, from their soft undercoat, and **mohair**, from the **Angora** kind. Angora wool itself comes from **rabbits**. Their milk makes **feta** and **chèvre** cheese.
 
 # denim
 about: Blue cotton twill of jeans
 related: cotton; Levi Strauss
 
-From "**serge de Nîmes**", a city in France. **Jeans** is from **Genoa**. Dyed with **indigo**. **Dungarees**, from Hindi. **Bing Crosby** was once turned away from a hotel for wearing it, so Levi's made him a tuxedo of it. **Jay Leno**. Cloth with a white cross thread, so it's blue on one side.
+This strong cotton **fabric** is used for jeans and **overalls**, and is **usually** blue on one side and white on the other. The name **comes** from "**serge de Nîmes**", for a city in France. "**Jeans**" comes from **Genoa**. The blue dye is **indigo**. **Dungaree**, from Hindi, is another name for it. It can be acid-washed or stone-washed. A hotel once turned away **Bing Crosby** for wearing it, so Levi Strauss made him a tuxedo of it.
 
 # tweed
 about: Rough Scottish wool cloth
 related: wool; A kilt
 
-Scots ***tweel***, "**twill**", misread, helped by the river's name. **Harris**, from the Outer **Hebrides**, is woven by hand at home. **Sherlock Holmes** and professors with elbow **patches**. **Herringbone**. **Boss**, of **Tammany Hall**, caught by **Thomas Nast's** cartoons. **Donegal**.
+This **coarse** **woolen** **fabric** comes from Scotland. The name is said to be a misreading of ***tweel***, a Scots word for a **weave**, helped by the river's name. **Harris** tweed, from the Outer **Hebrides**, is **handwoven** in the islanders' homes, and **Donegal**, from Ireland, has flecks of color in its **yarns**. It's used for **sport** coats, for **Sherlock Holmes**, and for professors with **patches** on the elbows. **Herringbone** is a pattern.
+
+**Boss** Tweed ran **Tammany Hall**, in New York, and stole millions. **Thomas Nast's** cartoons helped to bring him down.
 
 # seersucker
 about: Puckered striped summer fabric
 related: cotton
 
-From **Persian** for "**milk and sugar**", for the smooth and rough stripes. Southern suits; **Atticus Finch**. **Haspel**, New Orleans, 1909. The US **Senate** has a day for it, begun by **Trent Lott**. It needs no ironing.
+This **light**, **crinkled** cotton **cloth** has stripes, and makes **lightweight** summer suits. The name **comes** from the Persian for "**milk and sugar**", for the smooth and rough stripes. It doesn't need ironing, and is cooler than **linen**. It's popular in the South, and **Atticus Finch** wears it. **Haspel**, of New Orleans, first made the suits. The US **Senate** has a day each June when members wear it.
 
 # corduroy
 about: Ribbed cotton cloth
 related: cotton
 
-The ridges are **wales**; **pinwale** has thin ones. A folk story makes it "cloth of the **king**" in French. A **road** of logs laid side by side. The bear in **Don Freeman's** book, 1968, who lost a **button**. It whistles when you walk.
+This cotton **fabric** has **raised** **vertical** **ribs**, called **wales**, and is used for **pants** and jackets. **Wide** **wale** has thick ones, and **pinwale** thin ones. People like to say that the name is French for "cloth of the **king**", but it's probably English. A road made of **logs** laid side by side has the name, too. It's the **bear** in **Don Freeman's** book of 1968, who's lost a **button**.
 
 # nylon
 about: DuPont's first synthetic fiber
 related: DuPont; silk; spandex
 
-**Wallace Carothers**, **1935**. The first use was a **toothbrush**, 1938. **Stockings** went on sale **May 15, 1940**, and 4 million pairs sold in days. In the war it went to **parachutes**, and women drew **seams** on their legs. The story that it stands for New York and London is false. Now **pantyhose**, carpets and **guitar** strings.
+**Wallace Carothers**, of Du **Pont**, **created** this **strong** **material** in **1935**, the first fiber made wholly by chemistry. The first **product** was a **toothbrush**, in 1938. **Stockings** were **introduced** nationwide on **May 15, 1940**, and 4 million pairs sold in days. In the war it went into **parachutes** in place of silk, and women drew **seams** on their legs. The story that it's named for New York and London is false. It's also used for **pantyhose**, carpets and **guitar** strings.
 
 # DuPont
 id: dupont-nylon
 about: Delaware maker of nylon
 related: nylon; spandex
 
-**Wilmington**. **E.I.**, a pupil of **Lavoisier**, began it with **gunpowder**, 1802. **Teflon**, **Kevlar**, **Lycra**, **Mylar**. "Better things for better living".
+This chemical company, of **Wilmington**, **Delaware**, made **nylon**. A French chemist, **E.I.** du Pont, who'd studied with **Lavoisier**, founded it in 1802 to make **gunpowder**. It also gave us **Teflon**, **Kevlar**, **Lycra** and **Mylar**. Its slogan promised "better things for better living".
 
 # spandex
 about: Stretchy fiber, anagram of "expands"
 related: nylon
 
-**Joseph Shivers**, **DuPont**, **1958**. **Lycra** is the brand. Bike shorts, leotards and 1980s **rock** bands.
+This **synthetic**, **elastic** **fabric** has a name that's an anagram of "**expands**". It's a **polyurethane**, and is also called **elastane**. **Joseph Shivers** made it at **DuPont** in **1958**. **Lycra** is the best-known **trade** name, and **Numa** was another. It's in bike shorts, leotards, and the clothes of 1980s **rock** bands.
 
 # Harvard
 about: Oldest US university, crimson
@@ -90,11 +96,11 @@ related: Yale; the Ivy League; Radcliffe; MIT
 nolink: Cambridge
 
 ## Facts
-**Cambridge**, **Massachusetts**, **1636**. Named for **John**, a minister who left it half his money and 400 **books**. His statue by **Daniel Chester French** has a **foot** students rub, and is called the statue of three **lies**. Motto **Veritas**, "**truth**". The largest **endowment**, over $50 billion. The oldest corporation in the Americas.
+This is the oldest US university, founded in **1636** in **Cambridge**, **Massachusetts**. It's named for **John** Harvard, a minister who left it half his money and 400 **books**. **Daniel Chester French** made the statue of him, whose **foot** visitors rub. It's called the statue of three **lies**, since he wasn't the founder, the date is wrong, and it isn't his face. The motto is **Veritas**, "**truth**", and the color is **crimson**. It has the largest **endowment**, over $50 billion. The minister **Increase** **Mather** was an early president.
 ## People
-**Eight** presidents, from both **Adamses**, both **Roosevelts** and **Kennedy** to **Obama**, who led the ***Law Review***. **Bill Gates** and **Mark Zuckerberg** dropped out. **Thoreau**, **Emerson**, **Conan O'Brien** (***Lampoon***). **Elle Woods** in ***Legally Blonde***. **Drew Gilpin Faust** was its first woman president, 2007; **Claudine Gay** quit in 2024.
+**Eight** US presidents studied there, from both **Adamses** to both **Roosevelts**, **Kennedy** and **Obama**, who led the ***Law Review***. **Bill Gates** and **Mark Zuckerberg** dropped out. **Emerson** and **Thoreau** were students, and **Conan O'Brien** wrote for its humor magazine, the ***Lampoon***. In ***Legally Blonde*** **Elle Woods** goes to the law school. **Drew Gilpin Faust** was its first woman president, in 2007, and **Claudine Gay** quit in 2024.
 ## Things
-**Widener** Library, for a son lost on the ***Titanic***. **Hasty Pudding** picks a Man and Woman of the Year. The **Game** against Yale: in 1968, "Harvard beats Yale, **29–29**". ***Love Story***, ***The Paper Chase***. The **Business** School's case method.
+**Widener** Library honors a son lost on the ***Titanic***. The **Hasty Pudding** club names a Man and Woman of the Year. The **Game** is the one against Yale; after a tie in 1968 a headline said "Harvard beats Yale, **29–29**". ***Love Story*** and ***The Paper Chase*** are set there. The **Business** School teaches by the case method.
 ## Clues to expect
 - Its women's college, merged in 1999 | Radcliffe
 
@@ -105,11 +111,11 @@ related: The University of Virginia; Harvard
 only: [Cc]olleg|Virginia|[Uu]niversit|school|Williamsburg|1693|alma|graduat|founded|chartered
 
 ## Facts
-**Williamsburg**, **Virginia**, **1693**, by royal charter; its two monarchs took the throne in the **Glorious Revolution**. The **Wren** Building is the oldest college building still in use. **James Blair** was the first president. A **public** college, called the "Alma Mater of a Nation".
+This is the second-oldest US college, after Harvard. It was chartered in **1693** at **Williamsburg**, **Virginia**, and named for the royal **couple** who took the throne in the **Glorious Revolution**. Its **Wren** Building is the oldest college building still in use in the country. **James Blair** was the first president. It's a **public** college now, and calls itself the "Alma Mater of a Nation".
 ## People
-**Jefferson**, **Monroe** and **Tyler** studied there, and **Washington** got his surveyor's license from it and was chancellor. **John Marshall** learned law from **George Wythe**, the first law professor in America. **Jon Stewart** played soccer there. **Glenn Close**. **Sandra Day O'Connor** and **Robert Gates** were chancellors.
+**Jefferson**, **Monroe** and **Tyler** studied there. **Washington** got his surveyor's license from it, and was later its chancellor. **John Marshall** learned law from **George Wythe**, the first law professor in America. **Jon Stewart** played soccer there, and **Glenn Close** studied acting. **Sandra Day O'Connor** and **Robert Gates** were chancellors.
 ## Firsts
-**Phi Beta Kappa**, **December 5, 1776**. The first **honor** system. The teams are the **Tribe**, with a **griffin**.
+**Phi Beta Kappa**, the oldest Greek-letter **society**, began there on **December 5, 1776**. So did the first **honor** system. The teams are the **Tribe**.
 ## Clues to expect
 - The pair named here ruled from 1689, she the daughter of this king | James II
 
@@ -118,11 +124,11 @@ about: New Haven's bulldogs
 related: New Haven; Harvard; the Ivy League
 
 ## Facts
-**1701**, as the Collegiate School, at **Saybrook**; moved to **New Haven**, **Connecticut**, 1716. Named for **Elihu**, a merchant of the **East India Company**, who gave goods and books. Motto ***Lux et veritas***, "**Light and truth**". Blue. **Handsome Dan** the bulldog. **Beinecke** Library has walls of thin **marble** and a **Gutenberg** Bible.
+This is the third-**oldest** US university. It began in **1701** at **Saybrook**, as the Collegiate School, and moved to **New Haven**, **Connecticut**, in 1716. It's named for **Elihu** Yale, a merchant of the **East India Company**, who gave it goods and books. The motto is ***Lux et veritas***, "**Light and truth**". The color is blue, and the mascot a bulldog, **Handsome Dan**. The **Beinecke** Library, a **building** with walls of thin **marble**, has a **Gutenberg** Bible.
 ## People
-**Nathan Hale**, **Noah Webster**, **Eli Whitney**. **Taft**, **Ford** (law), both **Bushes**, **Clinton** (law), and **JD Vance** (law). **Skull and Bones**, whose house is the **Tomb**. **Meryl Streep**, **Sigourney Weaver**, **Paul Newman** and **Lupita Nyong'o** at the **drama** school. **Jodie Foster**. **Cole Porter** wrote its fight song "Bulldog". **Garry Trudeau** drew Doonesbury there first.
+**Nathan Hale**, **Noah Webster** and **Eli Whitney** were early **students**. **Taft** and both **Bushes** got a **degree** there, and **Ford**, **Clinton** and **JD Vance** went to the law school. **Skull and Bones** is a secret society that meets in a **hall** called the **Tomb**. The **university's** **drama** school trained **Meryl Streep**, **Sigourney Weaver**, **Paul Newman** and **Lupita Nyong'o**. **Jodie Foster** went there, and **Cole Porter** wrote its fight song "Bulldog".
 ## Sports
-**Walter Camp**, father of American football. A **Frisbie** pie tin was thrown there. The **Whiffenpoofs** sing.
+**Walter Camp**, the father of American football, played there, and **Amos Alonzo Stagg** made the first tackling dummy. Students threw **Frisbie** pie tins. The **Whiffenpoofs** are its singing group.
 ## Clues to expect
 - Rory Gilmore chose it over Harvard on this show | Gilmore Girls
 - Linus, who has this name on many a lock | Yale
@@ -132,18 +138,18 @@ id: new-haven-yale
 about: Home of Yale
 related: Yale
 
-**Connecticut**, on **Long Island Sound**. Once a joint capital with **Hartford**. The first planned city in America, 1638, in nine squares. **Louis' Lunch** claims the first **hamburger**, and **Frank Pepe** makes white **clam** pizza. The first **telephone** book, one page, **1878**. The ***Amistad*** trial. Broadway shows tried out at the **Shubert**. **George W. Bush** was born there.
+This **Connecticut** city, on **Long Island Sound**, is the home of **Yale**, which **moved** there in 1716. **Puritans** found **safety** there in 1638, and laid it out in nine squares, the first planned **town** in America. It was once a joint capital with **Hartford**. **Louis' Lunch** claims the first **hamburger**, and **Frank Pepe** makes a white **clam** pizza. The first **telephone** book, a single page, was printed there in **1878**. The ***Amistad*** captives were tried there. Broadway shows used to try out at its **Shubert** theater. **George W. Bush** was born there.
 
 # Princeton
 about: New Jersey's tigers
 related: New Jersey; the Ivy League; Yale
 
 ## Facts
-**1746**, as the **College of New Jersey**, in Elizabeth; **Nassau Hall** housed the **Congress** in **1783**. Orange and black, a **tiger**. No law, business or medical school. Eating **clubs**, such as **Ivy** and **Cap and Gown**. It played **Rutgers** in the first college **football** game, **November 6, 1869**, and lost 6–4.
+It was founded in **1746** as the **College of New Jersey**, the fourth-**oldest** in the US, and moved from **Newark** in 1756. **Nassau Hall** housed the **Congress** in **1783**. Its colors are orange and black, and its animal is a **tiger**. It has no school of law, business or medicine. The Woodrow Wilson School of **Public** and International **Affairs** dropped his name in 2020. Students eat in **clubs**, such as **Ivy** and **Cap and Gown**. It lost the first college **football** game to **Rutgers**, 6–4, on **November 6, 1869**.
 ## People
-**James Madison**; **Woodrow Wilson**, its president; **F. Scott Fitzgerald**, who left without a degree and set ***This Side of Paradise*** there; **Brooke Shields**; **Michelle Obama**; **Sonia Sotomayor**; **Jeff Bezos**; **Bill Bradley**. **John Nash**, of ***A Beautiful Mind***. **Aaron Burr** Sr. and Jonathan **Edwards** were presidents. **Toni Morrison** taught.
+**James Madison** **attended** it, and **Woodrow Wilson** was its president. **F. Scott Fitzgerald** left without a degree, and set ***This Side of Paradise*** there. **Brooke Shields**, **Michelle Obama**, **Sonia Sotomayor**, **Jeff Bezos** and **Bill Bradley** studied there. **John Nash**, of ***A Beautiful Mind***, was in the math department, and **Toni Morrison** taught writing.
 ## Nearby
-The **Institute for Advanced Study** is separate: **Einstein**, **1933–55**, and **Oppenheimer**. The battle, **January 3, 1777**, was Washington's win.
+The **Institute for Advanced Study**, in the same town, is separate. **Einstein** worked there from **1933** to 1955, and **Oppenheimer** ran it. **Washington** won the battle there on **January 3, 1777**.
 ## Clues to expect
 - Joel in Risky Business gets in; the actor | Tom Cruise
 - House took place at a hospital named for it and this town | Plainsboro
@@ -154,7 +160,7 @@ about: State of Princeton and Rutgers
 related: Princeton
 only: Princeton|Rutgers|[Cc]olleg|[Uu]niversit|Einstein|Seton Hall|[Ii]nstitute
 
-The only state with **two** colonial colleges: **Princeton**, 1746, and **Rutgers**, first **Queen's**, 1766, in **New Brunswick**. **Seton Hall** is in South Orange, and **Stevens** Institute in **Hoboken**. The "**Garden** State". **Edison** had labs at **Menlo Park** and **West Orange**. **Trenton** is the capital.
+This was the only **colony** with **two** colleges: **Princeton**, of 1746, and **Rutgers**, first called **Queen's**, of 1766, in **New Brunswick**. **Seton Hall** is in South Orange, and the **Stevens** Institute in **Hoboken**. It's the "**Garden** State", and **Trenton** is the capital. **Edison** had his labs at **Menlo Park** and **West Orange**. **Benjamin Franklin's** son **William** was its last royal **governor**, and stayed loyal to the king.
 
 # Brown
 id: brown-university
@@ -162,20 +168,24 @@ about: Providence's Ivy League school
 related: the Ivy League; Yale; Harvard
 only: [Uu]niversit|[Cc]olleg|Ivy|Rhode|Providence|school|League
 
-**Rhode Island**, **1764**, begun by **Baptists**. Named for **Nicholas**, a merchant's son, 1804; the family had ties to the **slave** trade. Students make their own course of study, with no required classes. **Bears**. Its women's college was **Pembroke**. **John Hay** and **Horace Mann** went there, and **John F. Kennedy Jr.**, **Emma Watson** and **Ted Turner**, who was thrown out. **Josiah Carberry** is a made-up professor of **psychoceramics**, cracked pots, honored on each **Friday the 13th**. **Rhode Island School of Design** is next door.
+This Ivy League school with a **colorful** name is in **Providence**, **Rhode Island**. Baptists began it at **Warren** in **1764**, and it **moved** in 1770. In 1804 it took the name of **Nicholas** Brown, a merchant who gave money; his family had made some of its fortune in the **slave** trade. Students can plan their own course of study. The teams are the **Bears**. Its women's college was **Pembroke**. **Horace Mann**, **John Hay**, **John F. Kennedy Jr.** and **Emma Watson** went there, and **Ted Turner** was thrown out. **Josiah Carberry** is a made-up professor of cracked pots, honored on each **Friday the 13th**.
+
+As a **color** it's a mix of red, yellow and black. **Buster** Brown, with his dog Tige, sold **shoes**.
 
 # Providence
 id: providence-brown
 about: Home of Brown
 related: Brown
 
-**Rhode Island's** capital, founded in **1636** by **Roger Williams**, and named for God's care. **H.P. Lovecraft**. ***Family Guy***.
+This is the capital of **Rhode Island**, and the home of **Brown** and of the Rhode Island School of Design. **Roger Williams** founded it in **1636**, after he was driven out of Massachusetts, and named it for God's care. **H.P. Lovecraft** lived there. ***Family Guy*** is set nearby.
 
 # Dartmouth
 about: New Hampshire's Ivy League school
 related: New Hampshire; the Ivy League
 
-**Hanover**, **1769**, by **Eleazar Wheelock**, to teach **Native Americans**. The motto means "a **voice** crying in the **wilderness**". ***Dartmouth College v. Woodward***, **1819**: **Daniel Webster**, class of 1801, told the Supreme Court it's a small college, "and yet there are those who love it". **Robert Frost** left after a term. **Dr. Seuss** edited the humor magazine, ***Jack-O-Lantern***. **Nelson Rockefeller**, **Mr. Rogers** for a time, **Mindy Kaling**, **Shonda Rhimes**. ***Animal House*** came from **Chris Miller's** fraternity there. The **BASIC** language, 1964. **Winter Carnival**. Big **Green**. The smallest Ivy. **Michael Corleone** went there.
+This Ivy League school, one of the **oldest** US **colleges**, is in **Hanover**, **New Hampshire**. **Eleazar Wheelock** founded it in **1769** to teach **Native Americans**; it grew out of **Moor's** Charity School. Its motto speaks of a **voice** crying in the **wilderness**. In ***Dartmouth College v. Woodward***, **1819**, **Daniel Webster**, who'd studied there, told the Supreme Court that it was a small college, but that there were those who loved it. He won, and the state couldn't take it over. It's the smallest of the Ivies, and its color is **green**.
+
+**Robert Frost** left after a term, and the **library** has a **special** **collection** on him. **Dr. Seuss** edited its humor magazine. **Nelson Rockefeller**, **Mindy Kaling** and **Shonda Rhimes** went there, and so, in the film, did **Michael Corleone**. ***Animal House*** is based on a fraternity there. The computer language **BASIC** was made there in 1964. It holds a **Winter Carnival**.
 
 # New Hampshire
 id: new-hampshire-dartmouth
@@ -183,20 +193,22 @@ about: State of Dartmouth and the first primary
 related: Dartmouth
 only: Dartmouth|Hanover|[Cc]olleg|[Uu]niversit|[Aa]cadem|Exeter|school
 
-**Dartmouth** is in **Hanover**. **Phillips Exeter** Academy, and **St. Paul's** in **Concord**. The "**Granite** State": "**Live Free or Die**". The first presidential **primary**. The **MacDowell** colony for artists, in **Peterborough**.
+**Dartmouth** is in **Hanover**, in this state. It also has two famous old prep schools, **Phillips Exeter** Academy, and **St. Paul's**, in **Concord**, the capital. It's the "**Granite** State", and its motto is "**Live Free or Die**". It holds the first presidential **primary**. The White **Mountains** and Mount **Washington** are here. It's the only state that borders **Maine**, and **Portsmouth** is its port. The **MacDowell** colony for artists is in **Peterborough**.
 
 # Cornell
 about: Ivy League school at Ithaca
 related: the Ivy League; Columbia
 
-**New York**, **1865**. **Ezra** made money from the **telegraph**, with **Western Union**; he wanted a place where "any person can find instruction in any **study**". **Andrew Dickson White** was the first president. **Big Red**, a bear. It has a **hotel** school and a **veterinary** college. "**Far above Cayuga's waters**". **Ruth Bader Ginsburg**, **Toni Morrison**, **E.B. White**, **Kurt Vonnegut**, **Bill Nye**, **Christopher Reeve**. **Nabokov** taught there, and **Carl Sagan**. **Andy** of ***The Office*** won't let you forget he went. **Katharine**, actress, 1893–1974.
+This Ivy League school is at **Ithaca**, in **upstate** **New York**. **Ezra** Cornell, who made his money from the **telegraph**, founded it in **1865**, and wanted a place where anyone could study anything. **Andrew Dickson White** was the first president. It's the **youngest** of the Ivies, and is partly paid for by a land **grant**. It has a **hotel** school and a **veterinary** college. The teams are the **Big Red**. The song is "Far above **Cayuga's** Waters", and there's a bell **tower**.
+
+**Ruth Bader Ginsburg**, **Toni Morrison**, **E.B. White**, **Bill Nye**, **Christopher Reeve** and **Keith** Olbermann studied there. **Kurt Vonnegut** never **graduated**. **Vladimir Nabokov** and **Carl Sagan** were **professors**. On ***The Office*** **Andy** never lets you forget that he went there. **Katharine** Cornell was a great stage actress.
 
 # Ithaca
 id: ithaca-cornell
 about: Home of Cornell
 related: Cornell
 
-On **Cayuga** Lake, one of the **Finger Lakes**, with deep **gorges**. Named for **Odysseus's** island. The **Moosewood** Restaurant.
+This city in **upstate** New York is the home of **Cornell**. It's on **Cayuga** Lake, one of the **Finger Lakes**, and is known for its deep **gorges**. It's named for the Greek island that was the home of **Odysseus**. The vegetarian **Moosewood** Restaurant is here.
 
 # Columbia
 id: columbia-university
@@ -205,13 +217,13 @@ related: Barnard; the Ivy League; Cornell; The Pulitzers
 only: [Uu]niversit|[Cc]olleg|Ivy|Pulitzer|[Jj]ournalism|school|campus|Barnard|King.s
 
 ## Facts
-**King's College**, **1754**, by royal charter of **George II**; renamed in **1784** after the Revolution. In **Morningside Heights**, once an **asylum**. **Low** Library has the ***Alma Mater*** statue with a hidden **owl**. Lions. The **Core** Curriculum. It gives the **Pulitzer Prizes** through its **Journalism** School, founded with Joseph Pulitzer's money.
+It was chartered in **1754** as **King's College**, by **George II**, and renamed in **1784**, after the Revolution. It's in **Morningside Heights**, in **New York** City. **Low** Library has the ***Alma Mater*** statue with a hidden **owl** in front. The teams are the **Lions**. **Joseph Pulitzer** **endowed** its **Journalism** School, and it gives out the **Pulitzer Prizes**. **Melvil Dewey** started the **USA's** first library school there. It has a famous school of **medicine**. Its women's college is **Barnard**.
 ## People
-**Alexander Hamilton** and **John Jay**. **Eisenhower** was president of it before he was president of the country. **Barack Obama** graduated in 1983. **Lou Gehrig**; **Jack Kerouac** and **Allen Ginsberg**; **Langston Hughes**; both **Roosevelts** studied law there. **Franz Boas** and **Margaret Mead**. **Enrico Fermi** did early atomic work there, which gave the **Manhattan** Project its name.
+**Alexander Hamilton** and **John Jay** studied there. **Dwight** **Eisenhower** was its president before he was the country's. **Barack Obama** got his **degree** in 1983. **Lou Gehrig**, **Jack Kerouac**, **Allen Ginsberg** and **Langston Hughes** were students, and both **Roosevelts** studied law there. **Franz Boas** taught **Margaret Mead** anthropology. Early atomic work there gave the **Manhattan** Project its name.
 ## Events
-The **1968** student strike, over a gym in a park and the war; ***The Strawberry Statement***. The 2024 tent camps over **Gaza**. **Peter Parker** is bitten by a spider in its lab in the film.
+Students took over buildings in **1968**, over the Vietnam War and a gym in a park, and ***The Strawberry Statement*** is about it. There were protest camps over **Gaza** in 2024. In the film **Peter Parker** is bitten by the spider in a lab there.
 ## Clues to expect
-- British this has Victoria for its capital | Columbia
+- The British one, a Canadian province, has Victoria for its capital | British Columbia
 - Philosopher of its Teachers College who wrote Democracy and Education | John Dewey
 
 # Penn
@@ -220,7 +232,7 @@ about: Ben Franklin's university
 related: Franklin; the Ivy League
 only: [Uu]niversit|Wharton|Ivy|school|League|[Cc]olleg|Philadelphia
 
-The **University of Pennsylvania**, **Philadelphia**, 1740. The first US **medical** school, 1765. **Wharton**, the first business school, 1881: **Donald Trump**, **Elon Musk**. **Quakers**. Penn **State** is another school. **ENIAC** was built there.
+This is the short name of the **University of Pennsylvania**, in **Philadelphia**, which **Benjamin Franklin** helped to found and which dates itself from 1740. It opened the first US **medical** school, in 1765, and the first business school, **Wharton**, in 1881. **Donald Trump** and **Elon Musk** went there. The teams are the **Quakers**. The early computer **ENIAC** was built there. **Penn State** is a different school. **William** Penn founded the colony, and **Sean** Penn is an actor.
 
 # Franklin
 id: franklin-penn
@@ -229,31 +241,31 @@ related: Penn
 only: Benjamin|Penn|Philadelphia|Constitution|[Aa]lmanac|kite|Poor
 namesake: yes
 
-**Benjamin** had two years of **school**. He founded a **library** company, a fire company and the academy that became Penn. He was the oldest signer of the **Constitution**, at **81**. ***Poor Richard's Almanack***.
+**Benjamin** Franklin founded the academy that became the **University of Pennsylvania**, though he'd had only two years of **school** himself. He also started a **library** company and a fire company in Philadelphia. He wrote ***Poor Richard's Almanack***. He was the oldest signer of the **Constitution**, at **81**. **Aretha** Franklin was the Queen of Soul.
 
 # the Ivy League
 about: Eight old northeastern schools
 related: Harvard; Yale; Princeton; Columbia; Cornell; Dartmouth; Penn
 
-**Brown, Columbia, Cornell, Dartmouth, Harvard, Penn, Princeton, Yale**. It's really a **sports** conference, made official in **1954**. They give no **athletic scholarships**. All but **Cornell** date from before the Revolution. The name was in the papers in the **1930s**. **Harvard** is the oldest and Cornell the youngest. Rutgers and William & Mary aren't in it.
+These eight old **colleges** of the Northeast are **Brown, Columbia, Cornell, Dartmouth, Harvard, Penn, Princeton and Yale**. It's really a **sports** conference, made official in **1954**, and its members give no **athletic scholarships**. The **term** was used in the papers in the **1930s**. Harvard is the oldest, and Cornell the youngest and the only one that isn't from before the Revolution. Penn means the University of **Pennsylvania**. Rutgers and William & Mary are as old, but aren't in it.
 
 # The Seven Sisters
 about: Seven women's colleges
 related: Vassar; Wellesley; Smith; Barnard; Bryn Mawr; Mount Holyoke; Radcliffe
 
-**Barnard, Bryn Mawr, Mount Holyoke, Radcliffe, Smith, Vassar, Wellesley**. **Vassar** went coed in **1969**, and Radcliffe is now part of Harvard. In myth they're the **Pleiades**, daughters of **Atlas**, and stars in **Taurus**.
+This **numerical** **term** means a **septet** of old women's **schools** in the Northeast. The group, formally the Seven Colleges **Conference**, **includes** **Barnard**, **Bryn Mawr**, **Mount Holyoke**, **Radcliffe**, **Smith**, **Vassar** and **Wellesley**. Vassar began to take men in **1969**, and Radcliffe is now part of Harvard. In Greek myth they're the **Pleiades**, the daughters of **Atlas**, who became a group of stars in **Taurus**.
 
 # Vassar
 about: Poughkeepsie's once all-women college
 related: The Seven Sisters
 
-**Poughkeepsie**, **New York**, **1861**, founded by **Matthew**, a **brewer**. **Maria Mitchell**, who found a comet, taught **astronomy** there. Coed since **1969**, after it turned down a move to **Yale**. **Edna St. Vincent Millay**; **Jacqueline Kennedy**, for two years; **Meryl Streep**; **Lisa Kudrow**. **Mary McCarthy's** ***The Group***, 1963, follows eight members of the class of **1933**. **Grace Hopper**. **Jane Fonda** left. **Katharine Graham** began there. **Lisa Simpson** dreads having to settle for it. A **daisy** chain at commencement.
+**Matthew** Vassar, a **brewer**, founded this college at **Poughkeepsie**, **New York**, in **1861**. It was for women only until **1969**, when it became the only **coeducational** one of the Seven Sisters **colleges**, after it turned down a move to **Yale**. The astronomer **Maria Mitchell**, who'd found a comet, was its first **professor**. **Edna St. Vincent Millay**, **Grace Hopper**, **Meryl Streep** and **Lisa Kudrow** graduated. **Jacqueline Kennedy** went for two years, and **Jane Fonda** left. **Mary McCarthy's** ***The Group***, 1963, follows eight women of the class of **1933**. At graduation students **still** carry a chain of **daisies**.
 
 # Wellesley
 about: Women's college of Hillary Clinton
 related: The Seven Sisters
 
-Near **Boston**, **1875**. **Madeleine Albright** too, and **Nora Ephron** and **Diane Sawyer**. Its women cheer **Boston Marathon** runners from a "**scream tunnel**". **Katharine Lee Bates**, who wrote "America the Beautiful", taught there. ***Mona Lisa Smile***. The annual **hoop** rolling.
+This women's college is near **Boston**, **Massachusetts**, and opened in **1875**. **Hillary Clinton** gave a speech at her graduation there in 1969. **Madeleine Albright**, **Nora Ephron** and **Diane Sawyer** went there, too. The students cheer runners in the **Boston Marathon** from a "**scream tunnel**". **Katharine Lee Bates**, who wrote "America the Beautiful", taught there. ***Mona Lisa Smile*** is set there.
 
 # Smith
 id: smith-college
@@ -261,7 +273,9 @@ about: Women's college at Northampton
 related: The Seven Sisters; Mount Holyoke
 only: [Cc]olleg|Northampton|[Uu]niversit|Sister|women.s|school|Mass
 
-**Massachusetts**, **1871**, with money left by **Sophia Smith**. The largest of the Sisters. **Sylvia Plath**, **Gloria Steinem**, **Julia Child**, **Betty Friedan**, whose survey of her class led to ***The Feminine Mystique***; **Nancy Reagan** and **Barbara Bush**, who left to marry. **Margaret Mitchell** spent a year. ***Who's Afraid of Virginia Woolf?*** was filmed there. **Mountain Day**: bells ring and classes are off.
+This women's college is in **Northampton**, **Massachusetts**. **Sophia Smith** left the money for it, and it was founded in **1871**. It's the largest of the Seven Sisters. **Sylvia Plath**, **Gloria Steinem** and **Julia Child** graduated. **Betty Friedan's** questions to her old classmates led to ***The Feminine Mystique***. **Nancy Reagan** went there, and **Barbara Bush** left to marry. On **Mountain Day** bells ring and classes are called off.
+
+Others with the name are **Adam**, who wrote the **philosophical** **treatise** *The Theory of Moral Sentiments* and *The Wealth of Nations*, and **Jaclyn**, of *Charlie's Angels*, who sold clothes at **Kmart**.
 
 # Barnard
 id: barnard-college
@@ -269,19 +283,19 @@ about: Women's college of Columbia
 related: Columbia; The Seven Sisters
 not: Christiaan|heart
 
-**New York**, **1889**, for **Frederick**, a deaf president of Columbia who wanted women let in. Columbia took women itself in **1983**, but it stayed separate. **Zora Neale Hurston**, **Margaret Mead**, **Martha Stewart**, **Joan Rivers**, **Greta Gerwig**, **Jhumpa Lahiri**. Bears. Across **Broadway**.
+This women's college in **Manhattan** opened in **1889**, and is **affiliated** with **Columbia**, across **Broadway**. It's named for **Frederick** Barnard, a president of Columbia who'd wanted to let women in. It stayed separate when Columbia did take women, in **1983**. It's first by the alphabet among the Seven Sisters **colleges**. **Zora Neale Hurston**, **Margaret Mead**, **Martha Stewart**, **Joan Rivers**, **Greta Gerwig** and **Jhumpa Lahiri** went there.
 
 # Bryn Mawr
 about: Women's college near Philadelphia
 related: The Seven Sisters
 
-**Welsh** for "**big hill**". **Quakers**, **1885**. The first to offer women **PhDs**. **Katharine Hepburn**, class of 1928; **Marianne Moore**. **Woodrow Wilson** taught there. On the **Main Line**. **Haverford** is its partner. **Emmy Noether** fled there.
+This women's college was **opened** by **Quakers** in **1885**, just **outside** **Philadelphia**, **Pennsylvania**. The name is **Welsh** for "**high** hill". It was the first women's college to offer the **PhD**. **Katharine Hepburn** and the poet **Marianne Moore** studied there, and **Woodrow Wilson** taught **history**. The mathematician **Emmy Noether** came there after the Nazis took power. It's on the suburban **Main Line**.
 
 # Mount Holyoke
 about: Oldest of the Seven Sisters
 related: The Seven Sisters; Smith
 
-**South Hadley**, **Massachusetts**, **1837**, by **Mary Lyon**. **Emily Dickinson** stayed a year. **Frances Perkins**, **Virginia Apgar**, **Wendy Wasserstein**, whose ***Uncommon Women and Others*** is set there.
+This is the oldest of the Seven Sisters. **Mary Lyon** founded the **college** as a women's seminary at **South Hadley**, **Massachusetts**, in **1837**. **Emily Dickinson** stayed for less than a year. **Frances Perkins**, the first woman in the cabinet, **Virginia Apgar**, who made the test for newborns, and the playwright **Wendy Wasserstein** went there.
 
 # Radcliffe
 id: radcliffe-college
@@ -289,26 +303,32 @@ about: Harvard's women's college
 related: Harvard; The Seven Sisters
 not: Daniel|Potter
 
-"Harvard **Annex**", 1879; named in **1894** for **Ann**, the first woman to give Harvard a scholarship, 1643. Merged fully in **1999**. **Helen Keller**, 1904; **Gertrude Stein**; **Benazir Bhutto**; **Margaret Atwood**. **Jenny** in ***Love Story***. The gothic novelist **Ann** wrote ***The Mysteries of Udolpho***.
+This was **Harvard's** women's college, in **Cambridge**, **Massachusetts**. It began in 1879 as the "**Annex**" for the **collegiate** **instruction** of women. In **1894** it was **formally** named for **Ann** Radcliffe, who gave Harvard its first scholarship, in 1643. It merged fully with Harvard in **1999**. **Helen Keller** graduated in 1904. **Gertrude Stein**, **Benazir Bhutto** and **Margaret Atwood** studied there, and so did **Jenny** in ***Love Story***. Another **Ann** wrote ***The Mysteries of Udolpho***.
 
 # Stanford
 about: Palo Alto's Cardinal
 related: Harvard; MIT
 
-**Leland**, railroad baron and governor, and his wife, **Jane**, founded it in memory of their son, who died of **typhoid** at 15 in Florence. **1885**; opened **1891**. On his horse **farm**, so it's "the Farm". The team is the **Cardinal**, a color, and the **tree** is the band's. The band ran onto the field in "**The Play**", against **Cal**, **1982**. **Hoover** was in the first class. **Google**, **Yahoo**, **Hewlett-Packard**, **Nike's** Phil Knight. **John Elway**, **Tiger Woods**, **Sally Ride**, **Chelsea Clinton**, **Sandra Day O'Connor** and **William Rehnquist**. The **prison** experiment, **1971**, **Philip Zimbardo**. The **Hoover** Tower. The **IQ** test, with **Binet**. **Steve Jobs's** 2005 speech. The **Theranos** founder dropped out.
+**Leland** Stanford, a railroad baron and governor of **California**, and his wife, **Jane**, founded this **private** **institution** in memory of their only son, who died of **typhoid** at 15. It was founded in **1885** and opened in **1891** on their horse farm at **Palo Alto**, so it's called "the Farm". The team is the **Cardinal**, which is the color, and the mascot of the band is a **tree**. The band ran onto the field too soon in "**The Play**", against **Cal**, in **1982**.
+
+**Herbert** **Hoover** was in the first class, and the Hoover Institution, with its **tower**, is there. **Sandra Day O'Connor**, **William Rehnquist**, **John Elway**, **Tiger Woods**, **Sally Ride** and **Chelsea Clinton** **attended**. **Google**, **Yahoo** and **Hewlett-Packard** were started by its students. The **IQ** test of **Binet** was reworked there. In **1971** **Philip Zimbardo** ran his **prison** experiment in a basement. **Steve Jobs** gave a well-known speech to its graduates in 2005.
 
 # MIT
 about: Cambridge's engineers and pranksters
 related: Harvard; Cambridge
 
-**Massachusetts Institute of Technology**, **1861**, **William Barton Rogers**; first in **Boston**. Pranks are "**hacks**": a **police car** on the Great Dome. The **beaver**, nature's engineer. "**Smoots**" measure the **Harvard Bridge**: 364.4 and an ear. **Noam Chomsky**, **Buzz Aldrin**, **I.M. Pei**, **Kofi Annan**, **Richard Feynman**. **Matt Damon** mopped its floors in ***Good Will Hunting***. Its **blackjack** team beat Las Vegas: ***21***. The **Media Lab**. **Frank Gehry's** Stata Center. **Iron Man** and **Howard Wolowitz** went there. A class ring is a **brass rat**.
+The **Massachusetts Institute of Technology** was founded in **1861** by **William Barton Rogers**, a **geologist**, and moved from **Boston** across the **Charles** River to **Cambridge** in 1916. Its mascot is the **beaver**, nature's engineer. **Radar** was developed there in the Second World War, and it has a famous **Artificial** Intelligence lab and a **Media Lab**. Its pranks are called "**hacks**"; students once put a **police car** on top of the Great Dome. The bridge nearby is measured in "**Smoots**", for a student who was laid end to end along it.
+
+Its **alumni** include **Buzz Aldrin**, **I.M. Pei**, **Kofi Annan** and **Richard Feynman**. **Noam Chomsky** taught there. **Matt Damon** cleans its floors in ***Good Will Hunting***. Its **blackjack** team beat Las Vegas, as told in ***21***. **Tony Stark** and **Howard Wolowitz** went there, too.
 
 # Cambridge
 id: cambridge-university
 about: England's second university, 1209
 related: Oxford; Harvard; MIT
 
-Scholars who fled **Oxford** after a riot set it up in **1209**. On the River **Cam**. **Trinity** College is the richest, with **Newton**; **King's** has a chapel with a Christmas Eve service; **Peterhouse** is the oldest. **Darwin**, **Milton**, **Byron**, who kept a **bear**, **Stephen Hawking**, **Watson** and **Crick** at the **Cavendish** lab. **Kim Philby** and the other **spies**. **Footlights** gave us half of **Monty Python**. The **Boat Race**, in light blue. **Punting**. The **Mathematical Bridge**. **Tripos** exams. The **duchess**. **King Charles** and **Prince Edward**. In **Massachusetts**, Harvard and MIT.
+Scholars who'd fled **Oxford** after a riot started England's second university in **1209**, on the River **Cam**. Among its **colleges**, **Peterhouse** is the oldest. **Trinity** is the richest, and was **Isaac Newton's**. **King's**, founded by **Henry** VI, has a chapel with a famous service on Christmas Eve. **Magdalene** has the library of **Samuel** Pepys, **Christ's** had **Milton** and **Darwin**, and **St.** **John's** had Wordsworth. **Byron** kept a **bear** as a **student**. **Watson** and **Crick** worked at the **Cavendish** lab, and **Stephen Hawking** taught there.
+
+**Kim Philby** and other **spies** for Russia met there. The **Footlights** club gave us half of **Monty Python**. Its crew wears light blue in the **Boat Race**. People go **punting** on the river. **King Charles** was a student. **William** and **Kate** were its duke and duchess. Harvard and MIT are in the **Massachusetts** city with the name.
 
 # Notre Dame
 id: notre-dame-university
@@ -316,13 +336,14 @@ about: Fighting Irish of South Bend
 related: Duke; Georgetown
 only: Indiana|[Uu]niversit|[Ff]ootball|Irish|South Bend|Rockne|[Cc]olleg|[Cc]oach|[Ss]chool
 
-**Indiana**, **1842**, by Father **Edward Sorin** of the **Congregation of Holy Cross**. French for "**Our Lady**". A **golden dome**. The mosaic on the library is "**Touchdown Jesus**".
+Father **Edward Sorin** founded this **Catholic** **college** at **South Bend**, **Indiana**, in **1842**. The name is French for "**Our Lady**". It has a **golden dome**, and the picture of Christ on the library is called "**Touchdown Jesus**".
 ## Football
-**Knute Rockne**, who died in a plane crash in **1931**. "**Win one for the Gipper**", for **George Gipp**; **Ronald Reagan** played him. The **Four Horsemen**, **1924**, named by **Grantland Rice**. **Seven** Heisman winners, **Paul Hornung** and **Tim Brown** among them. **Lou Holtz**; **Ara Parseghian**. **Joe Montana**. ***Rudy***, **1993**. NBC shows its home games. A **leprechaun**.
+**Knute Rockne** made the **team** great, and died in a plane crash in **1931**. He told his players to "**win one for the Gipper**", the late **George Gipp**, whom **Ronald Reagan** played in the film. **Grantland Rice** named its backs of **1924** the **Four Horsemen**. **Seven** of its players have won the Heisman, among them **Paul Hornung** and **Tim Brown**. **Ara Parseghian** and **Lou Holtz** coached, and **Joe Montana** was a quarterback. ***Rudy***, **1993**, is about a small player who gets in one game. The mascot of the **Fighting Irish** is a **leprechaun**.
 ## People
-**Father Theodore Hesburgh**, president 35 years. **Condoleezza Rice**, **Regis Philbin**, **Nicholas Sparks**, **Amy Coney Barrett**.
+**Father Theodore Hesburgh** was president for 35 years. **Condoleezza Rice**, **Regis Philbin**, **Nicholas Sparks** and **Amy Coney Barrett** studied there.
 ## Clues to expect
-- The Paris one, whose spire fell in the fire of April 15, 2019 | Notre-Dame Cathedral
+- The Paris one, on the Île de la Cité, burned on April 15, 2019 | Notre-Dame Cathedral
+- Pope who laid the cathedral's first stone, in 1163 | Alexander III
 
 # Duke
 id: duke-university
@@ -330,7 +351,9 @@ about: Durham's Blue Devils
 related: Vanderbilt; Tulane
 only: [Uu]niversit|Durham|[Cc]olleg|[Bb]asketball|Carolina|[Tt]obacco|school|[Bb]lue Devil
 
-**North Carolina**. **Trinity College** until **1924**, when **James Buchanan** Duke, of **tobacco** and power, gave $40 million. The **Blue Devils** are named for French soldiers. **Mike Krzyzewski**, 1980–2022, five titles. **Cameron** Indoor Stadium's "**Crazies**" camp out in **Krzyzewskiville**. **Christian Laettner's** shot beat Kentucky, 1992. **Richard Nixon** studied law there, and **Melinda Gates** and **Tim Cook** business. **J.B. Rhine** tested for **ESP**. Rival: **UNC**, eight miles away. A daughter, **Doris**, was "the richest girl in the world".
+This university in **Durham**, **North Carolina**, was **Trinity College** until **1924**, when **James Buchanan** Duke, who'd made a fortune in **tobacco**, **endowed** it and it **changed** its name. The **Blue Devils** are named for French soldiers of the First World War. **Mike Krzyzewski** coached its **basketball** team from 1980 to 2022 and won five titles. The fans, the "**Cameron** Crazies", camp out for tickets. **Christian Laettner's** last-second shot beat Kentucky in 1992. The rival is **UNC**, eight miles away.
+
+**Richard Nixon** studied law there, and **Elizabeth** **Dole**, **Melinda Gates** and **Tim Cook** went there, too. **J.B. Rhine** ran a **laboratory** of **parapsychology**, and tested people for **ESP**. The founder's daughter, **Doris**, was called the richest girl in the world.
 
 # Rice
 id: rice-university
@@ -338,19 +361,23 @@ about: Houston's Owls
 related: Tulane
 only: [Uu]niversit|Houston|[Cc]olleg|tuition|school|Texas|Owls
 
-**William Marsh** was murdered by his **valet** in **1900**, over his will. Opened **1912**, with free **tuition** until 1965. **Kennedy** said "We choose to go to the **moon**" in its stadium, **1962**. **Howard Hughes** left early. **Beer bikes**.
+This **private** university in **Houston** is named for **William Marsh** Rice, a cotton merchant. He was murdered by his **valet** in **1900**, in a plot to steal his money with a false will. It opened as an **institute** in **1912**, and charged no **tuition** until 1965. In its stadium in **1962** **Kennedy** said that we choose to go to the **moon**. The teams are the **Owls**. **Howard Hughes** left without a degree.
+
+The **grain** is the main **food** of half the world. It's thrown at newly married **couples** as a wish for **fertility**.
 
 # Tulane
 about: New Orleans's Green Wave
 related: Rice; Vanderbilt
 
-**Louisiana**; **1834** as a medical college; **Paul Tulane** gave his real estate, 1882. Its women's college was **Sophie Newcomb**, known for pottery. **Mardi Gras** beads in a tree. The first **Sugar Bowl**. **Newt Gingrich** and **Jerry Springer**. **John Kennedy Toole**. It closed for a term after **Katrina**.
+This **private** university is in New **Orleans**. It began as a medical college in **1834**, and was **renamed** for **Paul Tulane**, a **merchant** who gave it a fortune in 1882. The teams are the **Green Wave**. Its **affiliated** women's college, the **H. Sophie Newcomb** **Memorial** College, was known for its pottery. Its team played in the first **Sugar Bowl**. **Newt Gingrich** and **Jerry Springer** studied there. It closed for a term after Hurricane **Katrina**.
 
 # Johns Hopkins
 about: Baltimore's university and hospital
 related: Georgetown
 
-He was a **Quaker** railroad investor; the **s** is from a family name. **1876**, the first US **research** university, after the German plan; **Daniel Coit Gilman**. The hospital opened in **1889** with **William Osler** and **William Halsted**, who brought in **rubber gloves**. Women were let in the medical school thanks to **Mary Garrett's** gift. **Henrietta Lacks's** cells were taken there, 1951. **Ben Carson** parted joined twins, 1987. The **blue baby** operation, **1944**: **Alfred Blalock**, **Helen Taussig** and **Vivien Thomas**. **Woodrow Wilson**, PhD. **Michael Bloomberg** gave it $1.8 billion and more. **Lacrosse**, the **Blue Jays**. It runs the **Applied Physics Lab**. **Gertrude Stein** studied medicine there. It tracked **COVID**.
+The **philanthropist** himself was a **Quaker** merchant and railroad investor of **Baltimore**, who **left** $7 million for a university and a hospital. His odd first name was a family one. The university opened in **1876** as the first in the US built for **research** and **graduate** study, on the German plan. The hospital opened in **1889**, with **William Osler** and **William Halsted**, who brought in **rubber gloves**. Women were let into the medical school because **Mary Garrett's** gift required it. The **Peabody** **Conservatory** of **Music** is part of it.
+
+The first "**blue baby**" operation was done there in **1944** by **Alfred Blalock**, with **Helen Taussig** and **Vivien Thomas**. **Henrietta Lacks's** cells were taken there in 1951. **Ben Carson** separated twins joined at the head in 1987. **Woodrow Wilson** earned a PhD there, and **Michael Bloomberg** has given it billions. It's a power in **lacrosse**. Its map of **COVID** cases was used all over the world.
 
 # Georgetown
 id: georgetown-university
@@ -358,13 +385,15 @@ about: Oldest US Catholic university
 related: Notre Dame
 not: Guyana
 
-**Washington, D.C.**, **1789**, by **John Carroll**, first American bishop. **Jesuit**. **Hoyas**, from ***Hoya saxa***, "what **rocks**"; a **bulldog**, Jack. **Patrick Ewing** and coach **John Thompson** won in **1984**; **Allen Iverson**. **Bill Clinton**, **Antonin Scalia**, **Bradley Cooper**. ***The Exorcist's*** steps are nearby. ***St. Elmo's Fire***. It sold **272** slaves in 1838 to pay its debts. The neighborhood has the **C&O Canal** and **Dumbarton Oaks**.
+This is the oldest **Roman** Catholic **college** in the US. **John Carroll**, the first American bishop, founded it in **Washington, D.C.**, in **1789**, and it's run by the **Jesuits**. The teams are the **Hoyas**, from a cheer that means "what **rocks**", and the mascot is a **bulldog**. **Patrick Ewing** and the coach **John Thompson** won the title in **1984**. **Bill Clinton** and **Antonin Scalia** studied there. Its school of foreign service is named for Father **Walsh**, and it has a **campus** in **Qatar**. In 1838 it sold **272** slaves to pay its debts.
+
+The steep steps in ***The Exorcist*** are beside it. The old neighborhood has the **C&O Canal** and **Dumbarton Oaks**. ***St. Elmo's Fire*** is about its graduates.
 
 # Purdue
 about: Indiana's Boilermakers
 related: Notre Dame
 
-**West Lafayette**, **1869**. **John** gave $150,000. "Cradle of **astronauts**": **Neil Armstrong**, **Gus Grissom**, **Gene Cernan**, first and last on the moon. **Amelia Earhart** taught there, and it bought her plane. **Orville Redenbacher** studied popcorn. The **Rube Goldberg** contest. **Drew Brees**, **John Wooden**. Big **Ten**. The **Old Oaken Bucket**, played for with **Indiana**. World's largest **drum**, they say.
+This **Indiana** university, at **West Lafayette**, was founded in **1869** with a land **grant**. Its **benefactor**, **John** Purdue, gave $150,000. The **school's** strength is **engineering**, and the teams are the **Boilermakers**. It's called the cradle of **astronauts**: **Neil Armstrong** and **Gene Cernan**, the first and last men on the moon, and **Gus Grissom** went there. It paid for the plane in which **Amelia Earhart** vanished. **Orville Redenbacher** studied popcorn there. Its music **hall** is one of the largest in the US, and its band has a giant **drum**. It plays **Indiana** for the **Old Oaken Bucket**. **John Wooden** and **Drew Brees** were its stars. It holds a **Rube Goldberg** contest.
 
 # Vanderbilt
 id: vanderbilt-university
@@ -372,19 +401,21 @@ about: Nashville's Commodores
 related: Duke; Tulane
 not: Gloria
 
-**Tennessee**, **1873**, with $1 million from **Cornelius**, "the **Commodore**", who never came. The **Fugitive** poets: **John Crowe Ransom**, **Robert Penn Warren**, **Allen Tate**. **Al Gore** left its divinity and law schools. **Dinah Shore**, **Amy Grant**, **Grantland Rice**. The only private school in the **SEC**.
+This university in **Nashville**, **Tennessee**, was founded in **1873** with $1 million from **Cornelius** Vanderbilt, the shipping and railroad king called "the **Commodore**". He never saw it. The teams are the Commodores, and it's the only private school in the **SEC**. It took over **Peabody** College in 1979. The **Fugitives**, the poets **John Crowe Ransom**, **Allen Tate** and **Robert Penn Warren**, met there. **Al Gore** left both its divinity and its law school. **Dinah Shore** and **Amy Grant** went there.
+
+**Gloria** Vanderbilt was the **heiress** and **socialite** who put her name on **jeans**. Her son is the **news** anchor **Anderson Cooper**.
 
 # Gallaudet
 about: University for the deaf
 related: Georgetown
 
-**Washington, D.C.**; **Lincoln** signed its charter in **1864**. **Thomas Hopkins Gallaudet** started the first US school for the deaf at **Hartford**, **1817**, with **Laurent Clerc** from France; his son **Edward** ran the college. In **1988**, "**Deaf President Now**" won it **I. King Jordan**. The football **huddle** began there, in 1892, to hide signs from other teams. A statue there by **Daniel Chester French**. **ASL**.
+This university in **Washington, D.C.**, is for **students** who are deaf or **hard** of **hearing**. **Lincoln** signed its charter in **1864**. It's named for the **educator** **Thomas Hopkins** Gallaudet, who opened the first **free** US school for the deaf at **Hartford** in **1817**, with **Laurent Clerc**, of France. His son **Edward** ran the college. In **1988** a **student** protest, "**Deaf President Now**", won it its first deaf president, **I. King Jordan**. The football **huddle** is said to have begun there, so that the other team couldn't read the signs. Classes are in **American Sign Language**.
 
 # Oberlin
 about: Ohio college, first to go coed
 related: Tuskegee
 
-**1833**. It took **Black** students in 1835 and women in 1837. **Charles Finney**. A stop on the **Underground Railroad**. Its **Conservatory** of music is America's oldest. **Lucy Stone**. **Charles Martin Hall** made **aluminum** cheap there, 1886. **Lena Dunham** and ***Girls***.
+This college in **Ohio**, founded in **1833**, was the first **coeducational** one in the US, and gave **degrees** to women from 1841. It took **Black** students from 1835. It was a stop on the **Underground Railroad**. Its **Conservatory** of music is the oldest in America. **Lucy Stone** went there. **Charles Martin Hall** found a cheap way to make **aluminum** there in 1886. **Lena Dunham** went there, and so did her character on ***Girls***.
 
 # Howard
 id: howard-university
@@ -392,36 +423,36 @@ about: Historically Black university in Washington
 related: Morehouse; Spelman; Tuskegee
 only: [Uu]niversit|Washington|Black|black|D\.C\.|[Cc]olleg|Freedmen
 
-**1867**, for General **Oliver O.**, head of the **Freedmen's Bureau**. "The **Mecca**". **Thurgood Marshall** studied law there under **Charles Hamilton Houston**. **Kamala Harris**, **Toni Morrison**, **Zora Neale Hurston**, **Chadwick Boseman**, **Sean Combs**. **Bison**.
+This historically **Black** university in **Washington, D.C.**, was founded in **1867**. It's named for General **Oliver O.** Howard, **director** of the **Freedman's** Bureau, which helped freed slaves. Students call it "the **Mecca**". **Thurgood Marshall** studied law there under **Charles Hamilton Houston**. **Kamala Harris**, **Toni Morrison**, **Zora Neale Hurston** and **Chadwick Boseman** went there, too. The teams are the **Bison**.
 
 # Morehouse
 about: Atlanta college for Black men
 related: Spelman; Howard
 
-**1867**. **Martin Luther King Jr.**, **Spike Lee**, **Samuel L. Jackson**. President **Benjamin Mays**. In 2019 billionaire **Robert F. Smith** paid off the class's **loans**.
+This **historically** Black **men's** college is in **Atlanta**, and was founded in **1867**. **Martin Luther King Jr.** **attended** it, and its president, **Benjamin Mays**, was his teacher. **Spike Lee** and **Samuel L. Jackson** went there, too. In 2019 the billionaire **Robert F. Smith** told the graduating class that he'd pay off its student **loans**.
 
 # Spelman
 about: Atlanta college for Black women
 related: Morehouse
 
-**1881**, named for the family of **John D. Rockefeller's** wife, **Laura**. **Alice Walker**, **Stacey Abrams**. **Bill Cosby** gave $20 million, returned later.
+This **historically** Black women's college is in **Atlanta**, next to Morehouse. It was founded in **1881**, and is named for the family of **John D. Rockefeller's** wife, **Laura**. **Alice Walker** and **Stacey Abrams** went there.
 
 # Tuskegee
 about: Booker T. Washington's Alabama school
 related: Booker T. Washington; Howard
 
-**1881**. Students made the **bricks** and built it. **George Washington Carver** taught there from 1896. The **Airmen**, first Black military pilots, flew **P-51s** with red **tails**; **Benjamin O. Davis Jr.** led them. The **syphilis** study, **1932–72**, left men untreated; **Clinton** apologized in 1997. **Lionel Richie** and the **Commodores** met there. **Ralph Ellison** left it for New York.
+**Booker T. Washington** **opened** this **Alabama** **institute** in **1881** to train Black **teachers**. The students made the **bricks** and built it themselves. **George Washington Carver** taught there from 1896. The **Tuskegee Airmen** of the Second World War were the first Black military pilots in the US; they flew planes with red **tails**, and **Benjamin O. Davis Jr.** led them. In a shameful **study**, from **1932** to **1972**, the government let Black men with **syphilis** go without treatment. **Clinton** apologized in 1997. **Lionel Richie** and the **Commodores** met there.
 
 # Booker T. Washington
 about: Educator who founded Tuskegee
 related: Tuskegee
 
 ## Life
-Born a slave in **Franklin County, Virginia**, **1856**; he worked in **salt** furnaces and a coal mine in West Virginia, and walked most of the way to **Hampton** Institute, where he **swept** a room as his entrance exam. In **1881** he opened **Tuskegee** in Alabama. The **T** is for **Taliaferro**. He died in 1915.
+This **African** American leader was born a slave in a **cabin** in **Franklin County, Virginia**, in **1856**. As a boy he worked in **salt** furnaces and a coal mine in West Virginia. He walked much of the way to the **Hampton** Institute, where he **swept** a room as his entrance test. In **1881** he was the **founder** of **Tuskegee**, in Alabama. The middle **initial** is for **Taliaferro**. He died in 1915.
 ## Ideas
-The **Atlanta** speech, **1895**: "Cast down your **bucket** where you are"; the races could be separate as the **fingers** yet one as the hand. **W.E.B. Du Bois** mocked it as the "**Atlanta Compromise**". Learn **trades** first and rights will follow.
+He told Black people to learn **trades** first, and said that rights would follow. In his speech at **Atlanta** in **1895** he told them to cast down their **bucket** where they were, and said that the races could be as separate as the **fingers** but one as the hand. **W.E.B. Du Bois** called this the "**Atlanta Compromise**", and fought it.
 ## Firsts
-***Up from Slavery***, **1901**, his autobiography. He dined at the **White House** with **Theodore Roosevelt**, October 1901, and the South raged; it's in ***Ragtime***, and **Scott Joplin** may have made an opera of it. First Black American on a US **stamp**, **1940**, and on a **coin**, a half dollar, 1946.
+His life story is ***Up from Slavery***, **1901**. That October he dined at the **White House** with **Teddy** Roosevelt, and the South was furious; ***Ragtime*** tells of it. He was the first Black American on a US **stamp**, in **1940**, and on a **coin**, a **memorial** half dollar of 1946. He was also the first in the **Hall of Fame** for Great Americans.
 ## Clues to expect
 - He hired this peanut scientist in 1896 | George Washington Carver
 
@@ -429,7 +460,9 @@ The **Atlanta** speech, **1895**: "Cast down your **bucket** where you are"; the
 about: Jefferson's academical village
 related: William & Mary
 
-**Charlottesville**, **1819**. It's one of three deeds on **Jefferson's** gravestone. The **Rotunda** is after the **Pantheon**; it's at the head of the **Lawn**, where the best seniors live. No **chapel** at the center, but a library. Only US university on the **World Heritage** list, with **Monticello**. **Edgar Allan Poe** left after a year, with **gambling** debts; his room, 13, is kept. **Madison** and **Monroe** were on the board. **Woodrow Wilson** and **Robert** and **Ted Kennedy** studied law. **Tina Fey**, **Katie Couric**, **Ralph Sampson**. **Cavaliers**, or **Wahoos**. The oldest US **honor** code run by students. ***Rolling Stone*** took back a false story about it, 2014.
+**Thomas** **Jefferson** founded this university at **Charlottesville** in **1819**, **designed** its buildings, and put it on his gravestone as one of his three great deeds. The **Rotunda**, modeled on the Pantheon in **Rome**, stands at the head of the **Lawn**. He put a library at the center, not a **chapel**. **Madison** followed him as **rector**. It's a **World Heritage** site, with **Monticello**. The **faculty** persuaded Custer to spare it in 1865.
+
+**Edgar Allan Poe** left after a year, with **gambling** debts, and **Poe's** room, number 13, is kept. **Woodrow Wilson** and **Robert** and **Ted Kennedy** studied law there. **Tina Fey**, **Katie Couric** and **Ralph Sampson** are graduates. The teams are the **Cavaliers**, or **Wahoos**. Virginia is the Old **Dominion**. Its **honor** code is run by students.
 
 # Oxford
 id: oxford-university
@@ -437,13 +470,13 @@ about: England's oldest university, by 1096
 related: Cambridge
 not: Mississippi|Ohio
 
-Teaching there by **1096**. The "city of **dreaming spires**", said **Matthew Arnold**. On the **Thames**, there called the **Isis**. A **ford** for oxen.
+This is England's oldest university, and people were teaching there by **1096**. **Matthew Arnold** wrote of its **dreaming** spires. It's on the **Thames**, which is called the **Isis** there, and the name means a **ford** for oxen.
 ## Parts
-**Christ Church**, founded by **Wolsey**, is the dining hall of ***Harry Potter***, and where **Lewis Carroll** taught math and knew **Alice Liddell**. **Balliol**, **Magdalen**, said "**maudlin**", **All Souls**, **Merton**. The **Bodleian** library gets a copy of every British book. The **Ashmolean** was the first public museum. The **Sheldonian** by **Wren**.
+Its **colleges** include **Balliol**, **Merton**, **All Souls** and **Magdalen**, which is said "**maudlin**". **Christ Church**, founded by **Cardinal Wolsey**, was the model for the dining hall in the ***Harry Potter*** films. The **main** library, the **Bodleian**, is entitled to **copies** of every British book. The **Ashmolean** was the first public museum, and **Wren** built the **Sheldonian** Theatre.
 ## People
-**Tolkien** and **C.S. Lewis**, the **Inklings**, at the **Eagle and Child**. **Rhodes** scholars: **Bill Clinton**, **Rachel Maddow**, **Kris Kristofferson**. **Oscar Wilde**. **Shelley** was expelled for writing on **atheism**. Most prime ministers, **Margaret Thatcher** (chemistry), **Tony Blair** and **Boris Johnson**. **Edmond Halley**, **Malala**. **Inspector Morse**. **Roger Bannister's** four-minute mile, **1954**.
+**Lewis Carroll** taught math at Christ Church, and told his stories to **Alice Liddell**. **Tolkien** and **C.S. Lewis** met with the **Inklings** in a pub. **Bill Clinton** and **Rachel Maddow** were **Rhodes** scholars. **Oscar Wilde** and **Malala** studied there, and **Shelley** was expelled for writing on **atheism**. Most prime ministers went there, including **Margaret Thatcher**, **Tony Blair** and **Boris Johnson**. **Roger Bannister** ran his four-minute mile there in **1954**. **Inspector Morse** solves its murders.
 ## Things
-A lace-up **shoe**, a kind of **shirt** cloth, and the **English Dictionary**. The **comma** before "and". The **Boat Race**, dark blue. The 1355 St. Scholastica riot.
+The name is on a lace-up **shoe**, a kind of **shirt** cloth, the greatest **English Dictionary**, and the **comma** before "and" in a list. Its crew wears dark blue in the **Boat Race**.
 ## Clues to expect
 - W.C. Minor, a murderer who helped with the Dictionary, is half of this title | The Professor and the Madman
 
@@ -451,22 +484,24 @@ A lace-up **shoe**, a kind of **shirt** cloth, and the **English Dictionary**. T
 about: Paris university, begun for poor students
 related: Oxford
 
-**Robert de Sorbon**, chaplain to **Louis IX**, **1257**. In the **Latin Quarter**, where students spoke Latin. **Thomas Aquinas** taught there; **Marie Curie** was its first woman professor, **1906**. **Richelieu** is buried in the chapel. The riots of **May 1968**. The modern **Olympics** were agreed on there, **1894**. **Jacqueline Kennedy** spent a year.
+The name of this Paris building, on the **Rue des** **Écoles**, is **commonly** used to **designate** the **entire** University of Paris. The **theologian** **Robert de Sorbon**, chaplain to **Louis IX**, founded it in **1257** as a **college** for poor students. It's in the **Latin Quarter**, where students spoke Latin. **Marie Curie** was its first woman professor, in **1906**. **Richelieu** is buried in the chapel. The modern **Olympics** were agreed on there in **1894**, and the student riots of **May 1968** began there. **Jacqueline Kennedy** studied there for a year.
 
 # McGill
 about: Montreal's English-language university
 related: The Citadel
 
-**James**, a **Scottish** fur trader, left land and £10,000; **1821**. **James Naismith**, basketball's inventor, went there, and **Leonard Cohen**. **Ernest Rutherford** worked on radioactivity there. The first **ice hockey** rules. It played **Harvard** in **1874**, a step toward football. **Jimmy** McGill is Saul Goodman.
+This English-language university is in **Montreal**. **James** McGill, a **Scottish** fur trader, left the land and money for it, and it was chartered in **1821**. **James Naismith**, who invented basketball, and **Leonard Cohen** went there. **Ernest Rutherford** did his early work on radioactivity there. Its students wrote some of the first rules for **ice hockey**. Its games with **Harvard** in **1874** helped to shape American football.
 
 # Juilliard
 about: New York's school for music, dance and drama
 related: Columbia
 
-At **Lincoln Center**. **Augustus** was a cotton merchant. **1905**. **Yo-Yo Ma**, **Itzhak Perlman**, **Miles Davis**, **Robin Williams**, **Christopher Reeve**, **Viola Davis**, **Adam Driver**, a Marine. **John Houseman** led the drama division. **Nina Simone** spent a summer.
+This New York school of music, dance and drama is at **Lincoln Center**. It's named for **Augustus** Juilliard, a cloth merchant who left a fortune for music. It began in **1905**. **Yo-Yo Ma**, **Itzhak Perlman** and **Miles Davis** studied there. The drama division, first led by **John Houseman**, trained **Robin Williams**, **Christopher Reeve**, **Viola Davis** and **Adam Driver**. It's one of the hardest schools in the **arts** to get into.
 
 # The Citadel
 about: Military college of South Carolina
 related: Tuskegee
 
-**Charleston**, **1842**. Its cadets fired on the ***Star of the West***, **January 9, 1861**, the first shots of the Civil War by some counts. **Pat Conroy**, ***The Lords of Discipline***, and his memoir of basketball, ***My Losing Season***. **Shannon Faulkner**, **1995**, was the first woman cadet, and left within a week. **Nancy Mace** was the first to graduate. A **checkered** quad. **Bulldogs**. **Mark Clark** was president. **Aleppo**, Halifax and **Quebec** have forts of the name. **A.J. Cronin's** novel of a doctor, 1937.
+This is the military college of South Carolina, in **Charleston**, founded in **1842** in a state **arsenal**. It was once the South Carolina Military **Academy**. In January **1861** its cadets fired on the ship ***Star of the West***, and some call those the first shots of the Civil War. **Pat Conroy** based ***The Lords of Discipline*** on it. In **1995** **Shannon Faulkner** was the first **female** cadet, and left within a week; **Nancy Mace** was the first to graduate, in 1999.
+
+The word means a **fortress** that guards a city, as at **Aleppo**, Halifax and **Quebec**. It's also a novel about a doctor by **A.J. Cronin**.
