@@ -3,13 +3,13 @@ about: The King of Rock and Roll
 related: Graceland; Colonel Tom Parker; Tupelo
 
 ## Life
-Born **January 8, 1935**, in a two-room house in **Tupelo**, **Mississippi**. His twin, **Jesse Garon**, was stillborn. The family moved to **Memphis** when he was 13. He drove a **truck** for Crown Electric.
-In **1953** he paid about $4 to make a record at **Sam Phillips's** **Sun** Studio, as a present for his mother, **Gladys**. "**That's All Right**" came out in July **1954**. Colonel **Tom Parker** took him over, and **RCA** bought his contract for $35,000 or so.
-He was in the **Army**, **1958–60**, in **Germany**, where he met **Priscilla** Beaulieu, who was 14. They married in **Las Vegas** in **1967**. **Lisa Marie** was born in 1968. They divorced in 1973. He died at **Graceland** on **August 16, 1977**, at **42**, in the bathroom. His middle name was **Aaron**.
+He was born on **January 8, 1935**, in a two-room house in **Tupelo**, **Mississippi**. His twin brother, **Jesse Garon**, was stillborn. The family moved to **Memphis** when he was 13, and after high school he drove a **truck**. In **1953** he paid about $4 to make a record at **Sam Phillips's** **Sun** Studio, as a present, he said, for his mother, **Gladys**. "**That's All Right**" came out in July **1954**. Colonel **Tom Parker** became his manager, and **RCA** bought his contract for about $35,000.
+He was in the **Army** from **1958 to 1960**, mostly in **Germany**, where he met **Priscilla** Beaulieu, who was 14. They married in **Las Vegas** in **1967**, had **Lisa Marie** in 1968, and divorced in 1973. He died at **Graceland** on **August 16, 1977**, at **42**. His middle name was **Aaron**.
 ## Music and TV
-"**Heartbreak Hotel**" (**1956**) was his first No. 1. "**Hound Dog**", "**Don't Be Cruel**", "**Love Me Tender**", to the tune of "**Aura Lee**", "**All Shook Up**", "**Jailhouse Rock**", "**Are You Lonesome Tonight?**", "**It's Now or Never**", from "**O Sole Mio**", "**Can't Help Falling in Love**", "**Return to Sender**" and "**Suspicious Minds**" (1969), his last No. 1. **Ed Sullivan** showed him from the **waist up** in **1957**. The "**Comeback Special**" was in **1968**, in black leather, and "**Aloha from Hawaii**" in **1973** by satellite. His three competitive **Grammys** were all for **gospel**. His backup singers were the **Jordanaires**.
+"**Heartbreak Hotel**", in **1956**, was his first No. 1. Other **hits** were "**Hound Dog**", "**Don't Be Cruel**", "**All Shook Up**", "**Jailhouse Rock**", "**Are You Lonesome Tonight?**", "**Can't Help Falling in Love**" and "**Return to Sender**". "**Love Me Tender**" has the tune of "**Aura Lee**", and "**It's Now or Never**" that of "**O Sole Mio**". "**Suspicious Minds**", 1969, was his last No. 1.
+**Ed Sullivan** showed him only from the **waist up** in **1957**. In **1968** he wore black leather in his "**Comeback Special**", and in **1973** "**Aloha from Hawaii**" went out by satellite. All three of his competitive **Grammys** were for **gospel**. The **Jordanaires** sang behind him.
 ## Films
-31 of them: ***Love Me Tender***, ***King Creole***, ***Blue Hawaii***, ***Viva Las Vegas***, with **Ann-Margret**, and ***Change of Habit***, with **Mary Tyler Moore** as a **nun**. **Austin Butler** played him in ***Elvis*** (2022), **Kurt Russell** on TV, and **Jacob Elordi** in ***Priscilla***.
+He made 31 of them, such as ***Love Me Tender***, ***King Creole***, ***Blue Hawaii***, and ***Viva Las Vegas***, with Ann-Margret. In ***Change of Habit*** **Mary Tyler Moore** is a **nun**. **Austin Butler** played him in ***Elvis***, 2022, **Kurt Russell** on TV, and **Jacob Elordi** in ***Priscilla***.
 ## Clues to expect
 - He asked this president for a federal narcotics badge in 1970 | Nixon
 - His stamp came out in this year, the best-selling US commemorative | 1993
@@ -22,20 +22,21 @@ id: graceland-elvis
 about: Elvis's house in Memphis
 related: Elvis Presley
 
-On what's now **Elvis Presley Boulevard**, in **Memphis**. He bought it in **1957**, for $102,500; it was named for **Grace** Toof, an aunt of the builder. The **Jungle Room** has a waterfall and green shag carpet. He's buried in the **Meditation Garden** with his parents, and now **Lisa Marie**. Opened to visitors in **1982**. **Paul Simon's** album of **1986**, with **Ladysmith Black Mambazo**, has the name.
+This was Elvis's home, on what's now **Elvis Presley Boulevard** in **Memphis**. He bought it in **1957** for $102,500. It had been named for **Grace** Toof, an aunt of the woman who built it. The **Jungle Room** has a waterfall and green shag carpet. He's buried in the **Meditation Garden** with his parents, and so is **Lisa Marie**. It opened to visitors in **1982**.
+**Paul Simon's** album of **1986** has the same name. He made it with South African musicians such as **Ladysmith Black Mambazo**.
 
 # Colonel Tom Parker
 about: Elvis's manager
 related: Elvis Presley
 not: Ghostbusters
 
-**1909–97**. He said that he was from West Virginia, but he was **Dutch**, **Andreas van Kuijk**, from **Breda**, and in America illegally, which may be why **Elvis** never toured abroad. The "colonel" was an honor from a governor of **Louisiana**. He'd been in **carnivals**, and had a dancing **chickens** act, on a hot plate. He took up to **half** of what Elvis made, and lost much of it gambling. **Tom Hanks** played him in 2022.
+This was **Elvis'** manager, **1909–97**. He said that he was from West Virginia, but he was really **Dutch**, **Andreas van Kuijk**, from **Breda**. He was in America illegally, and that may be why Elvis never toured abroad. "Colonel" was an honor from a governor of **Louisiana**. He'd worked in **carnivals** and sold patent medicines. It's said that he had an act with dancing **chickens**, who stood on a hot plate. He took up to **half** of what Elvis made, and lost much of it gambling. **Tom Hanks** played him in 2022.
 
 # Tupelo
 about: Mississippi birthplace of Elvis
 related: Elvis Presley
 
-In the northeast of **Mississippi**, named for a **gum tree**. **Elvis** was born there in **1935**, and got his first guitar at the hardware store. A Civil War battle was fought there in **1864**. The **Natchez Trace** Parkway has its headquarters there. "**Honey**" from the tree is prized, and **Van Morrison** sang of it.
+This city in the northeast of **Mississippi** is where **Elvis** was born in **1935**. He got his first guitar at the hardware store there. The place is named for a kind of **gum tree**, whose **honey** is prized, and **Van Morrison** has a song called "Tupelo Honey". A Civil War battle was fought there in **1864**. The **Natchez Trace** Parkway has its headquarters there.
 
 # Michael Jackson
 about: The King of Pop
@@ -43,11 +44,11 @@ related: Thriller; Janet Jackson; Motown
 nolink: Prince
 
 ## Life
-Born **August 29, 1958**, in **Gary**, **Indiana**, the seventh of nine living children. He was five when he joined his brothers in the **Jackson 5**: "**I Want You Back**", "**ABC**", "**The Love You Save**" and "**I'll Be There**" were four No. 1s in a row for **Motown**. His own "**Ben**" (1972) is about a **rat**.
-**Pepsi's** ad set his **hair** on fire in **1984**. He bought the **Beatles'** songs in **1985**. His ranch was **Neverland**, with a zoo and rides, and he had a chimp, **Bubbles**. He married **Lisa Marie Presley** in 1994, and then **Debbie Rowe**. His children are **Prince**, **Paris** and "**Blanket**". He was cleared of child molesting in **2005**, and accused again in ***Leaving Neverland***. He died on **June 25, 2009**, of **propofol**, and Dr. **Conrad Murray** went to jail. He was rehearsing ***This Is It***, 50 London shows.
+This **singer** and **superstar**, the King of Pop, was born on **August 29, 1958**, in **Gary**, **Indiana**, one of nine living children. He was five when he joined his brothers in the **Jackson 5**. "**I Want You Back**", "**ABC**", "**The Love You Save**" and "**I'll Be There**" were four No. 1 hits in a row for **Motown**. His own "**Ben**" is about a **rat**.
+In **1984** his **hair** caught fire while he was making a **Pepsi** ad. In **1985** he bought the rights to the **Beatles'** songs. His ranch, **Neverland**, had a zoo and rides, and he kept a chimp, **Bubbles**. He was married to **Lisa Marie Presley** and then to **Debbie Rowe**. His children are **Prince**, **Paris** and one nicknamed "**Blanket**". He was cleared of child molesting in **2005**, and was accused again in the film ***Leaving Neverland***. He died on **June 25, 2009**, of a drug, **propofol**, while he was rehearsing for ***This Is It***, 50 shows in London. His doctor, **Conrad Murray**, went to jail.
 ## Music
-***Off the Wall*** (1979), ***Thriller*** (1982), ***Bad*** (1987), with five No. 1s, ***Dangerous*** (1991) and ***HIStory***. **Quincy Jones** produced the first three. "**Billie Jean**", "**Beat It**", with **Eddie Van Halen's** guitar solo, "**Smooth Criminal**", "**Man in the Mirror**" and "**Black or White**", whose video morphed faces and had **Macaulay Culkin**. He wrote "**We Are the World**" with **Lionel Richie**.
-He did the **moonwalk** first on ***Motown 25***, in **1983**. One white sequined **glove**. He was the **Scarecrow** in ***The Wiz***. The musical ***MJ*** opened in 2022.
+**Quincy Jones** produced ***Off the Wall***, ***Thriller***, his biggest album, and ***Bad***, which had five No. 1s. ***Dangerous*** and ***HIStory*** came later. "**Beat It**" has a **rock** guitar solo by **Eddie Van Halen**. "**Billie Jean**", "**Smooth Criminal**" and "**Man in the Mirror**" are others. The video for "**Black or White**" turns one face into the next, and has **Macaulay Culkin**. He wrote "**We Are the World**" with **Lionel Richie**.
+He first did the **moonwalk** on TV on ***Motown 25***, in **1983**, and wore one white sequined **glove**. He was the **Scarecrow** in ***The Wiz***. The Broadway musical about him is ***MJ***.
 ## Clues to expect
 - He sang "Say Say Say" and "The Girl Is Mine" with this man | Paul McCartney
 - He wrote and sang "Scream" with her | Janet
@@ -58,22 +59,22 @@ He did the **moonwalk** first on ***Motown 25***, in **1983**. One white sequine
 about: Michael Jackson's record-selling album
 related: Michael Jackson
 
-Out **November 30, 1982**: the best-selling album in the world, some **70 million**. **Seven** of its nine songs were top-10 hits: "**Billie Jean**", "**Beat It**", "**Wanna Be Startin' Somethin'**", "**Human Nature**" and "**P.Y.T.**" among them. It won **eight Grammys** in 1984. **Quincy Jones** produced it. On the cover he's in a **white suit**, with a **tiger** cub inside.
-The title song's 14-minute **video** (**1983**), by **John Landis**, has him turn into a **werecat** and a **zombie** in a red leather jacket, with his date, **Ola Ray**. **Vincent Price** speaks: "For no mere mortal can resist / the evil of the..." A movie or book full of suspense is one too.
+**Michael Jackson's** album came out on **November 30, 1982**, and is the **bestselling** one of all time, with some **70 million** **sold**. **Quincy Jones** produced it. **Seven** of its nine songs were top-10 hits, among them "**Billie Jean**", "**Beat It**", "**Wanna Be Startin' Somethin'**", "**Human Nature**" and "The Girl Is **Mine**", with Paul McCartney. It won **eight Grammys** in 1984. On the cover he wears a **white suit**.
+**Vincent Price** speaks on the title **track**. **John Landis** directed its 14-minute **video**, in which Jackson, in a red leather jacket, turns into a **werecat** and then a **zombie** while he's out with his date, **Ola Ray**. The word is also used for any film or book full of suspense.
 
 # Janet Jackson
 about: Singer of Rhythm Nation and Control
 related: Rhythm Nation; Michael Jackson
 
-Born in **1966** in **Gary**, the **youngest** of the family. As a child she was **Penny** on ***Good Times***, then on ***Diff'rent Strokes*** and ***Fame***.
-***Control*** (**1986**), with producers **Jimmy Jam and Terry Lewis**, had "**What Have You Done for Me Lately**" and "**Nasty**": "Miss Jackson if you're nasty." Then ***Rhythm Nation 1814***, ***janet.***, with "**That's the Way Love Goes**", ***The Velvet Rope***, and ***All for You***. The ***Rolling Stone*** cover of 1993 has a man's **hands** over her breasts.
-She was in ***Poetic Justice***, with **Tupac Shakur**, and ***Nutty Professor II***. At the **Super Bowl** in **Houston** on **February 1, 2004**, **Justin Timberlake** bared her breast: the "**wardrobe malfunction**", and the reason, in part, for **YouTube**. She had a son at 50. **Paula Abdul** taught her steps.
+This singer was born in **1966** in **Gary**, the **youngest** **member** of the Jackson family. The kid **sister** was an actress first, as **Penny** on ***Good Times***, and then on ***Diff'rent Strokes*** and ***Fame***.
+***Control***, **1986**, was the **album** that made her. **Jimmy Jam and Terry Lewis** produced it, and its **hits** **including** "**Nasty**" and "**What Have You Done for Me Lately**". ***Rhythm Nation 1814*** followed, with "Miss You **Much**", which took over No. 1 from Milli Vanilli's "**Girl** I'm Gonna Miss You". Later albums were ***janet.***, with "**That's the Way Love Goes**", ***The Velvet Rope*** and ***All for You***. **Paula Abdul** taught her dance steps.
+She was in ***Poetic Justice*** with **Tupac Shakur**. At the **Super Bowl** in **Houston** in **2004** **Justin Timberlake** pulled off part of her costume and bared her breast. It was called a "**wardrobe malfunction**", and the wish to find the clip was one of the things that led to **YouTube**. She had a son when she was 50.
 
 # Rhythm Nation
 about: Janet Jackson's 1989 album
 related: Janet Jackson
 
-***Rhythm Nation 1814***, for the year that "**The Star-Spangled Banner**" was written, and because R and N are the **18th** and **14th** letters. It's the only album with **seven** top-five hits, among them "**Miss You Much**", "**Escapade**", "**Black Cat**" and "**Love Will Never Do**". The video, in black and white, has dancers in military **uniform** in a factory. It could crash some old **laptops**, whose disks shook at the same pitch.
+This is **Janet Jackson's** album of **1989**, in full ***Rhythm Nation 1814***. "**The Star-Spangled Banner**" was written in 1814, and R and N are the **18th** and **14th** letters. It's the only album with **seven** top-five hits, among them "**Miss You Much**", "**Escapade**", "**Black Cat**" and "**Love Will Never Do**". In the black-and-white video dancers in military **uniform** move through a factory. The song could crash some old **laptops**, because their disks shook at the same pitch.
 
 # Prince
 id: prince-singer
@@ -81,22 +82,25 @@ about: Purple Rain star who became a symbol
 related: Purple Rain; Minneapolis
 not: Bel-Air|Diana
 
-**Prince Rogers Nelson**, **1958–2016**, of **Minneapolis**. He was 5'2", and named for his father's jazz trio. He played 27 instruments on his first album.
-"**1999**", "**Little Red Corvette**", "**When Doves Cry**", which has no **bass**, "**Kiss**", "**Raspberry Beret**", "**Sign o' the Times**" and "**Cream**". He wrote "**Nothing Compares 2 U**", for **Sinéad O'Connor**, "**Manic Monday**", for the **Bangles**, "**I Feel for You**", for **Chaka Khan**, and "**Sugar Walls**" for Sheena Easton. His "**Darling Nikki**" shocked **Tipper Gore**, and brought warning labels on albums.
-In **1993**, fighting with **Warner Bros.**, he changed his name to a **symbol**, mixing male and female, and wrote "**slave**" on his cheek. He was "**The Artist Formerly Known as**". He took the name back in 2000. His bands were the **Revolution** and the **New Power Generation**. At the **Super Bowl** in **2007** he played "Purple Rain" in the **rain**. He was a **Jehovah's Witness**. He died of **fentanyl** in an elevator at **Paisley Park**, his studio in **Chanhassen**, and left no **will**.
+**Prince Rogers Nelson**, **1958–2016**, was from **Minneapolis**, and was named for his father's jazz trio. He was 5'2", and played nearly every instrument on his first album.
+## Music
+"**1999**" and "**Little Red Corvette**" were his first big hits. "**When Doves Cry**", which has no **bass**, and "**Let's** Go **Crazy**" came from ***Purple Rain***. "**Kiss**", "**Raspberry Beret**", "**Sign o' the Times**" and "**Cream**" followed. He wrote "**Nothing Compares 2 U**", which **Sinéad O'Connor** sang, "**Manic Monday**", for the **Bangles**, and "**I Feel for You**", for **Chaka Khan**. His "**Darling Nikki**" shocked **Tipper Gore**, and that led to warning labels on albums. His bands were the **Revolution** and the **New Power Generation**. The **rock** star played "Purple Rain" in the **rain** at the **Super Bowl** in **2007**.
+## Life
+In **1993** he was fighting with his label, **Warner Bros.** He changed his name to a **symbol** that mixed the signs for male and female, and wrote "**slave**" on his cheek. Since you **don't** say a symbol, people called him "**The Artist Formerly Known as**" Prince. He took the name back in 2000. He was a **Jehovah's Witness**. He died of **fentanyl** in an elevator at his studio, **Paisley Park**, in **Chanhassen**, and left no **will**.
 
 # Purple Rain
 about: Prince's 1984 film and album
 related: Prince; Minneapolis
 
-He's **the Kid**, playing at **First Avenue**, in Minneapolis, with a violent father, a rival, **Morris Day** of **the Time**, and a love, **Apollonia**. It won the **Oscar** for song score. The album was No. 1 for **24 weeks**: "**Let's Go Crazy**" ("**Dearly beloved**..."), "**When Doves Cry**", "**I Would Die 4 U**", and the title song, about nine minutes long. He rides a purple **motorcycle**. A stage musical opened in Minneapolis in 2025.
+This **colorful** title is on both a **movie** and an album of **1984**. It was **Prince's** first film. He's **the Kid**, who plays at **First Avenue**, a club in Minneapolis. He has a violent father, a rival, **Morris Day** of **the Time**, and a love, **Apollonia**, and rides a purple **motorcycle**. It won the **Oscar** for song score.
+The **soundtrack** was No. 1 for **24 weeks**. It has "**Let's Go Crazy**", "**When Doves Cry**" and "**I Would Die 4 U**". The title **tune** lasts nearly nine minutes, and in it he says that he never **meant** to **cause** the other person any **sorrow**. A stage musical opened in Minneapolis in 2025.
 
 # Minneapolis
 id: minneapolis-music
 about: Prince's home city
 related: Prince; Purple Rain
 
-The larger of Minnesota's **Twin Cities**. **Prince**, **the Time**, **Jimmy Jam and Terry Lewis**, **the Replacements** and **Hüsker Dü** came from there. ***The Mary Tyler Moore Show*** was set there. Its name joins the **Sioux** for "**water**" and the Greek for "**city**".
+This is the larger of Minnesota's **Twin Cities**. **Prince** came from there, and so did **the Time**, **Jimmy Jam and Terry Lewis**, **the Replacements** and **Hüsker Dü**. ***The Mary Tyler Moore Show*** was set there. The name joins the **Sioux** word for "**water**" and the Greek one for "**city**".
 
 # Madonna
 id: madonna-singer
@@ -105,11 +109,11 @@ related: Lady Gaga; Michael Jackson
 not: Raphael|Virgin Mary|and Child|Munch|painting|Sistine|Michelangelo|lily
 
 ## Life
-**Madonna Louise Ciccone**, born in **1958** in **Bay City**, **Michigan**. Her mother, of the same name, died of breast cancer when she was five. She left the University of Michigan for New York with **$35**. She worked at a **Dunkin' Donuts**. She married **Sean Penn** (1985–89) and the director **Guy Ritchie** (2000–08). **Lourdes** is her daughter, and she adopted children from **Malawi**. She studies **Kabbalah**, and took the name **Esther**.
+**Madonna Louise Ciccone** was born in **1958** in **Bay City**, **Michigan**. Her mother, who had the same name, died of breast cancer when she was five. She left the University of Michigan for New York with **$35**, and worked for a while at a **Dunkin' Donuts**. She was married to **Sean Penn** and then to the director **Guy Ritchie**. **Lourdes** is her daughter, and she adopted four children from **Malawi**. She studies **Kabbalah**, a kind of Jewish mysticism.
 ## Music
-"**Holiday**", "**Borderline**", "**Like a Virgin**", sung in a wedding dress on the first **MTV** awards, in **1984**, "**Material Girl**", a take on **Marilyn Monroe**, "**Papa Don't Preach**", "**La Isla Bonita**", "**Like a Prayer**", with burning crosses, which cost her a **Pepsi** ad, "**Vogue**", "**Justify My Love**", banned by MTV, "**Ray of Light**", "**Music**" and "**Hung Up**", which uses **ABBA**. She sold more records than any other woman. The **Blond Ambition** tour (1990) had **Jean Paul Gaultier's** **cone** bra. ***The Immaculate Collection*** is the hits.
+She's sold more records than any other woman. "**Holiday**" and "**Borderline**" were early hits. She sang "**Like a Virgin**" in a wedding dress at the first **MTV** awards, in **1984**. The **video** for "**Material Girl**" copies **Marilyn Monroe**. "**Papa Don't Preach**" and "**La Isla Bonita**" followed. "**Like a Prayer**", with burning crosses, cost her a **Pepsi** ad, and MTV wouldn't show "**Justify My Love**". "**Vogue**", "**Ray of Light**", "**Music**" and "**Hung Up**", which uses a bit of **ABBA**, are others. Her greatest-hits **album** is ***The Immaculate Collection***. On the **Blond Ambition** tour, 1990, she wore a bra with **cones** by **Jean Paul Gaultier**.
 ## Films and books
-***Desperately Seeking Susan***, ***Dick Tracy***, as **Breathless Mahoney**, ***A League of Their Own***, as **"All the Way" Mae**, ***Evita***, with a **Golden Globe**, and ***Truth or Dare***, a documentary. Her book ***Sex*** (**1992**) came in a metal cover. ***The English Roses*** is for children.
+She was in ***Desperately Seeking Susan***, ***Dick Tracy***, as Breathless Mahoney, ***A League of Their Own***, and ***Evita***, which won her a Golden Globe. ***Truth or Dare*** is a documentary about her. Her book ***Sex***, 1992, had a metal cover. ***The English Roses*** is for children.
 ## Clues to expect
 - She kissed this singer at the MTV awards in 2003 | Britney Spears
 - Her first ex-boyfriend producer, "Jellybean" | Benitez
@@ -119,100 +123,113 @@ not: Raphael|Virgin Mary|and Child|Munch|painting|Sistine|Michelangelo|lily
 about: "Poker Face" singer in a meat dress
 related: Madonna; Queen; Elton John
 
-**Stefani Germanotta**, born in **1986** in New York. The name's from **Queen's** "**Radio Ga Ga**".
-***The Fame*** (**2008**) had "**Just Dance**" and "**Poker Face**". Then "**Bad Romance**", "**Telephone**", with **Beyoncé**, "**Born This Way**" and "**Applause**". Her fans are **Little Monsters**. She wore raw **beef** to the MTV awards in **2010**, and came to the Grammys in an **egg**. She sang standards with **Tony Bennett**, ***Cheek to Cheek***.
-In ***A Star Is Born*** (**2018**) she was **Ally**, with **Bradley Cooper**, and won an Oscar for "**Shallow**". ***House of Gucci***, ***American Horror Story***, for a Golden Globe, and ***Joker: Folie à Deux***, as **Harley Quinn**. She jumped into the **Super Bowl** stadium from the roof in 2017, and sang the anthem for **Biden's** inauguration. Her French **bulldogs** were stolen, and the man walking them shot, in 2021. ***Mayhem***, with "**Abracadabra**", was in 2025.
+**Stefani Germanotta** was born in **1986** in New York. She took her name from **Queen's** "**Radio Ga Ga**".
+Her first **album**, ***The Fame***, **2008**, had "**Just Dance**" and "**Poker Face**". "**Bad Romance**", "**Telephone**", with **Beyoncé**, "**Born This Way**" and "**Applause**" followed. Her fans are her **Little Monsters**. She wore a dress of raw **beef** to the MTV awards in **2010**, and came to the Grammys in an **egg**. She sang old standards with **Tony Bennett**. ***Mayhem***, with "**Abracadabra**", came out in 2025.
+In ***A Star Is Born***, **2018**, she was **Ally**, with **Bradley Cooper**, and won an Oscar for the song "**Shallow**". She was also in ***American Horror Story***, ***House of Gucci***, and ***Joker: Folie à Deux***, as **Harley Quinn**. In 2017 she jumped into the **Super Bowl** stadium from the roof. She sang the anthem when **Biden** was sworn in. In 2021 two of her French **bulldogs** were stolen, and the man who was walking them was shot, but lived.
 
 # Cher
 about: Singer of "Believe", once half of a duo with Sonny
 related: Madonna; Tina Turner
 
-**Cherilyn Sarkisian**, born in **1946** in **El Centro**, California. Her father was **Armenian**. She was 16 when she met **Sonny Bono**. "**I Got You Babe**" (**1965**). Their TV hour was on from 1971. "**Gypsys, Tramps & Thieves**", "**Half-Breed**" and "**Dark Lady**" were hers alone.
-**Bob Mackie** made her gowns. She married **Gregg Allman**, and filed for divorce nine days later. She won an **Oscar** as a **Brooklyn** widow in ***Moonstruck*** (**1987**): "**Snap out of it!**" Other films: ***Silkwood***, ***Mask***, ***The Witches of Eastwick*** and ***Mermaids***. "**If I Could Turn Back Time**" was filmed on the battleship ***Missouri***. "**Believe**" (**1998**), the first big hit with **Auto-Tune**, made her No. 1 at **52**. She's had No. 1s on some Billboard chart in seven decades. Her son **Chaz** is transgender. ***The Cher Show*** was on Broadway. She got into the **Rock Hall** in 2024.
+**Cherilyn Sarkisian** was born in **1946** in **El Centro**, California. Her father was of **Armenian** **birth**.
+## Music
+She was 16 when she met **Sonny Bono**. They **sang** "**I Got You Babe**" in **1965**, and had a TV hour from 1971. Her **solo** No. 1s were "**Gypsys, Tramps & Thieves**", "**Half-Breed**" and "**Dark Lady**", and "**Bang** Bang (My **Baby** Shot Me Down)" came earlier. "**If I Could Turn Back Time**" was filmed on the battleship ***Missouri***. "**Believe**", **1998**, the first big hit to use **Auto-Tune**, made her No. 1 at **52**. She got into the **Rock Hall** in 2024.
+## Films and life
+The **actress** won an **Oscar** as a **Brooklyn** widow in ***Moonstruck***, 1987, who slaps a man and tells him to snap out of it. ***Silkwood***, ***Mask***, ***The Witches of Eastwick*** and ***Mermaids*** are others. **Bob Mackie** makes her gowns. She was married to **Gregg Allman**, and it was so **hard** that she filed for divorce after nine days. Her son **Chaz** is transgender. ***The Cher Show*** was on Broadway.
 
 # David Bowie
 about: Ziggy Stardust, the Thin White Duke
 related: Ziggy Stardust; Queen; Mick Jagger
 not: Jim|knife
 
-**David Jones**, **1947–2016**, of **Brixton**, London. He changed the name because of **Davy Jones** of the Monkees, and took the **Alamo** hero's knife. A school fight left one **pupil** wide open.
-"**Space Oddity**" (**1969**), on **Major Tom**, came out days before the Moon landing. ***Ziggy Stardust*** (1972), ***Aladdin Sane***, with the **lightning bolt**, "**Changes**", "**Rebel Rebel**", "**Fame**" (1975), written with **John Lennon**, his first US No. 1, "**Golden Years**", "**Heroes**", from his years in **Berlin** with **Brian Eno**, "**Ashes to Ashes**", "**Under Pressure**", with **Queen**, "**Let's Dance**" (1983), and "**Dancing in the Street**", with **Mick Jagger**. He sang "**The Little Drummer Boy**" with **Bing Crosby**.
-He played ***The Man Who Fell to Earth***, **Jareth** the goblin king in ***Labyrinth***, **Pontius Pilate**, **Andy Warhol**, **Nikola Tesla** in ***The Prestige***, and ***The Elephant Man*** on stage. He married the model **Iman**. His son **Duncan Jones** directed ***Moon***. He sold "**Bowie bonds**". ***Blackstar*** came out on his 69th birthday, two days before he died of cancer. **Chris Hadfield** sang "Space Oddity" in **space**.
+This British **rocker** and **singer**, **1947–2016**, was born **David Jones** in **Brixton**, London. He changed his name so that he wouldn't be taken for **Davy Jones** of the Monkees, and took the one of the knife that's named for the **Alamo** hero. A school fight over a **girl** left one **pupil** wide open, so that his eyes, both **blue**, looked different.
+## Music
+"**Space Oddity**", **1969**, about **Major Tom**, came out days before the Moon landing. ***Ziggy Stardust*** was the **rock** star he pretended to be, and on the cover of the **album** ***Aladdin Sane*** he has a **lightning bolt** on his face. "**Changes**" and "**Rebel Rebel**" are of the same years. He wrote "**Fame**", his first US No. 1, with **John Lennon**. "**Heroes**" comes from his years in **Berlin** with **Brian Eno**. "**Under Pressure**" was with **Queen**, and "**Dancing in the Street**" with **Mick Jagger**. "**Golden Years**", "**Ashes to Ashes**" and "**Let's Dance**" are others. He sang a Christmas duet with **Bing Crosby**. ***Blackstar*** came out on his 69th birthday, two days before the **legend** died of cancer.
+## Acting and life
+He was ***The Man Who Fell to Earth***, Jareth the goblin king in ***Labyrinth***, **Pontius Pilate**, **Andy Warhol**, and **Nikola Tesla** in ***The Prestige***, and ***The Elephant Man*** on the stage. He was married to the model **Iman**. His son, **Duncan Jones**, directed ***Moon***. He sold "**Bowie bonds**", which paid people from his record sales. The astronaut **Chris Hadfield** sang "Space Oddity" in **space**.
 
 # Ziggy Stardust
 about: Bowie's Martian rock star
 related: David Bowie
 not: Hoagy
 
-***The Rise and Fall of Ziggy Stardust and the Spiders from Mars***, **1972**. He's a red-haired rock star who brings a message from the stars, with five years left for Earth, and is destroyed by fans. **Iggy** Pop, a tailor's shop called Ziggy's, and the **Legendary Stardust Cowboy** went into the name. "**Starman**" and "**Suffragette City**". **Mick Ronson** played guitar. **Bowie** killed him off at the **Hammersmith** Odeon in 1973.
+This is the **persona** that **David Bowie** took on for his **album** of **1972**, whose title tells of his **rise and fall** with the **Spiders from Mars**. He's a red-haired rock star who brings a message from space when the Earth has five years left, and his fans destroy him. The name came partly from **Iggy** Pop and partly from the **Legendary Stardust Cowboy**, a real singer. "**Starman**" and "**Suffragette City**" are on the album, and **Mick Ronson** played guitar. **Bowie** retired him on stage in **London** in 1973.
+Clues with the answer "Stardust" mean Hoagy **Carmichael's** song, whose **melody** he wrote in 1927.
 
 # Whitney Houston
 about: Singer of "I Will Always Love You"
 related: The Bodyguard; Mariah Carey
 
-**1963–2012**, born in **Newark**, **New Jersey**. Her mother is **Cissy**, a gospel singer, her cousin **Dionne Warwick**, and **Aretha Franklin** an honorary aunt. She modeled for ***Seventeen***. **Clive Davis** signed her.
-She had **seven** No. 1 singles in a row, 1985–88: "**Saving All My Love for You**", "**How Will I Know**", "**Greatest Love of All**", "**I Wanna Dance with Somebody**", "**Didn't We Almost Have It All**", "**So Emotional**" and "**Where Do Broken Hearts Go**". Her **Star-Spangled Banner** at the **Super Bowl** in **1991**, during the Gulf War, became a hit.
-***The Bodyguard*** (1992), ***Waiting to Exhale*** and ***The Preacher's Wife***. She married **Bobby Brown**. "**Crack is whack**," she told Diane Sawyer. She drowned in a **bathtub** at the **Beverly Hilton** on the eve of the Grammys. Her daughter **Bobbi Kristina** died much the same way. **Naomi Ackie** played her.
+This **female** singer, **1963–2012**, was born in **Newark**, **New Jersey**. Her mother, **Cissy**, sang gospel, **Dionne Warwick** was her cousin, and she grew up around **Aretha Franklin**. She was a model before **Clive Davis** signed her.
+Her **debut** album came out in 1985, and she had **seven** No. 1 **hits** in a row, a record. Among them were "**Saving All My Love for You**", "**How Will I Know**", "**Greatest Love of All**", "**I Wanna Dance with Somebody**" and "**So Emotional**". She **sang** "**The Star-Spangled Banner**" at the **Super Bowl** in **1991**, during the Gulf War, and that **rendition** became a hit. Her films were ***The Bodyguard***, whose soundtrack has "I Will Always Love You", ***Waiting to Exhale*** and ***The Preacher's Wife***.
+She was married to **Bobby Brown**, and fought drug addiction. The **late** star drowned in a **bathtub** at the **Beverly Hilton** on the eve of the Grammys. Her daughter, **Bobbi Kristina**, died much the same way. **Naomi Ackie** played her in a film.
 
 # The Bodyguard
 about: 1992 film with Whitney Houston and Kevin Costner
 related: Whitney Houston
 
-**Kevin Costner** is **Frank Farmer**, once of the Secret Service, who guards the singer **Rachel Marron**. **Lawrence Kasdan** wrote it in the 1970s for **Steve McQueen**. "**I Will Always Love You**", by **Dolly Parton**, was No. 1 for **14 weeks**. The soundtrack is the best-selling ever, some 45 million. "**I Have Nothing**" and "**I'm Every Woman**" are on it.
+In this film of **1992** **Kevin Costner** is **Frank Farmer**, once of the Secret Service, who's hired to guard a singer, **Rachel Marron**, played by **Whitney Houston**. **Lawrence Kasdan** had written it in the 1970s for **Steve McQueen**. The soundtrack is the best-selling one ever, at some 45 million. "**I Will Always Love You**", which **Dolly Parton** wrote, was No. 1 for **14 weeks**. Other **songs** on it are "**I Have Nothing**" and "**I'm Every Woman**". It became a stage musical in London.
 
 # Mariah Carey
 about: Five-octave singer of "Hero"
 related: Whitney Houston
 not: wind Maria
 
-Born in **1969** on **Long Island**, New York, and named for "**They Call the Wind Maria**". Her voice covers **five octaves**, up to the **whistle** notes.
-She has **19** No. 1 hits, the most of any solo artist: "**Vision of Love**" (1990) was first, then "**Emotions**", "**Hero**", "**Dreamlover**", "**Fantasy**", "**One Sweet Day**", with **Boyz II Men**, 16 weeks on top, "**Heartbreaker**" and "**We Belong Together**". "**All I Want for Christmas Is You**" (**1994**) first got to No. 1 in **2019**.
-She was married to **Tommy Mottola**, the head of **Sony** Music, and to **Nick Cannon**: their twins are **Moroccan** and **Monroe**. ***Glitter*** (**2001**) was a flop. She was good in ***Precious***. Her fans are "**Lambs**". She judged ***American Idol*** with **Nicki Minaj**. "I don't **know her**," she said of Jennifer Lopez.
+This **diva** was born in **1969** on **Long Island**, New York, and named for the song "**They Call the Wind Maria**". Her voice covers **five octaves**, up to the high "**whistle**" notes.
+She has **19** No. 1 hits on the ***Billboard*** **charts**, the most of any solo artist. "**Vision of Love**", from her **debut** in 1990, was the first. "**Emotions**", "**Dreamlover**", "**Hero**", "**Fantasy**", "**Heartbreaker**" and "**We Belong Together**" followed. She **sang** "**One Sweet Day**" with **Boyz II Men**, and it was No. 1 for 16 weeks, and "When You Believe" with Whitney Houston. "**All I Want for Christmas Is You**", **1994**, first got to No. 1 in **2019**. **Mimi** is a family nickname, and her comeback **album** of 2005 was ***The Emancipation of Mimi***.
+She was married to **Tommy Mottola**, the head of **Sony** Music, and to **Nick Cannon**, and their twins are **Moroccan** and **Monroe**. Her film ***Glitter***, 2001, was a flop, but she was good in ***Precious***. Her fans are her "**Lambs**". She was a judge on ***American Idol***. Asked about Jennifer Lopez, she said that she didn't **know her**.
 
 # Tina Turner
 about: "Private Dancer" singer from Nutbush
 related: Cher; Mick Jagger; Aretha Franklin
 
-**Anna Mae Bullock**, **1939–2023**, of **Nutbush**, **Tennessee**, as in "**Nutbush City Limits**". She sang with **Ike** and the Kings of Rhythm, in **St. Louis**. "**Proud Mary**" and "**River Deep – Mountain High**". He beat her, and she left him in **Dallas** in **1976** with **36 cents** and a Mobil card.
-***Private Dancer*** (**1984**) had "**What's Love Got to Do with It**", her only No. 1, at **44**. "**We Don't Need Another Hero**" is from ***Mad Max Beyond Thunderdome***, in which she's **Aunty Entity**. She was the **Acid Queen** in ***Tommy***, and sang "**GoldenEye**". "**The Best**" was used in ads. **Angela Bassett** played her in ***What's Love Got to Do with It*** (1993). She became **Swiss**, and a **Buddhist**. Her legs were famous. ***Tina*** was on Broadway.
+**Anna Mae Bullock**, **1939–2023**, came from **Nutbush**, **Tennessee**, which she sang about in "**Nutbush City Limits**". She sang with **Ike** Turner's band in **St. Louis**, and married him. "**River Deep – Mountain High**" and "**Proud Mary**" were theirs. He beat her, and in **1976** she left him in **Dallas** with **36 cents** in her pocket.
+Her solo comeback was ***Private Dancer***, **1984**, with "**What's Love Got to Do with It**", her only No. 1, at **44**. "**We Don't Need Another Hero**" is from ***Mad Max Beyond Thunderdome***, in which she's **Aunty Entity**. She was the **Acid Queen** in ***Tommy***, and her costume is in the **Rock** and **Roll** Hall of **Fame**. "**The Best**" and the James Bond song "**GoldenEye**" were later hits. She was known as a **sexy** performer with famous legs, "the **Hardest** **Working** Legs in Show **Business**".
+**Angela Bassett** played her in the film ***What's Love Got to Do with It***. She was a **Buddhist**, and became a citizen of **Switzerland**. The Broadway show is ***Tina***.
 
 # Aretha Franklin
 about: The Queen of Soul
 related: Whitney Houston; Motown
 
-**1942–2018**, born in **Memphis** and raised in **Detroit**, where her father, **C.L. Franklin**, was a well-known preacher. "**Respect**" (**1967**) was **Otis Redding's**; she added "**R-E-S-P-E-C-T**" and "sock it to me". "**Chain of Fools**", "**Think**", "**(You Make Me Feel Like) A Natural Woman**", by **Carole King**, "**I Say a Little Prayer**" and "**Freeway of Love**".
-In **1987** she was the **first woman** in the **Rock & Roll Hall of Fame**. She sang for **Obama** in **2009** in a big gray **hat** with a bow. She sang "**Nessun dorma**" at the Grammys for a sick **Pavarotti**. She's a waitress in ***The Blues Brothers***. She wouldn't **fly**. ***Amazing Grace*** is a gospel album and film. She got **18** Grammys. **Jennifer Hudson** played her. Two handwritten **wills** turned up, one under a couch cushion.
+This **singer**, **1942–2018**, was the Queen of Soul. She was born in **Memphis** and grew up in **Detroit**, where she sang in the **choir** of her father, **C.L. Franklin**, a well-known preacher.
+"**Respect**", **1967**, was **Otis Redding's** song, but she added the part where it's spelled out. "**Chain of Fools**", "**Think**", "**(You Make Me Feel Like) A Natural Woman**", by **Carole King**, "**I Say a Little Prayer**" and "**Freeway of Love**" are others. In **1987** she was the **first woman** **inducted** into the **Rock & Roll Hall of Fame**, and in the magazine *Rolling Stone's* **list** of the best singers she's No. 1. She won **18** Grammys. She once sang "**Nessun dorma**" at the Grammys in place of **Pavarotti**, who was ill.
+She sang for **Obama** in **2009** in a gray **hat** with a big bow. She's a waitress in ***The Blues Brothers***. After **being** on a rough flight, the **legend** wouldn't **fly**. ***Amazing Grace*** is a gospel album and film. Jennifer Hudson played her in ***Respect***, a tribute that she **deserves**. After her death handwritten **wills** turned up, one of them under a couch cushion.
 
 # Elton John
 about: Rocket Man, born Reginald Dwight
 related: Bernie Taupin; Billy Joel
 
-**Sir Elton**, born **1947** in **Pinner**, England. He took the names from **Elton Dean** and **Long John Baldry**, of his band **Bluesology**, and his middle name is **Hercules**. In **1967** he and **Bernie Taupin** answered the same ad.
-"**Your Song**", "**Tiny Dancer**", "**Rocket Man**", "**Crocodile Rock**", "**Daniel**", "**Goodbye Yellow Brick Road**", "**Bennie and the Jets**", "**Don't Let the Sun Go Down on Me**", "**Philadelphia Freedom**", for **Billie Jean King's** team, "**Don't Go Breaking My Heart**", with **Kiki Dee**, "**I'm Still Standing**" and "**Sad Songs**".
-"**Candle in the Wind**" was about **Marilyn Monroe**, and in **1997** he rewrote it for **Princess Diana**: "Goodbye, **England's rose**". It's the best-selling single since charts began. He won **Oscars** for "**Can You Feel the Love Tonight**", from ***The Lion King***, and for ***Rocketman's*** "**(I'm Gonna) Love Me Again**". Broadway: ***Aida*** and ***Billy Elliot***. An **Emmy** in 2024 gave him an **EGOT**.
-He owned **Watford** football club. He was the **Pinball Wizard** in ***Tommy***. His **glasses** and costumes, such as **Donald Duck**, are famous. He's married to **David Furnish**. **Taron Egerton** played him. His last tour was "**Farewell Yellow Brick Road**".
+**Sir Elton** was born **Reginald Dwight** in **1947** in **Pinner**, England. He took his names from two men in his band **Bluesology**, **Elton Dean** and **Long John Baldry**, and his middle name is **Hercules**. In **1967** he and **Bernie Taupin** answered the same ad, and Taupin has written his words ever since.
+## Songs
+He **sang** "**Your Song**", "**Tiny Dancer**", "**Rocket Man**", "**Crocodile Rock**", "**Daniel**", "**Goodbye Yellow Brick Road**", "**Bennie and the Jets**" and "**Don't Let the Sun Go Down on Me**". "**Philadelphia Freedom**" was for **Billie Jean King's** team. "**Don't Go Breaking My Heart**" was with **Kiki Dee**. "**I'm Still Standing**" and "**Sad Songs**" came in the 1980s.
+"**Candle in the Wind**" was about **Marilyn Monroe**. In **1997** he rewrote it for the funeral of **Princess Diana**, as a goodbye to England's **rose**, and it's the best-selling single since charts began. He won **Oscars** for "**Can You Feel the Love Tonight**", from ***The Lion King***, and for a song from ***Rocketman***. He wrote the Broadway shows ***Aida*** and ***Billy Elliot***. An **Emmy** in 2024 gave him an **EGOT**.
+## Life
+He owned **Watford** football club. He was the **Pinball Wizard** in ***Tommy***. He's known for wild **glasses** and costumes, such as one of **Donald Duck**. He's married to **David Furnish**. **Taron Egerton** played him in ***Rocketman***. His last tour was called "**Farewell Yellow Brick Road**".
 
 # Bernie Taupin
 about: Elton John's lyricist
 related: Elton John
 
-Born in **1950** in **Lincolnshire**, England. He writes the **words** first, and **Elton** the tune, often in half an hour, in another room. "**Tiny Dancer**" was his first wife, **Maxine**, and "**Someone Saved My Life Tonight**" is about them both. ***Captain Fantastic and the Brown Dirt Cowboy***: he's the **cowboy**, and he had a ranch. He also wrote the words of **Starship's** "**We Built This City**".
+This man, born in **1950** in **Lincolnshire**, England, writes the **words** of **Elton John's** **songs**. He does the words first, and then Elton makes up the tune by himself, often in half an hour. "**Tiny Dancer**" is about Taupin's first wife, **Maxine**. In the title ***Captain Fantastic and the Brown Dirt Cowboy*** he's the **cowboy**, and he did have a ranch. He also wrote the words of "**We Built This City**", by **Starship**.
 
 # Billy Joel
 about: The Piano Man
 related: Elton John
 
-Born in **1949** in the **Bronx**, and raised in **Hicksville**, **Long Island**. He boxed as a boy. "**Piano Man**" (1973) comes from a bar in **Los Angeles**, where he played as **Bill Martin**: "It's **nine o'clock** on a Saturday."
-"**Just the Way You Are**", for his first wife, "**Movin' Out**", "**Only the Good Die Young**", "**She's Always a Woman**", "**My Life**", "**It's Still Rock and Roll to Me**" (1980), his first No. 1, "**Allentown**", "**Uptown Girl**", for **Christie Brinkley**, his second wife, "**We Didn't Start the Fire**" (1989), a list of headlines from **Harry Truman** on, "**The Downeaster 'Alexa'**", "**New York State of Mind**" and "**Scenes from an Italian Restaurant**". ***River of Dreams*** (1993) was his last pop album, and he then wrote classical pieces.
-He played **Madison Square Garden** once a month for ten years. ***Movin' Out*** was **Twyla Tharp's** show of his songs. He played in **Leningrad** in 1987.
+This **singer** was born in **1949** in the **Bronx**, and grew up in **Hicksville**, on **Long Island**. He boxed as a boy. "**Piano Man**", 1973, comes from his time playing in a bar in **Los Angeles** under the name **Bill Martin**, and it's set at **nine o'clock** on a Saturday.
+His **hits** include "**Just the Way You Are**", for his first wife, "**Movin' Out**", "**Only the Good Die Young**", "**She's Always a Woman**", "**My Life**", "Big **Shot**", "**It's Still Rock and Roll to Me**", his first No. 1, and "**Allentown**". "**Uptown Girl**" was for **Christie Brinkley**, his second wife. "**We Didn't Start the Fire**", 1989, is a list of headlines from **Harry Truman** on. "**New York State of Mind**" and "**Scenes from an Italian Restaurant**" are favorites, too. ***52nd Street*** was one of the first albums on CD. ***River of Dreams***, 1993, was his last album of new pop songs, and he turned to writing piano pieces.
+He played **Madison Square Garden** once a month for ten years. **Twyla Tharp** made a Broadway dance show, ***Movin' Out***, from his songs. He played in **Leningrad** in 1987.
 
 # Bruce Springsteen
 about: The Boss, from New Jersey
 related: New Jersey; E Street; Bob Dylan
 
-Born in **1949** in **Long Branch**, and raised in **Freehold**, **New Jersey**. ***Greetings from Asbury Park, N.J.*** (**1973**) was his first.
-***Born to Run*** (**1975**) put him on the covers of ***Time*** and ***Newsweek*** the same week. ***Darkness on the Edge of Town***, ***The River***, with "**Hungry Heart**", ***Nebraska***, made alone on a four-track tape, ***Born in the U.S.A.*** (**1984**), with seven top-10 hits and his **jeans** on the cover, ***Tunnel of Love***, ***The Rising***, on **9/11**, and ***Letter to You***. The title song of 1984 is about a bitter **Vietnam** vet, though **Reagan** praised its hope. In the "**Dancing in the Dark**" video he pulls **Courteney Cox** on stage.
-"**Streets of Philadelphia**" (1993) won an **Oscar**. He wrote "**Because the Night**" with **Patti Smith**, and "**Blinded by the Light**", a No. 1 for **Manfred Mann**. ***Springsteen on Broadway*** got a special **Tony**. His wife is **Patti Scialfa**, of the band. **Clarence Clemons**, the "**Big Man**", played sax. He did podcasts with **Obama**. **Jeremy Allen White** played him in ***Deliver Me from Nowhere***.
+This **singer** and **rocker**, "the Boss", was born in **1949** in **Long Branch**, and grew up in **Freehold**, **New Jersey**.
+## Music
+***Greetings from Asbury Park, N.J.***, **1973**, was his first **album**. ***Born to Run***, 1975, put him on the covers of ***Time*** and ***Newsweek*** in the same week. ***Darkness on the Edge of Town***, ***The River***, with "**Hungry Heart**", and ***Nebraska***, which he recorded alone at home, followed. ***Born in the U.S.A.***, **1984**, has his **jeans** on the cover and had seven top-10 hits, among them "**Glory** **Days**". Its title song is about a bitter **Vietnam** veteran, though **Reagan** praised its hope. In the video of "**Dancing in the Dark**" he pulls **Courteney Cox** up on stage. ***The Rising*** is about **9/11**.
+"**Streets of Philadelphia**" won an **Oscar**. He wrote "**Because the Night**" with **Patti Smith**. "**Blinded by the Light**" was a No. 1 for **Manfred Mann**, though never for the **rock** star who wrote it.
+## Other facts
+His wife is **Patti Scialfa**, who sings in his band. **Clarence Clemons**, the "**Big Man**", played sax. ***Springsteen on Broadway*** won him a special **Tony**. He made podcasts with **Obama**. **Jeremy Allen White** played him in ***Deliver Me from Nowhere***, about *Nebraska*.
 
 # New Jersey
 id: new-jersey-music
@@ -220,13 +237,14 @@ about: The Garden State, home of the Boss
 related: Bruce Springsteen; E Street
 only: Springsteen|rock|band|singer|music|song|album|Bon Jovi|Sinatra|Boss|Jovi|Parkway|Asbury
 
-**Springsteen**, **Jon Bon Jovi**, whose album has the state's name, **Frank Sinatra**, of **Hoboken**, **Frankie Valli**, **Whitney Houston**, **Queen Latifah**, and **Debbie Harry**, raised in Hawthorne. The **Stone Pony** is in **Asbury Park**. **Simon and Garfunkel** counted the cars on its **Turnpike**. It has no state **song**, the only one without: "Born to Run" was put forward in 1980.
+This state is the home of many singers. **Springsteen** and **Jon Bon Jovi** come from there, and **Bon Jovi's** album of 1988 has the state's name. So do **Frank Sinatra**, of **Hoboken**, **Frankie Valli**, **Whitney Houston**, **Queen Latifah** and **Debbie Harry**. The **Stone Pony**, in **Asbury Park**, is the club where Springsteen played. **Simon and Garfunkel** sing of counting the cars on its **Turnpike**. It has no official state **song**; in 1980 "Born to Run" was put forward.
+In history clues it's the **colony** whose last royal **governor** was **Franklin's** son **William**, a Tory. **Cape** May is at its southern tip.
 
 # E Street
 about: Springsteen's band
 related: Bruce Springsteen; New Jersey
 
-It's a road in **Belmar**, **New Jersey**, where keyboardist **David Sancious's** mother let them practice. **Clarence Clemons** on sax, **Steven Van Zandt**, also **Silvio** on ***The Sopranos***, **Max Weinberg** on drums, later **Conan O'Brien's** bandleader, **Garry Tallent**, **Roy Bittan**, **Danny Federici**, **Nils Lofgren** and **Patti Scialfa**. The Rock Hall took them in 2014.
+This is the name of **Bruce Springsteen's** band. The street is in **Belmar**, **New Jersey**, where the mother of the keyboard player **David Sancious** let them practice. **Clarence Clemons** played sax. The guitarist **Steven Van Zandt** was also **Silvio** on ***The Sopranos***, and the drummer **Max Weinberg** led **Conan O'Brien's** TV band. **Garry Tallent**, **Roy Bittan**, **Danny Federici**, **Nils Lofgren** and **Patti Scialfa** are others. They got into the Rock Hall in 2014.
 
 # Bob Dylan
 about: Voice of a generation, winner of the literature Nobel
@@ -234,11 +252,11 @@ related: The Beach Boys; Jimi Hendrix
 not: Thomas
 
 ## Life
-**Robert Zimmerman**, born in **1941** in **Duluth**, and raised in **Hibbing**, **Minnesota**. He took the name, it's said, from **Dylan Thomas**. In **1961** he went to New York to see the sick **Woody Guthrie**, and played in **Greenwich Village**.
-At **Newport** in **1965** he plugged in an **electric** guitar and was booed. In Manchester a man shouted "**Judas!**" A **motorcycle** crash in **Woodstock** in 1966 took him off the road. He married **Sara Lownds**. He became a born-again **Christian** in 1979. His "**Never Ending Tour**" began in 1988. In **2016** he won the **Nobel Prize in Literature**, the first songwriter to, and didn't go: **Patti Smith** sang. **Jakob**, of the **Wallflowers**, is his son.
+This **folk** and **rock** **singer** was born **Robert Zimmerman** in **1941** in **Duluth**, and grew up in **Hibbing**, **Minnesota**. He's thought to have taken his name from **Dylan Thomas**. In **1961** he went to New York to see **Woody Guthrie**, who was ill, and played in **Greenwich Village**.
+At the **Newport** Folk Festival in **1965** he played an **electric** guitar and was booed. In England a man shouted "**Judas!**" at him. A **motorcycle** crash near **Woodstock** in 1966 kept him off the road for years. He became a born-again **Christian** in 1979. In 1988 he began what's called his "**Never Ending Tour**". In **2016** he was the first songwriter to win the **Nobel Prize in Literature**. He didn't go to get it, and **Patti Smith** sang there for him. **Jakob** Dylan, of the **Wallflowers**, is his son.
 ## Songs
-"**Blowin' in the Wind**", "**The Times They Are a-Changin'**", "**A Hard Rain's a-Gonna Fall**", "**Mr. Tambourine Man**", a No. 1 for the **Byrds**, "**Subterranean Homesick Blues**", with cue cards, "**Like a Rolling Stone**" (1965), over six minutes, "**Just Like a Woman**", "**Lay Lady Lay**", "**All Along the Watchtower**", taken over by **Hendrix**, "**Knockin' on Heaven's Door**", from ***Pat Garrett and Billy the Kid***, "**Tangled Up in Blue**", "**Hurricane**", for the boxer **Rubin Carter**, and "**Forever Young**". "**Things Have Changed**" won an **Oscar**.
-***Highway 61 Revisited***, ***Blonde on Blonde***, ***Blood on the Tracks*** and ***Time Out of Mind***.
+"**Blowin' in the Wind**", from the **album** ***The Freewheelin' Bob Dylan***, "**The Times They Are a-Changin'**" and "**A Hard Rain's a-Gonna Fall**" were songs of protest. "**Mr. Tambourine Man**" was a No. 1 for the **Byrds**. For "**Subterranean Homesick Blues**" he held up cards with the words. "**Like a Rolling Stone**", 1965, is over six minutes long, and asks how it must **feel** to have no home and no **direction**. "**Just Like a Woman**", "**Lay Lady Lay**" and "**Tangled Up in Blue**" are others. **Hendrix** made "**All Along the Watchtower**" his own. "**Knockin' on Heaven's Door**" is from a western that Dylan was in. "**Hurricane**" is about the boxer **Rubin Carter**. "**Things Have Changed**" won an **Oscar**.
+The great albums are ***Highway 61 Revisited***, ***Blonde on Blonde***, ***Blood on the Tracks*** and ***Time Out of Mind***.
 ## Clues to expect
 - He was in this supergroup with Harrison, Petty, Orbison and Lynne | the Traveling Wilburys
 - Timothée Chalamet played him in this film | *A Complete Unknown*
