@@ -2,164 +2,170 @@
 about: Ice cream in hot meringue
 related: meringue
 
-The **egg white** foam keeps out the heat. **Charles Ranhofer**, **Delmonico's**, New York, **1867**, for the purchase from **Russia**. Science by **Benjamin Thompson**, Count **Rumford**. French "omelette norvégienne". Paraded with **sparklers** on cruise ships. ***The Great British Bake Off***, "bingate", 2014.
+This **dessert** is **ice cream** on **sponge** **cake**, covered in **meringue** and quickly **browned** in a hot **oven**. The air in the meringue keeps the ice cream from melting. It's said that the **chef** **Charles Ranhofer** of **Delmonico's**, in New York, named it to mark the purchase of the territory from **Russia** in **1867**. The French call it a "**Norwegian omelet**". Cruise ships like to parade it through the dining room with sparklers.
 
 # meringue
 about: Beaten egg whites and sugar
 related: Baked Alaska; Pavlova; key lime
 
-**Lemon** pie's top. **French**, **Swiss**, **Italian**, with hot syrup. A speck of **yolk** or grease ruins it. **Copper** bowls. Cream of **tartar**. By story, **Meiringen**, Switzerland, where **Sherlock** fell. "**Weeping**". The **merengue** is Dominican, a dance. **Macarons**.
+This fluffy **mixture** is made of **stiffly** beaten **egg whites** and **sugar**. It's the **whipped** **topping** on lemon and key lime **pies**, and covers **baked Alaska**. The **French** kind is the simplest, and the **Italian** uses hot sugar syrup. If there's any **yolk** or grease in the bowl the whites won't rise. When liquid leaks out, it's said to "**weep**". The islands in the dessert **floating island** are made of it. One story says that it was invented in the Swiss town of **Meiringen**. The **merengue**, spelled a little differently, is a dance of the Dominican Republic.
 
 # Cherries Jubilee
 about: Flaming cherries for Queen Victoria
 related: Flambé; Bananas Foster
 
-**Auguste Escoffier**, **1887** or **1897**. **Kirsch**, over **vanilla** ice cream. **Bing**.
+This flaming **dessert** is made of **cherries** in their juice with **brandy** or **kirsch**, **ignited** and poured over **vanilla** ice cream. **Escoffier** created it for one of Queen **Victoria's** jubilees, in **1887** or 1897. The French call it *cerises jubilé*.
 
 # Bananas Foster
 about: Flaming New Orleans dessert
 related: Cherries Jubilee; Flambé
 
-**Brennan's**, **1951**, chef **Paul Blangé**; for **Richard**, a friend on the crime commission. Butter, **brown sugar**, cinnamon, **rum**, banana liqueur. The city was the big port for them.
+This flaming **dessert** was **created** in **1951** at **Brennan's**, a **restaurant** in **New Orleans**, and named for a **customer** and friend of the owner, **Richard Foster**. The **fruit** is cooked in butter, **brown sugar** and cinnamon, **rum** is added and **ignited**, and it's served over vanilla ice **cream**.
 
 # peach Melba
 about: Escoffier's dessert for a soprano
 related: Escoffier; peach
 
-**Nellie**, of **Melbourne**, whose name she took; **Savoy**, **London**, **1892–93**, after ***Lohengrin***, on a **swan** of ice. **Raspberry** sauce, vanilla ice cream. **Toast** too, when she dieted.
+**Escoffier** **created** this dessert in London in the **1890s** to **honor** the Australian opera **singer** **Nellie Melba**, who was starring in ***Lohengrin***. It's peaches and vanilla ice cream **topped** with **raspberry** sauce. Melba **toast**, thin and dry, was named for her, too. She took her stage name from **Melbourne**.
 
 # Pavlova
 about: Meringue named for a ballerina
 related: meringue
 
-**Anna**, "The Dying **Swan**". **Australia** and **New Zealand** both claim it, about **1926–35**. Crisp out, soft in; **kiwi**, **strawberries**, cream. At **Christmas**.
+This **dessert** is a crisp **meringue** shell with a soft center, **topped** with whipped cream and **fruit** such as **kiwi** and strawberries. It was named for the Russian ballerina **Anna** Pavlova, who toured **Australia** and **New Zealand** in the 1920s. Both countries say they invented it. She was famous for dancing "**The Dying Swan**".
 
 # Sachertorte
 about: Vienna's chocolate cake
 related: Wiener schnitzel
 
-**Franz Sacher**, 16, for **Metternich**, **1832**. **Apricot** jam. The **hotel** sued **Demel** over "the original" for years. With **Schlag**.
+This **Viennese** chocolate cake is **filled** with **apricot jam** and covered with dark chocolate icing. **Franz Sacher**, a 16-year-old apprentice, is said to have made it for Prince **Metternich** in **1832**. The Hotel Sacher and **Demel**, a pastry shop, fought in court for years over who could call theirs the original. This **dessert** is served with whipped cream.
 
 # crème brûlée
 about: Burnt cream custard
 related: Vanilla
 
-**Sugar** crust, by **blowtorch**. **Trinity** College, **Cambridge**, has its own. ***Amélie*** loves cracking it. **Flan** has syrup. **Le Cirque**.
+This custard **dessert** is **topped** with a crisp layer of **caramelized** sugar. The French name **means** "**burnt cream**". The **topping** is browned under a **broiler** or with a small **blowtorch**, and you crack it with a spoon, one of the small pleasures of **Amélie** in the film. **Flan** is similar but soft on top. **Trinity College**, **Cambridge**, has served its own version since the 1800s.
 
 # key lime
 about: Small tart lime of a Florida pie
 related: lime; meringue
 
-**Condensed** milk, since there was no fresh; **graham** crust. **Yellow**, never green. **Key West**. State pie, 2006. A 1926 **hurricane** ended the groves.
+This small, tart **citrus** **fruit** was once **grown** in the **islands** of **southern** Florida, and is the main **ingredient** in a famous **pie**. The filling is **yellow**, not green, and is made with **condensed milk**, since fresh milk was scarce there long ago. The crust is usually **graham cracker**. A hurricane in **1926** ruined the Florida groves, so most now come from **Mexico**.
 
 # Boston cream pie
 about: Really a cake
 related: Molasses
 
-**Sponge**, **custard**, **chocolate** glaze. **Parker House** Hotel, **1856**, M. **Sanzian**. State dessert of **Massachusetts**, 1996. A **doughnut**. **Ho Chi Minh** was a baker there; so the **rolls**.
+**Despite** its name, it's **actually** a **cake**: two **layers** of sponge with a **thick** custard **filling** and **chocolate** on top. It was created at Boston's **Parker House** Hotel in **1856**, which also gave us Parker House **rolls**. It's the **official** dessert of **Massachusetts**. A **doughnut** is based on it.
 
 # Gelatin
 about: Jell-O's jiggle, from bones
 related: Marzipan
 
-**Collagen** of hides and **bones**. Not **vegetarian**; **agar** is, from seaweed. **Jell-O**, **LeRoy**, **New York**, **1897**, **Pearle Wait**; **Bill Cosby**; **Utah**. **Marshmallows**, **gummy** bears. **Pineapple** stops it. **Peter Cooper**. **Capsules**, film. **Knox**.
+This **glutinous** **substance** is a protein made by boiling **animal** skin and **bones**. It's an **ingredient** in **Jell-O**, **marshmallows** and gummy candy, and is also used for pill **capsules** and photographic **film**. Vegetarians use **agar**, from seaweed, instead. Fresh **pineapple** and kiwi keep it from setting. **Jell-O** was named in **LeRoy**, New York, in **1897**, and **Knox** is a plain brand.
 
 # Halva
 about: Middle Eastern sesame sweet
 related: tahini; sesame
 
-Arabic for "**sweet**". Crumbly. In **India**, of semolina or carrot.
+This sweet of the **Middle East** is usually made of ground **sesame** seeds, or tahini, and sugar or honey. It's dense and crumbly. The name is from the Arabic for "**sweet**". In **India** a pudding by this name is made from semolina or carrots.
 
 # cannoli
 about: Sicilian cream-filled tubes
 related: ricotta; tiramisu
 
-"**Little tubes**". Sweet **ricotta**. **Palermo**, at **Carnival**. **Clemenza**: "Leave the gun. Take the" these; the line was made up by **Richard Castellano**. **Connie** poisons **Don Altobello** with them, in Part III.
+These **tubular** fried **pastries** from **Sicily** are filled with **sweetened** **ricotta**, often with chocolate chips or candied fruit. The name means "**little tubes**". They were a treat for **Carnival**. In ***The Godfather***, **Clemenza** tells his man to leave the gun and take these. They're a favorite **dessert** in Italian American bakeries, where some use **whipped** cream.
 
 # churros
 about: Fried dough sticks
 related: Cinnamon
 
-**Spain**, dipped in thick **chocolate**. **Cinnamon sugar**. **Disneyland**. Ridged, from a **star** tip. Perhaps named for a **sheep's** horns.
+These long, ridged sticks of fried dough are popular in **Spain**, where people dip them in thick hot **chocolate** for breakfast. The **Mexican** kind is rolled in **cinnamon** and sugar, and they're favorite **treats** at **Disneyland**. The name may come from a breed of **sheep** with similar horns. **Picasso** is said to have drawn one as a little boy.
 
 # Julia Child
 id: julia-child-food
 about: The French Chef
 related: Escoffier; James Beard
 
-**Pasadena**, **1912–2004**; **6'2"**. **Smith**. The **OSS**, **Ceylon** and **China**; a **shark** repellent. Husband **Paul**. First meal in France, **sole meunière**, **Rouen**, 1948. **Le Cordon Bleu**, with GIs. ***Mastering the Art of French Cooking***, **1961**, with **Simone Beck** and **Louisette Bertholle**; 524 recipes. ***The French Chef***, **WGBH**, **1963**; she dropped a **potato** pancake, not a chicken. "**Bon appétit!**" **Dan Aykroyd** bled as her, 1978. Kitchen in the **Smithsonian**. ***Julie & Julia***, **Meryl Streep**, **Julie Powell**. **Jacques Pépin**. Everything in **moderation**, including that. **Goldfish** crackers. A yellow **rose** has her name.
+She was born in **Pasadena**, **California**, in **1912** and went to **Smith** College. She was six feet two. In the Second World War she worked for the **OSS**, the spy agency, in **Ceylon** and China, and met her husband, **Paul**, a diplomat. They moved to **Paris**, where she studied at **Le Cordon Bleu**. A first meal of **sole meunière** had changed her life.
+
+With two French friends she wrote ***Mastering the Art of French Cooking***, **1961**. ***The French Chef*** began on Boston public television in **1963** and brought her **fame**. She ended each show with "**Bon appétit!**" **Dan Aykroyd** played her on *Saturday Night Live*, cutting a finger and bleeding all over. In **1993** she was the first woman in the **Culinary Institute's** Hall of Fame.
+
+Her kitchen is in the **Smithsonian**. She died in 2004. **Meryl Streep** played her in ***Julie & Julia***, about a woman who cooks all her recipes in a year.
 
 # Escoffier
 about: King of chefs
 related: peach Melba; Hollandaise
 
-**Auguste**, **1846–1935**. **Savoy** and **Ritz**, with **César Ritz**. ***Le Guide Culinaire***, 1903. The kitchen **brigade**; five **mother** sauces. **Peach Melba**. **Wilhelm II**: "I am the emperor of Germany, but you are the emperor of chefs." **Titanic** menus' style. **Ho Chi Minh** may have worked for him.
+**Auguste** Escoffier, **1846–1935**, was a **Frenchman** known as "the **king of chefs** and the chef of **kings**". With the hotel manager **César Ritz** he ran the kitchens of London's **Savoy** and the Ritz in Paris. He organized kitchens so that each cook had one job, and wrote ***Le Guide Culinaire***. He named the five **mother sauces**. He created **peach Melba** and **cherries jubilee**.
 
 # Wolfgang Puck
 about: Austrian chef of Spago
 related: Emeril Lagasse
 
-**St. Veit**, 1949. **Ma Maison**. **Spago**, **Sunset Strip**, **1982**; **smoked salmon** pizza. **Chinois on Main**. **Governors Ball**, after the **Oscars**, gold chocolate statues. **Airport** cafés.
+This **celebrity** chef was born in **Austria** in **1949**. He opened his famous **restaurant** **Spago** in **Los Angeles** in **1982**, and became known for new kinds of **pizza**, such as one with **smoked salmon** and **caviar**. **Chinois on Main**, in Santa Monica, followed in 1983. He's **catered** the **Governors Ball** after the **Oscars** for many years. This **restaurateur** also sells soups and frozen food, runs airport cafés, and has written books of **recipes**.
 
 # Emeril Lagasse
 about: Bam! chef of New Orleans
 related: Gumbo; Wolfgang Puck
 
-**Fall River**, **Massachusetts**, 1959. **Commander's Palace**, after **Paul Prudhomme**. "**Kick it up a notch**". **Essence**. **Portuguese** mother. Turned down a **music** scholarship; drums. Sitcom, 2001. In ***The Princess and the Frog***, he's an alligator.
+This TV chef is known for shouting "**Bam!**" and "**Kick it up a notch!**" He was born in **Fall River**, **Massachusetts**, in 1959, and his mother was Portuguese. He became famous in **New Orleans** at **Commander's Palace**, and then opened his own restaurants. He was one of the first stars of the **Food Network**. ***There's a Chef in My Soup!*** is his **cookbook** of **recipes** for children.
 
 # Gordon Ramsay
 about: Shouting chef of Hell's Kitchen
 related: Julia Child
 
-**Scotland**, 1966. Football, **Rangers**, a knee. **Marco Pierre White**. **Chelsea**, three **Michelin** stars. ***Kitchen Nightmares***; ***MasterChef***. "It's **raw!**" "**Idiot sandwich**". **Beef Wellington**. ***The F Word***. Daughter **Tilly**.
+This hot-tempered chef was born in **Scotland** in **1966** and hoped to be a **soccer** player until he hurt his knee. His **restaurants** include one in London with three **Michelin** stars. On TV he shouts at cooks on ***Hell's Kitchen***, saves failing restaurants on ***Kitchen Nightmares***, and judges ***MasterChef***. **Beef Wellington** is his best-known dish.
 
 # James Beard
 about: Dean of American cooking
 related: Julia Child
 
-**Portland**, **Oregon**, **1903–85**. First TV cooking show, ***I Love to Eat***, **1946**. **Greenwich Village** house. **Awards**, the food **Oscars**, since 1991. **Bread**. Thrown out of **Reed** College for being gay. Six feet three, 300 pounds.
+This **chef** and **cookbook** writer, **1903–85**, is called the **dean of American cooking**. He was born in **Portland**, **Oregon**. In **1946** he had the first cooking show on network TV, ***I Love to Eat***. The **foundation** named for him is in his house in New York's **Greenwich Village**, and gives the **awards** called the **Oscars** of the food world. He said that **onion sandwiches** were one of the greatest treats he knew.
 
 # Taco Bell
 about: Mexican fast food, Think Outside the Bun
 related: KFC; Wendy's
 
-**Glen Bell**, **Downey**, **California**, **March 1962**. **Irvine**. **Gidget**, the **Chihuahua**, 1997: "**Yo quiero**". **Doritos Locos**, 2012. "**Live Más**". Hoaxes: bought the **Liberty Bell**, **April 1, 1996**. A target in the sea for **Mir**, 2001. ***Demolition Man***: all restaurants are it. **Crunchwrap Supreme**; **Gordita**; **Chalupa**; **Baja Blast**. **PepsiCo**, then **Yum!** "Run for the **Border**". **Fourth meal**.
+This fast-food **chain** of Mexican-style food was founded by **Glen Bell** in **Downey**, **California**, in **1962**. Its **menu** has included the **Nachos** **BellGrande**, the 7-Layer **Burrito**, the Double Decker Taco, the **Chalupa** and the **Crunchwrap Supreme**. In 2012 it brought out a taco with a shell made of **Doritos**.
+
+In ads of the late 1990s a **Chihuahua** said "**Yo quiero** Taco Bell". Slogans have been "Run for the **Border**", "Think **Outside the Bun**" and "**Live Más**". On **April Fools' Day 1996** it announced that it had bought the **Liberty Bell**. In ***Demolition Man*** it's the only restaurant left in the future. It's owned by **Yum! Brands**, along with KFC and Pizza Hut.
 
 # Wendy's
 id: wendys-food
 about: Square burgers and Frostys
 related: Burger King
 
-**Dave Thomas**, **Columbus**, **Ohio**, **1969**; daughter **Melinda**. "**Where's the beef?**", **Clara Peller**. **Frosty**, chocolate and vanilla mixed, eaten with **fries**. **Baconator**. First modern **drive-through** window, 1970. **Chili**; a woman planted a **finger**, San Jose, 2005. **Biggie**. Jabs on **Twitter**. **Dublin**.
+**Dave Thomas** opened this **hamburger** **chain** in **Columbus**, **Ohio**, in **1969** and named it for his daughter. He appeared in hundreds of its ads. The burgers are **square** and "old-**fashioned**", and the Classic **Triple** has three patties. In **1984** **Clara Peller** asked "**Where's the beef?**" in an ad, and **Walter Mondale** used the line against **Gary Hart**. The **Frosty** is its thick frozen dessert, and the **Baconator** is a burger with **bacon** and no vegetables. It was early to offer a **salad** bar, a drive-through window and baked potatoes.
 
 # Burger King
 id: burger-king-food
 about: Home of the Whopper
 related: Whopper; Wendy's
 
-**Florida**, **1953–54**; **Miami**. **Flame-broiled**. "**Have it your way**". Second in burgers. **Australia**: **Hungry Jack's**. **Veggie Whopper** in India; **Impossible**. The **King's** plastic face; Xbox games. "**Whopper Virgins**". **Chicken Fries**. Paper **crowns**. **3G** Capital, **Brazil**. **Horse** meat in Britain, 2013.
+This **fast**-food **chain** started in **Florida** in the 1950s, and is the "**Home of the Whopper**". Its burgers are **flame-broiled**, and "**Have It Your Way**" is the slogan. The **Croissan'wich** is on its breakfast menu. In 1997 it brought out the Big King, with two patties, to compete with the **Big Mac**. Children get paper **crowns**, and the ads have had a **king** with a creepy plastic face. In **Australia** it's called **Hungry Jack's**. It's second to **McDonald's** among burger **restaurants** worldwide.
 
 # Whopper
 about: Burger King's big burger
 related: Burger King
 
-**James McLamore**, **1957**, 37 cents. Left-handed, rotated **180** degrees, a prank, **1998**. A big **lie**. Malted milk balls add **-s**. **Double**.
+It's the **signature** hamburger of **Burger King**, introduced in **1957**, when it cost 37 cents. On **April** Fools' Day **1998** the company announced a **left-handed** one, with the toppings turned 180 degrees, and people asked for it. The word also means a big **lie**. **Whoppers** are malted milk balls.
 
 # Subway
 about: Footlong sandwich chain
 related: Taco Bell
 
-**Fred DeLuca**, 17, **Bridgeport**, **Connecticut**, **1965**, $1,000 from **Peter Buck**, a physicist. "**Eat Fresh**". $5 **footlong**; sued for 11 inches. **Jared Fogle**, 425 to 180 pounds, then **prison**, 2015. More shops than **McDonald's**. **Sandwich artists**. The **tuna** suit. **Ireland** ruled it isn't bread. **Yoga mat** chemical.
+**Fred DeLuca**, who was 17, opened this sandwich chain in **Bridgeport**, **Connecticut**, in **1965**, with a loan of $1,000 from a family friend. Its workers are "**sandwich artists**", and the slogan is "**Eat Fresh**". The menu **offers** the **Veggie** **Delite**, the **Meatball** **Marinara** and **wraps**. The five-dollar **footlong** was a hit. **Jared Fogle**, who lost over 200 pounds eating there, was its spokesman until he went to prison in 2015. The **franchise** has more restaurants than McDonald's in the US.
 
 # Dairy Queen
 about: Soft serve and the Blizzard
 related: KFC
 
-**Joliet**, **Illinois**, **June 22, 1940**. **Blizzard**, **1985**, served upside **down**. **Curl** on top. **Dilly** Bar. **Brazier**. **Berkshire Hathaway**, 1998. **Orange Julius**. **Dennis the Menace**. **Warren Buffett** eats there. Largest in **Saudi Arabia**, once.
+This **chain** began in **Joliet**, **Illinois**, in **1940**, selling the soft-serve ice **cream** that **J.F. McCullough** had developed. Each serving has a **curl** on top. The **Blizzard**, of **1985**, is ice cream blended with candy such as **Butterfinger**, cookies or a **brownie**, and it's served **upside down** to show how thick it is. There's a special flavor each **month**. The Peanut Buster **Parfait** and the **Dilly Bar** are other treats, and its burgers were called **Brazier**. **Warren Buffett's** Berkshire Hathaway owns the **franchise** company. It's known as **DQ**.
 
 # KFC
 id: kfc-food
 about: Fried chicken of eleven herbs and spices
 related: Taco Bell
 
-**Harland Sanders**, **Corbin**, **Kentucky**. **Original** Recipe, 1940; **Extra Crispy**, 1972. **Double Down**, no bun, 2010. **Christmas** in **Japan**. **Pressure** frying. **Bowl**, **Patton Oswalt**. On Twitter it follows 11: six **Herbs** and five **Spice Girls**. **Yum!** **China**. "We do **chicken** right". **Popcorn**. Initials since **1991**.
+**Colonel** **Harland Sanders** began selling his fried chicken at a gas station in **Corbin**, **Kentucky**. The **Original Recipe** has **11** secret **herbs and spices**. The first franchise was in **Utah**, in 1952. This **fast**-food **chain** sells its chicken in a **bucket**, and shortened its name to initials in **1991**. Its old slogan was "**Finger-lickin' good**". In 2010 it sold the **Double Down**, a sandwich with chicken instead of bread. In **Japan** people line up for it at **Christmas**. It's part of **Yum! Brands**.

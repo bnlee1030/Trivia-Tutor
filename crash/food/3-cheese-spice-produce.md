@@ -2,19 +2,19 @@
 about: Soft French cheese, king of cheeses
 related: Camembert
 
-From a region east of **Paris**; **Meaux** and **Melun**. A white, edible **rind**. **Talleyrand** entered it in a contest at the **Congress of Vienna**, and it won. **Charlemagne** loved it. Baked in pastry.
+This soft, **creamy** French cheese has a white rind that you can eat. It's named for a region east of **Paris**. It's been called the "**king of cheeses**", a title it won in a contest held during the **Congress of Vienna** in **1815**. The kinds from **Meaux** and **Melun** are protected by law. It's often **baked** in pastry. It's a favorite four-**letter** cheese. **Camembert** is similar but smaller.
 
 # Camembert
 about: Soft cheese of Normandy
 related: Brie
 
-**Marie Harel**, **1791**, by a priest from Brie. Smaller than Brie, in a round **wooden** box. Rations in the **First World War**. **Dalí's** melting **watches** came from one in the sun.
+This soft **cow's**-milk cheese with a white rind is named for a **village** in **Normandy**. **Legend** says that **Marie Harel**, a farm wife, made it in **1791** with the help of a priest from **Brie**. Another story says that **Napoleon** gave it its name. It comes in a round **wooden** box. **Dalí** said that some of it melting in the sun gave him the idea for the soft watches in ***The Persistence of Memory***.
 
 # Roquefort
 about: Blue sheep's-milk cheese aged in caves
 related: sheep; Gorgonzola; Stilton
 
-**Roquefort-sur-Soulzon**, the caves of **Combalou**. Legend: a shepherd left his lunch to chase a girl. ***Penicillium roqueforti***. **Charles VI** gave it sole rights, 1411. In dressing on salad. In Disney's ***The Aristocats***, the mouse.
+This blue-**veined** French cheese is made from the milk of **ewes**. By law it has to be aged in the **caves** near the village of the same name, in the south of France. The blue is a **mold**, ***Penicillium roqueforti***. It's been called "the cheese of **kings** and **popes**", and is said to have been **Charlemagne's** **favorite**. Legend says that a shepherd left his lunch in a cave to follow a girl, and found it moldy months later. It's also in a salad **dressing**.
 
 # sheep
 id: sheep-milk
@@ -22,25 +22,25 @@ about: Source of feta's and Roquefort's milk
 related: Roquefort; feta
 namesake: yes
 
-Also **manchego**, of **La Mancha**, and **pecorino**. **Lamb** is the young, **mutton** the old.
+This **animal's** milk makes many a **cheese**: French **Roquefort**, Greek **feta**, Spanish **manchego** and Italian **pecorino**. Its meat is **lamb** when it's young and **mutton** when it's older. **Churro**, the name of a Spanish pastry, is also a breed of it.
 
 # Gorgonzola
 about: Italy's blue cheese
 related: Roquefort; Stilton
 
-A town near **Milan**. **Cow's** milk. Needles let in air for the mold. **Dolce** is mild, **piccante** sharp. **Leopold Bloom's** lunch in ***Ulysses***.
+It's the most famous of **Italy's** blue-**veined** **cheeses**. It's named for a **village** near **Milan**, now a **suburb**, and made from **cow's** milk. There's a mild kind, **dolce**, and a sharp one, **piccante**. In ***Ulysses***, **Leopold Bloom** has a sandwich of it for lunch. Clues play on its likeness to **Gorgon**, the **snake-haired** **monster** of Greek myth.
 
 # Parmesan
 about: Hard Italian grating cheese
 related: prosciutto; ricotta
 
-**Parmigiano-Reggiano**, of **Parma** and **Reggio Emilia**. Wheels of 85 pounds, aged a year or more. A bank there takes them as **loan** security. **Samuel Pepys** buried his in the **Great Fire** of London. **Grana**, "grain". The green **Kraft** can. With **chicken** or eggplant.
+This hard Italian cheese is **grated** over **pasta**, and is the **traditional** **topping** for **Caesar salad**. The **true** kind, **Parmigiano-Reggiano**, is made around **Parma** and **Reggio Emilia**, in northern **Italy**, from cow's **milk**, and aged for at least a year. The big wheels weigh about 85 pounds, and a bank there accepts them as security for loans. During the Great **Fire** of London, **Samuel Pepys** buried his to save it. **Kraft** sells it in a green can.
 
 # mozzarella
 about: Pizza cheese
 related: buffalo; basil; ricotta
 
-First from **water buffalo**, **Campania**. Italian ***mozzare***, to "**cut off**". Stretched in hot water: **pasta filata**. **Caprese**. **String** cheese. **Wisconsin** and California make most of the US's. Fried **sticks**. **Burrata** has cream inside.
+This soft, white, **popular** Italian cheese goes on **pizza** and **lasagna**. It was first made from the **milk** of **water buffalo**, near **Naples**. A **Caprese** salad has **slices** of the **fresh** kind with **tomato**, basil and **olive** oil. The name is from the Italian for "**cut off**". The curd is stretched in hot water, which makes it stringy, and **string cheese** is made from it. **Burrata** is one with cream inside.
 
 # buffalo
 id: buffalo-milk
@@ -48,293 +48,318 @@ about: Milk source of real mozzarella
 related: mozzarella
 namesake: yes
 
-The **water** kind, near **Naples**. **Wings** are named for the New York city: **Anchor Bar**, **1964**, **Teressa Bellissimo**. **Bill** hunted bison.
+The **water** buffalo of southern Italy gives the milk for real **mozzarella**, and in India **ghee** is **traditionally** made from it. The American **animal** by this name is really the **bison**, and its meat is lower in fat than beef. The chicken **wings** are named for the city in **New York**, where they were first served at the **Anchor Bar** in **1964**.
 
 # ricotta
 about: "Recooked" whey cheese
 related: cannoli; mozzarella
 
-Made from the **whey** left from other cheese. In **lasagna**, **cannoli** and Italian **cheesecake**. **Miss Muffet's** curds are like it.
+This **soft**, white Italian cheese is a **filling** for **lasagna**, **ravioli** and **cannoli**, **resembling** **cottage** cheese. It's also used in Italian cheesecake. The name **means** "**recooked**", because it's made by heating the **whey** left over from making other cheese.
 
 # Gouda
 about: Dutch cheese in yellow wax
 related: Edam
 
-Said "**HOW**-dah" there. A town near **Rotterdam**, with a market. Over half of Dutch cheese. **Smoked**. **Wallace** might fancy it.
+This is **Holland's** best-known and most exported cheese. It's named for a town in the south of the country. It's **similar** to **Edam** but **contains** more **butterfat**. It comes in large wheels with a yellow **waxed** **rind**, and there's a **smoked** kind. Most Americans say "**GOO-da**", but the Dutch say something like "HOW-da". Punning clues use it for "**good**".
 
 # Edam
 about: Dutch cheese in red wax
 related: Gouda
 
-A **ball**, "**made**" backward. Keeps well on **ships**; one tale has it fired as **cannonballs**. **Volendam** is next door.
+This mild Dutch cheese is usually shaped like a **ball** and **coated** with **red wax**. It's named for a **town** a few miles north of **Amsterdam**. With Gouda it's one of the two most **exported** cheeses of the Netherlands. It keeps well, so ships used to carry it. Spelled backward, it's "**made**".
 
 # Stilton
 about: England's blue cheese
 related: cheddar; Roquefort
 
-By law made only in **Derbyshire**, **Leicestershire** and **Nottinghamshire**, not in the village, in old **Huntingdonshire**, now Cambridgeshire, where coaches stopped. With **port** at Christmas. **Geronimo**, a mouse editor. Said to bring odd dreams.
+This **English** **blue** cheese is named for a village where it was first **sold** to coach travelers, though it was probably not made there. By law it can come only from the counties of **Derbyshire**, **Leicestershire** and **Nottinghamshire**. It's traditional with a glass of **port** at **Christmas**.
 
 # cheddar
 about: Somerset cheese, world's favorite
 related: Stilton
 
-**Gorge** and caves, **Somerset**. Orange from **annatto**. "Cheddaring" is stacking the curd. **Longhorn**, **Colby** are kin. A 1,400-pound one stood in **Jackson's** White House. **Vermont**, **Tillamook**, **Wisconsin**. On **apple pie**. **Goldfish** crackers.
+It's the world's most **popular** cheese, and is named for a **village** in **Somerset**, England, known for its gorge and caves. The color can be white, or orange if a dye called **annatto** is added. It gets stronger, or **sharper**, as it ages. **Longhorn** is one **variety**, and Colby is similar. **Wisconsin** and **Vermont** are known for it, and so is **Tillamook** **County**, Oregon. It's **often** put on burgers and **apple pie**. In 1837 **Andrew Jackson** let the public eat a 1,400-pound one at the White House.
 
 # Gruyère
 about: Swiss cheese for fondue and onion soup
 related: Fondue; quiche Lorraine
 
-Canton **Fribourg**. In **croque monsieur**. Few holes, unlike **Emmental**, whose bubbles are made by bacteria.
+This **pale** yellow cheese of **Switzerland** **dates** from the 12th century and is named for a town and **valley** in the canton of **Fribourg**. It melts well, so it's the usual cheese for **fondue**, French **onion soup** and the **croque monsieur** sandwich. It has few holes; the one with big holes is **Emmental**.
 
 # Monterey Jack
 about: California cheese
 related: cheddar
 
-**Franciscan** monks made it; **David Jacks**, a hard Scottish landowner, sold it, 1880s. **Pepper**. With Colby, **CoJack**. **Dry** kind for grating.
+This mild white cheese is named for a **town** on the **central** **coast** of **California** and for **David Jacks**, a businessman who sold it in the 1880s. Spanish friars there had made it earlier. It melts well and is common in Mexican food in the US. **Pepper** Jack has chilies in it, and with **Colby** it makes Colby-Jack.
 
 # Limburger
 about: Smelly cheese
 related: Brie
 
-A duchy now split by **Belgium**, the **Netherlands** and **Germany**. The same **bacteria** as on **feet**, so it draws **mosquitoes**. **Monroe**, **Wisconsin**, makes all the US's. On rye with **onion**. ***The Three Stooges***.
+It's the **stinkiest** of the well-known **cheeses**, with a **strong**, **smelly** rind. It's named for a **province** of **Belgium**, once part of a duchy that's now also in the **Netherlands**. The bacteria on it are related to the ones that make **feet** smell. It gets stronger as it ripens. It's eaten on **rye** bread with **onion**. All of it made in the US comes from one plant in **Monroe**, **Wisconsin**.
 
 # Cinnamon
 about: Spice from bark
 related: Nutmeg; Cloves; churros
 
-Dried inner **bark**, rolled in **quills**. **Ceylon**, **Sri Lanka**, is the true; most here is **cassia**, from China and Indonesia. In **Exodus**, in the anointing oil. **Nero** burned a year's worth at his wife **Poppaea's** funeral. **Herodotus** told of birds that build nests of it. **Dutch** and **Portuguese** fought for it. **Red Hots**; **Big Red** gum; **Cinnabon**. The dry-spoonful **challenge**. **Girl**, **Neil Young**. **Snickerdoodles**. **Toast**, a Crunch. **Fireball**. A reddish **bear**.
+This spice **comes** from the inner **bark** of a **tree** in the **laurel** family. When it's dried it curls into rolls called **quills**, and it's **sold** as sticks or as a **brown** powder. The true kind is from **Sri Lanka**, once **Ceylon**. Most of what Americans buy is a stronger relative, **cassia**.
+
+It's the **flavor** of **Big Red** gum, **Red Hots** **candies** and **Fireball** whisky, and it's in apple pie and **snickerdoodles**. A stick is good for stirring cider. **Cinnabon** sells rolls of it. It was so precious long ago that **Nero** is said to have burned a year's supply at his wife's funeral. In the **Bible** it's part of the holy oil. **Neil Young** sang of a girl by this name.
 
 # Nutmeg
 about: Eggnog's spice, seed of an evergreen
 related: mace; Cinnamon
 nolink: Manhattan
 
-**Banda** Islands, **Indonesia**; for one, **Run**, the Dutch gave up claims to **Manhattan**, **1667**. **Connecticut**, the "**Nutmeg State**", for peddlers of wooden ones. **Grenada's** flag. In large doses it brings **visions**; **Malcolm X** used it in prison. Kick a soccer ball through a man's **legs**.
+This spice is the **dried** seed of an evergreen **tree**, ***Myristica fragrans***. It's grated over **eggnog**, and is used in **pumpkin** pie with cinnamon, ginger and **cloves**. The lacy red **membrane** around it is another spice, **mace**. It came only from the **Banda** Islands, in what's now **Indonesia**. In **1667** the Dutch gave up their claim to **Manhattan**, and the English gave up one of those islands.
+
+**Connecticut** is the "Nutmeg State", because of stories that its peddlers sold wooden ones. One is on the flag of **Grenada**.
 
 # mace
 about: Spice from nutmeg's red covering
 related: Nutmeg
 
-Lacy **aril**. Also a spiked **club**, a sign of office in **Congress**, and a **spray**. **Windu**, **Samuel L. Jackson**.
+This spice is **derived** from the lacy red covering, or **aril**, around the **nutmeg** **seed**. It tastes like nutmeg, only milder, and is traditional in **pound** cake. The word is also a spiked club, a medieval **weapon**; the one in the US House of Representatives is a sign of its authority. With a capital M it's a **spray** for self-defense. **Mace Windu** is a Jedi played by **Samuel L. Jackson**.
 
 # Vanilla
 id: vanilla-food
 about: Orchid flavor, and a byword for plain
 related: Cinnamon; crème brûlée
+nolink: Bourbon
 
-**Mexico's** **Totonac**; the Aztecs' chocolate. **Tahiti** and **Madagascar**, **Bourbon** kind. An **orchid**, pollinated by **hand**. Pods, Spanish "**little sheath**". America's favorite **ice cream**; **Jefferson** wrote out a recipe. **Extract** is a third or more alcohol. **Ice**, rapper. **Sky**, **Tom Cruise**, 2001. **Coke**, 2002. **Neapolitan**.
+This **popular** **flavoring** comes from the **beans**, or pods, of a **climbing** **orchid** native to **Mexico**. The main types are **Mexican**, **Tahitian** and **Bourbon**, from **Madagascar**, which grows the most. The flowers are pollinated by **hand**. The name is from the Spanish for "**little sheath**". It's America's favorite **ice cream**, and **Thomas Jefferson** wrote out a recipe for that. **Cream** **soda** has it. **Extract** is over a third alcohol.
+
+The word also means **plain** or ordinary. **Tom Cruise** starred in ***Vanilla Sky***, and **Vanilla Ice** had a hit with "**Ice Ice Baby**".
 
 # Ginger
 about: Spicy root, and a redhead
 related: turmeric; Sushi
 nolink: Ale
 
-A **rhizome**. **Pickled**, *gari*, with sushi. Settles the **stomach**. **Ale**: **Canada Dry**, "champagne of". **Bread** men; **Elizabeth I** had them made like guests. **Snaps**. **Rogers**, danced with **Fred**. **Grant**, on ***Gilligan's Island***, **Tina Louise**. **Baker**, drummer. **Spice**, **Geri Halliwell**. **Jamaica**. **Galangal** is kin.
+This spicy root is really a **rhizome**, an underground stem. Its botanical name is ***Zingiber officinale***, and the word goes back to **Sanskrit** for "**horn** root". **Pickled**, it's **often** served with **sushi** to **cleanse** the **palate**. It settles the stomach, and flavors **ale**, **snaps** and **gingerbread**.
+
+It's also a word for a **redhead**. **Ginger Rogers** danced with **Fred Astaire**. On ***Gilligan's Island*** the movie star Ginger Grant was played by **Tina Louise**. **Ginger Baker** was the drummer of **Cream**, and **Geri Halliwell** was Ginger **Spice**.
 
 # turmeric
 about: Yellow root of curry
 related: Ginger; saffron
 
-"**Indian saffron**". Stains. **Curcumin**. Colors **mustard**. **Hindu** brides wear it. **Golden** milk. **Erode** is India's market for it.
+This **bright** yellow **spice** comes from a root related to **ginger**. It gives **curry** **powder** and **prepared** **mustard** their color. It's sometimes called **Indian saffron**. It stains hands and clothes, and is also used as a dye. In **India** it's part of **wedding** ceremonies. Its active part, **curcumin**, is sold for its **anti-inflammatory** **properties**.
 
 # Cloves
 about: Dried flower buds
 related: Nutmeg; Cinnamon
 
-French ***clou***, "**nail**". **Moluccas**, then **Zanzibar**. Stuck in **ham** and **oranges**. Oil eases **toothache**. **Kretek** cigarettes. Chinese courtiers sweetened their breath with one before the emperor. Also **garlic's** segments.
+This **spice** is the dried **flower buds** of an evergreen tree. The name goes back to the **Latin** for "**nail**", which they look like. They came from the **Moluccas**, the Spice Islands, and later **Zanzibar** grew many. They're stuck into baked **ham**, and into oranges to make **pomanders**. The oil eases **toothache**. The word is also used for the segments that **garlic** **bulbs** are **broken** into for **cooking**.
 
 # Capers
 about: Pickled flower buds
 related: mustard; Cloves
 
-**Mediterranean**. **Nonpareil** are smallest. On **lox** and **bagels**, **chicken piccata**, **puttanesca**, **tartar** sauce. A prank; ***The Great Muppet Caper***.
+They're the small green flower **buds** of a **Mediterranean** bush, **pickled** in vinegar or salt. They're served with **smoked salmon** on bagels, and in **chicken piccata**, **tartar sauce** and pasta **puttanesca**. The word also means playful tricks, or crimes such as a robbery, as in ***The Great Muppet Caper***.
 
 # Cilantro
 about: Leaves of the coriander plant
 related: coriander; Guacamole
 
-Called **Chinese parsley**. In **salsa** and pho. To some it tastes like **soap**, by a gene, **OR6A2**. **Julia Child** hated it and would throw it on the floor.
+This **herb** is the **Spanish** name for the leaves of the **coriander** plant. It's also called **Chinese parsley**. It's **chopped** into **salsa**, guacamole and **tacos**. To some people it tastes like **soap**, which is partly a matter of genes. **Julia Child** said she'd pick it out and throw it on the floor.
 
 # coriander
 about: Seeds of the cilantro plant
 related: Cilantro
 
-Greek ***koris***, "**bedbug**", for the smell. In **curry**, **gin** and Belgian **wheat beer**. In Britain the leaves too. **Manna** looked like its seed. **Garam masala**.
+It's the spice made of the dried **seeds** of the plant whose leaves are called **cilantro**. The British use the name for the leaves, too. It's in **curry** powder and garam masala, and flavors some **gin** and Belgian **beer**. In the Bible **manna** is said to look like its seed. The name may come from the Greek for "**bedbug**", for its smell.
 
 # Horseradish
 about: Pungent white root
 related: wasabi; mustard
 
-With **roast beef**, and **ketchup** for shrimp **cocktail** sauce. **Bitter herb** at **Passover**. **Collinsville**, **Illinois**. **Heinz's** first product, 1869, in clear glass. In **Bloody Marys**. The bite comes when it's **grated**. **Red** with beets. "Horse" means strong.
+This **pungent** white root is grated to make a **condiment**, or **relish**, **usually** served with **roast beef**. Mixed with **ketchup** it's **cocktail sauce** for shrimp. It gives a **Bloody Mary** its bite. **Wasabi** is its **sharp-tasting** Japanese relative, and the French call it **raifort**. At **Passover** it's often the **bitter herb**, or **maror**. It was the first product sold by **H.J. Heinz**. Much of the American crop comes from around **Collinsville**, Illinois.
 
 # mustard
 about: Yellow condiment from seeds
 related: Horseradish; turmeric
 
-**Dijon**, **Burgundy**, with **wine**. **Grey Poupon**, "Pardon me", from a **Rolls-Royce**. **French's**, **1904**, **St. Louis** fair, on **hot dogs**. The **Colonel** in **Clue**. A **seed** of faith, small, in **Matthew**; also the kingdom of heaven. A **gas** of the First World War, **Ypres**, that smelled of it. **Middleton**, **Wisconsin**, museum. **Cut** it. **Plaster** on the chest. **Greens**. **Gulden's**. The Latin ***must***, wine juice. **Canada** grows most. **Wasabi** is kin.
+This condiment is made from the ground seeds of a plant in the cabbage family, mixed with **vinegar**. **Yellow** seeds make the **American** ballpark kind, colored with turmeric, and **brown** ones make **Dijon**, named for a city in **Burgundy**. The French word is ***moutarde***. **Colman's** is the famous English brand. In ads for **Grey Poupon** one **Rolls-Royce** rider asks another for some.
+
+In the Gospels, faith the size of its **seed** can move mountains. The **Colonel** by this name is a suspect in **Clue**. The **gas** of the First World War was named for its smell. If you "**can't** cut" it, you aren't good enough.
 
 # Truffles
 about: Costly fungus dug by pigs and dogs
 related: pigs; foie gras
 
-By **oak** roots. **Périgord**, black; **Alba**, **Piedmont**, white, $2,000 a pound or more. **Pigs** eat them, so **dogs** are used, **Lagotto Romagnolo**. **Brillat-Savarin**: the "**diamond** of the kitchen". The scent is like a boar's **sex** hormone. **Shaved** over pasta. **Chocolate** ones look like them, rolled in **cocoa**. ***Pig***, **Nicolas Cage**, 2021. **Rossini** wept when one fell overboard in a turkey.
+These rare, **expensive** **fungi** grow underground near the roots of **oak** trees. The black ones of **Périgord**, in France, and the white ones of **Alba**, in Italy, are the most prized. **Pigs** can smell them but like to eat them, so trained **dogs** are now used. They're shaved over pasta and eggs, and a dish **garnished** with them may be called **Périgueux**. **Brillat-Savarin** called them the **diamond** of the kitchen.
+
+The **fancy** chocolate **candies** are named for them, because they're lumpy and rolled in cocoa **powder**. In the 2021 film ***Pig***, **Nicolas Cage** plays a man who hunts for them.
 
 # pigs
 about: Truffle hunters
 related: Truffles; prosciutto
 namesake: yes
 
-The **sow** smells what she takes for a boar. **Italy** banned them for it in 1985. **Pork** isn't kosher or halal.
+They're the traditional hunters of **truffles**. Their noses are very good, and the scent is like that of a male. They often eat what they find, and dig up the ground, so **dogs** have mostly replaced them. Their meat is **pork**, **ham** and **bacon**, which Jewish and Muslim law forbids.
 
 # Caviar
 about: Salted sturgeon eggs
 related: sturgeon
 
-**Beluga**, the largest and dearest; **osetra**; **sevruga**. **Caspian** Sea, **Iran**, **Russia**. Served on ice with a spoon of **mother-of-pearl**, as metal spoils it; **blini**. ***Malossol***, "little salt". Banned in the US from beluga, **2005**. Turkish ***havyar***. Saloons once gave it free, like peanuts. **Hamlet**: "'twas caviar to the **general**". **Robin Leach** wished us its **dreams**. **Bond**. **Salmon** eggs are **red**.
+This expensive **delicacy** is the salted eggs, or **roe**, of the **sturgeon**. **Beluga** is the largest and costliest **variety**; **osetra** and **sevruga** are the others. It comes mainly from the **Caspian Sea**, from **Russia** and **Iran**. This **fishy** **treat** can cost thousands of dollars a **pound**. It's served on ice with **blini**, and with a spoon that isn't metal, often **mother-of-pearl**. The **red** kind is from **salmon**.
+
+**Hamlet** says that a good play was "caviar to the general", meaning that most people didn't like it. **Robin Leach** ended his TV show by wishing viewers "**champagne wishes** and caviar dreams".
 
 # sturgeon
 about: Fish of caviar
 related: Caviar
 
-Bony plates and **barbels**; older than the **dinosaurs**. Can live 100 years. A **royal** fish, the king's, in Britain. **Isinglass**, from its bladder, clears beer. **Theodore**, writer.
+It's the fish that real **caviar** **comes** from. In the US other fish eggs have to be labeled with the name of the fish. It's a very old kind of fish, with bony plates instead of scales, and can live over 100 years. The **beluga** is the largest. In Britain it's a **royal** fish, which belongs to the crown. **Theodore Sturgeon** wrote science fiction.
 
 # Mayonnaise
 about: Egg yolk and oil sauce
 related: Hollandaise; mustard
 
-An **emulsion**. Named, some say, for **Mahón**, **Minorca**, taken by **Richelieu's** kin in **1756**. **Hellmann's**, **Richard**, New York, **1905–13**; west of the Rockies, **Best Foods**. **Miracle Whip** isn't quite. **Aioli** has garlic. **BLT**. **Japan's** **Kewpie**. **Club** sandwich. Said to kill **lice**. **Tartar**; **Thousand Island**. ***Airplane!'s*** Dr. Rumack asks for the Clinic: **Mayo**.
+This sandwich **spread** and **dressing** is made by beating oil slowly into **egg yolks** with **vinegar** or **lemon** **juice** and **seasonings**. It's an **emulsion**. The name may come from **Mahón**, the port of **Minorca** that the French captured in **1756**. **Hellmann's** is sold in the East and as **Best Foods** in the West. It's in a **BLT**, and is the base of **tartar** sauce, **Thousand Island** and, with garlic, **aioli**. **Miracle Whip** is a sweeter **product**. "**Mayo**" also makes clues about the famous **clinic** in Minnesota.
 
 # Molasses
 about: Thick brown syrup from sugar
 related: Boston cream pie; Ginger
 
-What's left when **cane** juice is boiled. **Blackstrap**, third boiling, has **iron**. British "**treacle**". **Gingerbread**, baked **beans**, **shoofly** pie. **Triangle** trade, to make **rum**. British **Act** of **1733**. **Boston**, **January 15, 1919**: a tank burst, 2.3 million gallons, 35 mph, **21** dead. Slow as it in **January**. **Brown** sugar has it. **Grandma's**; **Brer Rabbit**.
+This **dark**, **sticky** **liquid** is what's left after **sugar** **refining**. **Blackstrap**, from the last boiling, is the strongest. The British call it **treacle**. It's in **gingerbread**, Boston **baked beans**, **shoofly** pie and **pumpernickel** **bread**, and it gives **brown** sugar its color. In colonial times it was shipped to New England to make **rum**, part of the **triangle trade** in slaves, and Britain taxed it in the Molasses **Act** of 1733.
+
+In **January 1919** a huge tank of it burst in **Boston**, and the flood killed **21** people. Something slow is "slow as" it in **January**.
 
 # Marzipan
 about: Almond paste candy
 related: almonds
 
-Shaped as **fruit**. **Lübeck**, **Germany**; **Toledo**, Spain; **Sicily**, *frutta martorana*. Covers **Battenberg** cake and **stollen**. At New Year, a lucky **pig**. **Mozartkugeln**.
+This **confection** is a paste of ground **almonds**, **sugar** and sometimes egg **whites**. It's **molded** into shapes such as little **fruits** and animals, and rolled out to cover **cakes**. An old English name for it is **marchpane**. **Lübeck**, in **Germany**, is famous for it, and so are Toledo and Sicily. Germans give each other **pigs** made of it at New Year's for luck.
 
 # almonds
 about: Nuts of marzipan
 related: Marzipan; peach
 
-**California** grows 80 percent of the world's. Kin of the **peach**; it's a seed. **Bees** by the billion go there each **February**. **Bitter** ones have **cyanide**. **Jordan** ones at weddings. **Aaron's rod** bloomed with them. **Joy** and **Mounds**: "Sometimes you feel like a **nut**". **Milk**. **Amandine**. **Van Gogh's** blossoms. **Roca**. **Orgeat**.
+These nuts are ground into a **paste** for **marzipan** and for **amaretti** **cookies**. They're really the seeds of a fruit related to the **peach**. **California** grows about 80 percent of the world **crop**, and billions of **bees** are trucked there each February for the bloom. They're sold **blanched**, with the skin off, or **slivered**. A dish called **amandine** has them. **Almond Joy** has them with coconut and **chocolate**; Mounds doesn't. **Jordan** ones are sugar-coated and given at **weddings**. Bitter ones contain **cyanide**. **Van Gogh** painted a tree in blossom.
 
 # Tapioca
 about: Pearls of cassava starch
 related: cassava
 
-**Pudding**, "**fish eyes**". **Boba**, or **bubble** tea, **Taiwan**, 1980s. **Tupi** word. **Brazil** makes crêpes of it. A ship of it swelled when fire hoses wet it, **Cardiff**, 1972.
+This starch, used in a **popular** **pudding**, comes from the root of the **cassava**, or **manioc**, plant. The little pearls in the pudding are jokingly called **fish eyes**. Larger ones are the chewy balls in **bubble tea**, or boba, which started in **Taiwan** in the 1980s. The word comes from a native language of **Brazil**.
 
 # cassava
 about: Root also called manioc or yuca
 related: Tapioca
 
-A staple of **Africa**; **Nigeria** grows most. Raw, it has **cyanide**. **Fufu**, **gari**. **Yucca** is another plant.
+This starchy root is also called **manioc** or **yuca**. It's native to **South America** and is now a staple food in **Africa**; **Nigeria** grows the most. It gives us **tapioca**. It has to be cooked or soaked, because it contains **cyanide** when it's raw. Don't confuse it with **yucca**, a desert plant.
 
 # Tequila
 id: tequila-food
 about: Mexico's agave spirit
 related: agave; lime
 
-**Jalisco**, a town by a **volcano**. **Blue** agave. ***Blanco***, ***reposado***, "rested", ***añejo***. **Mezcal** may have a **worm**. **Salt** and **lime**. **Margarita**, **Sunrise**. **José Cuervo**, **Patrón**, **George Clooney's** **Casamigos**. The **Champs**, **1958**.
+This **potent** **Mexican** **liquor** is made from the **blue agave**, and is named for a town in the state of **Jalisco**. It's a type of **mezcal**, the drink whose bottles sometimes hold a **worm**. The unaged kind is **blanco**, the "rested" **reposado**, and the longest-aged **añejo**. People **drink** shots of it with **salt** and **lime**.
+
+It's in the **margarita**, with lime juice and orange liqueur, and the tequila **sunrise**, with orange juice and grenadine. In a mixed drink it **precedes** "**Mockingbird**", a pun on Harper Lee. **José Cuervo** and **Patrón** are brands, and **George Clooney** helped found **Casamigos**. **The Champs** had a No. 1 hit with the title in **1958**.
 
 # agave
 about: Spiky plant of tequila
 related: Tequila
 
-A **succulent**, not a cactus. **Century** plant, blooms once and dies. The heart is a **piña**. **Jimador** cuts it. **Pulque**. **Sisal**. **Nectar** sweetens.
+**Tequila** and **mezcal** are made from the heart of this spiky Mexican plant. It's a **succulent**, not a cactus. The **blue** kind is the one used for tequila. The **century plant** is a kind that blooms once after many years and then dies. Its **nectar** is used as a sweetener, and another kind gives the fiber **sisal**.
 
 # Tomatoes
 about: Love apples, a fruit taxed as a vegetable
 related: gazpacho; basil
 
-**Nahuatl** ***tomatl***; **Peru** and **Mexico**. Of the **nightshade** family, so feared. "**Pomodoro**", golden apple. ***Nix v. Hedden***, **1893**, a **vegetable** for tariffs. **Cherry**, **beefsteak**, **Roma**, **heirloom**. **Ketchup**. **Lycopene**. **La Tomatina**, **Buñol**, **Spain**, last Wednesday of **August**. ***Fried Green Tomatoes***, **Fannie Flagg**, **Whistle Stop**. ***Attack of the Killer Tomatoes***. **Rotten**, reviews. **Campbell's**, **Warhol**. **Flavr Savr**, 1994, first gene-changed. **Florida**, California. **BLT**.
+They came from the **Americas**, and the name is from an **Aztec** word. Europeans feared them at first, since they belong to the **nightshade** family, and called them **love apples**. The Italian name, ***pomodori***, means "golden apples", perhaps because the first were **yellow**. They're botanically a **fruit**, but in **1893** the Supreme Court ruled that for taxes they're a **vegetable**. **Cherry**, **beefsteak**, **Roma** and **pear** are **varieties**, and **heirloom** **ones** are favorites in home **gardens**.
+
+They're in **ketchup**, **gazpacho** and pizza sauce. In **August** the Spanish town of **Buñol** holds **La Tomatina**, a huge fight with them. **Fannie Flagg** wrote the novel behind ***Fried Green Tomatoes***, which has the **recipe**. **Rotten** ones rate movies online.
 
 # Peanuts
 id: peanuts-food
 about: Legume of butter, brittle and ballparks
 related: Molasses; Pad thai
 
-Grow **underground**. **Georgia**. **Goobers**. **Carver**. Butter: **Marcellus Edson**, **Kellogg**; **Jif**, **Skippy**, **Peter Pan**. **GORP**: raisins and. **Mr.**, **Planters**, a schoolboy's drawing, 1916. **Cracker Jack**. **Boiled**. **Allergy**. **Charles Schulz**, 1950. **Circus**. **Packing** ones are foam. **Elvis's** sandwich, with banana.
+They're **legumes** that ripen **underground**, and **Georgia** grows the most in the US. The British call them **monkeynuts**, and Southerners **goobers**. They give the crunch to **Baby Ruth** and Snickers **candy** bars, and the flavor to the sauce for Indonesian **satay**. **George Washington Carver** found hundreds of uses for **them**. **Peanut butter** brands include **Jif** and **Skippy**. They're in **Cracker Jack** and at the ballpark. Some people have a dangerous **allergy** to them. **Mr. Peanut** is the mascot of **Planters**. **Charles Schulz's** comic strip ran from 1950 to 2000.
 
 # A prune
 about: Dried plum
 related: plum; a raisin
 
-**California**. Sold as "**dried plums**", 2000. Keeps you **regular**. **Stewed**; juice. Fingers look like them in the bath. To **trim** a tree. **Danish**.
+It's a dried **plum**. It can be **eaten** out of **hand** or stewed, and its juice is known for keeping people **regular**. The **Agen** kind is from France, and **California** grows most of the American crop. In 2000 growers got permission to call them "**dried plums**", to improve their image. As a verb it means to **trim** a tree or bush.
 
 # plum
 about: Purple fruit of Jack Horner
 related: A prune; peach
 
-**Damson**, **Santa Rosa**, **greengage**. Little **Jack Horner's** thumb. **Sugar** Fairy, **Tchaikovsky**. The **Professor**, in **Clue**. A choice **job**. **Pudding** at Christmas has **raisins**. **William Carlos Williams** ate the ones in the icebox. **Slivovitz**. **Umeboshi**. **Stephanie**, bounty hunter, **Janet Evanovich**. **Victoria**.
+This fruit is usually **dark** **purple**, and the word **refers** to that **shade**, too. **Little Jack Horner** pulled one out of a pie with his **thumb**. It can also mean **something** **especially** **desirable**, such as a good job. The **greengage** is a **variety** named for **Sir William Gage**, and the **damson** is used for jam. Dried, it's a **prune**. Plum **pudding**, eaten at Christmas in England, has raisins instead. The **Sugar Plum Fairy** dances in ***The Nutcracker***, **Professor** Plum is a suspect in **Clue**, and **Stephanie** Plum is **Janet Evanovich's** bounty hunter.
 
 # a raisin
 about: Dried grape
 related: grape
 
-**Sun-Maid**, **Fresno**, model **Lorraine Collett**, 1915. **California** ones "Heard It Through the **Grapevine**", **clay**, 1986. ***A Raisin in the Sun***, **Lorraine Hansberry**, from **Langston Hughes**. **Currants**; **sultanas**. **Bran**, two scoops. Toxic to **dogs**.
+It's a dried **grape**. Most American ones are grown near **Fresno**, **California**, and **Sun-Maid** is the best-known brand. In the 1980s clay-animated ones sang "**I Heard It Through the Grapevine**" in ads. **Lorraine Hansberry** took the title of ***A Raisin in the Sun*** from a poem by **Langston Hughes** about a dream deferred. They're harmful to **dogs**. **Golden** and **currant** are other kinds.
 
 # grape
 about: Fruit of wine and jelly
 related: a raisin
 
-**Concord**, **Ephraim Bull**, **Massachusetts**, **1849**; **Welch's**, a **Methodist** dentist's unfermented communion wine. **Catawba**. **Thompson** seedless. **César Chávez**, **Delano** strike, **1965**, boycott. ***The Grapes of Wrath***. **Bacchus**. **Phylloxera**. **Aesop's** fox: **sour**. **Peel me one**, **Mae West**. **Kool-Aid**. **Shot** from cannon. **Hyacinth**. **Fruit of the Loom**.
+This fruit, in the genus ***Vitis***, is made into **wine**, juice and jelly, and is a **raisin** when it's **dried**. Botanically it's a **berry**. The **Concord**, the **variety** in jelly, was developed in **Massachusetts** by **Ephraim Bull** in 1849. Seedless kinds are the **Thompson**, the **Flame** and the **Perlette**. **Welch's** juice was first made so that Methodists could have communion without alcohol.
+
+**César Chávez** led a strike and boycott over them in **1965**. **Aesop's** fox called the ones he couldn't reach **sour**. **Steinbeck** wrote ***The Grapes of Wrath***. They're the fruit of the Greek god **Dionysus**, the Roman **Bacchus**.
 
 # A nectarine
 about: Fuzzless peach
 related: peach
 
-One **gene** apart. **Nectar** of the gods. **Mel Brooks's** 2,000 Year Old Man: half a peach, half a plum, a hell of a fruit. **Smooth**. Not a cross.
+It's a **peach** **without** **fuzz**. It isn't a cross with a plum, but a smooth-**skinned** **subspecies** or variety, and just one gene makes the difference. **Sometimes** one **actually** grows on a peach tree. The name is from **nectar**, the **drink** of the Greek gods.
 
 # peach
 about: Fuzzy fruit of Georgia
 related: A nectarine; plum; peach Melba
 
-**China** first; ***persica***, from **Persia**. **Georgia**, but **California** and South Carolina grow more. **Elberta**. **Ty Cobb**, the **Georgia** one. **Princess**, **Mario's**. **T.S. Eliot's** Prufrock: do I dare **eat** one? **Roald Dahl's** James. **Bowl**, **Atlanta**. **Allman Brothers** ate one. **Cobbler**. **Gaffney**, a water tower. **Basket** for basketball, 1891. **Immortality**, in China. **Pit**.
+This **fuzzy** fruit **originated** in **China**, but the Romans got it by way of **Persia** and called it the **Persian** **apple**. **Georgia** is the Peach State, though California and South Carolina grow more. The **Elberta** was named for a Georgia grower's wife. In a **clingstone** the flesh sticks to the pit, and in a **freestone** it comes away. **Peach Melba** and **cobbler** are desserts made with it.
+
+**Ty Cobb** was the "**Georgia** Peach". **J. Alfred Prufrock** wonders if he dares to eat one. **Roald Dahl** wrote ***James and the Giant Peach***, and **Princess** Peach is always being rescued by **Mario**. Basketball was first played with baskets for them.
 
 # Kiwi
 id: kiwi-food
 about: Fuzzy green fruit, once the Chinese gooseberry
 related: Avocados
 
-**New Zealand** renamed it, **1959**, for its bird. **China**, **Italy**. **Vitamin C** beyond an orange's. **Gold** kind. Tenderizes **meat**; keeps **gelatin** from setting. **Actinidia**.
+This small fruit has **brown**, **fuzzy** **skin** and bright green flesh with tiny black seeds. It came from **China** and was called the **Chinese gooseberry** until growers in **New Zealand** renamed it in **1959** for their national bird, which it **resembles**. It has more **vitamin C** than an orange. It's a favorite topping for **Pavlova**, and is mixed with **strawberry** in drinks such as **Snapple**. It keeps **gelatin** from setting.
 
 # Avocados
 about: Alligator pears
 related: avocado; Guacamole
 
-**Haas**, mostly. Ripen after **picking**. **Super Bowl** Sunday. **Vitamin** and good fat. Cutting them badly sends people to the hospital.
+They're also called **alligator pears**, and are mashed to make **guacamole**. They ripen only after they're picked. **Hass** is the most common kind in stores. Americans eat the most around the **Super Bowl**, and nearly all of those come from **Mexico**. They're high in healthy **fat**.
 
 # Pomegranate
 about: Many-seeded fruit of Persephone
 related: grape
 
-Latin for "**seeded apple**". **Persephone** ate **six** seeds, or four, in **Hades**: so winter. **613**, for the laws of the **Torah**. **Granada**; the **grenade**; **garnet**; **grenadine**. **POM** Wonderful. **Iran**. **Botticelli's** Madonna. **Armenia's** sign. **Seeds** are **arils**.
+This red fruit, ***Punica granatum***, is full of **hundreds** of juicy **seeds**. The name is from the Latin for "**seeded apple**". In Greek **mythology**, **Persephone** ate a few of its seeds in the underworld, so she has to spend part of each year with **Hades**; that's why we have winter. It's been a **symbol** of **fertility** since ancient times. The **Romans** got it from **Carthage**. Jewish tradition says it has **613** seeds, one for each commandment in the **Torah**. **Grenadine** syrup was made from it, and the **grenade** and the city of **Granada** are linked to its name. **POM Wonderful** sells the juice.
 
 # Rutabaga
 about: Swedish turnip
 related: kohlrabi
 
-**Swedish** for "**root bag**". British "**swede**"; Scots **neeps**. **Cabbage** and turnip crossed. **Jack-o'-lantern**, once. **Curling**, **Ithaca**, New York. Yellow flesh. **Cumberland**, Wisconsin.
+This root **vegetable**, also called a **Swedish turnip** or a **swede**, is a **plant** of the cabbage family with an **edible** yellow root. It's a cross between a cabbage and a **turnip**. The name is from the Swedish for "**baggy root**". The Scots call them **neeps** and eat them with **haggis**.
 
 # kohlrabi
 about: Cabbage turnip
 related: Rutabaga; bok choy
 
-German. A swollen **stem**, like a **sputnik**. Pale green or purple.
+This **vegetable** is a kind of cabbage, and its name is German for "**cabbage turnip**". You eat the round, swollen **stem**, which grows above the ground and is pale green or purple. It tastes like a mild turnip or the stem of **broccoli**.
 
 # arugula
 about: Peppery salad green
 related: spinach
 
-British "**rocket**". Italian **rucola**. **Obama**, **Iowa**, **2007**, asked farmers its price at **Whole Foods**. **Romans** thought it an **aphrodisiac**. On **pizza**.
+This salad green has **pungent**, slightly **bitter** **leaves** with a peppery **taste**. The British call it **rocket**, and Italians **rucola**. It's often put on pizza. In 2007 **Barack Obama** was teased as out of touch for mentioning its price to farmers in **Iowa**.
 
 # bok choy
 about: Chinese white cabbage
 related: Kimchi; kohlrabi
 
-**Cantonese** for "**white vegetable**". White stems, green leaves. **Baby**. Stir-fried. **Napa** is another.
+This **Chinese** cabbage has thick white stems and dark green leaves. The name is **Cantonese** for "**white vegetable**". It's used in **stir-fries** and soups, and small ones are sold as "**baby**". **Napa** is another kind of Chinese cabbage.

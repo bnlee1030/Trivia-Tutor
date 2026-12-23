@@ -107,7 +107,7 @@ This American plant **breeder**, or **horticulturist**, **1849–1926**, develop
 He was a friend of **Thomas Edison** and **Henry Ford**. California keeps **Arbor Day** on his birthday, **March 7**. **Frida Kahlo** painted him as half man, half tree. The city of **Burbank**, near Los Angeles, was named for someone else, a dentist. Plants couldn't be **patented** until after his death.
 
 # George Washington Carver
-about: Wizard of Tuskegee, with 300 uses for peanuts
+about: Tuskegee scientist with 300 uses for peanuts
 related: peanuts; Luther Burbank
 
 ## Life
@@ -117,7 +117,6 @@ This **agricultural** scientist saw that **cotton** had worn out the South's soi
 ## Clues to expect
 - The first national monument to a Black American is his boyhood home in this state | Missouri
 - He shared a 1950s half dollar with this founder of Tuskegee | Booker T. Washington
-- He had a nickname like this Oz character's, "of Tuskegee" | the Wizard
 
 # peanuts
 about: Carver's crop, a legume

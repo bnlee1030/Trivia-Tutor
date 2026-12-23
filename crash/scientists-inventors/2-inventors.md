@@ -33,7 +33,7 @@ related: the telephone; Watson
 ## Life
 He was born in **Edinburgh**, **Scotland**, in **1847**, and moved to **Canada** and then **Boston**. He was a teacher of the **deaf**; both his mother and his wife, **Mabel**, couldn't hear. He helped **Helen Keller's** family find her teacher, and she dedicated her autobiography to him. He had a summer home in **Nova Scotia**, and is buried there. When he died in **1922** the telephones of North America went silent for a minute.
 ## Work
-He got the patent for the **telephone** on **March 7, 1876**; **Elisha Gray** had filed papers for one on the same day. Three days later he spoke the first words over it, to his assistant: "**Mr. Watson, come here**, I want to see you." He showed it that summer at the **Centennial** fair in **Philadelphia**. He also invented the **photophone**, which sent sound on a beam of **light**, and a **metal detector**, which he used to look for the bullet in President **Garfield**. Later he worked on **hydrofoils** and airplanes. He was president of the **National Geographic Society**.
+He applied for a patent on the **telephone** on **February 14, 1876**, the same day that **Elisha Gray** filed papers for one. The patent was granted on **March 7**. Three days later he spoke the first words over it, to his assistant: "**Mr. Watson, come here**, I want to see you." He showed it that summer at the **Centennial** fair in **Philadelphia**. He also invented the **photophone**, which sent sound on a beam of **light**, and a **metal detector**, which he used to look for the bullet in President **Garfield**. Later he worked on **hydrofoils** and airplanes. He was president of the **National Geographic Society**.
 ## Clues to expect
 - He played him in 1939, and his name became slang for a phone | Don Ameche
 - Unit of loudness named for him | the decibel
@@ -76,6 +76,7 @@ The name is Greek for "**far writing**". It was the first way to send messages b
 # Eli Whitney
 about: Inventor of the cotton gin
 related: the cotton gin; Samuel Colt
+nolink: Connecticut
 
 He was born in **Massachusetts** in **1765** and went to **Yale**. While staying on a plantation near **Savannah**, **Georgia**, in **1793**, he invented the **cotton gin**, which pulled the sticky **seeds** out of short-staple cotton. Others copied it, and he made little money. **Congress** refused to renew his **patent** in 1812.
 
@@ -174,6 +175,7 @@ related: Elisha Otis
 # Charles Goodyear
 about: Vulcanized rubber
 related: rubber
+nolink: Connecticut
 
 This **inventor**, born in **New Haven**, **Connecticut**, in **1800**, found the way to make **rubber** useful. Plain rubber melted in summer and cracked in winter. In **1839** he's said to have dropped some mixed with **sulfur** on a hot **stove**, and found that it stayed firm and **elastic**. The process is called **vulcanization**, after **Vulcan**, the Roman god of fire. He got his patent in **1844**.
 

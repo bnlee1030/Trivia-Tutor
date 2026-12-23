@@ -176,6 +176,7 @@ related: Henry Ford
 id: titanic-ship
 about: Ship that hit an iceberg, April 1912
 related: the Lusitania; Marconi
+nolink: Titan
 
 This British **liner** hit an **iceberg** on its **maiden voyage**, late on **April 14, 1912**, and sank in under three hours. About **1,500** of the 2,200 people aboard died, and there were lifeboats for only half. It belonged to the **White Star** Line and had been built in **Belfast**. It had left **Southampton** for **New York**, and people had called it **unsinkable**. Captain **Edward Smith** and its designer, **Thomas Andrews**, went down with it. The ***Carpathia*** picked up the survivors.
 

@@ -97,6 +97,7 @@ It has the lowest **boiling** point of any element, and as a liquid it cools the
 # Oxygen
 about: O, element 8
 related: Hydrogen; Nitrogen; Carbon
+nolink: O
 
 Its number is **8**, and its symbol **O**. It **makes up** about **21 percent** of the **atmosphere** and nearly half the weight of the Earth's crust, and by weight most of the human **body** and of water. In the air it's mostly a **molecule** of two atoms; three make **ozone**. Plants give it off in **photosynthesis**, and **hemoglobin** carries it in the **blood**. Things need it to **burn**, and it makes iron **rust**.
 
