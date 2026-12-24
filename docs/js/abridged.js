@@ -241,6 +241,26 @@ export const LIBS = {
     card: "Games and comics", about: ": video games, heroes, strips and board games",
     intro: "Video games, comic books, comic strips and board games, with who’s who and what clues tend to ask.",
   },
+  songs: {
+    title: "Songs", one: "song", many: "songs", entry: "song", by: "By singer", ask: "A song, a singer, a writer or a film",
+    card: "Songs", about: ", from folk songs and carols to last year’s hits",
+    intro: "Who sang it, who wrote it, what it’s about, and where it turned up. Songs from shows are under Plays, musicals, opera and ballet.",
+  },
+  myths: {
+    title: "Myths and legends", one: "entry", many: "entries", entry: "myth", by: "By teller", ask: "A god, a hero, a monster or a place",
+    card: "Myths and legends", about: ", from Zeus to Bigfoot",
+    intro: "Gods, heroes, monsters and tall tales: the story with the ending, and what clues tend to ask.",
+  },
+  tales: {
+    title: "Tales and short stories", one: "tale", many: "tales", entry: "tale", by: "By author", ask: "A story, a writer or a character",
+    card: "Fairy tales, fables and short stories", about: ", with the endings",
+    intro: "Fairy tales, fables with their morals, and short stories, with the endings. More by Poe, London and others is under Books.",
+  },
+  ads: {
+    title: "Ads and slogans", one: "entry", many: "entries", entry: "brand", by: "By advertiser", ask: "A brand, a slogan or a mascot",
+    card: "Ads, slogans and mascots", about: ": brands, famous commercials and campaigns",
+    intro: "Brands with their slogans and mascots, the commercials people remember, and slogans from politics. Search any words of a slogan.",
+  },
 };
 const libP = {};
 const libIndex = (lib) => (libP[lib] ??= getJSON(`data/abridged/${lib}.json`).catch((e) => { libP[lib] = null; throw e; }));
@@ -248,7 +268,8 @@ const count = (lib, n) => `${fmtNum(n)} ${n === 1 ? LIBS[lib].one : LIBS[lib].ma
 const bookHref = (lib, b) => `#/${LIBS[lib].entry}/${enc(b.key)}`;
 const authorHref = (lib, a) => `#/${lib}/by/${enc(a.key)}`;
 const wrote = (a, b) => (b.who ? b.who.includes(a.name) : b.by === a.name);
-const bookItems = (lib, list) => list.map((b) => `<a class="item" href="${bookHref(lib, b)}"><b>${esc(plain(b.title))}</b><small>${esc(b.about)}, ${esc(b.when)}</small></a>`).join("");
+const aboutWhen = (b, about = b.about) => esc(about) + (b.when ? `, ${esc(b.when)}` : ""); // myths and brands have no year
+const bookItems = (lib, list) => list.map((b) => `<a class="item" href="${bookHref(lib, b)}"><b>${esc(plain(b.title))}</b><small>${aboutWhen(b)}</small></a>`).join("");
 const bookQ = Object.fromEntries(Object.keys(LIBS).map((lib) => [lib, ""])); // kept while you look at an entry and come back
 
 /** Title matches first, then the author's books, then who's in it: a character's name, then any mention. */
@@ -276,9 +297,9 @@ export async function libView(lib) {
       <p class="muted">${L.intro}</p>
       <h2>By shelf</h2>
       <div class="list">${shelves.map((s, i) => `<a class="item" href="#/${lib}/${i + 1}"><b>${esc(s)}</b><small>${count(lib, books.filter((b) => b.shelf === s).length)}</small></a>`).join("")}</div>
-      <h2>${L.by}</h2>
+      ${authors.some((a) => a.books > 1) ? `<h2>${L.by}</h2>
       <p class="muted">Everyone with two or more ${L.many} here. Search for the rest.</p>
-      <div class="years names">${authors.filter((a) => a.books > 1).map((a) => `<a href="${authorHref(lib, a)}">${esc(a.name)}</a>`).join("")}</div>
+      <div class="years names">${authors.filter((a) => a.books > 1).map((a) => `<a href="${authorHref(lib, a)}">${esc(a.name)}</a>`).join("")}</div>` : ""}
     </div>`;
 }
 
@@ -306,7 +327,7 @@ export async function libShelfView(lib, n) {
   const step = (i, name) => (shelves[i - 1] ? `<a class="btn" href="#/${lib}/${i}">${name}</a>` : "");
   return `
     <div class="crumbs row between"><span><a href="#/${lib}">${LIBS[lib].title}</a></span><span>${count(lib, mine.length)}</span></div>
-    <h1>${esc(shelves[n - 1])}</h1><p class="muted">Oldest first</p>
+    <h1>${esc(shelves[n - 1])}</h1>${mine.every((b) => b.when) ? `<p class="muted">Oldest first</p>` : ""}
     <div class="list">${bookItems(lib, mine)}</div>
     <div class="steps">${step(+n - 1, "Shelf before")}${step(+n + 1, "Next shelf")}</div>`;
 }
@@ -323,7 +344,7 @@ export async function libAuthorView(lib, key) {
     <article class="paper"><div class="overview films">
       <h1>${esc(a.name)}</h1>
       ${a.term ? `<p><a href="#/term/${enc(a.term)}">Crash course on ${esc(a.name)}</a></p>` : ""}
-      ${mine.map((b) => `<h2>${inline(b.title)}</h2><p class="sub">${esc(b.who ? b.about : b.about.replace(` by ${b.by}`, ""))}, ${esc(b.when)}</p>${facts(b)}${b.clues.length ? bookClues(b) : ""}${course(b)}`).join("")}
+      ${mine.map((b) => `<h2>${inline(b.title)}</h2><p class="sub">${aboutWhen(b, b.who ? b.about : b.about.replace(` by ${b.by}`, ""))}</p>${facts(b)}${b.clues.length ? bookClues(b) : ""}${course(b)}`).join("")}
     </div></article>`;
 }
 
@@ -336,7 +357,7 @@ export async function libEntryView(lib, key) {
   return `
     <div class="crumbs row between"><span><a href="#/${lib}">${LIBS[lib].title}</a></span><span><a href="#/${lib}/${shelves.indexOf(b.shelf) + 1}">${esc(b.shelf)}</a></span></div>
     <article class="paper entry"><div class="overview">
-      <h1>${inline(b.title)}</h1><p class="sub">${esc(b.about)}, ${esc(b.when)}</p>
+      <h1>${inline(b.title)}</h1><p class="sub">${aboutWhen(b)}</p>
       ${facts(b)}
       ${b.clues.length ? `<h2>Clues to expect</h2>${bookClues(b)}` : ""}
       ${course(b)}

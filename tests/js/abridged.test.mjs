@@ -30,13 +30,17 @@ test("a stage work can be found by title, song or character", () => {
   assert.ok(findBooks(books, "sondheim").slice(0, 14).every((b) => b.by.includes("Stephen Sondheim")));
 });
 
-test("poems, art, albums, classical pieces and games can be found by what clues mention", () => {
+test("works in the other libraries can be found by what clues mention", () => {
   const want = {
     poems: [["water, every where", "The Rime of the Ancient Mariner"], ["miles to go", "Stopping by Woods on a Snowy Evening"], ["nevermore", "The Raven"]],
     art: [["melting watches", "The Persistence of Memory"], ["pitchfork", "American Gothic"], ["whistler's mother", "Whistler’s Mother"]],
     albums: [["billie jean", "Thriller"], ["bohemian rhapsody", "A Night at the Opera"], ["wonderwall", "(What’s the Story) Morning Glory?"]],
     classical: [["hallelujah chorus", "Messiah"], ["2001: a space odyssey", "The Blue Danube"], ["mars", "The Planets"]],
     games: [["lara croft", "Tomb Raider"], ["peppermint patty", "Peanuts"], ["colonel mustard", "Clue"]],
+    songs: [["marilyn monroe", "Candle in the Wind"], ["rosa's cantina", "El Paso"], ["under pressure", "Under Pressure"]],
+    myths: [["snakes for hair", "Medusa"], ["lumberjack", "Paul Bunyan"], ["mjolnir", "Thor"]],
+    tales: [["walter mitty", "The Secret Life of Walter Mitty"], ["grapes", "The Fox and the Grapes"], ["stockton", "The Lady, or the Tiger?"]],
+    ads: [["just do it", "Nike"], ["mr. whipple", "Charmin"], ["tippecanoe", "Tippecanoe and Tyler Too"]],
   };
   assert.deepEqual(Object.keys(LIBS), ["books", "stage", ...Object.keys(want)]);
   for (const [lib, pairs] of Object.entries(want)) {

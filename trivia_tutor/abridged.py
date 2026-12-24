@@ -120,6 +120,71 @@ LIBRARIES = {
             "Stan Lee": "stan-lee",
         },
     },
+    "songs": {
+        "work": r"\bsong\b",
+        "person": r"\b(singer|band|rapper|musician|songwriter|guitarist|trumpeter|duo|group|rockers?|trio|queen|king|star|voice|composer)\b",
+        "pages": {
+            "Taps": "taps", "This Land Is Your Land": "this-land-is-your-land", "I Walk the Line": "i-walk-the-line",
+            "The Twist": "the-twist-craze", "crazy-1961": "crazy-song", "Jolene": "jolene",
+        },
+        "people": {
+            "Aerosmith": "aerosmith", "Billy Joel": "billy-joel", "Bob Hope": "bob-hope", "Bruce Springsteen": "bruce-springsteen",
+            "Carrie Underwood": "carrie-underwood", "David Bowie": "david-bowie", "Duke Ellington": "duke-ellington",
+            "Ella Fitzgerald": "ella-fitzgerald", "Elton John": "elton-john", "George Harrison": "george-harrison",
+            "Glenn Miller": "glenn-miller", "John Lennon": "john-lennon", "Johnny Cash": "johnny-cash", "Kelly Clarkson": "kelly-clarkson",
+            "Loretta Lynn": "loretta-lynn", "Paul McCartney": "paul-mccartney", "Pink Floyd": "pink-floyd", "Robert Johnson": "robert-johnson",
+            "Willie Nelson": "willie-nelson", "Woody Guthrie": "woody-guthrie", "Madonna": "madonna-singer", "W.C. Handy": "wc-handy",
+            "Berlin": None,
+        },
+    },
+    "myths": {
+        "loose": True,
+        "work": r"\b(myth|myths|god|goddess|goddesses|monsters?|hero|legendary|legend|king|queen|underworld|sorceress|titan|giant|cowboy|river|princess|prophetess)\b",
+        "person": r"$^",
+        "pages": {
+            "Hermes": "hermes", "Cronus": "cronus", "Achilles": "achilles", "Penelope": "penelope",
+            "The Trojan Horse": "trojan-horse", "Agamemnon": "agamemnon", "Hector": "hector", "Sisyphus": "sisyphus", "Tantalus": "tantalus",
+            "Arachne": "arachne", "Daphne": "daphne", "The Gordian Knot": "gordian-knot", "Aeneas": "aeneas",
+            "Romulus and Remus": "romulus-and-remus", "Medusa": "medusa", "Pegasus": "pegasus", "The Hydra": "hydra", "Harpies": "harpies",
+            "Sirens": "sirens", "Nymphs": "nymphs", "Circe": "circe", "Odin": "odin", "Frigg": "frigg", "Valhalla": "valhalla",
+            "Valkyries": "valkyries", "Krishna": "krishna", "Lancelot": "lancelot", "Galahad": "galahad", "The Holy Grail": "holy-grail",
+            "Lady Godiva": "lady-godiva", "Avalon": "avalon", "William Tell": "william-tell", "John Henry": "john-henry",
+            "Casey Jones": "casey-jones", "Johnny Appleseed": "johnny-appleseed", "Davy Crockett": "davy-crockett",
+            "Molly Pitcher": "molly-pitcher", "Groundhog Day": "groundhog-day", "Thor": "thor", "The Titans": "titans",
+            "Mount Olympus": "olympus", "Antigone": "antigone-myth", "King Arthur": "arthur", "The Nine Muses": "muses",
+            "Orpheus and Eurydice": "orpheus", "Leviathan": None, "Gilgamesh": "gilgamesh", "Trivia": None, "The River Styx": "styx", "Scylla and Charybdis": "scylla",
+            "Tristan and Isolde": "tristan-and-isolde", "The Flying Dutchman": "flying-dutchman",
+        },
+        "people": {},
+    },
+    "tales": {
+        "work": r"\b(story|tale|tales|fable|grimm|andersen|perrault)\b",
+        "person": r"\b(writer|author|novelist|poet|playwright|tales)\b",
+        "pages": {
+            "Cinderella": "cinderella", "Rapunzel": "rapunzel", "Hansel and Gretel": "hansel-and-gretel", "Rumpelstiltskin": "rumpelstiltskin",
+        },
+        "people": {
+            "Jacob and Wilhelm Grimm": "grimm", "Dorothy Parker": "dorothy-parker",
+        },
+    },
+    "ads": {
+        "loose": True,
+        "work": r"\b(brand|maker|carmaker|company|chain|airline|slogan|mascot|store|soda|cereal|shoes?|sneakers?|cars?|beer|campaign|soup|candy)\b",
+        "person": r"\b(president|candidate|senator|first lady|prime minister|speaker|lost to|orator|congress|louisiana|volunteers)\b|^(atlanta|german|oregon|golden|diamond|cupertino)",
+        "pages": {
+            "Coca-Cola": "coca-cola", "Maxwell House": "maxwell-house", "Guinness": "guinness", "Wheaties": "wheaties",
+            "Rice Krispies": "rice-krispies", "McDonald's": "mcdonalds", "Burger King": "burger-king", "Taco Bell": "taco-bell",
+            "Starbucks": "starbucks", "Dairy Queen": "dairy-queen", "IKEA": "ikea", "De Beers": "de-beers", "BMW": "bmw", "Mary Kay": "mary-kay",
+            "Tupperware": "tupperware", "Teflon": "teflon", "Calvin Klein": "calvin-klein", "Ralph Lauren": "ralph-lauren", "Puma": "puma",
+            "Rolex": "rolex", "IBM": "ibm", "Microsoft": "microsoft", "eBay": "ebay", "Polaroid": "polaroid", "Allstate": "allstate",
+            "UPS": "ups", "FedEx": "fedex", "Hallmark": "hallmark", "Bic": "bic", "LEGO": "lego", "Play-Doh": "play-doh", "Slinky": "slinky",
+            "Silly Putty": "silly-putty", "Mr. Potato Head": "mr-potato-head", "Rolling Stone": "rolling-stone", "Playboy": "playboy",
+            "Wendy's": "wendys-food", "KFC": "kfc-food", "Yahoo!": "yahoo", "AT&T": "at-and-t", "G.I. Joe": "gi-joe",
+            "The New York Times": "new-york-times", "The Washington Post": "washington-post", "The Wall Street Journal": "wall-street-journal",
+            "Frosted Flakes": "tony-the-tiger",
+        },
+        "people": {},
+    },
 }
 KINDS = ["Comedy", "Drama", "Cartoons & kids", "Reality & talk", "Miniseries & British"]
 
@@ -212,20 +277,25 @@ def film_key(title: str, year: str) -> str:
 
 
 def load_books(src=BOOKS) -> list[dict]:
-    """Every book (or stage work), shelf by shelf, oldest first. A heading reads "# Title | Genre, Place | Author | Year"."""
+    """Every book (or stage work), shelf by shelf, oldest first. A heading reads "# Title | Genre, Place | Author | Year".
+    In the LIBRARIES that say so, the author and the year can be left out: myths and brands have neither."""
+    loose = LIBRARIES.get(src.name, {}).get("loose")
     books = []
     for p in sorted(src.glob("*.md")):
         shelf, _, text = p.read_text(encoding="utf-8").removeprefix("## ").partition("\n")
         mine = []
         for b in parse_short(text, p.name):
+            if loose and " | " not in b["about"]:
+                b["about"] += " | unknown | 0"
             m = re.fullmatch(r"(.+?) \| (.+) \| ((?:about )?(\d+)( BC)?)", b["about"])
             if not m or not b["text"]:
                 raise ValueError(f"{p.name}: {b['title']} needs a genre, an author, a year and some text")
             genre, by, when, year, bc = m.groups()
             about = film_about(genre, by).removesuffix(" by unknown")
-            mine.append(b | {"shelf": shelf, "by": "" if by == "unknown" else by, "when": when, "year": -int(year) if bc else int(year),
-                             "about": about, "key": film_key(b["title"], "").strip("-") if src == BOOKS else film_key(b["title"], str(abs(int(year))))})
-        books += sorted(mine, key=lambda b: b["year"])
+            mine.append(b | {"shelf": shelf, "by": "" if by == "unknown" else by, "when": "" if when == "0" else when, "year": -int(year) if bc else int(year),
+                             "about": about, "key": film_key(b["title"], "").strip("-") if src == BOOKS else film_key(b["title"], str(abs(int(year)))).removesuffix("-0")})
+        # Brands have no year, so they go in alphabetical order. Undated myths keep the order they're written in.
+        books += sorted(mine, key=lambda b: (b["year"], sort_key(b["title"]) if src.name == "ads" and not b["year"] else ""))
     twice = {k for k, n in Counter(b["key"] for b in books).items() if n > 1}
     for b in books:
         if b["key"] in twice and src not in (BOOKS, STAGE):  # two works of one year called The Kiss
@@ -269,12 +339,12 @@ def album_people(by: str) -> list[str]:
 
 
 def makers(by: str) -> list[str]:
-    return [by] if by in ("Alfred, Lord Tennyson", "Christo and Jeanne-Claude") else people(by)
+    return [by] if by in ("Alfred, Lord Tennyson", "Christo and Jeanne-Claude", "Jacob and Wilhelm Grimm", "Asbjørnsen and Moe", "Partnership for a Drug-Free America") else people(by)
 
 
 def filed_under(name: str, lib: str) -> str:
     """Where a name goes in the list. Bands and game companies go by the whole name."""
-    if lib in ("albums", "games") or name in ("Leonardo da Vinci", "El Greco"):
+    if lib in ("albums", "games", "songs") or name in ("Leonardo da Vinci", "El Greco"):
         return re.sub("^The ", "", name)
     if m := re.search(r"\bvan (Gogh|Dyck|Eyck|der Weyden)$", name):
         return m.group(0)
@@ -387,7 +457,7 @@ def build_books(src=BOOKS, name="books") -> int:
     unique(books)
     lib = LIBRARIES.get(name)
     terms = library_terms(books, lib) if lib else book_terms(books) if src == BOOKS else stage_terms(books)
-    credit = {"books": lambda by: [by] if by not in NOBODY else [], "stage": people, "albums": album_people}.get(name, makers)
+    credit = {"books": lambda by: [by] if by not in NOBODY else [], "stage": people, "albums": album_people, "songs": lambda by: [] if by in NOBODY else by.split(" with ")}.get(name, makers)
     written = Counter(a for b in books for a in credit(b["by"]))
     crash = OUT.parent / "crash" / "find.json"
     if lib:
