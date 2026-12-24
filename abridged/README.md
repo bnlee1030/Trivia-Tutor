@@ -1,7 +1,7 @@
 # Abridged
 
-Overviews of shows, films, books, stage works, poems, art, albums, classical music and games, for answering trivia about things you'll never watch, read or hear.
-There is a folder per category: `tv/`, `film/`, `books/`, `stage/`, `poems/`, `art/`, `albums/`, `classical/` and `games/`.
+Overviews of shows, films, books, stage works, poems, art, albums, classical music, games, songs, myths, tales and ads, for answering trivia about things you'll never watch, read or hear.
+There is a folder per category: `tv/`, `film/`, `books/`, `stage/`, `poems/`, `art/`, `albums/`, `classical/`, `games/`, `songs/`, `myths/`, `tales/` and `ads/`.
 
 Big shows get a file each, in the format below. Other shows, and everything in the other folders, use the compact format further down.
 
@@ -121,3 +121,12 @@ To add another library, make the folder, add it to `LIBRARIES`, and add it to `L
 
 The works were chosen by how often they come up in the clue archive, plus well-known recent ones.
 The text was written from memory. It was compared with the archive's clues that name each title, so fix any that look wrong.
+
+## Songs, myths, tales and ads
+
+These work the same way.
+
+- `songs/` files each song under the singer people know it by, and the text names the writer. Write a guest as `Queen with David Bowie`, so both get a page. Describe the words and don't quote more than a phrase, since lyrics are under copyright. Songs from shows are in `stage/`.
+- `myths/` and `ads/` can leave out the maker and the year: `# Medusa | Monster, Greek`. Undated entries come first on their shelf: myths in the order you write them, brands in alphabetical order. The `loose` setting in `LIBRARIES` allows it.
+- `tales/` has fairy tales, fables and short stories. Some famous stories, such as "The Lottery" and "The Tell-Tale Heart", are in `books/`.
+- `ads/` files brands by name, with slogans and mascots in the text. Commercials, causes and political slogans have shelves of their own.

@@ -67,6 +67,14 @@ related: The passenger pigeon
 
 This **flightless** bird lived only on the island of **Mauritius**, in the **Indian Ocean**. Dutch sailors reached it in **1598**, and it was **extinct** by about 1681, because of people and the pigs and rats they brought. It was a kind of giant **pigeon**, larger than a turkey, and a relative, the **solitaire**, lived on nearby islands. We say "**dead as** a dodo", and the word also means a stupid person. In ***Alice's Adventures in Wonderland*** it runs a **Caucus** race, in which everyone wins.
 
+# Mauritius
+about: Island of the dodo, named for Maurice of Nassau
+related: The dodo
+
+This island country in the **Indian Ocean** was the only home of the **dodo**. It lies about 500 miles east of **Madagascar**, and its capital is **Port Louis**. The **Dutch** named it in **1598** for Prince **Maurice** of **Nassau**. The French and then the British held it, and it became independent in **1968**. In **2025** the United Kingdom agreed to hand it the **Chagos** Islands.
+
+It isn't **Mauritania**, which is a desert country in northwest Africa. **Black River Gorges** is its national park.
+
 # The passenger pigeon
 about: Bird that went from billions to none
 related: The dodo; Cincinnati

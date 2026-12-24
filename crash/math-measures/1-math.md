@@ -309,3 +309,9 @@ related: 12; A gross
 namesake: yes
 
 It's the number of **items** in a **gross**, a **dozen dozen**. It's 12 **squared**, and the number of **square inches** in a square foot. Many sets of **mah-jongg** tiles have that many pieces. It's also the twelfth **Fibonacci** number.
+
+# 169
+about: 13 squared
+related: 144
+
+This is **13** times 13, and so the square of **-13** as well. It comes between **144**, which is 12 squared, and **196**, which is 14 squared. It's also the sum of two squares, **25** and **144**, because a right triangle can have sides of **5**, **12** and **13**.

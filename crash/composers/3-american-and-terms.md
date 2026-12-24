@@ -114,3 +114,11 @@ about: Singing without instruments
 related: Allegro
 
 This **term** means singing without **accompaniment** by instruments. It's Italian for "in **chapel** style", since it was first used of **choral** music in church. **Barbershop** quartets, **doo-wop** and **Gregorian chant** are sung this way. **Bobby McFerrin's** "**Don't Worry, Be Happy**" was the first No. 1 hit of the kind. The **Whiffenpoofs** of **Yale** are the oldest college group, and ***Pitch Perfect*** is about a contest for them. **Pentatonix** is a popular group.
+
+# forte
+about: Loud, or a person's strong point
+related: piano; crescendo
+
+In music this **Italian** word means **loud**, and it's written as an ***f***. Two of them, **fortissimo**, mean very loud. Its opposite is **piano**, or soft, and the instrument was first called the **pianoforte** because it could play both.
+
+It also means a person's **strong point**. In **fencing** it's the strong part of the blade, near the handle, and the weak part is the **foible**.
