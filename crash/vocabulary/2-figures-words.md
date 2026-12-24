@@ -61,6 +61,7 @@ related: A spoonerism
 # A spoonerism
 about: Swapped first sounds
 related: A malapropism
+any: .
 
 The Rev. **William Archibald Spooner** of **New College**, **Oxford**, is said to have toasted the "**queer old dean**" for the dear old queen. **Shel Silverstein's** ***Runny Babbit*** is written in them.
 

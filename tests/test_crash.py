@@ -57,6 +57,12 @@ def test_a_common_first_name_links_only_between_related_pages():
     assert "gertrude" in links("hamlet") and "gertrude" not in links("sons-and-lovers")
 
 
+def test_any_counts_clues_sorted_under_other_topics():
+    def clues(x):
+        return json.loads((DATA / "crash" / "pages" / f"{x}.json").read_text(encoding="utf-8"))["clues"]
+    assert len(clues("nome-iditarod")) >= 15 and len(clues("spoonerism")) >= 8
+
+
 def test_a_name_with_two_pages():
     def links(x):
         return json.loads((DATA / "crash" / "pages" / f"{x}.json").read_text(encoding="utf-8"))["links"]
