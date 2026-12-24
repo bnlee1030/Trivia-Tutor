@@ -232,3 +232,13 @@ about: Ziegfeld comedian and Baby Snooks
 related: Funny Girl
 
 **1891–1951**, born **Fania Borach** in New York. "**My Man**" and "**Second Hand Rose**". She clowned in ballets and in a Yiddish accent. On radio she was the brat **Baby Snooks**. She had her **nose** fixed in 1923; **Dorothy Parker** said she'd cut it off to spite her race. Husbands: **Nicky Arnstein**, who was in **Leavenworth**, and **Billy Rose**.
+
+# Anna
+id: anna-king-and-i
+about: Governess in The King and I
+related: The King and I; Siam
+namesake: yes
+
+**Anna Leonowens** is the British widow who comes to **Siam** in the 1860s to teach the king's many children in ***The King and I***. She sings "**I Whistle a Happy Tune**", "**Getting to Know You**" and "**Shall We Dance?**" **Gertrude Lawrence** played her first, in **1951**, and **Deborah Kerr** played her on film, with **Marni Nixon** singing.
+
+She was a real person, and **Margaret Landon** wrote about her in the 1944 book ***Anna and the King of Siam***.

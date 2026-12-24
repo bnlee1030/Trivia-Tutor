@@ -220,3 +220,11 @@ about: Portugal's old money
 related: the euro
 
 This was **Portugal's** currency before the euro, and was divided into **100 centavos**. The name means "**shield**", which was on the old coin. **Cape Verde**, once Portuguese, still uses one.
+
+# a guinea
+about: Old British coin worth 21 shillings
+related: a shilling; a crown
+
+This **gold** coin was worth **21 shillings**, or one **pound** and one **shilling**. It was first made in **1663** and got its name because the gold came from the coast of **West Africa**. The coin was replaced by the gold **sovereign** in the 1810s, but prices for things like fees and racehorses were still given in this unit long after.
+
+Some **horse races** in England keep the name, such as the **2,000 Guineas** at **Newmarket**.

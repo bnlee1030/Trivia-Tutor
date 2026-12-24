@@ -303,3 +303,11 @@ about: Shoe named for an antelope
 related: Nike; Adidas
 
 The firm goes back to a shoemaker in **Bolton**, **England**, in **1895**. It took its present name in **1958**, from the **rhebok**, an African **antelope**. Its **Freestyle**, of **1982**, was made for women doing **aerobics** and was a huge hit. **The Pump**, 1989, could be inflated for a snug fit. **Shaquille O'Neal** and **Allen Iverson** wore the brand. In 1992 its "**Dan and Dave**" ads backfired when Dan O'Brien missed the Olympics. **Adidas** owned it from 2006 to 2022.
+
+# Oregon
+id: oregon-nike
+about: Home of Nike
+related: Nike
+namesake: yes
+
+**Nike** is based near **Beaverton**, outside **Portland**. **Phil Knight** ran track at the University of Oregon in **Eugene** under the coach **Bill Bowerman**, and the two started the company in 1964 as **Blue Ribbon Sports**. Bowerman made soles in his wife's **waffle iron**. **Columbia Sportswear** is from this state too.

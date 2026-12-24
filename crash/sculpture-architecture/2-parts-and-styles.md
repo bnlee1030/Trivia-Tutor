@@ -93,3 +93,11 @@ about: Small dome on a roof
 related: A rotunda
 
 From the Latin for "**little cask**" or cup. It lets in light and air. **Barns** and courthouses often have one with a **weather vane**. **Monticello** has a dome, and **Mount Vernon** this. The **red caboose** had one for a lookout, and the **Space Station** has one with seven windows.
+
+# Ionic
+about: Greek column topped with scrolls
+related: Doric; Corinthian
+
+This is the Greek order of columns with spiral **scrolls**, called **volutes**, at the top. It's the second oldest of the three, slimmer than plain **Doric** and simpler than leafy **Corinthian**, and it stands on a base. The **Erechtheum** on the **Acropolis** in **Athens** has it. Its columns usually have **24** grooves, called flutes.
+
+It's named for **Ionia**, on the west coast of what is now **Turkey**. In chemistry the same word is a **bond**, in which one atom gives **electrons** to another.
