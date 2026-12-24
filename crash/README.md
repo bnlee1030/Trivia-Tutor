@@ -11,6 +11,7 @@ about: *novel*, Mark Twain, 1876     one line for the cover
 related: Mark Twain; Huckleberry Finn
 only: Twain|\[Tom Sawyer\]           only if the answer means other things too: keep clues that match
 not: Rush                            and drop clues that match
+any: Alaska|gold                     only if one-word clues get sorted under other topics: count those that match too
 nolink: Emma                         only if a bold word here would link to the wrong page
 namesake: yes                        only if the name is a common one: other pages link here only if one names the other
 id: beatrice-dante                   only if another page in the subject already has the same name
@@ -18,7 +19,9 @@ id: beatrice-dante                   only if another page in the subject already
 The short version, then the rest.
 ```
 
-`only` and `not` are regular expressions, tested against `the clue [the answer]`.
+`only` and `not` are regular expressions, tested against `the clue [the answer]`. So is `any`, but against the clue alone.
+A one-word answer normally counts only when the clue was sorted under the lesson's own topic or subject. `any: .` takes
+every clue with that answer, for a word that has just one meaning.
 
 An answer taught in two lessons of a subject is written up once, and both lessons open that page. If it means something
 else in the second lesson, write it there too, with an `id`. `related` can name any page in the subject, by its term or

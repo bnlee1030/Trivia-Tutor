@@ -240,6 +240,7 @@ This **Alaskan** sled-dog race is about **1,000** miles long, from **Anchorage**
 id: nome-iditarod
 about: End of the Iditarod
 related: The Iditarod
+any: .
 
 The **Iditarod** ends in this **Alaska** town on the **Bering Sea**, under a wooden **arch**. In **1925** dog teams brought medicine there to stop **diphtheria**. **Gold** was found on its beaches in 1899, and **Wyatt Earp** ran a saloon there. One story is that a mapmaker wrote "**?Name**" and someone misread it.
 

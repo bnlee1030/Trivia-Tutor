@@ -14,7 +14,7 @@ from .abridged import curl
 
 SRC = archive.ROOT / "crash"
 OUT = archive.ROOT / "docs" / "data" / "crash"
-HEADERS = {"id", "title", "about", "related", "only", "not", "nolink", "namesake"}
+HEADERS = {"id", "title", "about", "related", "only", "not", "any", "nolink", "namesake"}
 
 
 def slug(text: str) -> str:
@@ -97,6 +97,9 @@ def build() -> dict:
             for i, term in find(lessons[lesson_id]):
                 if (x := pages_here.get(norm(term))) and wanted(by_id[x], rows[i]):
                     clues[x].add(i)
+    for x, p in by_id.items():  # the sorter files a one-word answer under all kinds of topics
+        if "any" in p:
+            clues[x] |= {i for i in find.by_answer.get(norm(p["term"]), ()) if re.search(p["any"], rows[i].clue) and wanted(p, rows[i])}
 
     (OUT / "pages").mkdir(parents=True, exist_ok=True)
     find_list, n_clues = [], 0
