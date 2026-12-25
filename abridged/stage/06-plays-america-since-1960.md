@@ -53,7 +53,7 @@ A **blind** young man leaves his mother for an apartment of his own, and meets t
 A Black saloon owner in the Village takes on the white mob. The first **Pulitzer** for a Black playwright.
 # Last of the Red Hot Lovers | Comedy | Neil Simon | 1969
 The owner of a **fish** restaurant tries, and fails, to have an affair in his mother's apartment.
-# The Effect of Gamma Rays on Man-in-the-Moon Marigolds | Drama | Paul Zindel | 1970
+# The Effect of Gamma Rays on Man-in-the-Moon Marigolds | Drama | Paul Zindel | 1965
 A shy girl's **science fair** project shines in spite of her bitter mother. A Pulitzer. The author also wrote "**The Pigman**."
 @ Tillie = the girl; Beatrice = the mother
 # The House of Blue Leaves | Comedy | John Guare | 1971
@@ -107,7 +107,7 @@ Two brothers, a **screenwriter** and a thief, slowly trade places in their mothe
 # A Soldier's Play | Mystery | Charles Fuller | 1981
 Who shot a hated Black sergeant at an army base in **Louisiana** in 1944? A Pulitzer. **Denzel Washington** was in it, on stage and film.
 @ Sergeant Waters = the dead man; Captain Davenport = who investigates
-# Agnes of God | Drama | John Pielmeier | 1980
+# Agnes of God | Drama | John Pielmeier | 1979
 A young **nun** gives birth, and the baby is found dead in a wastebasket.
 @ Dr. Livingstone = the psychiatrist
 # Torch Song Trilogy | Comedy drama | Harvey Fierstein | 1982

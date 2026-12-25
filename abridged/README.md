@@ -64,7 +64,7 @@ One to three sentences: the plot, the hook, the famous line and any big Oscars, 
 
 The films were chosen by how often they come up in the clue archive, their Oscars, and how many people saw them.
 Directors and cast lists were checked against data from [TMDB](https://www.themoviedb.org/). This product uses the TMDB data but is not endorsed or certified by TMDB.
-The plots, quotes and award notes were written from memory for films up to 2025, so fix any that look wrong.
+The plots, quotes and award notes were written from memory for films up to 2025. Names, years, credits and awards were then checked against Wikipedia (a May 2026 copy). Plot details and quotes were only partly checked, so fix any that look wrong.
 
 ## Books
 
@@ -84,7 +84,7 @@ One to four short sentences: the plot with its ending, the setting, the famous l
 
 The books were chosen by how often they come up in the clue archive, plus well-known recent ones and prize winners.
 Most titles and authors were checked against a public Goodreads dataset, and years against the crash courses where there is one.
-The plots, characters and quotes were written from memory, so fix any that look wrong.
+The plots, characters and quotes were written from memory. Names, years, credits and awards were then checked against Wikipedia (a May 2026 copy). Plot details and quotes were only partly checked, so fix any that look wrong.
 
 ## Stage
 
@@ -102,7 +102,7 @@ The plots, characters and quotes were written from memory, so fix any that look 
 - A work links to its crash course when a page has the same title and says it's a play, musical, opera or ballet. For other pages, add the title to `STAGE_PAGES`. People are matched by full name, with exceptions in `NAME_PAGES`.
 
 The works were chosen by how often they come up in the clue archive, plus Pulitzer and Tony winners and recent hits.
-The text was written from memory. Years and credits were compared with the archive's clues where a clue gives them, so fix any that look wrong.
+The text was written from memory. Years and credits were compared with the archive's clues where a clue gives them. Names, years, credits and awards were then checked against Wikipedia (a May 2026 copy). Plot details and quotes were only partly checked, so fix any that look wrong.
 
 ## Poems, art, albums, classical music and games
 
@@ -120,7 +120,7 @@ These five folders also work like `books/`: a file per shelf, and `# Title | Gen
 To add another library, make the folder, add it to `LIBRARIES`, and add it to `LIBS` in `docs/js/abridged.js`. That gives it pages, a card and search.
 
 The works were chosen by how often they come up in the clue archive, plus well-known recent ones.
-The text was written from memory. It was compared with the archive's clues that name each title, so fix any that look wrong.
+The text was written from memory. It was compared with the archive's clues that name each title. Names, years, credits and awards were then checked against Wikipedia (a May 2026 copy). Plot details and quotes were only partly checked, so fix any that look wrong.
 
 ## Songs, myths, tales and ads
 

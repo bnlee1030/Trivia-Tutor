@@ -215,7 +215,7 @@ A rich, loving couple solves murders. "When they met, it was **murder**."
 **Aliens** give a teacher a flying suit. He loses the **instructions**. The theme, "Believe It or Not," hit number two.
 @ Ralph Hinkley = William Katt; Bill Maxwell, of the FBI = Robert Culp
 
-# Simon & Simon | Detective drama, CBS, 1981 to 1989
+# Simon & Simon | Detective drama, CBS, 1981 to 1988
 Two very different brothers are private eyes in **San Diego**.
 @ Rick = Gerald McRaney; A.J. = Jameson Parker
 

@@ -139,7 +139,7 @@ The theme of "**Alfred Hitchcock Presents**."
 The "**Poet and Peasant**" man too. Cartoons love both.
 # Scottish Symphony | Symphony, German | Felix Mendelssohn | 1842
 The **Third**. It came to him in the ruined chapel at **Holyrood**, **Edinburgh**, home of **Mary, Queen of Scots**. For **Queen Victoria**.
-# Chopsticks | Piano, British | Euphemia Allen | 1877
+# Chopsticks | Piano, British | Euphemia Allan | 1877
 By a girl of 16, for two **fingers**. "The Celebrated Chop Waltz."
 # Ave Maria | Song, French | Charles Gounod | 1859
 A tune laid over **Bach's** first prelude.

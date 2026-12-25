@@ -161,7 +161,7 @@ By a man who'd never seen a **game**. Sung in the **seventh-inning stretch**. **
 In Britain it's the **Hokey Cokey**. Put parts of you in, and shake them all **about**.
 # The Chicken Dance | Party song, Swiss | Werner Thomas | about 1957
 At weddings and **Oktoberfest**. An **accordion** player wrote it about ducks.
-# The Wheels on the Bus | Children's song, American | Verna Hills | 1939
+# The Wheels on the Bus | Children's song, American | Verna Hills | 1937
 What each part of the **bus** does, all through the town.
 # Old MacDonald Had a Farm | Children's song | unknown | about 1917
 **E-I-E-I-O**.

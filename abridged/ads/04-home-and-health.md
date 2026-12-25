@@ -72,7 +72,7 @@ They work **hard** so you don't have to.
 # Febreze | Air freshener
 **Noseblind**.
 # S.O.S | Soap pads
-Save Our **Saucepans**. **Magoo** did ads.
+Save Our **Saucepans**. Steel wool with the soap already in it.
 # Brillo | Soap pads
 **Warhol** stacked the boxes.
 # Palmolive | Dish soap
@@ -192,7 +192,7 @@ Maybe she's **born** with it. Named for the founder's sister **Mabel**.
 # Enjoli | Perfume
 She can bring home the **bacon** and fry it up in a pan.
 # Jean Naté | Bath splash
-It takes the **shock** out of bathing.
+An after-bath **splash**, now from **Revlon**.
 # Coppertone | Sunscreen
 A **dog** tugs a little girl's suit. **Jodie Foster's** first ad. "Tan, don't **burn**."
 # Vaseline | Petroleum jelly

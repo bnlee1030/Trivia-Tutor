@@ -20,7 +20,7 @@ She lost her **sheep**. Leave them alone, and they'll come home, wagging their *
 "**Pudding and pie**, kissed the girls and made them **cry**." He ran away from the **boys**.
 # Simple Simon | Nursery rhyme | unknown | 1764
 He met a **pieman** going to the fair, and had no **penny**. He fished for a **whale** in his mother's pail.
-# Old King Cole | Nursery rhyme | unknown | 1708
+# Old King Cole | Nursery rhyme | unknown | 1709
 A "**merry old soul**." He called for his **pipe**, his **bowl** and his **fiddlers three**.
 # Old Mother Hubbard | Nursery rhyme | Sarah Catherine Martin | 1805
 Her **cupboard** was bare, so the poor **dog** had none.
@@ -71,9 +71,9 @@ The **bells** of London's churches, **St. Clement's** first. It runs through "**
 Some like it in the **pot**, **nine days old**. "**Some like it hot**."
 # Tom, Tom, the Piper's Son | Nursery rhyme | unknown | about 1795
 He stole a **pig** and ran away.
-# Three Little Kittens | Nursery rhyme | Eliza Lee Cabot Follen | 1843
+# Three Little Kittens | Nursery rhyme | Eliza Lee Cabot Follen | 1833
 They lost their **mittens**, so they'll have no **pie**.
-# Monday's Child | Nursery rhyme | unknown | 1838
+# Monday's Child | Nursery rhyme | unknown | 1836
 **Fair of face**. Tuesday's is full of **grace**, Wednesday's full of **woe**, Thursday's has far to **go**, and Saturday's works hard for a living.
 - Friday's child | is loving and giving
 # Solomon Grundy | Nursery rhyme | unknown | 1842

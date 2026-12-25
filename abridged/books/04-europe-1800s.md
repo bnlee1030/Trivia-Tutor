@@ -20,7 +20,7 @@ A bored dandy turns down **Tatyana**, kills his friend **Lensky** in a **duel** 
 An old man gives everything to two ungrateful **daughters**, as in "**King Lear**." Part of "**The Human Comedy**," about 90 linked works.
 @ Rastignac = the ambitious student; Vautrin = the master criminal; Madame Vauquer = the boarding-house keeper
 # Fairy Tales Told for Children | Stories, Danish | Hans Christian Andersen | 1835
-"**The Little Mermaid**," who turns to sea foam; "**The Ugly Duckling**"; "**The Snow Queen**"; "The Emperor's New Clothes"; "The Princess and the Pea"; "Thumbelina."
+"**The Little Mermaid**," who turns to sea foam; "The Emperor's New Clothes"; "The Princess and the Pea"; "Thumbelina." "**The Ugly Duckling**" and "**The Snow Queen**" came in the 1840s.
 # Dead Souls | Satire, Russian | Nikolai Gogol | 1842
 **Chichikov** buys up **serfs** who have died but are still on the books. The author **burned** the second part.
 # The Overcoat | Story, Russian | Nikolai Gogol | 1842

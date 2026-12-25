@@ -69,7 +69,7 @@ On **January 20**, girls dream of their future husbands. **Porphyro** hides in *
 - "Beauty is truth, truth beauty..." | "that is all ye know on earth, and all ye need to know"
 # To Autumn | Ode | John Keats | 1820
 "Season of **mists** and mellow **fruitfulness**." He died in Rome at **25**. His grave says "Here lies one whose name was writ in **water**."
-# Abou Ben Adhem | Poem | Leigh Hunt | 1838
+# Abou Ben Adhem | Poem | Leigh Hunt | 1834
 "May his **tribe** increase!" An **angel** writes the names of those who love God. "Write me as one that loves his fellow men."
 # Casabianca | Poem | Felicia Hemans | 1826
 "The **boy stood on the burning deck**," at the battle of the **Nile**.
@@ -125,7 +125,7 @@ To her husband, **Robert**, who called her his "**little Portuguese**." They are
 A woman makes her way as a **poet**.
 # The Song of the Shirt | Poem | Thomas Hood | 1843
 "**Stitch! stitch! stitch!**" A poor seamstress.
-# The Owl and the Pussy-cat | Nonsense poem | Edward Lear | 1871
+# The Owl and the Pussy-cat | Nonsense poem | Edward Lear | 1870
 They sail in a **pea-green boat** for a year and a day, buy a **ring** from a **pig**, and dine with a **runcible spoon**.
 # A Book of Nonsense | Limericks | Edward Lear | 1846
 It made the **limerick** popular. The poet also gave **drawing** lessons to Queen Victoria.
@@ -163,9 +163,9 @@ It's on his grave in **Samoa**.
 # Invictus | Poem | William Ernest Henley | 1875
 "I am the master of my **fate**, I am the captain of my **soul**." He'd lost a leg, and was a model for **Long John Silver**. **Mandela** read it in prison.
 - "My head is bloody..." | "but unbowed"
-# The Hound of Heaven | Poem | Francis Thompson | 1893
+# The Hound of Heaven | Poem | Francis Thompson | 1890
 "I fled **Him**, down the nights and down the days."
-# Non Sum Qualis Eram | Poem | Ernest Dowson | 1894
+# Non Sum Qualis Eram | Poem | Ernest Dowson | 1891
 "I have forgot much, **Cynara**! **gone with the wind**." It gave **Margaret Mitchell** her title. He also wrote "days of **wine and roses**."
 # A Shropshire Lad | Poems | A.E. Housman | 1896
 Young men who die early. "**When I Was One-and-Twenty**," "**Loveliest of Trees**, the Cherry" and "**To an Athlete Dying Young**."

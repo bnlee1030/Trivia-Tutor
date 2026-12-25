@@ -83,7 +83,7 @@ From **Vermont**. Average gift: **$27**.
 The **Bolsheviks**.
 # Liberté, Égalité, Fraternité | Motto, French | Maximilien Robespierre | 1790
 **Vichy** swapped it for Work, Family, Fatherland.
-# Labour Isn't Working | Poster, British | Margaret Thatcher | 1979
+# Labour Isn't Working | Poster, British | Margaret Thatcher | 1978
 A line of the **unemployed**. **Saatchi & Saatchi**.
 # Votes for Women | Slogan, British | Emmeline Pankhurst | 1905
 **Suffragettes**. **Purple**, white and green.

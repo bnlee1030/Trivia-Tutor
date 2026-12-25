@@ -12,7 +12,7 @@ Two pairs of **twins** in **Ephesus**, all in one day. His **shortest** play. It
 The king of **Navarre** and three friends swear off women for **three years** of study. Then the princess of **France** arrives with three ladies. It ends with no weddings, and has his longest word, "**honorificabilitudinitatibus**."
 @ Berowne = the wittiest lord; Rosaline = his lady; Don Armado = the boastful Spaniard; Holofernes = the schoolmaster
 # A Midsummer Night's Dream | Comedy | William Shakespeare | 1595
-Four lovers get lost in a wood near **Athens**, where fairies meddle with a **love juice**. A weaver gets the head of an **ass**, and the fairy queen falls for him. Workmen put on "**Pyramus and Thisbe**" at the wedding. Five **moons of Uranus** are named for it.
+Four lovers get lost in a wood near **Athens**, where fairies meddle with a **love juice**. A weaver gets the head of an **ass**, and the fairy queen falls for him. Workmen put on "**Pyramus and Thisbe**" at the wedding. Three **moons of Uranus** are named for it: Titania, Oberon and Puck.
 @ Puck = Robin Goodfellow, the sprite; Oberon = the fairy king; Titania = the fairy queen; Nick Bottom = the weaver; Hermia and Lysander = the lovers who elope; Helena and Demetrius = the other two; Theseus and Hippolyta = the duke and his Amazon bride; Peter Quince = the carpenter who directs
 - "Lord, what fools..." | "these mortals be"
 - "The course of true love..." | "never did run smooth"
