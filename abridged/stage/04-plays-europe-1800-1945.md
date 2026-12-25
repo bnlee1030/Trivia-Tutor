@@ -45,7 +45,7 @@ On **Midsummer's Eve**, a count's daughter goes to bed with her father's **valet
 @ Jean = the valet; Kristin = the cook, his fiancée
 # The Father | Drama, Swedish | August Strindberg | 1887
 A wife drives her husband mad by making him doubt that their **daughter** is his. He ends in a **straitjacket**.
-# Hedda Gabler | Drama, Norwegian | Henrik Ibsen | 1890
+# Hedda Gabler | Drama, Norwegian | Henrik Ibsen | 1891
 A **general's daughter**, bored with her scholar husband, burns another man's manuscript, gives him a **pistol**, and in the end shoots herself with the other.
 @ Hedda = the bored wife; George Tesman = the husband; Eilert Løvborg = who wrote the manuscript; Judge Brack = who has her in his power; Thea Elvsted = who helped with the book
 - What she wants to see in Løvborg's hair | vine leaves

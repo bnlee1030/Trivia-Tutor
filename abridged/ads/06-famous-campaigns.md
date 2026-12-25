@@ -73,7 +73,7 @@ Written the day after **September 11**.
 Do you know where your **children** are?
 # Be Prepared | Motto | Boy Scouts | 1908
 His initials: **Baden-Powell**. The **Coast Guard** is "**Semper Paratus**."
-# The Real Men of Genius | Radio ads | Bud Light | 1999
+# The Real Men of Genius | Radio ads | Bud Light | 1998
 They mocked "Mr. Way Too Much **Cologne** Wearer" and more.
 # The Daisy Ad | Political commercial | Lyndon B. Johnson | 1964
 A girl counts **petals**, then a **nuclear** countdown. Shown only **once**, against **Goldwater**. By **Tony Schwartz**.

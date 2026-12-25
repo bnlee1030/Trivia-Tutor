@@ -26,7 +26,7 @@ Folk-singing brothers whose anti-**Vietnam** jokes got them fired. "Mom always l
 @ Hosts = Tom and Dick Smothers
 - What Tommy did as well as sing | yo-yo tricks
 
-# Hee Haw | Country variety, CBS and syndicated, 1969 to 1992
+# Hee Haw | Country variety, CBS and syndicated, 1969 to 1993
 **Country** music and corny jokes in Kornfield Kounty.
 @ Hosts = Buck Owens and Roy Clark; Minnie Pearl, with a price tag on her hat = Sarah Cannon
 

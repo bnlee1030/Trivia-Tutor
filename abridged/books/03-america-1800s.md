@@ -65,7 +65,7 @@ Three Americans in **Rome** and **Donatello**, a count who looks like a statue a
 # Uncle Tom's Cabin | Novel | Harriet Beecher Stowe | 1852
 "**Life Among the Lowly**." A saintly slave is sold down the river and beaten to death. **Lincoln** supposedly said she was "the little woman who wrote the book that started this **great war**."
 @ Simon Legree = the cruel owner; Little Eva = the angelic child who dies; Topsy = who "just growed"; Eliza = who crosses the ice on the Ohio River; Augustine St. Clare = Eva's father; Shelby = Tom's first owner
-# Ruth Hall | Novel | Fanny Fern | 1855
+# Ruth Hall | Novel | Fanny Fern | 1854
 A widow supports her children by writing for the **papers**, as the author did.
 # The Man Without a Country | Story | Edward Everett Hale | 1863
 **Philip Nolan** says "I wish I may never hear of the **United States** again," and is kept at sea for life so that he doesn't.

@@ -154,7 +154,7 @@ The **Frito Bandito**, voiced by **Mel Blanc**, was dropped in 1971.
 # Ruffles | Potato chips
 They have **ridges**.
 # Planters | Peanuts
-**Mr. Peanut**: top hat, **monocle**, cane. A boy of 13 drew him in 1916. He **died** in a 2020 ad.
+**Mr. Peanut**: top hat, **monocle**, cane. A schoolboy drew him for a contest in 1916. He **died** in a 2020 ad.
 # M&M's | Candy
 They melt in your **mouth**, not in your hands. For **Mars** and **Murrie**. **Red** and Yellow talk.
 # Snickers | Candy

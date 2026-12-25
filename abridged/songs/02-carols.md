@@ -27,7 +27,7 @@ Written for **Thanksgiving**, some say. The first song played in **space**, on *
 From the **Orient**, with **gold**, **frankincense** and **myrrh**. **Melchior**, Caspar and Balthazar.
 # O Little Town of Bethlehem | Carol, American | Phillips Brooks | 1868
 By a **Philadelphia** rector who had been there on horseback.
-# Away in a Manger | Carol, American | unknown | 1885
+# Away in a Manger | Carol, American | unknown | 1882
 Long said, wrongly, to be by **Martin Luther**.
 # It Came Upon the Midnight Clear | Carol, American | Edmund Sears | 1849
 By a **Unitarian** minister in Massachusetts.
