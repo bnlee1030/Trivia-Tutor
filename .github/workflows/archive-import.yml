@@ -72,6 +72,8 @@ jobs:
         run: trivia-tutor archive trainer
       - run: scripts/commit_and_push.sh "Build study guide" docs/data
       - name: Write topic study guides
+        id: guides
         if: env.HAS_KEY == 'true'
         run: trivia-tutor archive guides --wait 60
       - run: scripts/commit_and_push.sh "Topic study guides" docs/data
+        if: ${{ !cancelled() && contains(fromJSON('["success", "failure"]'), steps.guides.outcome) }}

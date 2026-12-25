@@ -14,6 +14,9 @@ export function slug(text, n = 80) {
 export const pathToHash = (path) => "#/t/" + path.map(encodeURIComponent).join("/");
 export const pathKey = (path) => path.map((p) => slug(p, 40)).join("--").slice(0, 180);
 
+/** Whether a key press belongs to a text box or an open sheet, not to the quiz behind it. */
+export const typing = (e) => e.metaKey || e.ctrlKey || e.altKey || Boolean(document.querySelector(".sheet")) || Boolean(e.target?.closest?.("input, textarea, select"));
+
 export function toast(msg, ms = 3500) {
   let t = $("#toast");
   t.textContent = msg;

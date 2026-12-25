@@ -46,7 +46,7 @@ export function searchBox(input, box, footer = () => "") {
 
 /** Key words that have a page of their own become links to it. */
 const linked = (html, pages) => html.replace(/<span class="key">(.*?)<\/span>/g, (all, words) => {
-  const page = pages[normAnswer(words.replace(/<[^>]+>|&[^;]+;/g, ""))];
+  const page = pages[normAnswer(words.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&#?\w+;/g, ""))];
   return page ? `<a href="${termHref(page)}">${words}</a>` : all;
 });
 

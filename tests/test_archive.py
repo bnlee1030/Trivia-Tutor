@@ -76,6 +76,7 @@ def test_stats(fake_site):
 
 def test_norm_answer():
     assert analyze.norm_answer("(Abraham) Lincoln") == "lincoln"
+    assert analyze.norm_answer("Lewis & Clark") == "lewis and clark"  # same case in tests/js/srs.test.mjs
     assert analyze.norm_answer('the "Nile" River') == "nile river"
     assert analyze.display_answer("(Abraham) Lincoln") == "Lincoln"
 
@@ -104,3 +105,14 @@ def test_seed_rules():
                        "SHAKESPEAREAN CHARACTERS": "literature/shakespeare", "SCIENCE": "science-and-nature/*",
                        "BEFORE & AFTER": sorter.WORDPLAY, "KINGS & QUEENS": "history/royalty-and-monarchs"}.items():
         assert sorter.seed_topic(cat) == topic, cat
+
+
+def test_search_short_names_and_accents(monkeypatch):  # same cases as tests/js/archive.test.mjs
+    clues = [("A moon of Jupiter", "Io"), ("It's a trio", "Radio"), ("Bono's band", "U2"),
+             ("Brazil’s No. 10", "Pelé"), ("Pelican state", "Louisiana")]
+    rows = [archive.Row(1, "2024-01-01", "J", "MIX", "200", False, c, a) for c, a in clues]
+    monkeypatch.setattr(archive, "iter_rows", lambda: iter(rows))
+    for query, want in {"Io": "Io", "U2": "U2", "Pelé": "Pelé", "pele": "Pelé", "Brazil's": "Pelé"}.items():
+        assert [r.answer for r in archive.search(query)] == [want]
+    assert archive.search_words("The Lord of the Rings") == ["the", "lord", "the", "rings"]
+    assert archive.search_words("It") == ["it"]

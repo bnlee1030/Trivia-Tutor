@@ -14,6 +14,7 @@ import hashlib
 import json
 import re
 import time
+import unicodedata
 from dataclasses import dataclass
 from datetime import date, timedelta
 from pathlib import Path
@@ -198,12 +199,26 @@ def iter_rows() -> Iterator[Row]:
                 yield Row(int(gid), aired, rnd, cat, value, dd == "1", clue, answer)
 
 
+_SMALL = set("a an as at by in is it of on or to".split())
+
+
+def _plain(text: str) -> str:
+    text = text.lower()
+    return text if text.isascii() else re.sub(r"[\u0300-\u036f]", "", unicodedata.normalize("NFD", text)).replace("‘", "'").replace("’", "'")
+
+
+def search_words(query: str) -> list[str]:
+    """The words to look for, as in docs/js/archive.js: little ones like "of" don't count, unless that's all there is."""
+    words = re.findall(r"[a-z0-9']+", _plain(query))
+    return [w for w in words if len(w) > 2 or (len(w) == 2 and w not in _SMALL)] or words
+
+
 def search(query: str, limit: int = 40) -> list[Row]:
     """Clues whose text, answer or category mention every word of the query (newest first)."""
-    words = [w for w in re.findall(r"[a-z0-9']+", query.lower()) if len(w) > 2 or query.strip().isdigit()]
+    words = search_words(query)
     if not words:
         return []
-    pats = [re.compile(rf"\b{re.escape(w)}", re.I) for w in words]
-    hits = [r for r in iter_rows() if all(p.search(f"{r.clue} {r.answer} {r.category}") for p in pats)]
+    pats = [re.compile(rf"\b{re.escape(w)}" + (r"\b" if len(w) < 3 else "")) for w in words]
+    hits = [r for r in iter_rows() if all(p.search(t) for t in [_plain(f"{r.clue} {r.answer} {r.category}")] for p in pats)]
     hits.sort(key=lambda r: r.air_date, reverse=True)
     return hits[:limit]

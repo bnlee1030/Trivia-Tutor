@@ -89,3 +89,10 @@ test("markdown: bold italics and escaped asterisks", () => {
   assert.equal(md("See ***Hamlet*** and **Rome**"), "<p>See <strong><em>Hamlet</em></strong> and <strong>Rome</strong></p>");
   assert.equal(md("***M\\*A\\*S\\*H***"), "<p><strong><em>M&#42;A&#42;S&#42;H</em></strong></p>");
 });
+
+test("missing a clue leaves its card in the deck it's studied in", () => {
+  const clue = { clue: "own deck", answer: "a", date: "2020-01-01", round: "J", value: "200", topic: "x/y", category: "C" };
+  srs.grade(decks.clueToCard(clue, "subject:x/y"), "good");
+  trainer.answer(clue, false);
+  assert.equal(srs.cardState(decks.clueId(clue)).card.deck, "subject:x/y");
+});

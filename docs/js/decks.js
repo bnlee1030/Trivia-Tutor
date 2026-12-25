@@ -46,15 +46,16 @@ export function clueLevel(c) {
 }
 
 export const normCategory = (name) => String(name).trim().replace(/\s+/g, " ").toUpperCase();
-export const normAnswer = (a) => String(a).replace(/\([^)]*\)/g, " ").replace(/["'“”‘’.,!?]/g, "")
+// Has to give the same keys as norm_answer in trivia_tutor/analyze.py.
+export const normAnswer = (a) => String(a).replace(/\([^)]*\)/g, " ").replace(/&/g, " and ").replace(/["'“”‘’.,!?]/g, "")
   .trim().replace(/^(the|a|an)\s+/i, "").replace(/\s+/g, " ").toLowerCase();
 
 let subjectsP = null;
-export const categorySubjects = () => (subjectsP ??= getJSON("data/category_topics.json").catch(() => ({})));
+export const categorySubjects = () => (subjectsP ??= getJSON("data/category_topics.json").catch(() => { subjectsP = null; return {}; }));
 
 let taxP = null;
 export async function subjectName(topicId) {
-  taxP ??= getJSON("data/taxonomy.json").catch(() => ({ topics: [] }));
+  taxP ??= getJSON("data/taxonomy.json").catch(() => { taxP = null; return { topics: [] }; });
   const tx = await taxP;
   for (const t of tx.topics) for (const c of t.children) if (c.id === topicId) return { parent: t.name, name: c.name };
   return { parent: "", name: topicId };
@@ -79,7 +80,8 @@ function curriculumOrder(cards) {
 
 const subjectCache = new Map();
 export async function subjectDeck(topicId) {
-  if (subjectCache.has(topicId)) return subjectCache.get(topicId);
+  const version = archive.version();
+  if (subjectCache.get(topicId)?.version === version) return subjectCache.get(topicId).deck;
   const [mapping, info] = await Promise.all([categorySubjects(), subjectName(topicId)]);
   const id = `subject:${topicId}`;
   const cards = [];
@@ -90,14 +92,14 @@ export async function subjectDeck(topicId) {
     });
   }
   const deck = { id, kind: "subject", title: info.name, subtitle: info.parent, topicId, levelNames: LEVEL_NAMES, cards: curriculumOrder(cards), needsArchive: !status.have };
-  if (status.have) subjectCache.set(topicId, deck);
+  if (cards.length) subjectCache.set(topicId, { version, deck });
   return deck;
 }
 
 // ------------------------------------------------------------------ memorization decks
 
 let memIndexP = null;
-export const memIndex = () => (memIndexP ??= getJSON("data/decks/index.json").catch(() => ({ decks: [] })));
+export const memIndex = () => (memIndexP ??= getJSON("data/decks/index.json").catch(() => { memIndexP = null; return { decks: [] }; }));
 
 function memCards(deckId, data) {
   const reverse = srs.settings().reverse?.[deckId];
@@ -220,6 +222,18 @@ export function buildQueue(decks, now = Date.now()) {
     if (fresh.length) queue.push(fresh.shift());
   }
   return queue;
+}
+
+/** Which card of a session comes next: one you're still learning if its time is up, else the first in the queue that's
+ *  new or due, else (only learning cards left) the soonest, even if it's a few minutes early. */
+export function nextIndex(queue, now = Date.now()) {
+  const due = (i) => srs.cardState(queue[i].id)?.due ?? 0;
+  const all = queue.map((_, i) => i);
+  const soonest = (list) => list.reduce((a, b) => (due(b) < due(a) ? b : a));
+  const learning = all.filter((i) => srs.isLearning(srs.cardState(queue[i].id)) && due(i) <= now);
+  if (learning.length) return soonest(learning);
+  const ready = all.find((i) => due(i) <= now);
+  return ready ?? (all.length ? soonest(all) : 0);
 }
 
 const LEARN_AHEAD = 20 * 60e3; // cards still being learned can come up this early, so a fresh miss is reviewable at once

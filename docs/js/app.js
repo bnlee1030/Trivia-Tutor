@@ -7,6 +7,7 @@ import * as claude from "./claude.js";
 import * as learn from "./learn.js";
 import * as train from "./train.js";
 import * as srs from "./srs.js";
+import * as sync from "./sync.js";
 import * as decks from "./decks.js";
 import * as trainer from "./trainer.js";
 import * as pop from "./pop.js";
@@ -20,9 +21,9 @@ for (const el of $$(".tabs [data-icon]")) el.innerHTML = icon(el.dataset.icon);
 // ------------------------------------------------------------------ shared data
 
 let taxonomyP = null;
-const taxonomy = () => (taxonomyP ??= getJSON("data/taxonomy.json").catch(() => ({ topics: [] })));
+const taxonomy = () => (taxonomyP ??= getJSON("data/taxonomy.json").catch(() => { taxonomyP = null; return { topics: [] }; }));
 let statsP = null;
-const statsTopics = () => (statsP ??= getJSON("data/stats/topics.json", { fresh: true }).catch(() => null));
+const statsTopics = () => (statsP ??= getJSON("data/stats/topics.json", { fresh: true }).catch(() => { statsP = null; return null; }));
 
 async function taxonomyNode(path) {
   const tx = await taxonomy();
@@ -172,6 +173,8 @@ async function topicMount(path, token) {
   let entry = gh.cachedEntry(key) || { path, notes: "", children: [] };
   let pastClues = [];
   let cheatText = "";
+  let writing = false;
+  if (token !== renderToken) return;
 
   const renderChildren = () => {
     const names = [...new Set([...(tnode?.children || []), ...(entry.children || [])])];
@@ -185,7 +188,7 @@ async function topicMount(path, token) {
   gh.loadEntry(key).then((fresh) => {
     if (!fresh || token !== renderToken) return;
     entry = { ...entry, ...fresh };
-    if (entry.notes) { $("#notes").innerHTML = md(entry.notes); $("#write-notes").textContent = "Rewrite"; }
+    if (entry.notes && !writing) { $("#notes").innerHTML = md(entry.notes); $("#write-notes").textContent = "Rewrite"; }
     renderChildren();
   });
 
@@ -196,67 +199,76 @@ async function topicMount(path, token) {
   }).catch(() => {});
 
   // Cheat sheet for taxonomy subtopics, past-clue search for everything else.
-  if (tnode?.child) {
-    try {
-      const detail = await getJSON(`data/stats/topics/${tnode.child.id.replace("/", "--")}.json`);
-      cheatText = detail.answers.slice(0, 40).map((a) => `- ${a.answer} (${a.count} clues)${a.triggers?.length ? `; triggers: ${a.triggers.slice(0, 3).map((x) => x[0]).join(", ")}` : ""}${a.samples[0] ? `; e.g. "${a.samples[0][0]}"` : ""}`).join("\n");
-      if (token === renderToken) {
-        $("#cheat").innerHTML = cheatSheetHTML(detail);
-        $("#pavlovs").innerHTML = detail.pavlovs?.length
-          ? `<p class="muted">Words that, across the whole archive, almost always point to one answer in this topic.</p>${pavlovList(detail.pavlovs.slice(0, 30))}`
-          : `<p class="muted">No strong trigger words in this topic yet.</p>`;
+  const ready = (async () => {
+    if (tnode?.child) {
+      try {
+        const detail = await getJSON(`data/stats/topics/${tnode.child.id.replace("/", "--")}.json`);
+        cheatText = detail.answers.slice(0, 40).map((a) => `- ${a.answer} (${a.count} clues)${a.triggers?.length ? `; triggers: ${a.triggers.slice(0, 3).map((x) => x[0]).join(", ")}` : ""}${a.samples[0] ? `; e.g. "${a.samples[0][0]}"` : ""}`).join("\n");
+        if (token === renderToken) {
+          $("#cheat").innerHTML = cheatSheetHTML(detail);
+          $("#pavlovs").innerHTML = detail.pavlovs?.length
+            ? `<p class="muted">Words that, across the whole archive, almost always point to one answer in this topic.</p>${pavlovList(detail.pavlovs.slice(0, 30))}`
+            : `<p class="muted">No strong trigger words in this topic yet.</p>`;
+        }
+        decks.memIndex().then((idx) => {
+          if (token !== renderToken) return;
+          const mems = idx.decks.filter((d) => d.subject === tnode.child.id);
+          $("#flash-links").innerHTML = `<a class="item" href="#/deck/${encodeURIComponent("subject:" + tnode.child.id)}"><b>Real Jeopardy! clues: ${esc(tnode.child.name)}</b><small>Spaced repetition, $200 row first</small></a>`
+            + mems.map((d) => `<a class="item" href="#/deck/mem:${d.id}"><b>Memorize: ${esc(d.title)}</b><small>${d.count} cards</small></a>`).join("");
+        });
+        fetch(`data/stats/guides/${tnode.child.id.replace("/", "--")}.md`).then((r) => (r.ok ? r.text() : "")).then((text) => {
+          if (token !== renderToken) return;
+          if (text) { $("#guide").innerHTML = md(text); $("#guide-card").hidden = false; }
+        }).catch(() => {});
+      } catch {
+        if (token === renderToken) {
+          const msg = `<p class="muted">Not built yet. It appears once the clue archive is imported and sorted into topics (see Study).</p>`;
+          $("#cheat").innerHTML = msg; $("#pavlovs").innerHTML = msg;
+        }
       }
-      decks.memIndex().then((idx) => {
-        if (token !== renderToken) return;
-        const mems = idx.decks.filter((d) => d.subject === tnode.child.id);
-        $("#flash-links").innerHTML = `<a class="item" href="#/deck/${encodeURIComponent("subject:" + tnode.child.id)}"><b>Real Jeopardy! clues: ${esc(tnode.child.name)}</b><small>Spaced repetition, $200 row first</small></a>`
-          + mems.map((d) => `<a class="item" href="#/deck/mem:${d.id}"><b>Memorize: ${esc(d.title)}</b><small>${d.count} cards</small></a>`).join("");
-      });
-      fetch(`data/stats/guides/${tnode.child.id.replace("/", "--")}.md`).then((r) => (r.ok ? r.text() : "")).then((text) => {
-        if (token !== renderToken) return;
-        if (text) { $("#guide").innerHTML = md(text); $("#guide-card").hidden = false; }
-      }).catch(() => {});
-    } catch {
-      if (token === renderToken) {
-        const msg = `<p class="muted">Not built yet. It appears once the clue archive is imported and sorted into topics (see Study).</p>`;
-        $("#cheat").innerHTML = msg; $("#pavlovs").innerHTML = msg;
+    } else if (!tnode) {
+      const status = await archive.downloadStatus();
+      if (token !== renderToken) return;
+      if (!status.have) {
+        $("#past").innerHTML = status.files
+          ? `<p class="muted">Download the clue archive once to search every past clue (works offline after).</p><a class="btn" href="#/settings">Download archive</a>`
+          : `<p class="muted">The clue archive is still being built on GitHub.</p>`;
+      } else {
+        const [{ results, count, searched, total }] = await Promise.all([archive.search(name), loadSubjects()]);
+        pastClues = results;
+        if (token === renderToken) {
+          $("#past").innerHTML = (results.length
+            ? `<p class="muted">${fmtNum(count)} clue${count === 1 ? "" : "s"} mention “${esc(name)}”. Tap to reveal.</p>${results.slice(0, 25).map((c) => clueCard(c)).join("")}`
+            : `<p class="muted">No past clues mention “${esc(name)}”.</p>`)
+            + (searched < total ? `<p class="muted small">Searched ${searched} of ${total} seasons. <a href="#/settings">Download the rest</a>.</p>` : "");
+        }
       }
     }
-  } else if (!tnode) {
-    const status = await archive.downloadStatus();
-    if (!status.have) {
-      $("#past").innerHTML = status.files
-        ? `<p class="muted">Download the clue archive once to search every past clue (works offline after).</p><a class="btn" href="#/settings">Download archive</a>`
-        : `<p class="muted">The clue archive is still being built on GitHub.</p>`;
-    } else {
-      const [{ results, count, searched, total }] = await Promise.all([archive.search(name), loadSubjects()]);
-      pastClues = results;
-      if (token === renderToken) {
-        $("#past").innerHTML = (results.length
-          ? `<p class="muted">${fmtNum(count)} clue${count === 1 ? "" : "s"} mention “${esc(name)}”. Tap to reveal.</p>${results.slice(0, 25).map((c) => clueCard(c)).join("")}`
-          : `<p class="muted">No past clues mention “${esc(name)}”.</p>`)
-          + (searched < total ? `<p class="muted small">Searched ${searched} of ${total} seasons. <a href="#/settings">Download the rest</a>.</p>` : "");
-      }
-    }
-  }
+  })();
 
   $("#write-notes").addEventListener("click", async (e) => {
     const btn = e.currentTarget;
     btn.disabled = true;
     btn.textContent = "Writing…";
+    writing = true;
     const box = $("#notes");
     box.innerHTML = `<p class="muted">Thinking…</p>`;
     try {
+      await ready.catch(() => {}); // the past clues go into the notes
       const notes = await claude.writeNotes({
         path, pastClues, cheatSheet: cheatText,
         onText: (t) => { if (token === renderToken) box.innerHTML = md(t); },
       });
-      entry = await gh.saveEntry(key, { ...entry, path, notes });
       box.innerHTML = md(notes);
-      toast(hasGitHub() ? "Saved to your library" : "Saved on this phone");
+      entry = { ...entry, path, notes, notesAt: new Date().toISOString() };
+      try {
+        entry = await gh.saveEntry(key, entry);
+        toast(hasGitHub() ? "Saved to your library" : "Saved on this phone");
+      } catch (err) { toast(`Saved on this phone, but not to GitHub yet: ${err.message}`); }
     } catch (err) {
       box.innerHTML = `<p class="error">${esc(err.message)}</p>`;
     } finally {
+      writing = false;
       btn.disabled = false;
       btn.textContent = "Rewrite";
     }
@@ -269,7 +281,7 @@ async function topicMount(path, token) {
       const have = [...(tnode?.children || []), ...(entry.children || [])];
       const more = await claude.suggestSubtopics({ path, existing: have });
       entry = await gh.saveEntry(key, { ...entry, path, children: [...new Set([...(entry.children || []), ...more])] });
-      renderChildren();
+      if (token === renderToken) renderChildren();
     } catch (err) { toast(err.message); }
     finally { btn.disabled = false; btn.textContent = "Suggest"; }
   });
@@ -283,6 +295,8 @@ async function topicMount(path, token) {
     $("#child-name").value = "";
     try { entry = await gh.saveEntry(key, entry); } catch (err) { toast(err.message); }
   });
+
+  await ready;
 }
 
 const triggersHTML = (triggers) => triggers?.length
@@ -467,7 +481,8 @@ function settingsView() {
         <small>Used for notes and subtopic suggestions. <a href="https://platform.claude.com" target="_blank" rel="noopener">Get a key</a>.</small></label>
       <label>Model for notes
         <select name="model">${models.map(([v, l]) => `<option value="${v}" ${v === s.model ? "selected" : ""}>${l}</option>`).join("")}</select></label>
-      <p class="muted small">Keys are stored only on this device and sent only to GitHub and Anthropic.</p>
+      <p class="muted small">Keys are stored only on this device and sent only to GitHub and Anthropic. Your library is a branch of the repository, so if the repository is public, anyone can read your notes and progress.</p>
+      <p class="muted small" id="sync-status"></p>
       <div class="row"><button class="btn primary">Save</button><button type="button" class="btn" id="test">Test GitHub</button></div>
     </form>
     <section class="card">
@@ -483,6 +498,7 @@ async function settingsMount() {
     for (const k of Object.keys(data)) data[k] = data[k].trim();
     saveSettings(data);
     toast("Saved");
+    sync.startSync().then(drawSync);
   });
   $("#test").addEventListener("click", async () => {
     try {
@@ -491,15 +507,24 @@ async function settingsMount() {
     } catch (err) { toast(err.message); }
   });
 
+  const syncLine = $("#sync-status");
+  const drawSync = () => {
+    syncLine.textContent = !hasGitHub() ? "" : sync.status.error ? `Progress isn't syncing: ${sync.status.error}`
+      : sync.status.at ? `Progress synced at ${new Date(sync.status.at).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })}.` : "";
+  };
+  drawSync();
+
+  const box = $("#arch");
   const drawArchive = async () => {
     const st = await archive.downloadStatus();
     const mb = (b) => (b / 1e6).toFixed(0);
-    $("#arch").innerHTML = !st.files
+    if (!box.isConnected) return;
+    box.innerHTML = !st.files
       ? `<p class="muted">Not built yet: GitHub Actions is still downloading J-Archive.</p>`
       : `<p>${st.have} of ${st.files} seasons on this phone (${mb(st.bytes)} of ${mb(st.total)} MB; the download is compressed, so it's smaller).</p>
-         <p class="muted small">Needed to search past clues from topic pages. Works offline afterwards.</p>
-         <button class="btn primary" id="dl">${st.have === st.files ? "Check for updates" : "Download archive"}</button>`;
-    $("#dl")?.addEventListener("click", async (e) => {
+         <p class="muted small">${st.outdated ? `${st.outdated} season${st.outdated === 1 ? " has" : "s have"} newer clues to download.` : "Needed to search past clues from topic pages. Works offline afterwards."}</p>
+         <button class="btn primary" id="dl">${st.outdated ? "Get the newer clues" : st.have === st.files ? "Check for updates" : "Download archive"}</button>`;
+    $("#dl", box)?.addEventListener("click", async (e) => {
       e.currentTarget.disabled = true;
       try {
         await archive.download((i, n) => { e.target.textContent = `Downloading ${i}/${n}…`; });
@@ -625,7 +650,12 @@ async function render() {
 }
 
 window.addEventListener("hashchange", moved);
-learn.startSync();
+sync.startSync();
+let warned = false;
+srs.onStorageFull(() => {
+  if (!warned) toast("This device is out of storage, so new progress isn't being saved on it.", 10000);
+  warned = true;
+});
 render();
 
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});

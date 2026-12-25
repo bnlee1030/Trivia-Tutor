@@ -1,5 +1,5 @@
 // The Practice tab: quizzes, flashcard decks, level progress, and the spaced-repetition review screen.
-import { $, $$, esc, fmtDate, fmtNum, getJSON, slug, toast } from "./util.js";
+import { $, $$, esc, fmtDate, fmtNum, getJSON, slug, toast, typing } from "./util.js";
 import { hasClaude, hasGitHub } from "./settings.js";
 import * as srs from "./srs.js";
 import * as decks from "./decks.js";
@@ -14,17 +14,7 @@ const SUGGESTED = [
   "Phobias", "Nobel Prize in Literature winners", "NFL teams and their cities",
 ];
 
-// ------------------------------------------------------------------ syncing progress with GitHub
-
-let pushTimer = null;
-export function startSync() {
-  if (!hasGitHub()) return;
-  gh.readLibraryJSON("user/study.json").then((remote) => remote && srs.merge(remote)).catch(() => {});
-  srs.onChange(() => {
-    clearTimeout(pushTimer);
-    pushTimer = setTimeout(() => gh.writeLibraryJSON("user/study.json", srs.snapshot(), "Study progress").catch(() => {}), 8000);
-  });
-}
+// ------------------------------------------------------------------ decks made on other devices
 
 async function syncGenDecks() {
   if (!hasGitHub()) return;
@@ -229,11 +219,7 @@ export function reviewMount(token, isCurrent) {
   const root = $("#review");
   const next = () => {
     if (!isCurrent()) return;
-    const now = Date.now();
-    // Due cards first; if only learning cards remain, show the soonest even if it's a few minutes early.
-    session.queue.sort((a, b) => (srs.cardState(a.id)?.due || 0) - (srs.cardState(b.id)?.due || 0));
-    const idx = session.queue.findIndex((c) => !srs.cardState(c.id) || srs.cardState(c.id).due <= now);
-    const card = session.queue.splice(idx >= 0 ? idx : 0, 1)[0];
+    const card = session.queue.splice(decks.nextIndex(session.queue), 1)[0];
     if (!card) return finish();
     show(card);
   };
@@ -294,6 +280,7 @@ export function reviewMount(token, isCurrent) {
     $("#tag").addEventListener("click", () => openTagSheet(card));
     document.onkeydown = (e) => {
       if (!isCurrent()) { document.onkeydown = null; return; }
+      if (typing(e)) return;
       if (e.key === " " && $("#reveal")) { e.preventDefault(); reveal(); }
       const g = { 1: "again", 2: "hard", 3: "good", 4: "easy" }[e.key];
       if (g && !$("#reveal")) rate(g);

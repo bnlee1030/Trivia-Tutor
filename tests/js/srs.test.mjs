@@ -72,3 +72,19 @@ test("merge keeps the most recent review of each card", () => {
   srs.merge({ cards: { m1: { ...mine, last: mine.last + 1000, ivl: 99 } } });
   assert.equal(srs.cardState("m1").ivl, 99);
 });
+
+test("a review keeps the mix of new and due cards, and brings back a learning card on time", () => {
+  const now = Date.now(), at = (id, due, step) => { srs.getStore().cards[id] = { ivl: 5, ease: 2.5, reps: 3, lapses: 0, step, due, last: 1 }; };
+  at("mix-due", now - DAY, -1); at("mix-learn", now - 1, 0); at("mix-later", now + MIN, 0); at("mix-latest", now + 9 * MIN, 0);
+  const pick = (...ids) => ids[decks.nextIndex(ids.map((id) => ({ id })), now)];
+  assert.equal(pick("mix-due", "mix-new"), "mix-due");
+  assert.equal(pick("mix-new", "mix-due"), "mix-new");
+  assert.equal(pick("mix-later", "mix-new", "mix-learn"), "mix-learn");
+  assert.equal(pick("mix-later", "mix-new"), "mix-new");
+  assert.equal(pick("mix-latest", "mix-later"), "mix-later");
+});
+
+test("answers with & get the same key as in Python", () => {
+  assert.equal(decks.normAnswer("Lewis & Clark"), decks.normAnswer("Lewis and Clark"));
+  assert.equal(decks.normAnswer("Lewis & Clark"), "lewis and clark"); // same case in tests/test_archive.py
+});

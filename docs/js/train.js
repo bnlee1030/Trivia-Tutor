@@ -1,5 +1,5 @@
 // The trainer's screens: Today (daily plan), Learn (lessons by subject), a lesson, and quizzes.
-import { $, $$, esc, fmtDate, fmtNum, getJSON, md, pathToHash, toast } from "./util.js";
+import { $, $$, esc, fmtDate, fmtNum, getJSON, md, pathToHash, toast, typing } from "./util.js";
 import * as srs from "./srs.js";
 import * as decks from "./decks.js";
 import * as trainer from "./trainer.js";
@@ -279,6 +279,7 @@ export function quizMount(token, isCurrent, rerender) {
     $(".quiz-card").addEventListener("click", () => { if ($("#reveal")) reveal(); });
     document.onkeydown = (e) => {
       if (!isCurrent()) { document.onkeydown = null; return; }
+      if (typing(e)) return;
       if (e.key === " " && $("#reveal")) { e.preventDefault(); reveal(); }
       else if (!$("#reveal") && (e.key === "1" || e.key === "2")) rate(e.key === "2");
     };

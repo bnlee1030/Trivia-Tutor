@@ -40,9 +40,9 @@ jobs:
         with:
           path: ~/.cache/trivia-tutor
           key: voices-${{ vars.DRILL_TTS || 'piper' }}-${{ vars.DRILL_VOICE || 'default' }}
-      - run: pip install -q ".[voices]"
+      - run: pip install -q -e '.[voices]'  # -e so the program reads and writes docs/ in this checkout
       - if: vars.DRILL_TTS == 'kokoro'
-        run: sudo apt-get install -y -qq espeak-ng && pip install -q --extra-index-url https://download.pytorch.org/whl/cpu ".[kokoro]"
+        run: sudo apt-get install -y -qq espeak-ng && pip install -q --extra-index-url https://download.pytorch.org/whl/cpu -e '.[kokoro]'
       - name: Fetch your library (flashcard progress, ratings, mailbag)
         run: git fetch -q --depth=1 origin library:refs/remotes/origin/library || echo "No library branch yet"
       - name: Make episode

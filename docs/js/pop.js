@@ -1,7 +1,7 @@
 // The Pop tab: bar-trivia pop culture. Kept apart from the Jeopardy! material: its own questions, its own scores
 // (stored under "pop/<category>"), so a bad night on reality TV doesn't change which Jeopardy! lessons come up.
 // The only thing shared is the flashcard pile, so one daily review covers everything you've missed.
-import { $, $$, esc, getJSON, md } from "./util.js";
+import { $, $$, esc, getJSON, md, typing } from "./util.js";
 import * as srs from "./srs.js";
 import { fnv } from "./decks.js";
 import { accuracy, strength } from "./trainer.js";
@@ -185,6 +185,7 @@ export function playMount(isCurrent, rerender) {
     $(".quiz-card").addEventListener("click", () => { if ($("#reveal")) reveal(); });
     document.onkeydown = (e) => {
       if (!isCurrent()) { document.onkeydown = null; return; }
+      if (typing(e)) return;
       if (e.key === " " && $("#reveal")) { e.preventDefault(); reveal(); }
       else if (!$("#reveal") && (e.key === "1" || e.key === "2")) rate(e.key === "2");
     };

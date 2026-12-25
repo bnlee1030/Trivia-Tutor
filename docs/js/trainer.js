@@ -136,6 +136,7 @@ export function answer(clue, right) {
   const card = clueToCard(clue, "missed", clue.topic);
   srs.recordAnswer(clue.topic, card.id, right);
   const st = srs.cardState(card.id);
-  if (!right) srs.grade(card, "again");
-  else if (st && srs.isDue(st)) srs.grade({ ...card, deck: st.card?.deck || "missed" }, "good");
+  const mine = { ...card, deck: st?.card?.deck || "missed" }; // a card you study in a deck stays in that deck
+  if (!right) srs.grade(mine, "again");
+  else if (st && srs.isDue(st)) srs.grade(mine, "good");
 }

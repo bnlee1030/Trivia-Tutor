@@ -32,7 +32,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - run: pip install -q .
+      - run: pip install -q -e .  # -e so the program reads and writes docs/ in this checkout
       - name: Fetch your library (flashcard progress, ratings, mailbag)
         run: git fetch -q --depth=1 origin library:refs/remotes/origin/library || echo "No library branch yet"
       - name: Make episode

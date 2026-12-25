@@ -23,14 +23,16 @@ function load() {
 }
 
 let store = load();
-const listeners = new Set();
+const listeners = new Set(), fullListeners = new Set();
 
 function persist() {
   store.updated = Date.now();
-  try { localStorage.setItem(KEY, JSON.stringify(store)); } catch {}
+  try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) { fullListeners.forEach((fn) => fn(e)); }
   listeners.forEach((fn) => fn());
 }
 
+/** Called when this device has no room left to save progress. */
+export const onStorageFull = (fn) => fullListeners.add(fn);
 export const onChange = (fn) => listeners.add(fn);
 export const getStore = () => store;
 export const cardState = (id) => store.cards[id] || null;

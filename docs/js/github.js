@@ -9,6 +9,7 @@ async function gh(path, opts = {}) {
   const { repo, githubToken } = getSettings();
   if (!githubToken || !repo) throw new Error("Add your GitHub token in Settings first.");
   const res = await fetch(`${API}/repos/${repo}${path}`, {
+    cache: "no-store", // GitHub lets browsers reuse a reply for a minute, which would hide our own last save
     ...opts,
     headers: {
       Accept: "application/vnd.github+json",
@@ -17,11 +18,11 @@ async function gh(path, opts = {}) {
       ...(opts.body ? { "Content-Type": "application/json" } : {}),
     },
   });
-  if (res.status === 404) return null;
+  if (res.status === 404 && !opts.method) return null; // nothing there yet; for a write it means no access
   if (!res.ok) {
     let detail = "";
     try { detail = (await res.json()).message; } catch {}
-    throw new Error(`GitHub ${res.status}: ${detail || res.statusText}`);
+    throw Object.assign(new Error(`GitHub ${res.status}: ${detail || res.statusText}`), { status: res.status });
   }
   return res.status === 204 ? {} : res.json();
 }
@@ -50,13 +51,56 @@ async function ensureLibraryBranch() {
     branchReady = (async () => {
       if (await gh(`/git/ref/heads/${LIB_BRANCH}`)) return;
       const base = await gh(`/git/ref/heads/${await defaultBranch()}`);
-      await gh("/git/refs", { method: "POST", body: JSON.stringify({ ref: `refs/heads/${LIB_BRANCH}`, sha: base.object.sha }) });
+      if (!base) throw new Error("Repository not found, or the token can't see it.");
+      await gh("/git/refs", { method: "POST", body: JSON.stringify({ ref: `refs/heads/${LIB_BRANCH}`, sha: base.object.sha }) })
+        .catch((e) => { if (e.status !== 422) throw e; }); // another device just made it
     })().catch((e) => { branchReady = null; throw e; });
   }
   return branchReady;
 }
 
-// ---- library entries: { path: [...], notes, children: [...], updated }
+// ---- files on the library branch
+
+/** {data, sha} of a JSON file, or null if there isn't one. */
+async function readFile(path) {
+  const file = await gh(`/contents/library/${path}?ref=${LIB_BRANCH}`);
+  if (!file) return null;
+  // Over 1 MB, GitHub leaves the content out and it has to be fetched as a blob.
+  const content = file.content || file.size === 0 ? file.content : (await gh(`/git/blobs/${file.sha}`))?.content;
+  if (!content) throw new Error(`Couldn't read ${path} from GitHub.`);
+  return { data: JSON.parse(b64decode(content)), sha: file.sha };
+}
+
+/**
+ * Change a JSON file: change(what's there now, or null) returns the new contents, or undefined to leave it alone.
+ * If someone else saves in between, it starts again from their version. If the read fails, nothing is written.
+ */
+export async function updateLibraryJSON(path, change, message, indent = 0) {
+  if (!getSettings().githubToken) return null;
+  await ensureLibraryBranch();
+  for (let attempt = 1; ; attempt++) {
+    const file = await readFile(path);
+    const next = change(file ? file.data : null);
+    if (next === undefined) return file?.data;
+    try {
+      await gh(`/contents/library/${path}`, {
+        method: "PUT",
+        body: JSON.stringify({
+          message: message || `Library: ${path}`,
+          content: b64encode(JSON.stringify(next, null, indent)),
+          branch: LIB_BRANCH,
+          ...(file ? { sha: file.sha } : {}),
+        }),
+      });
+      return next;
+    } catch (e) {
+      if (attempt === 4 || ![409, 422].includes(e.status)) throw e;
+      await new Promise((r) => setTimeout(r, 250 * attempt));
+    }
+  }
+}
+
+// ---- library entries: { path: [...], notes, notesAt, children: [...], updated }
 
 const local = {
   get(key) { try { return JSON.parse(localStorage.getItem("tt-lib:" + key) || "null"); } catch { return null; } },
@@ -73,61 +117,58 @@ const local = {
 export const recentEntries = () => { try { return JSON.parse(localStorage.getItem("tt-recent") || "[]"); } catch { return []; } };
 export const cachedEntry = (key) => local.get(key);
 
+const notesAt = (e) => (e.notes ? e.notesAt || e.updated || "" : "");
+
+/** Two copies of an entry: the newer notes, and every subtopic from both. */
+export function mergeEntry(a, b) {
+  if (!a || !b) return a || b;
+  const from = notesAt(b) > notesAt(a) ? b : a;
+  return {
+    ...b, ...a, notes: from.notes || "", notesAt: notesAt(from),
+    children: [...new Set([...(a.children || []), ...(b.children || [])])],
+    updated: (a.updated || "") > (b.updated || "") ? a.updated : b.updated,
+  };
+}
+const sameEntry = (a, b) => a.notes === b.notes && (a.children || []).length === (b.children || []).length;
+
 export async function loadEntry(key) {
-  const cached = local.get(key);
-  if (!getSettings().githubToken) return cached;
+  if (!getSettings().githubToken) return local.get(key);
   try {
-    const file = await gh(`/contents/library/${key}.json?ref=${LIB_BRANCH}`);
-    if (!file) return cached;
-    const entry = { ...JSON.parse(b64decode(file.content)), _sha: file.sha };
-    local.set(key, entry);
+    const remote = (await readFile(`${key}.json`))?.data;
+    const cached = local.get(key); // read after the wait, in case something was saved meanwhile
+    const entry = mergeEntry(cached, remote);
+    if (!entry) return null;
+    if (remote) local.set(key, entry);
+    // This phone has something GitHub doesn't, such as notes written offline.
+    if (cached && (!remote || !sameEntry(entry, remote))) pushEntry(key, entry).catch(() => {});
     return entry;
   } catch {
-    return cached; // offline: fall back to what this phone last saw
+    return local.get(key); // offline: fall back to what this phone last saw
   }
 }
 
-export async function saveEntry(key, entry) {
-  const data = { ...entry, updated: new Date().toISOString() };
-  delete data._sha;
-  local.set(key, data);
-  if (!getSettings().githubToken) return data;
-  await ensureLibraryBranch();
-  const existing = await gh(`/contents/library/${key}.json?ref=${LIB_BRANCH}`);
-  const res = await gh(`/contents/library/${key}.json`, {
-    method: "PUT",
-    body: JSON.stringify({
-      message: `Library: ${data.path.join(" > ")}`,
-      content: b64encode(JSON.stringify(data, null, 1)),
-      branch: LIB_BRANCH,
-      ...(existing ? { sha: existing.sha } : {}),
-    }),
-  });
-  return { ...data, _sha: res?.content?.sha };
+async function pushEntry(key, entry) {
+  const saved = await updateLibraryJSON(`${key}.json`, (remote) => mergeEntry(entry, remote), `Library: ${entry.path.join(" > ")}`, 1);
+  const now = mergeEntry(local.get(key), saved);
+  local.set(key, now);
+  return now;
 }
 
-// ---- generic JSON files on the library branch (study progress, generated decks)
+/** Saved on this phone first, so nothing is lost if GitHub can't be reached. */
+export async function saveEntry(key, entry) {
+  const data = { ...entry, notesAt: notesAt(entry), updated: new Date().toISOString() };
+  local.set(key, data);
+  return getSettings().githubToken ? pushEntry(key, data) : data;
+}
+
+// ---- generic JSON files on the library branch (generated decks)
 
 export async function readLibraryJSON(path) {
   if (!getSettings().githubToken) return null;
-  const file = await gh(`/contents/library/${path}?ref=${LIB_BRANCH}`);
-  return file ? JSON.parse(b64decode(file.content)) : null;
+  return (await readFile(path))?.data ?? null;
 }
 
-export async function writeLibraryJSON(path, obj, message) {
-  if (!getSettings().githubToken) return;
-  await ensureLibraryBranch();
-  const existing = await gh(`/contents/library/${path}?ref=${LIB_BRANCH}`);
-  await gh(`/contents/library/${path}`, {
-    method: "PUT",
-    body: JSON.stringify({
-      message: message || `Library: ${path}`,
-      content: b64encode(JSON.stringify(obj)),
-      branch: LIB_BRANCH,
-      ...(existing ? { sha: existing.sha } : {}),
-    }),
-  });
-}
+export const writeLibraryJSON = (path, obj, message) => updateLibraryJSON(path, () => obj, message);
 
 export async function deleteLibraryFile(path) {
   if (!getSettings().githubToken) return;

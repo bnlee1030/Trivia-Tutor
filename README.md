@@ -74,6 +74,7 @@ Everything is free and runs on GitHub. There's no server to pay for.
      - Set **Contents** to read & write.
    - **Your Anthropic API key**, for notes.
    - Both stay on the phone and are only sent to GitHub and Anthropic.
+   - Your notes, decks and study progress are saved to the `library` branch. **This repo is public, so anyone can read them.** Without a GitHub token they stay on the phone.
 7. **Download the clue archive** (Settings → Clue archive) once it's built. This lets topic pages search every past clue, even offline. The full archive is about 80 MB as plain text and much less over the wire.
 
 ### Optional repository variables
@@ -106,7 +107,7 @@ trivia-tutor archive trainer unmatched       # also list taught answers that no 
 trivia-tutor pop                              # rebuild the Pop tab after editing pop/*.md
 trivia-tutor archive guides --wait 60        # optional, uses your Anthropic key
 pytest
-node --test tests/js/*.mjs                  # scheduler, lesson order, quizzes, sync
+node --test tests/js/*.mjs                  # scheduler, lesson order, quizzes, sync, archive search
 python3 scripts/make_decks.py               # rebuild the built-in memorization decks after editing them
 
 python3 -m http.server -d docs 8000          # the app, at http://localhost:8000 (set the repo in Settings)

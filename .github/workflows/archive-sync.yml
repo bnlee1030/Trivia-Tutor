@@ -46,7 +46,10 @@ jobs:
         run: trivia-tutor archive stats
       - name: Rebuild lessons and practice clues (free)
         run: trivia-tutor archive trainer
+      - run: scripts/commit_and_push.sh "Archive sync" docs/data  # before the guides, so a problem with Claude can't lose the new games
       - name: Refresh topic study guides that are out of date
+        id: guides
         if: env.HAS_KEY == 'true'
         run: trivia-tutor archive guides --wait 20
-      - run: scripts/commit_and_push.sh "Archive sync" docs/data
+      - run: scripts/commit_and_push.sh "Topic study guides" docs/data
+        if: ${{ !cancelled() && contains(fromJSON('["success", "failure"]'), steps.guides.outcome) }}  # keeps track of a batch that was sent, even if a later step failed

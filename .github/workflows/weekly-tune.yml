@@ -22,7 +22,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -q .
+      - run: pip install -q -e .  # -e so the program reads and writes docs/ in this checkout
       - name: Fetch your library (ratings)
         run: git fetch -q --depth=1 origin library:refs/remotes/origin/library || echo "No library branch yet"
       - name: Propose tuning
